@@ -1,0 +1,1370 @@
+{
+ "id": "2025-12-1",
+ "title": "2025年12月 六级听力 第1套",
+ "audio": "audio/2025-12-1.mp3",
+ "duration": 1543.99,
+ "source": "asr",
+ "model": "base.en",
+ "created": "2026-12-29T15:13:24",
+ "segments": [
+  {
+   "s": 1.2,
+   "e": 34.62,
+   "en": "College English Test Band 6 Parts 2 Listening comprehension Section A Directions In this section, you will hear two long conversations. At the end of each conversation, you will hear four questions. Both the conversation and the questions will be spoken only once. After you hear a question, you must choose the best answer from the four choices marked A, B, C and Then, mark the corresponding letter on answer sheet 1 with a single line through the center.",
+   "zh": "大学英语六级考试 第二部分 听力理解 Section A 指令：在本部分中，你将听到两段长对话。每段对话结束后，你将听到四个问题。对话和问题都只读一遍。听完问题后，你必须从标有 A、B、C、D 的四个选项中选出最佳答案，然后在答题卡 1 上用单条横线划掉相应字母的中心。",
+   "spk": ""
+  },
+  {
+   "s": 36.34,
+   "e": 44.65,
+   "en": "Conversation 1 Today's special guest is Lord Blackwell, one of our country's most experienced and distinguished career diplomats.",
+   "zh": "对话一。今天的特邀嘉宾是布莱克威尔勋爵，我国最有经验、最杰出的职业外交官之一。",
+   "spk": ""
+  },
+  {
+   "s": 45.37,
+   "e": 45.79,
+   "en": "Welcome.",
+   "zh": "欢迎您。",
+   "spk": ""
+  },
+  {
+   "s": 46.37,
+   "e": 47.17,
+   "en": "It's my pleasure.",
+   "zh": "荣幸之至。",
+   "spk": ""
+  },
+  {
+   "s": 48.09,
+   "e": 52.59,
+   "en": "Our audience will be most interested in learning about a career in the Foreign Service.",
+   "zh": "我们的听众会很有兴趣了解外交职业。",
+   "spk": ""
+  },
+  {
+   "s": 53.27,
+   "e": 61.83,
+   "en": "However, before we talk about that, I'd like to ask you about the current developments opinions, hitting the news today, regarding the Republic of Winopia.",
+   "zh": "不过在那之前，我想先请您谈谈今天新闻里热议的关于维诺皮亚共和国的局势发展。",
+   "spk": ""
+  },
+  {
+   "s": 62.53,
+   "e": 63.69,
+   "en": "What can you tell us?",
+   "zh": "您能跟我们说说吗？",
+   "spk": ""
+  },
+  {
+   "s": 64.23,
+   "e": 67.75,
+   "en": "I'm afraid I don't know much beyond what we've all seen on the news.",
+   "zh": "恐怕除了大家在新闻里看到的，我也知道得不多。",
+   "spk": ""
+  },
+  {
+   "s": 68.31,
+   "e": 79.99,
+   "en": "It looks like the Government of Winopia seems to be undergoing some sort of crisis of legitimacy, and an interim administration has been transitionally established until ahead of status agreed on.",
+   "zh": "看起来维诺皮亚政府似乎正经历某种合法性危机，在达成一致地位之前，已过渡性地成立了一个临时政府。",
+   "spk": ""
+  },
+  {
+   "s": 80.45,
+   "e": 89.97,
+   "en": "But my career work has mostly focused around the continental spheres of Europe and the ever been involved with Winopian relations.",
+   "zh": "但我的职业工作主要聚焦在欧洲大陆地区，从未接触过维诺皮亚的关系。",
+   "spk": ""
+  },
+  {
+   "s": 90.91,
+   "e": 96.29,
+   "en": "It's for this reason that I don't know anything on this matter beyond what we can all read in the newspapers.",
+   "zh": "正因如此，除了大家在报纸上读到的内容，我对这件事一无所知。",
+   "spk": ""
+  },
+  {
+   "s": 96.99,
+   "e": 97.65,
+   "en": "Oh, I see.",
+   "zh": "哦，我明白了。",
+   "spk": ""
+  },
+  {
+   "s": 98.21,
+   "e": 110.45,
+   "en": "Nevertheless, be rest assured that our export envoys at our consulate there will be closely monitoring the situation, and I expect our bilateral relations with that country will not be affected.",
+   "zh": "不过请放心，我们驻那里领事馆的外交官会密切关注局势，我预计我们与该国的双边关系不会受到影响。",
+   "spk": ""
+  },
+  {
+   "s": 111.03,
+   "e": 114.21,
+   "en": "So how does one get a career in foreign relations?",
+   "zh": "那么，一个人怎样才能从事外交关系方面的职业呢？",
+   "spk": ""
+  },
+  {
+   "s": 114.21,
+   "e": 117.19,
+   "en": "There are many different paths one can take.",
+   "zh": "可以走的路径有很多。",
+   "spk": ""
+  },
+  {
+   "s": 117.89,
+   "e": 126.25,
+   "en": "All diplomats have their own story, but in my case, I got a degree in electrical engineering, followed by six years' service in the Air Force.",
+   "zh": "每位外交官都有自己的故事，就我而言，我先拿到了电气工程学位，随后在空军服役六年。",
+   "spk": ""
+  },
+  {
+   "s": 127.05,
+   "e": 134.65,
+   "en": "Then I went to law school, and upon obtaining a degree in international law, I joined the diplomatic corps, where I've been for 22 years.",
+   "zh": "之后我去了法学院，拿到国际法学位后加入了外交使团，至今已 22 年。",
+   "spk": ""
+  },
+  {
+   "s": 135.23,
+   "e": 139.03,
+   "en": "What would you say are the key skills one needs for the job?",
+   "zh": "您认为这份工作需要哪些关键技能？",
+   "spk": ""
+  },
+  {
+   "s": 139.03,
+   "e": 139.23,
+   "en": "Bob.",
+   "zh": "鲍勃。",
+   "spk": ""
+  },
+  {
+   "s": 139.55,
+   "e": 140.65,
+   "en": "There are so many.",
+   "zh": "太多了。",
+   "spk": ""
+  },
+  {
+   "s": 141.33,
+   "e": 145.21,
+   "en": "Being a hard worker and good students is important, you never stop learning.",
+   "zh": "勤奋和做个好学生很重要，学习永无止境。",
+   "spk": ""
+  },
+  {
+   "s": 145.83,
+   "e": 149.95,
+   "en": "In addition, a diplomat needs to be very articulate in their discourse and rhetoric.",
+   "zh": "此外，外交官在言谈和修辞上需要非常有表达能力。",
+   "spk": ""
+  },
+  {
+   "s": 150.73,
+   "e": 156.33,
+   "en": "Whether it is diffusing attention or enacting policy, people and communication skills are vital.",
+   "zh": "无论是化解紧张局势还是执行政策，人际交往和沟通能力都至关重要。",
+   "spk": ""
+  },
+  {
+   "s": 157.55,
+   "e": 161.37,
+   "en": "Questions 1 -4 are based on the conversation you have just heard.",
+   "zh": "第 1 至 4 题基于你刚刚听到的对话。",
+   "spk": ""
+  },
+  {
+   "s": 162.23,
+   "e": 165.59,
+   "en": "Question 1. What do we learn about the man from the conversation?",
+   "zh": "第 1 题。从对话中我们能了解到男士的什么情况？",
+   "spk": ""
+  },
+  {
+   "s": 179.42,
+   "e": 184.46,
+   "en": "Question 2. What does the man say the government of Winopia is probably undergoing?",
+   "zh": "第 2 题。男士说维诺皮亚政府可能正在经历什么？",
+   "spk": ""
+  },
+  {
+   "s": 198.27,
+   "e": 203.19,
+   "en": "Question 3. According to the man, how does one get a career in foreign relations?",
+   "zh": "第 3 题。根据男士的说法，一个人怎样才能从事外交关系方面的职业？",
+   "spk": ""
+  },
+  {
+   "s": 216.76,
+   "e": 235.97,
+   "en": "Question 4. What do the speakers mainly discuss by the end of the conversation?",
+   "zh": "第 4 题。对话结尾两位说话人主要在讨论什么？",
+   "spk": ""
+  },
+  {
+   "s": 237.57,
+   "e": 241.29,
+   "en": "It's getting late, and we're both displaying signs of weariness.",
+   "zh": "时间不早了，我们俩都显出疲态了。",
+   "spk": ""
+  },
+  {
+   "s": 241.95,
+   "e": 244.85,
+   "en": "I think we should call it a day and meet again tomorrow morning.",
+   "zh": "我觉得今天就到这儿，明天早上再碰头吧。",
+   "spk": ""
+  },
+  {
+   "s": 244.85,
+   "e": 246.11,
+   "en": "Oh, come on, Jeff.",
+   "zh": "哦，别这样，杰夫。",
+   "spk": ""
+  },
+  {
+   "s": 246.43,
+   "e": 247.41,
+   "en": "We are so close.",
+   "zh": "我们就快做完了。",
+   "spk": ""
+  },
+  {
+   "s": 247.73,
+   "e": 249.25,
+   "en": "Don't you think we are almost done?",
+   "zh": "你不觉得我们差不多完成了吗？",
+   "spk": ""
+  },
+  {
+   "s": 249.69,
+   "e": 251.45,
+   "en": "Let's do two more hours, please.",
+   "zh": "再干两个小时吧，求你了。",
+   "spk": ""
+  },
+  {
+   "s": 252.23,
+   "e": 253.05,
+   "en": "One hour.",
+   "zh": "一个小时。",
+   "spk": ""
+  },
+  {
+   "s": 253.39,
+   "e": 254.23,
+   "en": "Then I'm going home.",
+   "zh": "然后我就回家。",
+   "spk": ""
+  },
+  {
+   "s": 254.55,
+   "e": 255.33,
+   "en": "Okay, fine.",
+   "zh": "好吧，行。",
+   "spk": ""
+  },
+  {
+   "s": 255.73,
+   "e": 257.45,
+   "en": "I think we are making good progress.",
+   "zh": "我觉得我们进展不错。",
+   "spk": ""
+  },
+  {
+   "s": 258.05,
+   "e": 261.51,
+   "en": "And that with a few more amendments, we will be all done.",
+   "zh": "再改几处，就全完成了。",
+   "spk": ""
+  },
+  {
+   "s": 262.25,
+   "e": 263.77,
+   "en": "I'm sure looking forward to it.",
+   "zh": "我真盼着那一天。",
+   "spk": ""
+  },
+  {
+   "s": 264.17,
+   "e": 265.65,
+   "en": "I'm so tired of this project.",
+   "zh": "这个项目我真是受够了。",
+   "spk": ""
+  },
+  {
+   "s": 266.31,
+   "e": 266.97,
+   "en": "Don't get me wrong.",
+   "zh": "别误会。",
+   "spk": ""
+  },
+  {
+   "s": 267.49,
+   "e": 273.83,
+   "en": "It's a great professional opportunity for me and a milestone for the company, but it's just been so long.",
+   "zh": "这对我来说是很好的职业机会，对公司也是里程碑，只是拖得太久了。",
+   "spk": ""
+  },
+  {
+   "s": 274.23,
+   "e": 278.97,
+   "en": "Yeah, two months working on nothing but the same contract is a little tough.",
+   "zh": "是啊，两个月只做同一份合同，确实有点难熬。",
+   "spk": ""
+  },
+  {
+   "s": 279.41,
+   "e": 283.65,
+   "en": "Nevertheless, I think that with a bit of luck, we'll be done by next week.",
+   "zh": "不过我觉得运气好的话，下周就能做完。",
+   "spk": ""
+  },
+  {
+   "s": 284.19,
+   "e": 284.45,
+   "en": "Ha!",
+   "zh": "哈！",
+   "spk": ""
+  },
+  {
+   "s": 284.71,
+   "e": 286.07,
+   "en": "You must be delusional.",
+   "zh": "你肯定是想多了。",
+   "spk": ""
+  },
+  {
+   "s": 286.77,
+   "e": 287.59,
+   "en": "You don't think so?",
+   "zh": "你不这么认为？",
+   "spk": ""
+  },
+  {
+   "s": 288.05,
+   "e": 288.71,
+   "en": "No chance.",
+   "zh": "绝不可能。",
+   "spk": ""
+  },
+  {
+   "s": 289.79,
+   "e": 294.09,
+   "en": "Sections 4, 5, 8 and 9 still have to be aligned to the new framework.",
+   "zh": "第 4、5、8、9 节还得按新框架调整。",
+   "spk": ""
+  },
+  {
+   "s": 294.91,
+   "e": 299.87,
+   "en": "Then, we need to proofread the whole thing and make sure all selling points are watertight.",
+   "zh": "然后我们还得通读全文，确保所有卖点都无懈可击。",
+   "spk": ""
+  },
+  {
+   "s": 300.29,
+   "e": 303.11,
+   "en": "But that will all take no more than a couple of days.",
+   "zh": "但这都花不了几天。",
+   "spk": ""
+  },
+  {
+   "s": 303.67,
+   "e": 304.57,
+   "en": "I wasn't finished.",
+   "zh": "我还没说完呢。",
+   "spk": ""
+  },
+  {
+   "s": 305.17,
+   "e": 308.91,
+   "en": "When we are done with it and send it upstairs, what do you think will happen?",
+   "zh": "等我们做完、把它交上去，你觉得会怎样？",
+   "spk": ""
+  },
+  {
+   "s": 309.29,
+   "e": 309.61,
+   "en": "What?",
+   "zh": "怎样？",
+   "spk": ""
+  },
+  {
+   "s": 310.05,
+   "e": 312.25,
+   "en": "They'll argue about it for like a month?",
+   "zh": "他们会为这事吵上一个月？",
+   "spk": ""
+  },
+  {
+   "s": 312.81,
+   "e": 317.47,
+   "en": "There's always going to be the odd board member who intervenes and demands rectifications be made.",
+   "zh": "总会有那么一两个董事跳出来干预，要求整改。",
+   "spk": ""
+  },
+  {
+   "s": 318.13,
+   "e": 322.75,
+   "en": "They might think they're being helpful, but in reality, they're being obstructive and hampering progress.",
+   "zh": "他们可能以为自己是在帮忙，但实际上是在阻挠、拖累进度。",
+   "spk": ""
+  },
+  {
+   "s": 323.39,
+   "e": 326.23,
+   "en": "Oh, Jeff, you're too preoccupied and cynical.",
+   "zh": "哦，杰夫，你太多虑、太愤世嫉俗了。",
+   "spk": ""
+  },
+  {
+   "s": 326.91,
+   "e": 328.65,
+   "en": "It won't be anywhere as bad as that.",
+   "zh": "不会像你说的那么糟。",
+   "spk": ""
+  },
+  {
+   "s": 328.79,
+   "e": 335.21,
+   "en": "You'll see, the entire managerial hierarchy wants to see this project implemented as soon as possible.",
+   "zh": "你瞧着吧，整个管理层都希望这个项目尽快落地。",
+   "spk": ""
+  },
+  {
+   "s": 335.83,
+   "e": 338.79,
+   "en": "And the board too is virtually unanimous in its support.",
+   "zh": "董事会也几乎一致支持。",
+   "spk": ""
+  },
+  {
+   "s": 339.49,
+   "e": 342.93,
+   "en": "Go on then, let's stop there and meet up again same time tomorrow.",
+   "zh": "那就这样，我们停在这儿，明天同一时间再碰头。",
+   "spk": ""
+  },
+  {
+   "s": 344.47,
+   "e": 348.13,
+   "en": "Questions 5 to 8 are based on the conversation you have just heard.",
+   "zh": "第 5 至 8 题基于你刚刚听到的对话。",
+   "spk": ""
+  },
+  {
+   "s": 349.29,
+   "e": 352.98,
+   "en": "Question 5. Why does the man suggest they call it a day?",
+   "zh": "第 5 题。男士为什么提议今天就到这儿？",
+   "spk": ""
+  },
+  {
+   "s": 366.56,
+   "e": 369.72,
+   "en": "Question 6. What does the woman say is a little tough?",
+   "zh": "第 6 题。女士说什么事有点难熬？",
+   "spk": ""
+  },
+  {
+   "s": 383.28,
+   "e": 388.74,
+   "en": "Question 7. What does the man say the woman must be in thinking they'll finish by next week?",
+   "zh": "第 7 题。女士认为他们下周就能做完，男士说她肯定是怎样的？",
+   "spk": ""
+  },
+  {
+   "s": 402.22,
+   "e": 407.58,
+   "en": "Question 8. What does the entire managerial hierarchy want to see according to the woman?",
+   "zh": "第 8 题。根据女士的说法，整个管理层希望看到什么？",
+   "spk": ""
+  },
+  {
+   "s": 421.08,
+   "e": 449.36,
+   "en": "Section Directions. In this section you will hear two passages. At the end of each passage you will hear three or four questions. Both the passage and the questions will be spoken only once. After you hear a question, you must choose the best answer from the four choices marked A, B, C and Then mark the corresponding letter on answer sheet one with a single line through the centre.",
+   "zh": "Section B 指令：在本部分中，你将听到两篇短文。每篇短文结束后，你将听到三到四个问题。短文和问题都只读一遍。听完问题后，你必须从标有 A、B、C、D 的四个选项中选出最佳答案，然后在答题卡 1 上用单条横线划掉相应字母的中心。",
+   "spk": ""
+  },
+  {
+   "s": 450.52,
+   "e": 452.44,
+   "en": "Patige one.",
+   "zh": "短文一。",
+   "spk": ""
+  },
+  {
+   "s": 452.44,
+   "e": 463.86,
+   "en": "thing I've learned in a quarter century of management is that there are ample grey areas in human behaviour, and that there may not always be clear right or wrong solutions institutions, to employ disputes.",
+   "zh": "在二十五年的管理生涯中，我学到的一点是：人的行为存在大量灰色地带，在处理纠纷时未必总有明确的对错方案。",
+   "spk": ""
+  },
+  {
+   "s": 464.88,
+   "e": 470.34,
+   "en": "When two people have different versions of the same event, it can be hard to know whom to believe.",
+   "zh": "当两个人对同一件事有不同说法时，很难知道该相信谁。",
+   "spk": ""
+  },
+  {
+   "s": 471.1,
+   "e": 473.62,
+   "en": "One such circumstance always comes back to me.",
+   "zh": "有一种情形我至今记忆犹新。",
+   "spk": ""
+  },
+  {
+   "s": 474.08,
+   "e": 484.36,
+   "en": "It happened years ago, and it's a measure of the forgettable nature of the conflict that I no longer even recall what the dispute was about, but I definitely recall the resolution.",
+   "zh": "那是多年前的事了；这场冲突的琐碎程度可见一斑——我甚至记不起当时争的是什么，但我清楚记得最后的处理方式。",
+   "spk": ""
+  },
+  {
+   "s": 485.56,
+   "e": 494.96,
+   "en": "Two talented young executives, one of whom I was managing, had vastly different accounts of the same event, and it seemed likely we'd never get to the truth.",
+   "zh": "两位才华横溢的年轻主管——其中一位归我管——对同一件事的说法大相径庭，看起来我们永远也查不出真相。",
+   "spk": ""
+  },
+  {
+   "s": 495.74,
+   "e": 503.56,
+   "en": "We reached the deadlock, and the manager of the other individual said, here's something I learned from an excellent manager I once worked for.",
+   "zh": "我们陷入僵局，另一位主管的经理说：这是我从前一位出色的上司那里学到的。",
+   "spk": ""
+  },
+  {
+   "s": 504.0,
+   "e": 507.8,
+   "en": "He used to say, when in doubt, assume positive intent.",
+   "zh": "他常说：存疑时，假定对方出于善意。",
+   "spk": ""
+  },
+  {
+   "s": 508.68,
+   "e": 511.04,
+   "en": "And just like that, we had a path forward.",
+   "zh": "就这样，我们找到了向前走的路。",
+   "spk": ""
+  },
+  {
+   "s": 511.93,
+   "e": 516.87,
+   "en": "My counterpart and I agreed we might never ascertain the actual facts of the matter.",
+   "zh": "我和对方主管一致认为，我们也许永远查不清事实真相。",
+   "spk": ""
+  },
+  {
+   "s": 517.43,
+   "e": 521.53,
+   "en": "Quite likely, there were elements of truth in both employees' stories.",
+   "zh": "很可能两位员工的说法里都有真实的成分。",
+   "spk": ""
+  },
+  {
+   "s": 522.58,
+   "e": 527.66,
+   "en": "We agreed to monitor their actions and relationship going forward, but to intervene no further.",
+   "zh": "我们同意此后观察他们的行为和关系，但不再介入。",
+   "spk": ""
+  },
+  {
+   "s": 528.38,
+   "e": 530.92,
+   "en": "We assumed the best about both of them and moved on.",
+   "zh": "我们对两人都作了最好的假设，然后继续前行。",
+   "spk": ""
+  },
+  {
+   "s": 531.84,
+   "e": 535.08,
+   "en": "The result was that we were able to put the conflict behind us.",
+   "zh": "结果是，我们得以把这场冲突抛在身后。",
+   "spk": ""
+  },
+  {
+   "s": 535.52,
+   "e": 537.68,
+   "en": "In fact, their problems didn't recur.",
+   "zh": "事实上，他们的问题没有再出现。",
+   "spk": ""
+  },
+  {
+   "s": 538.22,
+   "e": 541.04,
+   "en": "Over the years, this general approach has proved useful.",
+   "zh": "多年来，这个总体思路被证明很有用。",
+   "spk": ""
+  },
+  {
+   "s": 541.82,
+   "e": 548.46,
+   "en": "Whenever the truth is obscure, assuming positive incentive incense and agreeing to move on can be a constructive decision.",
+   "zh": "只要真相不明，假定对方出于善意并同意往前看，就可能是一个建设性的决定。",
+   "spk": ""
+  },
+  {
+   "s": 549.98,
+   "e": 553.5,
+   "en": "Questions 9 to 11 are based on the passage you have just heard.",
+   "zh": "第 9 至 11 题基于你刚刚听到的短文。",
+   "spk": ""
+  },
+  {
+   "s": 554.38,
+   "e": 558.0,
+   "en": "Question 9. When can it be hard to know whom to believe?",
+   "zh": "第 9 题。什么时候很难知道该相信谁？",
+   "spk": ""
+  },
+  {
+   "s": 571.77,
+   "e": 577.65,
+   "en": "Question 10. What does the speaker definitely recall about the dispute mentioned as an example?",
+   "zh": "第 10 题。关于作为例子的那场纠纷，说话人清楚记得什么？",
+   "spk": ""
+  },
+  {
+   "s": 591.31,
+   "e": 598.27,
+   "en": "Question 11. What did the speaker and his counterpart do when the two employees gave different accounts of the same event?",
+   "zh": "第 11 题。当两位员工对同一件事给出不同说法时，说话人和对方主管是怎么做的？",
+   "spk": ""
+  },
+  {
+   "s": 611.7,
+   "e": 619.56,
+   "en": "Passage 2 For some Americans, going out to dinner is a treat, planned and budgeted for.",
+   "zh": "短文二。对一些美国人来说，出去吃晚饭是一种犒劳，要计划、要预算。",
+   "spk": ""
+  },
+  {
+   "s": 619.56,
+   "e": 621.48,
+   "en": "others, it's just a daily occurrence.",
+   "zh": "对另一些人来说，这只是日常。",
+   "spk": ""
+  },
+  {
+   "s": 622.52,
+   "e": 628.66,
+   "en": "And that second group of people is becoming the majority, as the number of Americans who enjoy cooking is declining.",
+   "zh": "随着喜欢做饭的美国人数量下降，第二类人正成为多数。",
+   "spk": ""
+  },
+  {
+   "s": 630.18,
+   "e": 637.54,
+   "en": "In the early 2000s, researcher Eddie Yoon conducted a survey to ascertain Americans' attitudes to cooking.",
+   "zh": "本世纪初，研究者埃迪·尹做了一项调查，了解美国人对做饭的态度。",
+   "spk": ""
+  },
+  {
+   "s": 637.54,
+   "e": 648.74,
+   "en": "The survey found that 15 percent of Americans loved to cook, 50 percent said they hated to cook, and 35 percent reported mixed feelings.",
+   "zh": "调查发现，15% 的美国人喜欢做饭，50% 的人说讨厌做饭，35% 的人表示感觉复杂。",
+   "spk": ""
+  },
+  {
+   "s": 649.85,
+   "e": 657.41,
+   "en": "When Yoon conducted the same survey 15 years later, only 10 percent of respondents reported a love of cooking.",
+   "zh": "十五年后，尹再做同样的调查时，只有 10% 的受访者说喜欢做饭。",
+   "spk": ""
+  },
+  {
+   "s": 658.23,
+   "e": 663.27,
+   "en": "45 percent said they hated it, and 45 percent had mixed feelings.",
+   "zh": "45% 的人说讨厌，45% 的人感觉复杂。",
+   "spk": ""
+  },
+  {
+   "s": 664.21,
+   "e": 667.07,
+   "en": "Yoon asserts cooking is akin to sewing.",
+   "zh": "尹断言，做饭和缝纫很相似。",
+   "spk": ""
+  },
+  {
+   "s": 667.89,
+   "e": 672.65,
+   "en": "As recently as the early 20th century, many Americans sowed their own clothing.",
+   "zh": "就在 20 世纪初，许多美国人还自己缝衣服。",
+   "spk": ""
+  },
+  {
+   "s": 673.75,
+   "e": 681.85,
+   "en": "Today the vast majority of Americans buy clothing, only a tiny minority still sow, and they do it mainly as a hobby.",
+   "zh": "如今绝大多数美国人买衣服，只有极少数人还自己缝，而且主要是当作爱好。",
+   "spk": ""
+  },
+  {
+   "s": 682.84,
+   "e": 687.08,
+   "en": "Yoon believes the number of home cooks will diminish in a similar fashion.",
+   "zh": "尹认为，在家做饭的人数也会以类似方式减少。",
+   "spk": ""
+  },
+  {
+   "s": 687.08,
+   "e": 694.58,
+   "en": "Currently, the average American household spends over $3 ,000 per year on dining out.",
+   "zh": "目前，美国家庭平均每年在外就餐花费超过 3000 美元。",
+   "spk": ""
+  },
+  {
+   "s": 695.34,
+   "e": 699.12,
+   "en": "However, what people save in convenience, they lose in cash.",
+   "zh": "然而，人们在便利上省下的，恰恰在现金上花掉了。",
+   "spk": ""
+  },
+  {
+   "s": 699.98,
+   "e": 702.56,
+   "en": "Take buying lunch on workdays, for example.",
+   "zh": "以工作日买午饭为例。",
+   "spk": ""
+  },
+  {
+   "s": 703.5,
+   "e": 707.28,
+   "en": "People spend on average $10 per meal when they buy lunch.",
+   "zh": "人们买午饭时平均每餐花 10 美元。",
+   "spk": ""
+  },
+  {
+   "s": 708.0,
+   "e": 710.48,
+   "en": "Making your own lunch, meanwhile, will cost less.",
+   "zh": "而自己带午饭，花费会更少。",
+   "spk": ""
+  },
+  {
+   "s": 711.48,
+   "e": 717.92,
+   "en": "One survey found people only spend on average $6 .30 when they bring lunch prepared at home.",
+   "zh": "一项调查发现，自带家里做的午饭，人们平均只花 6.30 美元。",
+   "spk": ""
+  },
+  {
+   "s": 719.62,
+   "e": 725.84,
+   "en": "Americans growing aversion to spending time in the kitchen signifies a host of challenges for the grocery industry.",
+   "zh": "美国人越来越不愿意花时间下厨，这对食品杂货行业意味着诸多挑战。",
+   "spk": ""
+  },
+  {
+   "s": 726.6,
+   "e": 730.38,
+   "en": "It's likely to detrimentally impact family finances as well.",
+   "zh": "它很可能也会对家庭财务造成不利影响。",
+   "spk": ""
+  },
+  {
+   "s": 731.7,
+   "e": 735.4,
+   "en": "Questions 12 to 15 are based on the passage you have just heard.",
+   "zh": "第 12 至 15 题基于你刚刚听到的短文。",
+   "spk": ""
+  },
+  {
+   "s": 736.2,
+   "e": 741.02,
+   "en": "Question 12. What do an increasing number of Americans do according to the passage?",
+   "zh": "第 12 题。根据短文，越来越多的美国人在做什么？",
+   "spk": ""
+  },
+  {
+   "s": 741.02,
+   "e": 742.12,
+   "en": "Question",
+   "zh": "第 13 题。",
+   "spk": ""
+  },
+  {
+   "s": 756.09,
+   "e": 758.77,
+   "en": "What does Eddie Eun think cooking is akin to?",
+   "zh": "埃迪·尹认为做饭和什么相似？",
+   "spk": ""
+  },
+  {
+   "s": 772.18,
+   "e": 776.7,
+   "en": "Question 14. What will Americans be able to do by making their own lunch?",
+   "zh": "第 14 题。美国人自己带午饭能怎样？",
+   "spk": ""
+  },
+  {
+   "s": 790.0,
+   "e": 796.2,
+   "en": "Question 15. What does the passage say signifies a host of challenges for America's grocery industry?",
+   "zh": "第 15 题。短文说，什么对美国食品杂货行业意味着诸多挑战？",
+   "spk": ""
+  },
+  {
+   "s": 809.98,
+   "e": 833.38,
+   "en": "Section Directions. In this section, you will hear three recordings of lectures or talks followed by three or four questions. The recordings will be played only once. After you hear a question, you must choose the best answer from the four choices marked A, B, C and Then mark the corresponding letter on answer sheet 1 with a single line through the centre.",
+   "zh": "Section C 指令：在本部分中，你将听到三段讲座或讲话录音，每段后面有三到四个问题。录音只播放一遍。听完问题后，你必须从标有 A、B、C、D 的四个选项中选出最佳答案，然后在答题卡 1 上用单条横线划掉相应字母的中心。",
+   "spk": ""
+  },
+  {
+   "s": 834.61,
+   "e": 843.91,
+   "en": "Recording 1 Every year of the more than 2 .5 billion bags checked onto flights worldwide, 26 million go missing.",
+   "zh": "录音一。全球每年托运行李超过 25 亿件，其中有 2600 万件遗失。",
+   "spk": ""
+  },
+  {
+   "s": 844.65,
+   "e": 849.77,
+   "en": "And of that 26 million, 1 million never make it back to their original owner.",
+   "zh": "而在这 2600 万件中，有 100 万件再也没能回到原主人手中。",
+   "spk": ""
+  },
+  {
+   "s": 850.52,
+   "e": 858.48,
+   "en": "Bad weather and flight delays, miscoded destination tags and some people simply forgetting to pick up one of their bags are a few of the reasons.",
+   "zh": "恶劣天气、航班延误、目的地标签编码错误，以及一些人干脆忘了取某件行李，都是原因之一。",
+   "spk": ""
+  },
+  {
+   "s": 859.24,
+   "e": 866.6,
+   "en": "But the number one reason a bag ends up lost is that it has no ID tag and airlines don't know to whom it belongs.",
+   "zh": "但行李最终丢失的首要原因是它没有身份标签，航空公司不知道它属于谁。",
+   "spk": ""
+  },
+  {
+   "s": 867.78,
+   "e": 879.18,
+   "en": "Transferring baggage from check -in to departure gates to arrival gates to baggage claim is a the bags won't make connecting flights.",
+   "zh": "把行李从值机处运到登机口、到到达口、再到行李提取处，是……行李赶不上转机航班。",
+   "spk": ""
+  },
+  {
+   "s": 879.98,
+   "e": 885.1,
+   "en": "If it's too fast, the bags may make the connection, but the passengers might miss the flight.",
+   "zh": "如果转机时间太短，行李可能赶上衔接航班，但旅客可能误机。",
+   "spk": ""
+  },
+  {
+   "s": 885.98,
+   "e": 890.6,
+   "en": "Each airport has its own way of allotting how much time a bag needs to move in transit.",
+   "zh": "每个机场都有自己的方式，来规定行李中转需要多少时间。",
+   "spk": ""
+  },
+  {
+   "s": 891.69,
+   "e": 906.13,
+   "en": "Some airports have sophisticated automated systems, including scanners that read baggage labels, destination -coded vehicles that load and unload the bags without stopping, and sorting machines that route baggage to the appropriate gate.",
+   "zh": "一些机场有精密的自动化系统，包括读取行李标签的扫描器、不停车装卸行李的目的地编码车辆，以及把行李分拣到相应登机口的机器。",
+   "spk": ""
+  },
+  {
+   "s": 906.13,
+   "e": 916.03,
+   "en": "Even so, all that technology may not save your baggage tag from being torn off on the conveyor belt, making you the owner of a bag with no name.",
+   "zh": "即便如此，所有这些技术也可能无法避免你的行李标签在传送带上被扯掉，让你成为一个\"无名\"行李的主人。",
+   "spk": ""
+  },
+  {
+   "s": 917.49,
+   "e": 923.19,
+   "en": "Once a bag goes missing and the passenger files a claim, the bag is declared mishandled by the carrier.",
+   "zh": "一旦行李遗失、旅客提出申报，该行李就被承运人宣布为\"处理不当\"。",
+   "spk": ""
+  },
+  {
+   "s": 923.99,
+   "e": 928.91,
+   "en": "Mishandled refers to bags that have been delayed, lost, stolen or damaged.",
+   "zh": "\"处理不当\"指行李被延误、遗失、被盗或损坏。",
+   "spk": ""
+  },
+  {
+   "s": 930.11,
+   "e": 935.95,
+   "en": "Most delayed bags are only one flight behind their owners and can be delivered within 24 hours.",
+   "zh": "大多数延误的行李只是比主人晚一个航班，24 小时内就能送到。",
+   "spk": ""
+  },
+  {
+   "s": 936.57,
+   "e": 941.71,
+   "en": "The other bags are examined by airline employees for clues to their ownership and destination.",
+   "zh": "其余行李则由航空公司员工检查，寻找有关其主人和目的地的线索。",
+   "spk": ""
+  },
+  {
+   "s": 942.69,
+   "e": 947.63,
+   "en": "If the mystery is solved, those bags are returned to their owners within four or five days.",
+   "zh": "如果谜团解开，这些行李会在四五天内归还主人。",
+   "spk": ""
+  },
+  {
+   "s": 948.92,
+   "e": 959.5,
+   "en": "Bags with no destination code or identification tag are shipped to a central warehouse and undergo a comprehensive baggage tracing process over the next 90 days.",
+   "zh": "没有目的地代码或身份标签的行李会被运到中央仓库，在接下来的 90 天里经历全面的行李追踪流程。",
+   "spk": ""
+  },
+  {
+   "s": 961.04,
+   "e": 967.22,
+   "en": "Airlines inventory tree their mishandled baggage and many use a database to match the content with owners' descriptions.",
+   "zh": "航空公司会对处理不当的行李进行盘点，许多公司用数据库把行李内容与主人的描述进行匹配。",
+   "spk": ""
+  },
+  {
+   "s": 968.22,
+   "e": 972.56,
+   "en": "It takes about three months to go from missing in action to irretrievably lost.",
+   "zh": "从\"失踪\"到\"彻底遗失\"大约需要三个月。",
+   "spk": ""
+  },
+  {
+   "s": 973.22,
+   "e": 981.04,
+   "en": "Once that happens, the bags are donated to charity, sold at auction or purchased by a company which sells them to the public.",
+   "zh": "一旦如此，这些行李就会被捐给慈善机构、在拍卖会上出售，或被一家公司买下再卖给公众。",
+   "spk": ""
+  },
+  {
+   "s": 981.8,
+   "e": 991.24,
+   "en": "So, never pack anything of real value in your checked baggage and make sure your name is on the bag along with your phone number so an agent can contact you.",
+   "zh": "所以，千万别在托运行李里放真正贵重的东西，并确保行李上有你的姓名和电话号码，以便工作人员能联系到你。",
+   "spk": ""
+  },
+  {
+   "s": 991.63,
+   "e": 996.31,
+   "en": "Questions 16 -18 are based on the recording you have just heard.",
+   "zh": "第 16 至 18 题基于你刚刚听到的录音。",
+   "spk": ""
+  },
+  {
+   "s": 997.21,
+   "e": 1002.63,
+   "en": "Question 16. What is the number one reason a bag ends up lost according to this talk?",
+   "zh": "第 16 题。根据这段讲话，行李最终丢失的首要原因是什么？",
+   "spk": ""
+  },
+  {
+   "s": 1016.25,
+   "e": 1022.13,
+   "en": "Question 17. What may happen to your baggage even when there are sophisticated automated systems?",
+   "zh": "第 17 题。即使有精密的自动化系统，你的行李仍可能遇到什么？",
+   "spk": ""
+  },
+  {
+   "s": 1035.97,
+   "e": 1040.29,
+   "en": "Question 18. What does the speaker advise us to do at the end of the talk?",
+   "zh": "第 18 题。说话人在讲话结尾建议我们怎么做？",
+   "spk": ""
+  },
+  {
+   "s": 1055.87,
+   "e": 1060.87,
+   "en": "You've probably been with someone who ignored you while interacting with his or her smartphone.",
+   "zh": "你大概遇到过这样的人：和你相处时只顾着玩手机，对你视而不见。",
+   "spk": ""
+  },
+  {
+   "s": 1061.91,
+   "e": 1064.39,
+   "en": "And you've probably engaged in this behavior yourself.",
+   "zh": "而你自己大概也做过这种事。",
+   "spk": ""
+  },
+  {
+   "s": 1065.46,
+   "e": 1072.72,
+   "en": "In a recent survey, nine out of ten respondents said they'd used their smartphone during their most recent social activity.",
+   "zh": "在最近一项调查中，十分之九的受访者表示，他们在最近一次社交活动中用过智能手机。",
+   "spk": ""
+  },
+  {
+   "s": 1073.88,
+   "e": 1076.84,
+   "en": "There's also evidence that this behavior is socially harmful.",
+   "zh": "也有证据表明，这种行为在社交上是有害的。",
+   "spk": ""
+  },
+  {
+   "s": 1077.68,
+   "e": 1081.16,
+   "en": "It can leave people less satisfied with their face -to -face interactions.",
+   "zh": "它会让人对面对面交流的满意度降低。",
+   "spk": ""
+  },
+  {
+   "s": 1081.16,
+   "e": 1085.24,
+   "en": "actions, and it can generate feelings of resentment and jealousy.",
+   "zh": "还可能让人产生怨恨和嫉妒的情绪。",
+   "spk": ""
+  },
+  {
+   "s": 1086.62,
+   "e": 1093.6,
+   "en": "Now, the Journal of Applied Social Psychology has published a new study exploring the reasons for these effects.",
+   "zh": "如今，《应用社会心理学杂志》发表了一项新研究，探讨这些效应背后的原因。",
+   "spk": ""
+  },
+  {
+   "s": 1095.1,
+   "e": 1099.3,
+   "en": "The study included 128 mostly female student participants.",
+   "zh": "研究包括 128 名参与者，多为女性学生。",
+   "spk": ""
+  },
+  {
+   "s": 1100.18,
+   "e": 1107.52,
+   "en": "The participants watched a three -minute animation, in which two cartoon figures interacted and engaged in a conversation.",
+   "zh": "参与者观看一段三分钟的动画，片中有两个卡通人物互动交谈。",
+   "spk": ""
+  },
+  {
+   "s": 1107.95,
+   "e": 1112.47,
+   "en": "The conversation couldn't be heard, but could be detected through mouth movements.",
+   "zh": "对话听不到，但可以通过嘴部动作察觉。",
+   "spk": ""
+  },
+  {
+   "s": 1114.04,
+   "e": 1123.52,
+   "en": "Participants had to imagine themselves as the closest figure in the video and then make judgments about the conversations and how they felt about their conversation partners.",
+   "zh": "参与者必须把自己想象成视频中离自己最近的那个角色，然后对对话以及自己对交谈对象的感受做出判断。",
+   "spk": ""
+  },
+  {
+   "s": 1125.21,
+   "e": 1132.87,
+   "en": "In one version of the experiment, the phone of the participant's conversation partner remained unused on the table throughout the conversation.",
+   "zh": "在实验的一个版本中，交谈对象的手机始终放在桌上没有使用。",
+   "spk": ""
+  },
+  {
+   "s": 1132.87,
+   "e": 1141.91,
+   "en": "In another version, their partner's attention was quickly drawn to something on their phone, and they spent the rest of the time interacting with their phone.",
+   "zh": "在另一个版本中，对方的注意力很快被手机上的一条内容吸引，之后的全部时间都在和手机互动。",
+   "spk": ""
+  },
+  {
+   "s": 1142.87,
+   "e": 1151.71,
+   "en": "A third version involved the participant's partner alternating between periods of interaction with their phone and periods where they ignored their phone.",
+   "zh": "第三个版本中，参与者的交谈对象在\"与手机互动\"和\"忽略手机\"的时段之间交替。",
+   "spk": ""
+  },
+  {
+   "s": 1152.72,
+   "e": 1159.32,
+   "en": "If you've experienced a similar situation, you probably won't be surprised by the results of the experiments.",
+   "zh": "如果你经历过类似情形，大概不会对实验结果感到意外。",
+   "spk": ""
+  },
+  {
+   "s": 1159.75,
+   "e": 1164.17,
+   "en": "The participants had a negative view of phone use during social interactions.",
+   "zh": "参与者对社交中使用手机持负面看法。",
+   "spk": ""
+  },
+  {
+   "s": 1165.11,
+   "e": 1171.91,
+   "en": "The more it was present, the worse they considered both the quality of the interaction and the quality of the relationship.",
+   "zh": "手机出现得越多，他们认为互动质量和关系质量就越差。",
+   "spk": ""
+  },
+  {
+   "s": 1173.44,
+   "e": 1182.56,
+   "en": "The researchers believed that focusing on one's phone instead of the person one is with, has this effect because it's seen as a form of social exclusion.",
+   "zh": "研究者认为，专注于手机而不是面前的人之所以有这种效应，是因为它被视为一种社会排斥。",
+   "spk": ""
+  },
+  {
+   "s": 1183.99,
+   "e": 1190.13,
+   "en": "They assert that the behavior is analogous to when people have no choice but to eat alone alone in the school cafeteria.",
+   "zh": "他们断言，这种行为类似于人们别无选择只能独自在学校食堂吃饭的情形。",
+   "spk": ""
+  },
+  {
+   "s": 1191.72,
+   "e": 1197.36,
+   "en": "The twist is that this exclusion occurs while sharing a physical encounter and having a conversation.",
+   "zh": "不同之处在于，这种排斥发生在身处同一空间、正在交谈的时候。",
+   "spk": ""
+  },
+  {
+   "s": 1199.02,
+   "e": 1206.98,
+   "en": "Researchers found that the behavior had adverse effects on participants' sense of belonging, need for meaning and self -esteem.",
+   "zh": "研究者发现，这种行为对参与者的归属感、意义需求和自尊都有不利影响。",
+   "spk": ""
+  },
+  {
+   "s": 1208.09,
+   "e": 1213.33,
+   "en": "These negative effects are similar to those caused by traditional forms of social exclusion.",
+   "zh": "这些负面影响与传统的社交排斥形式所造成的相似。",
+   "spk": ""
+  },
+  {
+   "s": 1214.3,
+   "e": 1221.42,
+   "en": "The new findings are important because they elaborate our understanding of a subtle but common aspect of our daily experience.",
+   "zh": "这些新发现很重要，因为它们加深了我们对日常经验中一个微妙却常见方面的理解。",
+   "spk": ""
+  },
+  {
+   "s": 1222.52,
+   "e": 1228.22,
+   "en": "This common behavior can create vicious cycles of detachment, even as we try to connect with others.",
+   "zh": "这种常见行为可能造成疏离的恶性循环，即便我们正努力与他人建立联系。",
+   "spk": ""
+  },
+  {
+   "s": 1230.08,
+   "e": 1234.26,
+   "en": "Questions 19 -21 are based on the recording you have just heard.",
+   "zh": "第 19 至 21 题基于你刚刚听到的录音。",
+   "spk": ""
+  },
+  {
+   "s": 1235.52,
+   "e": 1240.92,
+   "en": "Question 19. What does the speaker say about using one's smartphone during a face -to -face conversation?",
+   "zh": "第 19 题。关于面对面交谈时使用智能手机，说话人说了什么？",
+   "spk": ""
+  },
+  {
+   "s": 1254.92,
+   "e": 1261.5,
+   "en": "Question 20. How did the participants in the new study respond regarding phone use during social interactions.",
+   "zh": "第 20 题。新研究的参与者在社交互动中的手机使用方面作何反应？",
+   "spk": ""
+  },
+  {
+   "s": 1275.04,
+   "e": 1282.3,
+   "en": "Question 21. What does the speaker say can result from the common behaviour of using phones during face -to -face conversations?",
+   "zh": "第 21 题。说话人说，面对面交谈中使用手机这一常见行为可能导致什么？",
+   "spk": ""
+  },
+  {
+   "s": 1296.55,
+   "e": 1297.29,
+   "en": "Recording 3.",
+   "zh": "录音三。",
+   "spk": ""
+  },
+  {
+   "s": 1298.4,
+   "e": 1301.18,
+   "en": "More and more people travel for a variety of reasons.",
+   "zh": "越来越多的人出于各种原因旅行。",
+   "spk": ""
+  },
+  {
+   "s": 1302.18,
+   "e": 1306.46,
+   "en": "Many are tourists, but many venture forth on personal or professional business.",
+   "zh": "很多是游客，但也有很多人是为私人或公务出行。",
+   "spk": ""
+  },
+  {
+   "s": 1307.36,
+   "e": 1313.44,
+   "en": "Whatever the reason for travelling, a common complaint of travellers is the impersonal accommodations they find.",
+   "zh": "无论出于什么原因旅行，旅行者一个常见的抱怨是他们遇到的住宿缺乏人情味。",
+   "spk": ""
+  },
+  {
+   "s": 1313.44,
+   "e": 1313.54,
+   "en": "defined.",
+   "zh": "界定的。",
+   "spk": ""
+  },
+  {
+   "s": 1314.38,
+   "e": 1324.88,
+   "en": "After spending five consecutive nights in five similar hotels, the business traveller may find it difficult to remember what happened from day to day, or even what towns were visited.",
+   "zh": "连续五晚住进五家相似的酒店后，商务旅行者可能很难记得每天发生了什么，甚至记不清去过哪些城镇。",
+   "spk": ""
+  },
+  {
+   "s": 1325.66,
+   "e": 1334.28,
+   "en": "And the tourist may get the mistaken impression that all cities are pretty much the same, at least as far as decoration, food and service are concerned.",
+   "zh": "而游客可能会错误地以为所有城市都差不多，至少就装饰、餐饮和服务而言是这样。",
+   "spk": ""
+  },
+  {
+   "s": 1336.37,
+   "e": 1343.93,
+   "en": "To combat this sense of impersonal sameness, travellers are taking advantage of in -home home hospitality, or bed and breakfast arrangements.",
+   "zh": "为了对抗这种缺乏个性的千篇一律，旅行者开始利用家庭式款待，也就是床位加早餐的安排。",
+   "spk": ""
+  },
+  {
+   "s": 1344.93,
+   "e": 1353.45,
+   "en": "B &Bs, I mean bed and breakfast arrangements, are private homes, which offer lodging and breakfast in a very personalised friendly setting.",
+   "zh": "B&B，我是说床位加早餐的民宿，是私人住宅，在非常个性化、友好的环境中提供住宿和早餐。",
+   "spk": ""
+  },
+  {
+   "s": 1354.89,
+   "e": 1362.93,
+   "en": "For decades B &Bs have been the classic ways of visit Europe, especially the British Isles, and in fact they are not really a new idea in America.",
+   "zh": "几十年来，B&B 一直是游览欧洲的经典方式，尤其是在不列颠群岛；事实上，它在美国也不算新点子。",
+   "spk": ""
+  },
+  {
+   "s": 1363.95,
+   "e": 1372.99,
+   "en": "The tradition dates back to colonial times, when inns were few and far between, and the weary traveller had to depend on the meal and the bed.",
+   "zh": "这一传统可追溯到殖民时期，当时客栈稀少，疲惫的旅人只能依靠客栈的饭菜和床铺。",
+   "spk": ""
+  },
+  {
+   "s": 1373.96,
+   "e": 1378.5,
+   "en": "But the revival of B &B's as desirable accommodations is a fairly recent phenomenon.",
+   "zh": "但 B&B 作为理想住宿方式的复兴，是相当晚近的现象。",
+   "spk": ""
+  },
+  {
+   "s": 1380.19,
+   "e": 1386.93,
+   "en": "If the idea of operating a B &B arouses your interest, there are several factors to consider before plunging into this business.",
+   "zh": "如果经营 B&B 的想法让你动了心，在投身这行之前有几个因素要考虑。",
+   "spk": ""
+  },
+  {
+   "s": 1387.87,
+   "e": 1392.33,
+   "en": "The first consideration is your property, not only the building itself but the location.",
+   "zh": "第一个要考虑的是你的房产，不只是建筑本身，还有位置。",
+   "spk": ""
+  },
+  {
+   "s": 1393.15,
+   "e": 1404.55,
+   "en": "If you live near a famous historical site or in a popular destination, such as New York City or Washington DC, your home can be fairly fairly simple, yet still do well as a B &B.",
+   "zh": "如果你住在著名历史遗址附近或纽约、华盛顿这样的热门目的地，你的房子可以相当简单，做 B&B 仍能做得不错。",
+   "spk": ""
+  },
+  {
+   "s": 1405.51,
+   "e": 1417.53,
+   "en": "On the other hand, if your home is architecturally unique, or has facilities for the traveller, such as a private entrance, private bath, or swimming pool, people may be willing to go some distance to reach you.",
+   "zh": "另一方面，如果你的房子在建筑上独具特色，或具备供旅客使用的设施，如独立入口、独立浴室或游泳池，人们可能愿意多跑些路来你这里。",
+   "spk": ""
+  },
+  {
+   "s": 1418.46,
+   "e": 1422.52,
+   "en": "Another important factor is the lifestyle of you and your family.",
+   "zh": "另一个重要因素是你和家人的生活方式。",
+   "spk": ""
+  },
+  {
+   "s": 1423.14,
+   "e": 1437.64,
+   "en": "You must take into account whether all members of the family truly enjoy visitors, want to repeatedly discuss local sites and activities and have the time and energy to handle the additional cooking, cleaning, laundry and the bookkeeping involved.",
+   "zh": "你必须考虑所有家庭成员是否真的喜欢接待客人、愿意反复谈论当地景点和活动，并且有时间和精力应付额外的做饭、清洁、洗衣和记账工作。",
+   "spk": ""
+  },
+  {
+   "s": 1439.02,
+   "e": 1441.38,
+   "en": "The final consideration is a financial one.",
+   "zh": "最后一个考虑是财务方面的。",
+   "spk": ""
+  },
+  {
+   "s": 1442.04,
+   "e": 1446.24,
+   "en": "Potential B &B hosts must be realistic about opportunities for income.",
+   "zh": "潜在的 B&B 房东必须对收入机会保持现实。",
+   "spk": ""
+  },
+  {
+   "s": 1447.24,
+   "e": 1457.28,
+   "en": "While B &Bs usually have low initial costs, experts estimate it would take at least five rooms rented regularly for the host to earn a living from B &B.",
+   "zh": "虽然 B&B 的初期成本通常较低，但专家估计，房东至少要有五个房间经常出租，才能靠 B&B 维持生计。",
+   "spk": ""
+  },
+  {
+   "s": 1457.28,
+   "e": 1463.1,
+   "en": "Question 22 to 25 are based on the recording you have just heard.",
+   "zh": "第 22 至 25 题基于你刚刚听到的录音。",
+   "spk": ""
+  },
+  {
+   "s": 1464.43,
+   "e": 1469.19,
+   "en": "Question 22. What does the speaker say travelers commonly complain about?",
+   "zh": "第 22 题。说话人说旅行者通常抱怨什么？",
+   "spk": ""
+  },
+  {
+   "s": 1482.74,
+   "e": 1486.42,
+   "en": "Question 23. What is said about bed and breakfast arrangements?",
+   "zh": "第 23 题。关于床位加早餐的民宿，短文说了什么？",
+   "spk": ""
+  },
+  {
+   "s": 1500.52,
+   "e": 1506.5,
+   "en": "Question 24. What is the first thing you have to consider if you want to start a B &B business?",
+   "zh": "第 24 题。如果想开 B&B，你首先要考虑的是什么？",
+   "spk": ""
+  },
+  {
+   "s": 1520.06,
+   "e": 1526.36,
+   "en": "Question 25. What does the speaker say, potential B &B hosts, must be realistic about?",
+   "zh": "第 25 题。说话人说潜在的 B&B 房东必须对什么保持现实？",
+   "spk": ""
+  },
+  {
+   "s": 1539.97,
+   "e": 1541.71,
+   "en": "That's the end of listening comprehension.",
+   "zh": "听力理解到此结束。",
+   "spk": ""
+  }
+ ],
+ "zhSource": "llm-reviewed"
+}

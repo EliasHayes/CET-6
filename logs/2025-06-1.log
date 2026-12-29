@@ -1,0 +1,8 @@
+[*] loading model base.en (cpu/int8) ...
+    model ready in 2.0s
+[*] transcribing 2025-06-1.mp3 ...
+    2983 words, audio 1557.9s, elapsed 117.6s
+    grouped into 235 cues
+    merged direction fragments: 235 -> 226 cues
+[ok] wrote data\2025-06-1.json
+     next:  python tools/build.py   (then open index.html)
