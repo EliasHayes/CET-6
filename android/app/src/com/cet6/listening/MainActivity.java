@@ -65,8 +65,14 @@ public class MainActivity extends Activity {
 
     /** 把 assets 里的 PDF 复制到缓存目录，再交给系统 PDF 阅读器打开。 */
     private void openPdfFromAssets(String assetPath) {
-        // assetPath 形如 /papers/2025-06-1.pdf
-        String rel = assetPath.startsWith("/") ? assetPath.substring(1) : assetPath;
+        // WebView 用 file:///android_asset/index.html 作基地址，相对链接会解析成
+        // file:///android_asset/papers/x.pdf，path 因此带 "/android_asset/" 前缀，必须剥掉。
+        String rel = assetPath == null ? "" : assetPath;
+        int idx = rel.indexOf("android_asset/");
+        if (idx >= 0) rel = rel.substring(idx + "android_asset/".length());
+        int cut = indexOfAny(rel, '?', '#');
+        if (cut >= 0) rel = rel.substring(0, cut);
+        while (rel.startsWith("/")) rel = rel.substring(1);
         String name = rel.substring(rel.lastIndexOf('/') + 1);
         File dir = new File(getCacheDir(), "pdf");
         if (!dir.exists() && !dir.mkdirs()) {
@@ -96,6 +102,14 @@ public class MainActivity extends Activity {
         } catch (ActivityNotFoundException e) {
             toast("未找到 PDF 阅读器，请先安装一个");
         }
+    }
+
+    private static int indexOfAny(String s, char a, char b) {
+        int i = s.indexOf(a);
+        int j = s.indexOf(b);
+        if (i < 0) return j;
+        if (j < 0) return i;
+        return Math.min(i, j);
     }
 
     private void toast(String msg) {

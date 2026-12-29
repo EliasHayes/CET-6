@@ -20,7 +20,7 @@
   --warm:#d6a558; --shadow:0 1px 2px rgba(0,0,0,.35), 0 12px 30px -16px rgba(0,0,0,.7);
 }
 *{box-sizing:border-box}
-html,body{height:100%}
+html,body{min-height:100%}
 body{
   margin:0; background:var(--bg); color:var(--text); font-family:var(--ui);
   font-size:14px; line-height:1.5; -webkit-font-smoothing:antialiased;
@@ -77,6 +77,8 @@ svg{display:block;flex:none}
 .year-group.closed .year-head .ch{transform:rotate(-90deg)}
 .year-head .yc{margin-left:auto;font-weight:500;font-size:10.5px;letter-spacing:0;color:var(--muted);background:var(--panel);border:1px solid var(--line);border-radius:20px;padding:1px 7px}
 .year-group.closed .year-items{display:none}
+.year-group.has-active .year-head .year-name{color:var(--accent)}
+.year-head .ydot{width:5px;height:5px;border-radius:50%;background:var(--accent);flex:none;margin:-1px 0 0 -3px}
 .side-foot{margin-top:18px;padding:0 8px;font-size:11.5px;color:var(--muted);line-height:1.7}
 
 .main{padding:26px 30px 80px; max-width:980px; width:100%; margin:0 auto; min-width:0}
@@ -236,7 +238,7 @@ body.nozh .now .zh{display:none}
 .empty code{font-family:var(--mono);font-size:12px;background:var(--panel-2);border:1px solid var(--line);padding:1px 6px;border-radius:6px;color:var(--text)}
 
 /* ============ mini bar (pinned once the player card is scrolled out of view) ============ */
-#miniBar{position:fixed;top:58px;left:264px;right:0;z-index:26;padding:6px 30px 0;display:none;pointer-events:none}
+#miniBar{position:fixed;top:56px;left:264px;right:0;z-index:26;padding:5px 30px 0;display:none;pointer-events:none}
 body.mini #miniBar{display:block}
 #miniBar .inner{
   pointer-events:auto;max-width:980px;margin:0 auto;background:var(--panel);border:1px solid var(--line-2);
@@ -303,12 +305,22 @@ body.mini #miniBar{display:block}
   .q-opts{grid-template-columns:1fr;gap:1px}
   .tab{padding:5px 9px;font-size:12px}
   #kbdHint{display:none!important}
-  #miniBar{left:0;top:58px;padding:6px 8px 0}
+  #miniBar{left:0;top:56px;padding:5px 8px 0}
   #miniBar .inner{padding:7px 9px 9px}
   #miniBar .m-field .lbl{display:none}
   #miniBar .m-time{display:none}
   .ctrl{width:36px;height:36px}
   .ctrl.primary{width:44px;height:44px}
+}
+@media (max-width:640px){
+  /* phones: drop the ±5s buttons and the now-reading text; a 当前句 chip replaces the tap-to-follow */
+  #miniBar #mBack,#miniBar #mFwd,#miniBar .m-text{display:none}
+  #miniBar .inner{padding:6px 8px 8px}
+  #miniBar .m-row1{gap:6px}
+  #miniBar .m-row2{margin-top:5px;padding-top:5px;flex-wrap:wrap;overflow-x:visible;row-gap:5px}
+  #miniBar .m-chip{height:24px;padding:0 8px;font-size:11.5px}
+  #miniBar .m-sep{display:none}
+  #miniBar .m-field select{padding:3px 18px 3px 7px}
 }
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
 </style>
@@ -454,6 +466,7 @@ body.mini #miniBar{display:block}
       <button class="m-chip" id="mMask" title="遮罩原文 (M)">遮罩原文</button>
       <button class="m-chip" id="mZh" title="显示 / 隐藏中文 (Z)">中文</button>
       <span class="m-sep"></span>
+      <button class="m-chip" id="mFollow" title="回到正在朗读的句子">◎ 当前句</button>
       <button class="m-chip" id="mReplay" title="重播当前句 (R)">↻ 重播本句</button>
       <button class="m-chip" id="mStart" title="回到本套开头">⏮ 从头开始</button>
       <button class="m-chip" id="mTop" title="回到页面顶部">↑ 回到顶部</button>
@@ -490,7 +503,7 @@ body.mini #miniBar{display:block}
     icoSun: $("#icoSun"), icoMoon: $("#icoMoon"), kbd: $("#kbdHint"),
     mBar: $("#miniBar"), mPrev: $("#mPrev"), mPlay: $("#mPlay"), mNext: $("#mNext"),
     mBack: $("#mBack"), mFwd: $("#mFwd"), mSpeed: $("#mSpeed"), mLoop: $("#mLoop"), mAuto: $("#mAuto"),
-    mReplay: $("#mReplay"), mStart: $("#mStart"), mTop: $("#mTop"),
+    mReplay: $("#mReplay"), mStart: $("#mStart"), mTop: $("#mTop"), mFollow: $("#mFollow"),
     mIcoPlay: $("#mIcoPlay"), mIcoPause: $("#mIcoPause"), mText: $("#mText"), mSpk: $("#mSpk"),
     mMask: $("#mMask"), mZh: $("#mZh"), mTime: $("#mTime"), mProg: $("#mProg"), mPlayed: $("#mPlayed"),
     mInner: $("#miniBar .inner"), player: $("#stage .player"),
@@ -503,11 +516,10 @@ body.mini #miniBar{display:block}
   function lsSet(k, v) { try { localStorage.setItem("cet6." + k, JSON.stringify(v)); } catch (e) { /* file:// may block */ } }
 
   /* ---------- state ---------- */
-  var closedYears = lsGet("closedYears", []);
-  if (!Array.isArray(closedYears)) closedYears = [];
+  var storedClosed = lsGet("yearsClosed", null);
   var st = {
     idx: 0, set: null, segs: [], cur: -1, playing: false,
-    closedYears: closedYears,
+    closedYears: Array.isArray(storedClosed) ? storedClosed : null,   // null = 默认全部收起
     speed: lsGet("speed", 1), loop: lsGet("loop", false), auto: lsGet("auto", false),
     mask: lsGet("mask", false), zh: lsGet("zh", true), theme: lsGet("theme", null),
     pendingNext: null, autoPausedAt: -1, revealed: {}, dragging: false,
@@ -569,11 +581,13 @@ body.mini #miniBar{display:block}
       if (!byYear.hasOwnProperty(y)) { byYear[y] = { year: y, items: [] }; groups.push(byYear[y]); }
       byYear[y].items.push({ s: s, i: i });
     });
+    var allYears = groups.map(function (g) { return g.year; });
+    var collapsed = Array.isArray(st.closedYears) ? st.closedYears : allYears;   // null -> 全部收起（默认）
     groups.forEach(function (g) {
       var hasActive = g.items.some(function (it) { return it.i === st.idx; });
-      var closed = !hasActive && st.closedYears.indexOf(g.year) >= 0;
+      var closed = collapsed.indexOf(g.year) >= 0;
       var group = document.createElement("div");
-      group.className = "year-group" + (closed ? " closed" : "");
+      group.className = "year-group" + (closed ? " closed" : "") + (hasActive ? " has-active" : "");
       group.setAttribute("data-year", g.year);
 
       var head = document.createElement("button");
@@ -581,15 +595,18 @@ body.mini #miniBar{display:block}
       head.className = "year-head";
       head.setAttribute("aria-expanded", closed ? "false" : "true");
       head.innerHTML = '<span class="ch"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg></span>' +
-        '<span>' + esc(g.year) + '年</span><span class="yc">' + g.items.length + ' 套</span>';
+        '<span class="year-name">' + esc(g.year) + '年</span>' +
+        (hasActive ? '<i class="ydot" title="当前套题所在年份"></i>' : "") +
+        '<span class="yc">' + g.items.length + ' 套</span>';
       head.onclick = function () {
         var nowClosed = !group.classList.contains("closed");
         group.classList.toggle("closed", nowClosed);
         head.setAttribute("aria-expanded", nowClosed ? "false" : "true");
+        if (!Array.isArray(st.closedYears)) st.closedYears = allYears.slice();
         var k = st.closedYears.indexOf(g.year);
         if (nowClosed && k < 0) st.closedYears.push(g.year);
         if (!nowClosed && k >= 0) st.closedYears.splice(k, 1);
-        lsSet("closedYears", st.closedYears);
+        lsSet("yearsClosed", st.closedYears);
       };
       group.appendChild(head);
 
@@ -681,26 +698,25 @@ body.mini #miniBar{display:block}
   }
 
   // keep the active sentence visible below the top bar / mini bar, without hiding under them
-  function scrollRowIntoView(row) {
+  function scrollRowIntoView(row, force) {
     if (st.tab !== "text") return;
-    if (Date.now() - st.lastUserScroll < 2500) return;   // let a manual scroll settle, then resume following
+    if (!force && Date.now() - st.lastUserScroll < 2500) return;   // let a manual scroll settle, then resume following
     var r = row.getBoundingClientRect();
     var vh = window.innerHeight || document.documentElement.clientHeight;
     var top = 70;
-    if (document.body.classList.contains("mini")) top = 58 + els.mInner.getBoundingClientRect().height + 10;
-    if (r.top >= top + 24 && r.bottom <= vh - 64) return;
+    if (document.body.classList.contains("mini")) top = 56 + els.mInner.getBoundingClientRect().height + 10;
+    if (!force && r.top >= top + 24 && r.bottom <= vh - 64) return;
     var target = top + Math.max(90, (vh - top - 64) * 0.38);
     var delta = r.top + r.height / 2 - target;
     try { window.scrollBy({ top: delta, behavior: "smooth" }); } catch (e) { window.scrollBy(0, delta); }
   }
   function followActive() {
     st.lastUserScroll = 0;
-    if (st.cur >= 0) {
+    if (st.cur >= 0 && st.tab === "text") {
       var row = rowOf(st.cur);
-      if (row && st.tab === "text") scrollRowIntoView(row);
-    } else {
-      window.scrollTo({ top: 0, behavior: "smooth" });
+      if (row) { scrollRowIntoView(row, true); return; }
     }
+    window.scrollTo({ top: 0, behavior: "smooth" });
   }
   ["wheel", "touchmove"].forEach(function (evt) {
     window.addEventListener(evt, function (ev) {
@@ -910,6 +926,7 @@ body.mini #miniBar{display:block}
   els.mTop.onclick = function () {
     try { window.scrollTo({ top: 0, behavior: "smooth" }); } catch (e) { window.scrollTo(0, 0); }
   };
+  els.mFollow.onclick = function () { followActive(); };
   els.mMask.onclick = function () { els.mask.click(); };
   els.mZh.onclick = function () { if (!els.zh.disabled) els.zh.click(); };
   els.mSpeed.onchange = function () { els.speed.value = els.mSpeed.value; els.speed.onchange(); };
