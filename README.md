@@ -6,12 +6,12 @@
 
 ## 下载
 
-[Release v1.0.2](https://github.com/EliasHayes/CET-6/releases/tag/v1.0.2)
+[Releases](https://github.com/EliasHayes/CET-6/releases/latest)（最新版本）
 
 | 文件 | 平台 | 用法 |
 |---|---|---|
 | `CET6-Listening-Windows.zip` | Windows 10/11 桌面软件 | 解压后双击 `CET6-Listening.exe`，独立窗口、自带图标，不需要浏览器 |
-| `CET6-Listening.apk` | Android 5.0+ | 安装即用，独立 App（v1.0.2） |
+| `CET6-Listening.apk` | Android 5.0+ | 安装即用，独立 App |
 | `CET6-Listening.zip` | 任意系统 / 纯网页 | 解压后双击 `index.html`，用浏览器打开 |
 
 - Windows 桌面版使用系统自带的 Edge WebView2 Runtime（Windows 11 自带；Windows 10 装过新版 Edge 一般也有）。
