@@ -146,8 +146,8 @@ def main() -> int:
         "--java", OUT / "gen",
         "--min-sdk-version", "21",
         "--target-sdk-version", "34",
-        "--version-code", "2",
-        "--version-name", "1.0.1",
+        "--version-code", "3",
+        "--version-name", "1.0.2",
         "-o", OUT / "base.apk",
         OUT / "res.zip",
     ])

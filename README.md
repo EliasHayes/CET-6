@@ -4,7 +4,7 @@
 单句循环、句末自动停顿、遮罩原文听写、变速、断点续听，全部在本机运行，不联网、不上传。
 
 - 仓库：<https://github.com/EliasHayes/CET-6>
-- 下载：[Release v1.0.0](https://github.com/EliasHayes/CET-6/releases/tag/v1.0.1)
+- 下载：[Release v1.0.0](https://github.com/EliasHayes/CET-6/releases/tag/v1.0.2)
   - `CET6-Listening-Windows.zip` —— **Windows 桌面软件**：解压后双击 `CET6-Listening.exe`（独立窗口，自带图标，无需浏览器）
   - `CET6-Listening.apk` —— **Android 安装包**：安装后是独立 App，离线可用
   - `CET6-Listening.zip` —— 纯网页离线包：解压后双击 `index.html` 用浏览器打开即可
