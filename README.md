@@ -11,11 +11,13 @@
 | 文件 | 平台 | 用法 |
 |---|---|---|
 | `CET6-Listening-Windows.zip` | Windows 10/11 桌面软件 | 解压后双击 `CET6-Listening.exe`，独立窗口、自带图标，不需要浏览器 |
+| `CET6-Listening-Mac.zip` | macOS 10.15+ | 解压得到 `CET6精听台.app`，首次右键 →「打开」；自动用 Chrome / Edge 的无地址栏窗口运行 |
 | `CET6-Listening.apk` | Android 5.0+ | 安装即用，独立 App |
 | `CET6-Listening.zip` | 任意系统 / 纯网页 | 解压后双击 `index.html`，用浏览器打开 |
 
 - Windows 桌面版使用系统自带的 Edge WebView2 Runtime（Windows 11 自带；Windows 10 装过新版 Edge 一般也有）。
 - Android 上点「试卷 PDF / 答案与解析」会把文件复制到缓存并交给系统里的 PDF 阅读器打开，需要先装一个 PDF 应用。
+- macOS 版是免安装的 `.app`，未做 Apple 开发者签名：首次打开请在访达里**右键 →「打开」**，或执行 `xattr -dr com.apple.quarantine CET6精听台.app`。它优先用 Chrome / Edge 的 `--app` 模式开独立窗口，两者都没装则退回默认浏览器。
 
 ## 内容
 
@@ -65,6 +67,7 @@ CET6-Listening/
 ├─ papers/           试卷 PDF 与答案解析 PDF
 ├─ android/          Android WebView 壳与打包脚本
 ├─ desktop/          Windows 窗口壳（pywebview + WebView2）
+├─ macos/            macOS 应用包（.app 启动脚本、Info.plist、打 zip 脚本）
 └─ tools/            转写、对齐、OCR、译文回填、打包脚本
 ```
 
