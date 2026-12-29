@@ -75,12 +75,14 @@ def check_toolchain() -> None:
 
 
 def collect_assets() -> None:
-    """Copy index.html + bundle.js + every audio/pdf referenced by the bundle."""
-    if ASSETS.exists():
-        shutil.rmtree(ASSETS)
-    (ASSETS / "data").mkdir(parents=True)
-    (ASSETS / "audio").mkdir()
-    (ASSETS / "papers").mkdir()
+    """Copy index.html + bundle.js + every audio/pdf referenced by the bundle.
+
+    Assets are overwritten in place rather than deleting the tree first so the
+    build stays incremental (a full rebuild copies ~120 files anyway).
+    """
+    (ASSETS / "data").mkdir(parents=True, exist_ok=True)
+    (ASSETS / "audio").mkdir(parents=True, exist_ok=True)
+    (ASSETS / "papers").mkdir(parents=True, exist_ok=True)
 
     shutil.copy2(ROOT / "index.html", ASSETS / "index.html")
     shutil.copy2(ROOT / "data" / "bundle.js", ASSETS / "data" / "bundle.js")
@@ -127,9 +129,12 @@ def build_unsigned(base_apk: pathlib.Path, dex: pathlib.Path, target: pathlib.Pa
 
 def main() -> int:
     check_toolchain()
-    if OUT.exists():
-        shutil.rmtree(OUT)
-    OUT.mkdir(parents=True)
+    OUT.mkdir(parents=True, exist_ok=True)
+    for name in ("res.zip", "base.apk", "unsigned.apk", "aligned.apk", "CET6-Listening.apk", "classes.dex"):
+        (OUT / name).unlink(missing_ok=True)
+    for sub in ("gen", "classes"):
+        if (OUT / sub).exists():
+            shutil.rmtree(OUT / sub)
     collect_assets()
 
     run([BT / "aapt2.exe", "compile", "--dir", APP / "res", "-o", OUT / "res.zip"])
