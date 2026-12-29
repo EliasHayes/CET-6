@@ -183,3 +183,20 @@ python tools/build.py
 - 解析册里的听力原文 OCR 后存在丢空格/错字，未用于替换 AI 转写原文；有干净文稿时用 `--text` 对齐即可替换。
 - 句子级时间戳来自词级对齐，句首尾通常有 ±0.2–0.4 秒偏差；`align.py` 已做单调性与插值处理。
 - 纯浏览器 `file://` 下 `localStorage` 在个别浏览器可能被禁，届时仅失去「记住进度/偏好」，其余功能不受影响。
+
+## Android APK
+
+`android/` 是一个零依赖的 WebView 壳（`MainActivity` + 自定义 `AssetProvider`），
+用原生 Android 构建工具直接打包，不需要 Gradle：
+
+```bash
+export ANDROID_SDK_ROOT=/path/to/sdk   # 需含 build-tools/34.0.0 与 platforms/android-34
+export JAVA_HOME=/path/to/jdk-17
+python android/build_apk.py            # 产物：android/out/CET6-Listening.apk
+```
+
+- 播放器、音频、试卷 PDF 全部打进 `assets/`，安装后**完全离线**。
+- 试卷 / 解析 PDF 会复制到应用缓存目录，再交给系统 PDF 阅读器打开（需自装一个 PDF 应用）。
+- 使用自动生成的 debug 密钥签名（`android/debug.keystore`，口令 `android`），仅供自行安装；
+  如需上架应用商店，请改用自有签名密钥。
+- 最低 Android 5.0（API 21），目标 API 34。

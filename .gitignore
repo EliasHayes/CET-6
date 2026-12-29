@@ -1,5 +1,9 @@
-# Whisper 模型缓存（首次转写自动下载，体积约 140 MB）
+# Whisper 模型缓存（首次转写自动下载，约 140 MB）
 models/
 __pycache__/
 *.pyc
 .DS_Store
+
+# Android 构建产物
+android/out/
+android/debug.keystore
