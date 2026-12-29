@@ -134,13 +134,6 @@
    "spk": ""
   },
   {
-   "s": 139.03,
-   "e": 139.23,
-   "en": "Bob.",
-   "zh": "鲍勃。",
-   "spk": ""
-  },
-  {
    "s": 139.55,
    "e": 140.65,
    "en": "There are so many.",
@@ -786,16 +779,9 @@
   },
   {
    "s": 741.02,
-   "e": 742.12,
-   "en": "Question",
-   "zh": "第 13 题。",
-   "spk": ""
-  },
-  {
-   "s": 756.09,
    "e": 758.77,
-   "en": "What does Eddie Eun think cooking is akin to?",
-   "zh": "埃迪·尹认为做饭和什么相似？",
+   "en": "Question. What does Eddie Eun think cooking is akin to?",
+   "zh": "第 13 题。 埃迪·尹认为做饭和什么相似？",
    "spk": ""
   },
   {
@@ -1202,13 +1188,6 @@
    "e": 1313.44,
    "en": "Whatever the reason for travelling, a common complaint of travellers is the impersonal accommodations they find.",
    "zh": "无论出于什么原因旅行，旅行者一个常见的抱怨是他们遇到的住宿缺乏人情味。",
-   "spk": ""
-  },
-  {
-   "s": 1313.44,
-   "e": 1313.54,
-   "en": "defined.",
-   "zh": "界定的。",
    "spk": ""
   },
   {

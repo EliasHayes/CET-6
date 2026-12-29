@@ -1,0 +1,1384 @@
+{
+ "id": "2023-06-1",
+ "title": "2023年6月 六级听力 第1套",
+ "audio": "audio/2023-06-1.mp3",
+ "duration": 1652.94,
+ "source": "asr",
+ "model": "base.en",
+ "created": "2026-12-29T16:55:23",
+ "segments": [
+  {
+   "s": 0.56,
+   "e": 7.26,
+   "en": "College English Test, Band 6, Part 2, Listening Comprehension, Section A, Directions.",
+   "zh": "大学英语六级考试，第六级，第二部分，听力理解，Section A，指令。",
+   "spk": ""
+  },
+  {
+   "s": 8.38,
+   "e": 33.78,
+   "en": "In this section you will hear two long conversations. At the end of each conversation you will hear four questions. Both the conversation and the questions will be spoken only once. After you hear a question you must choose the best answer from the four choices marked A, B, C and Then mark the corresponding letter on answer sheet one with a single line through the center.",
+   "zh": "在本部分中，你将听到两段长对话。每段对话结束后，你将听到四个问题。对话和问题都只读一遍。听完每个问题后，你必须从标有 A、B、C、D 的四个选项中选出最佳答案，然后在答题卡 1 上用一条横线划过相应字母。",
+   "spk": ""
+  },
+  {
+   "s": 34.93,
+   "e": 36.13,
+   "en": "Conversation one.",
+   "zh": "对话一。",
+   "spk": ""
+  },
+  {
+   "s": 37.05,
+   "e": 39.01,
+   "en": "Hilary has the new apartment.",
+   "zh": "希拉里搬进新公寓了。",
+   "spk": ""
+  },
+  {
+   "s": 39.65,
+   "e": 40.23,
+   "en": "It's okay.",
+   "zh": "还行吧。",
+   "spk": ""
+  },
+  {
+   "s": 40.83,
+   "e": 41.23,
+   "en": "What?",
+   "zh": "什么？",
+   "spk": ""
+  },
+  {
+   "s": 41.95,
+   "e": 48.67,
+   "en": "How can it be just okay when last week you were thrilled about the place and kept posting photos of it online?",
+   "zh": "上周你还对这个地方兴奋不已、不断在网上发它的照片，现在怎么能说只是\"还行\"呢？",
+   "spk": ""
+  },
+  {
+   "s": 49.33,
+   "e": 55.51,
+   "en": "Well, last week when I moved in, the apartment seemed cozy, just the right size for one person.",
+   "zh": "嗯，上周我刚搬进来时，这套公寓显得很温馨，对一个人来说大小正合适。",
+   "spk": ""
+  },
+  {
+   "s": 55.51,
+   "e": 59.87,
+   "en": "But now, it just seems tiny, shabby, and solitary.",
+   "zh": "但现在，它看起来又小、又破旧、又孤单。",
+   "spk": ""
+  },
+  {
+   "s": 61.43,
+   "e": 62.93,
+   "en": "Ah, that's the problem.",
+   "zh": "啊，问题出在这儿。",
+   "spk": ""
+  },
+  {
+   "s": 63.57,
+   "e": 66.29,
+   "en": "You miss your roommates from university, don't you?",
+   "zh": "你想念大学时的室友了，对不对？",
+   "spk": ""
+  },
+  {
+   "s": 66.71,
+   "e": 76.21,
+   "en": "I'm going to sound like an idiot, because I used to complain to you all the time about how crowded our dormitory room was, and about all the things they did to irritate me.",
+   "zh": "我这么说会显得像个白痴，因为我以前总是向你抱怨我们的宿舍有多挤，抱怨他们做的那些让我心烦的事。",
+   "spk": ""
+  },
+  {
+   "s": 76.69,
+   "e": 82.21,
+   "en": "Like watching movies late at night without headphones, or talking loudly early in the morning.",
+   "zh": "比如深夜看电影不戴耳机，或者一大早大声说话。",
+   "spk": ""
+  },
+  {
+   "s": 82.21,
+   "e": 84.43,
+   "en": "But now I miss them terribly.",
+   "zh": "但现在我非常想念他们。",
+   "spk": ""
+  },
+  {
+   "s": 85.23,
+   "e": 87.65,
+   "en": "Of course you do, that's perfectly normal.",
+   "zh": "你当然会想，这完全正常。",
+   "spk": ""
+  },
+  {
+   "s": 88.23,
+   "e": 103.59,
+   "en": "When I got my first place I remember thinking I couldn't wait to live by myself and get away from my juvenile roommates and all their annoying habits, but then I began missing them and feeling lonely and thinking that our dormitory was like paradise.",
+   "zh": "我第一次有自己的住处时，记得当时想的是：我迫不及待要一个人住，摆脱我那些幼稚的室友和他们所有恼人的习惯，但后来我开始想念他们、感到孤独，并觉得我们的宿舍就像天堂一样。",
+   "spk": ""
+  },
+  {
+   "s": 104.39,
+   "e": 108.21,
+   "en": "Even though there were six of us guys in one small room.",
+   "zh": "尽管我们六个男生挤在一个小房间里。",
+   "spk": ""
+  },
+  {
+   "s": 108.65,
+   "e": 110.95,
+   "en": "I thought it was just me who felt like that.",
+   "zh": "我还以为只有我一个人有这种感觉。",
+   "spk": ""
+  },
+  {
+   "s": 110.95,
+   "e": 137.69,
+   "en": "look you lived at home with us and then you had three roommates and this is your first time living alone so it's hard but your first apartment is a milestone in your life and you should celebrate it tell me about the apartment actually it's not bad in fact it's pretty adorable now that I have decorated it and it has everything I need I have a kitchen to",
+   "zh": "你看，你之前住在家里和我们一起，后来又有三个室友，而这是你第一次独自生活，所以会很难，但你的第一套公寓是人生中的一个里程碑，你应该好好庆祝一下。跟我说说这套公寓吧。其实它不差，事实上现在我把它布置好了，它相当可爱，而且我需要的东西应有尽有。我有一个可以做饭的厨房，",
+   "spk": ""
+  },
+  {
+   "s": 137.69,
+   "e": 147.09,
+   "en": "cook in and a bathroom all to myself, and then another room with my bed at one end, an esopha, a small table, and chairs at the other end.",
+   "zh": "还有一个完全属于我自己的浴室，另外一个房间一头是我的床，另一头是一张沙发、一张小桌子和几把椅子。",
+   "spk": ""
+  },
+  {
+   "s": 147.94,
+   "e": 153.18,
+   "en": "That does sound adorable, and I can't wait to see it, and neither can Mom and Dad.",
+   "zh": "听起来确实很可爱，我迫不及待想去看，爸爸妈妈也一样。",
+   "spk": ""
+  },
+  {
+   "s": 154.44,
+   "e": 158.02,
+   "en": "Questions one to four are based on the conversation you have just heard.",
+   "zh": "第 1 至第 4 题基于你刚才听到的对话。",
+   "spk": ""
+  },
+  {
+   "s": 158.9,
+   "e": 163.38,
+   "en": "Question one, what was the woman's first impression of the apartment?",
+   "zh": "第 1 题，女士对这套公寓的第一印象是什么？",
+   "spk": ""
+  },
+  {
+   "s": 176.82,
+   "e": 181.86,
+   "en": "Question two, why does the woman say she is going to sound like an idiot?",
+   "zh": "第 2 题，女士为什么说她会显得像个白痴？",
+   "spk": ""
+  },
+  {
+   "s": 195.55,
+   "e": 202.07,
+   "en": "Question three, what do we learn about the man when he left the dormitory to live on his own?",
+   "zh": "第 3 题，关于男士离开宿舍独自生活时的情况，我们了解到什么？",
+   "spk": ""
+  },
+  {
+   "s": 215.52,
+   "e": 220.53,
+   "en": "Question four, what does the man say he can't wait to do?",
+   "zh": "第 4 题，男士说他迫不及待想做什么？",
+   "spk": ""
+  },
+  {
+   "s": 233.88,
+   "e": 235.18,
+   "en": "Conversation two.",
+   "zh": "对话二。",
+   "spk": ""
+  },
+  {
+   "s": 235.89,
+   "e": 238.41,
+   "en": "Welcome to our program Book Talk.",
+   "zh": "欢迎收听我们的节目《读书会》。",
+   "spk": ""
+  },
+  {
+   "s": 238.41,
+   "e": 248.13,
+   "en": "Our guest today is Frank Jones, a critic of our education system, and the author of a new book, How to Reform Our Universities.",
+   "zh": "今天的嘉宾是弗兰克·琼斯，他是我们教育体制的批评者，也是一本新书《如何改革我们的大学》的作者。",
+   "spk": ""
+  },
+  {
+   "s": 249.27,
+   "e": 250.17,
+   "en": "Hello Susan.",
+   "zh": "你好，苏珊。",
+   "spk": ""
+  },
+  {
+   "s": 250.93,
+   "e": 255.13,
+   "en": "Frank, you support radically changing universities in America.",
+   "zh": "弗兰克，你支持彻底改变美国的大学。",
+   "spk": ""
+  },
+  {
+   "s": 255.79,
+   "e": 266.17,
+   "en": "Yes, I believe that the purpose of higher education is to repair young people to enter the workforce, and that our current system fails to do this.",
+   "zh": "是的，我认为高等教育的目的足让年轻人做好进入劳动力市场的准备，而我们现行的体制没能做到这一点。",
+   "spk": ""
+  },
+  {
+   "s": 266.17,
+   "e": 272.32,
+   "en": "We're allocating too many resources to disciplines that don't match the needs of employers.",
+   "zh": "我们把太多资源分配给了与雇主需求不匹配的学科。",
+   "spk": ""
+  },
+  {
+   "s": 273.1,
+   "e": 276.46,
+   "en": "I think your attitude to education is a bit cynical, Frank.",
+   "zh": "我觉得你对教育的态度有点愤世嫉俗，弗兰克。",
+   "spk": ""
+  },
+  {
+   "s": 277.02,
+   "e": 286.7,
+   "en": "Surely, the purpose of university is to prepare young people to participate fully in civic life, rather than just to find well -paid jobs.",
+   "zh": "大学的目的 surely 应该是让年轻人做好充分参与公民生活的准备，而不只是为了找到高薪工作。",
+   "spk": ""
+  },
+  {
+   "s": 287.3,
+   "e": 293.0,
+   "en": "Susan, many young graduates struggle to find any job, let alone a good one.",
+   "zh": "苏珊，许多年轻毕业生连任何一份工作都很难找到，更不用说好工作了。",
+   "spk": ""
+  },
+  {
+   "s": 293.0,
+   "e": 297.4,
+   "en": "The job market is grim, particularly for students who study the arts.",
+   "zh": "就业市场很严峻，尤其是对学文科的学生而言。",
+   "spk": ""
+  },
+  {
+   "s": 298.06,
+   "e": 308.38,
+   "en": "I agree that it isn't easy for young people to find work, but you propose closing down all departments that aren't directly related to science and technology.",
+   "zh": "我同意年轻人找工作不容易，但你提议关闭所有与科学和技术没有直接关系的系。",
+   "spk": ""
+  },
+  {
+   "s": 309.36,
+   "e": 310.7,
+   "en": "Is that really the solution?",
+   "zh": "那真的是解决办法吗？",
+   "spk": ""
+  },
+  {
+   "s": 311.46,
+   "e": 312.92,
+   "en": "You're overstating my point.",
+   "zh": "你夸大了我的观点。",
+   "spk": ""
+  },
+  {
+   "s": 313.48,
+   "e": 319.58,
+   "en": "My argument is that we need to use more of our budget on areas like science and engineering.",
+   "zh": "我的论点是，我们需要把更多预算用在科学和工程等领域。",
+   "spk": ""
+  },
+  {
+   "s": 320.18,
+   "e": 324.9,
+   "en": "To do that, we need to take money from subjects like literature and music.",
+   "zh": "要做到这一点，我们就得从文学和音乐这类学科中拿钱。",
+   "spk": ""
+  },
+  {
+   "s": 325.52,
+   "e": 327.0,
+   "en": "But the arts have value.",
+   "zh": "但文科是有价值的。",
+   "spk": ""
+  },
+  {
+   "s": 327.48,
+   "e": 329.14,
+   "en": "They're an important part of our culture.",
+   "zh": "它们是我们文化的重要组成部分。",
+   "spk": ""
+  },
+  {
+   "s": 329.92,
+   "e": 343.14,
+   "en": "Studying literature or music or sculpture might not result in a job in that area, but it helps young people to think about the world in a deeper way, which makes them better citizens and makes for a better society.",
+   "zh": "学习文学、音乐或雕塑可能不会带来该领域的工作，但它帮助年轻人以更深刻的方式思考世界，这让他们成为更好的公民，也造就更好的社会。",
+   "spk": ""
+  },
+  {
+   "s": 343.8,
+   "e": 355.2,
+   "en": "I agree that the arts are valuable to society, but it's naive to think that not only the most talented but all students should study them at university level.",
+   "zh": "我同意文科对社会有价值，但认为不仅是最有天赋的人、而是所有学生都应该在大学阶段学习文科，这种想法太天真了。",
+   "spk": ""
+  },
+  {
+   "s": 356.04,
+   "e": 365.92,
+   "en": "The arts are very competitive and most graduates will end up with a great deal of debt obtaining a degree that has little value on the job market.",
+   "zh": "文科竞争非常激烈，大多数毕业生最终会背负巨额债务，换来一个在就业市场上几乎没有价值的学位。",
+   "spk": ""
+  },
+  {
+   "s": 367.14,
+   "e": 371.3,
+   "en": "Questions 5 to 8 are based on the conversation you have just heard.",
+   "zh": "第 5 至第 8 题基于你刚才听到的对话。",
+   "spk": ""
+  },
+  {
+   "s": 371.3,
+   "e": 376.24,
+   "en": "Question 5. What do we learn from the conversation about the man?",
+   "zh": "第 5 题。我们从对话中了解到男士的什么情况？",
+   "spk": ""
+  },
+  {
+   "s": 389.75,
+   "e": 396.33,
+   "en": "Question 6. What does the man believe is the problem with the current American system of higher education?",
+   "zh": "第 6 题。男士认为当前美国高等教育体制的问题是什么？",
+   "spk": ""
+  },
+  {
+   "s": 410.33,
+   "e": 415.41,
+   "en": "Question 7. How should the education budget be allocated according to the man?",
+   "zh": "第 7 题。男士认为教育预算应该如何分配？",
+   "spk": ""
+  },
+  {
+   "s": 429.02,
+   "e": 432.48,
+   "en": "Question 8. What does the woman say the arts can do?",
+   "zh": "第 8 题。女士说文科能起到什么作用？",
+   "spk": ""
+  },
+  {
+   "s": 432.48,
+   "e": 447.57,
+   "en": "Section B, directions.",
+   "zh": "Section B，指令。",
+   "spk": ""
+  },
+  {
+   "s": 448.67,
+   "e": 471.91,
+   "en": "In this section you will hear two passages. At the end of each passage you will hear three or four questions. Both the passage and the questions will be spoken only once. After you hear a question you must choose the best answer from the four choices marked A, B, C and Then mark the corresponding letter on answer sheet one with a single line through the center.",
+   "zh": "在本部分中，你将听到两篇短文。每篇短文结束后，你将听到三到四个问题。短文和问题都只读一遍。听完每个问题后，你必须从标有 A、B、C、D 的四个选项中选出最佳答案，然后在答题卡 1 上用一条横线划过相应字母。",
+   "spk": ""
+  },
+  {
+   "s": 472.26,
+   "e": 473.9,
+   "en": "Passage one.",
+   "zh": "短文一。",
+   "spk": ""
+  },
+  {
+   "s": 474.93,
+   "e": 479.79,
+   "en": "Do you ever have the annoying feeling that you don't have time to really think anymore?",
+   "zh": "你是否曾有过那种恼人的感觉：自己再也没有时间真正思考了？",
+   "spk": ""
+  },
+  {
+   "s": 480.45,
+   "e": 481.51,
+   "en": "You're not alone.",
+   "zh": "你并不孤单。",
+   "spk": ""
+  },
+  {
+   "s": 482.25,
+   "e": 489.03,
+   "en": "A variety of factors have conspired to rob us of time for reflection about ourselves and our lives.",
+   "zh": "多种因素共同作用，夺走了我们反思自我和人生的时间。",
+   "spk": ""
+  },
+  {
+   "s": 489.75,
+   "e": 493.57,
+   "en": "Today, our preoccupied minds are rarely silent.",
+   "zh": "如今，我们被各种事情占据的头脑很少有安静的时候。",
+   "spk": ""
+  },
+  {
+   "s": 494.72,
+   "e": 509.1,
+   "en": "The average person receives hundreds of texts and voice messages a day, and holidays for many of us are action -packed weeks more likely full of family activities than opportunities for tranquility and contemplation.",
+   "zh": "普通人每天会收到数百条短信和语音留言，而对我们许多人来说，假期是排得满满的几周，更可能充满家庭活动，而不是宁静与沉思的机会。",
+   "spk": ""
+  },
+  {
+   "s": 510.32,
+   "e": 514.04,
+   "en": "Regular reflection, however, underlies all great professionals.",
+   "zh": "然而，定期反思是一切优秀专业人士的根基。",
+   "spk": ""
+  },
+  {
+   "s": 515.14,
+   "e": 518.58,
+   "en": "It's a prerequisite for you to recharge your mental batteries.",
+   "zh": "它是你给自己的精神电池充电的先决条件。",
+   "spk": ""
+  },
+  {
+   "s": 519.58,
+   "e": 522.82,
+   "en": "See things in a new light and tap into your creativity.",
+   "zh": "以新的眼光看待事物，并激发你的创造力。",
+   "spk": ""
+  },
+  {
+   "s": 523.72,
+   "e": 531.98,
+   "en": "Almost all of the great advisors that I have studied have found ways to get away from at all, and contemplate their life and work.",
+   "zh": "事实上，我研究过的几乎所有优秀顾问都找到了抽身离开、思考自己人生和工作的方法。",
+   "spk": ""
+  },
+  {
+   "s": 533.1,
+   "e": 543.26,
+   "en": "Some researchers in the field of creativity, in fact, believe that insight occurs during the reflection and relaxation that follows a period of intense activity.",
+   "zh": "创造力领域的一些研究者实际上认为，洞见产生于一段紧张活动之后的反思与放松之中。",
+   "spk": ""
+  },
+  {
+   "s": 544.81,
+   "e": 549.85,
+   "en": "Schedule time for reflection about your work, or a particular project you're engaged in.",
+   "zh": "为反思你的工作或你正在做的某个项目安排时间。",
+   "spk": ""
+  },
+  {
+   "s": 550.67,
+   "e": 552.71,
+   "en": "I usually block out half an hour.",
+   "zh": "我通常会留出半小时。",
+   "spk": ""
+  },
+  {
+   "s": 553.63,
+   "e": 554.73,
+   "en": "Don't answer the phone.",
+   "zh": "不要接电话。",
+   "spk": ""
+  },
+  {
+   "s": 555.49,
+   "e": 556.81,
+   "en": "Push your papers to the side.",
+   "zh": "把文件推到一边。",
+   "spk": ""
+  },
+  {
+   "s": 557.63,
+   "e": 562.77,
+   "en": "Sketch, make lists, draw mind maps of ideas that come to you.",
+   "zh": "把浮现在你脑海中的想法画下来、列成清单、画成思维导图。",
+   "spk": ""
+  },
+  {
+   "s": 563.53,
+   "e": 566.35,
+   "en": "At the end, write down any emerging ideas.",
+   "zh": "最后，把浮现出的任何想法写下来。",
+   "spk": ""
+  },
+  {
+   "s": 567.38,
+   "e": 570.76,
+   "en": "When you're alone, stop worrying and think.",
+   "zh": "当你独处时，别再担忧，思考起来。",
+   "spk": ""
+  },
+  {
+   "s": 571.45,
+   "e": 579.71,
+   "en": "A lot of our downtime is spent worrying about troublesome things in our lives, or fantasizing about how we'd like our lives to be.",
+   "zh": "我们很多的空闲时间都花在担心生活中麻烦的事情上，或者幻想我们希望自己的生活是什么样子。",
+   "spk": ""
+  },
+  {
+   "s": 580.58,
+   "e": 585.72,
+   "en": "Revisit things during moments of relaxation, after a period of intense intense work.",
+   "zh": "在一段紧张工作之后的放松时刻重新审视各种事情。",
+   "spk": ""
+  },
+  {
+   "s": 586.52,
+   "e": 588.6,
+   "en": "This is when we are the most creative.",
+   "zh": "这是我们最具创造力的时候。",
+   "spk": ""
+  },
+  {
+   "s": 590.4,
+   "e": 594.22,
+   "en": "Questions 9 -11 are based on the passage you have just heard.",
+   "zh": "第 9 至第 11 题基于你刚才听到的短文。",
+   "spk": ""
+  },
+  {
+   "s": 595.48,
+   "e": 601.1,
+   "en": "Question 9. What do we learn about the feeling that one doesn't have time to think anymore?",
+   "zh": "第 9 题。关于\"没有时间思考\"这种感觉，我们了解到什么？",
+   "spk": ""
+  },
+  {
+   "s": 615.07,
+   "e": 620.01,
+   "en": "Question 10. What trait do all great professionals share?",
+   "zh": "第 10 题。所有优秀的专业人士都有什么共同特质？",
+   "spk": ""
+  },
+  {
+   "s": 634.06,
+   "e": 639.6,
+   "en": "Question 11. What do some researchers believe is conducive to creative ideas?",
+   "zh": "第 11 题。一些研究者认为是什么有助于产生创意？",
+   "spk": ""
+  },
+  {
+   "s": 653.31,
+   "e": 654.11,
+   "en": "Passage II.",
+   "zh": "短文二。",
+   "spk": ""
+  },
+  {
+   "s": 655.44,
+   "e": 659.34,
+   "en": "Even before Colorado was a state, it had post offices.",
+   "zh": "甚至在科罗拉多成为州之前，这里就已经有邮局了。",
+   "spk": ""
+  },
+  {
+   "s": 660.51,
+   "e": 666.63,
+   "en": "The first opened in 1859 in a settlement founded by migrants searching for gold.",
+   "zh": "第一家邮局于 1859 年开设在一个由淘金移民建立的定居点里。",
+   "spk": ""
+  },
+  {
+   "s": 667.5,
+   "e": 669.94,
+   "en": "Life could be unpredictable at least.",
+   "zh": "那里的生活至少可以说是难以预料的。",
+   "spk": ""
+  },
+  {
+   "s": 670.56,
+   "e": 672.42,
+   "en": "Gold failed to appear.",
+   "zh": "金子没有出现。",
+   "spk": ""
+  },
+  {
+   "s": 673.34,
+   "e": 678.0,
+   "en": "Drought ruined farmers and settlers clashed with Native Americans.",
+   "zh": "干旱毁了农民，定居者与美洲原住民发生冲突。",
+   "spk": ""
+  },
+  {
+   "s": 678.7,
+   "e": 684.02,
+   "en": "On the settlement's location now stands a sprawling university campus.",
+   "zh": "如今在这个定居点的旧址上，矗立着一座 sprawling 的大学校园。",
+   "spk": ""
+  },
+  {
+   "s": 684.8,
+   "e": 690.36,
+   "en": "Amid all the changes, one feature remained constant, the Postal Service.",
+   "zh": "在所有这些变化中，有一样东西始终没变：邮政服务。",
+   "spk": ""
+  },
+  {
+   "s": 691.34,
+   "e": 695.5,
+   "en": "The maps tracing America's westward expansion are telling.",
+   "zh": "追踪美国向西扩张的地图很能说明问题。",
+   "spk": ""
+  },
+  {
+   "s": 696.38,
+   "e": 706.38,
+   "en": "In 1864, there were few postal branches on land controlled by Native Americans, which still accounted for most of the West.",
+   "zh": "1864 年，在原住民控制的土地上几乎没有邮政网点，而那时原住民仍控制着西部大部分地区。",
+   "spk": ""
+  },
+  {
+   "s": 707.38,
+   "e": 711.78,
+   "en": "Over the next twenty -five years, post officers grew quickly.",
+   "zh": "在接下来的二十五年里，邮局迅速增加。",
+   "spk": ""
+  },
+  {
+   "s": 712.68,
+   "e": 719.32,
+   "en": "Colonization of the West could be regarded as a result of big government rather than pioneers.",
+   "zh": "西部的殖民化可以被视为大政府而非拓荒者的结果。",
+   "spk": ""
+  },
+  {
+   "s": 720.75,
+   "e": 728.83,
+   "en": "As federal subsidies and land grants tempted people into into the deserts and plains, the post kept them connected.",
+   "zh": "随着联邦补贴和土地赠与把人们吸引到沙漠和平原，邮政让他们保持联系。",
+   "spk": ""
+  },
+  {
+   "s": 730.28,
+   "e": 736.36,
+   "en": "In the mid -19th century, the post office department was far from a centralized bureaucracy.",
+   "zh": "在 19 世纪中叶，邮政部远不是一个集中化的官僚机构。",
+   "spk": ""
+  },
+  {
+   "s": 737.63,
+   "e": 743.95,
+   "en": "To keep up with migration patterns, postal services were added to existing businesses.",
+   "zh": "为了跟上迁徙模式，邮政服务被增设到现有的商铺中。",
+   "spk": ""
+  },
+  {
+   "s": 745.39,
+   "e": 749.25,
+   "en": "The federal government commissioned private wagons to carry the mail.",
+   "zh": "联邦政府委托私人马车运送邮件。",
+   "spk": ""
+  },
+  {
+   "s": 750.07,
+   "e": 755.23,
+   "en": "Short -term contracts tracks were granted to local businessmen to act as postmasters.",
+   "zh": "短期合同被授予当地商人，让他们担任邮政局长。",
+   "spk": ""
+  },
+  {
+   "s": 756.29,
+   "e": 764.17,
+   "en": "These partnerships enabled the mail to quickly follow migrants, helping knit together remote parts of the country.",
+   "zh": "这些合作使邮件能够迅速跟随移民，帮助把这个国家偏远地区编织在一起。",
+   "spk": ""
+  },
+  {
+   "s": 765.41,
+   "e": 770.77,
+   "en": "Mr Belvins, a digital historian, wrote a book on the history of the U .S.",
+   "zh": "数字历史学家贝尔文斯先生写了一本关于美国邮政服务历史的书。",
+   "spk": ""
+  },
+  {
+   "s": 771.07,
+   "e": 771.73,
+   "en": "Postal Service.",
+   "zh": "美国邮政服务。",
+   "spk": ""
+  },
+  {
+   "s": 772.43,
+   "e": 776.67,
+   "en": "He used data science to analyze historical trends.",
+   "zh": "他用数据科学分析历史趋势。",
+   "spk": ""
+  },
+  {
+   "s": 777.69,
+   "e": 783.69,
+   "en": "Most strikingly, he built an accompanying Humping website complete with interactive maps.",
+   "zh": "最引人注目的是，他建立了一个配套的 Humping 网站，配有交互式地图。",
+   "spk": ""
+  },
+  {
+   "s": 784.83,
+   "e": 791.47,
+   "en": "They show readers how, within a generation, the postal service helped colonize a continent.",
+   "zh": "它们向读者展示，在一代人的时间里，邮政服务是如何帮助殖民一块大陆的。",
+   "spk": ""
+  },
+  {
+   "s": 792.8,
+   "e": 798.22,
+   "en": "These online interactive maps illustrate the formative power of snail mail.",
+   "zh": "这些在线交互地图展现了蜗牛邮件的塑造力量。",
+   "spk": ""
+  },
+  {
+   "s": 799.64,
+   "e": 803.84,
+   "en": "Questions 12 to 15 are based on the passage you have just heard.",
+   "zh": "第 12 至第 15 题基于你刚才听到的短文。",
+   "spk": ""
+  },
+  {
+   "s": 804.82,
+   "e": 810.26,
+   "en": "Question 12. What does the passage say about Colorado before it became a state?",
+   "zh": "第 12 题。短文如何评价科罗拉多成为州之前的情况？",
+   "spk": ""
+  },
+  {
+   "s": 810.26,
+   "e": 829.86,
+   "en": "Question. How did the Postal Service contribute to America's Westward expansion?",
+   "zh": "第 13 题。邮政服务如何促进了美国向西扩张？",
+   "spk": ""
+  },
+  {
+   "s": 843.81,
+   "e": 851.31,
+   "en": "Question 14. What did the federal government do to meet the increasing demand for the Postal Service in the West?",
+   "zh": "第 14 题。联邦政府做了什么来满足西部对邮政服务日益增长的需求？",
+   "spk": ""
+  },
+  {
+   "s": 865.49,
+   "e": 870.57,
+   "en": "Question 15. What did Mr. Belvins do to study the history of the U .S.",
+   "zh": "第 15 题。贝尔文斯先生做了什么来研究美国邮政服务的历史？",
+   "spk": ""
+  },
+  {
+   "s": 870.57,
+   "e": 871.61,
+   "en": "Postal Service?",
+   "zh": "美国邮政服务的历史？",
+   "spk": ""
+  },
+  {
+   "s": 885.08,
+   "e": 910.32,
+   "en": "Section Directions. In this section, you will hear three recordings of lectures or talks, followed by three or four questions. The recordings will be played only once. After you hear a question, you must choose the best answer from the four choices marked A, B, C and Then mark the corresponding letter and answer sheet one with a single line through the centre.",
+   "zh": "Section C 指令。在本部分中，你将听到三段讲座或谈话的录音，每段后面有三到四个问题。录音只播放一遍。听完每个问题后，你必须从标有 A、B、C、D 的四个选项中选出最佳答案，然后在答题卡 1 上用一条横线划过相应字母。",
+   "spk": ""
+  },
+  {
+   "s": 911.69,
+   "e": 917.98,
+   "en": "Recording One In last week's lecture we discussed reasons why people forget things.",
+   "zh": "录音一。在上周的讲座中，我们讨论了人们为什么会忘记事情。",
+   "spk": ""
+  },
+  {
+   "s": 918.64,
+   "e": 923.68,
+   "en": "This week we will discuss a surprising reason why we might remember some things.",
+   "zh": "这周我们将讨论一个令人惊讶的理由，解释我们为什么可能会记住某些事情。",
+   "spk": ""
+  },
+  {
+   "s": 924.38,
+   "e": 924.9,
+   "en": "Anxiety.",
+   "zh": "焦虑。",
+   "spk": ""
+  },
+  {
+   "s": 926.16,
+   "e": 928.28,
+   "en": "Think about something as simple as buying a coffee.",
+   "zh": "想想买咖啡这么简单的事。",
+   "spk": ""
+  },
+  {
+   "s": 929.18,
+   "e": 933.04,
+   "en": "That may not seem like an experience that would make a deep impression on your memory.",
+   "zh": "那似乎不像是会给你留下深刻记忆的经历。",
+   "spk": ""
+  },
+  {
+   "s": 934.08,
+   "e": 935.52,
+   "en": "But anxiety could change that.",
+   "zh": "但焦虑可能会改变这一点。",
+   "spk": ""
+  },
+  {
+   "s": 937.01,
+   "e": 947.25,
+   "en": "In fact, a new study suggests that people with higher anxiety levels might remember certain information better than people with lower anxiety levels.",
+   "zh": "事实上，一项新研究表明，焦虑水平较高的人可能比焦虑水平较低的人更好地记住某些信息。",
+   "spk": ""
+  },
+  {
+   "s": 948.52,
+   "e": 957.7,
+   "en": "That's because higher levels of anxiety may make people more susceptible to negative feelings, putting them in a more negative state of mind.",
+   "zh": "这是因为较高水平的焦虑可能让人更容易受到负面情绪的影响，使他们处于更负面的心态中。",
+   "spk": ""
+  },
+  {
+   "s": 958.58,
+   "e": 962.5,
+   "en": "That, in turn, may make them able to better remember some events.",
+   "zh": "这反过来可能让他们更好地记住某些事件。",
+   "spk": ""
+  },
+  {
+   "s": 963.74,
+   "e": 966.46,
+   "en": "Let's take a closer look at that new study now.",
+   "zh": "现在让我们更仔细地看看那项新研究。",
+   "spk": ""
+  },
+  {
+   "s": 966.91,
+   "e": 973.27,
+   "en": "in this study, the researchers started by giving 80 undergraduate students an anxiety test.",
+   "zh": "在这项研究中，研究人员首先对 80 名本科生进行了一次焦虑测试。",
+   "spk": ""
+  },
+  {
+   "s": 974.21,
+   "e": 978.51,
+   "en": "The test measured the participants' anxiety levels over the preceding two weeks.",
+   "zh": "该测试测量了参与者在之前两周内的焦虑水平。",
+   "spk": ""
+  },
+  {
+   "s": 979.86,
+   "e": 986.2,
+   "en": "Then, to test memory, the participants were shown a series of neutral words, one at a time.",
+   "zh": "然后，为了测试记忆，参与者被逐个展示一系列中性词。",
+   "spk": ""
+  },
+  {
+   "s": 987.19,
+   "e": 998.59,
+   "en": "Some of the words were printed onto photos of negative scenes, meaning images that could par -accident, or a cemetery.",
+   "zh": "其中一些词被印在负面场景的照片上，也就是可能引发负面情绪的图像，比如一场事故或一片墓地。",
+   "spk": ""
+  },
+  {
+   "s": 999.49,
+   "e": 1006.05,
+   "en": "The rest of the words were printed onto photos of neutral scenes, such as a photo of a lake or trees.",
+   "zh": "其余的词被印在中性场景的照片上，比如一张湖泊或树木的照片。",
+   "spk": ""
+  },
+  {
+   "s": 1007.2,
+   "e": 1012.7,
+   "en": "Neutral words included words like table or desk that don't elicit emotion.",
+   "zh": "中性词包括桌子、书桌这类不会引发情绪的词。",
+   "spk": ""
+  },
+  {
+   "s": 1014.16,
+   "e": 1031.22,
+   "en": "Later the participants were asked to think back to the words they were shown earlier, which caused them to re -enter either a negative or neutral The participants were then presented with another set of neutral words and their memory of these new words was tested.",
+   "zh": "随后，参与者被要求回想之前看到的词，这使他们重新进入一种负面或中性的状态。然后参与者被展示另一组中性词，并测试他们对这批新词的记忆。",
+   "spk": ""
+  },
+  {
+   "s": 1032.61,
+   "e": 1043.73,
+   "en": "The researchers found that the new words presented to people in a negative mindset were better remembered by people with higher levels of anxiety than those with lower levels of anxiety.",
+   "zh": "研究人员发现，在负面心态下呈现给人们的新词，被焦虑水平较高的人比焦虑水平较低的人记得更好。",
+   "spk": ""
+  },
+  {
+   "s": 1044.9,
+   "e": 1052.58,
+   "en": "In other words, when highly anxious individuals took in otherwise emotionally neutral information that was presented to them, them.",
+   "zh": "换句话说，当高度焦虑的人接收原本情绪中性的信息时。",
+   "spk": ""
+  },
+  {
+   "s": 1053.1,
+   "e": 1058.32,
+   "en": "It became colored by their negative mindset, making them remember the information better.",
+   "zh": "这些信息会被他们的负面心态染色，使他们更好地记住这些信息。",
+   "spk": ""
+  },
+  {
+   "s": 1059.18,
+   "e": 1063.16,
+   "en": "But these same effects were not seen in people with low levels of anxiety.",
+   "zh": "但这些同样的效应在焦虑水平较低的人身上并未出现。",
+   "spk": ""
+  },
+  {
+   "s": 1064.54,
+   "e": 1076.48,
+   "en": "Previous studies have found that extreme levels of anxiety, such as those experienced by people diagnosed with an anxiety disorder, can be quite detrimental to memory and cognitive performance.",
+   "zh": "以往研究发现，极端的焦虑水平，比如被诊断为焦虑障碍的人所经历的那种，对记忆和认知表现可能相当有害。",
+   "spk": ""
+  },
+  {
+   "s": 1077.77,
+   "e": 1087.01,
+   "en": "But the highly anxious people in this study represent individuals who are managing their anxiety, and for whom anxiety is not a serious problem.",
+   "zh": "但这项研究中高度焦虑的人代表的是那些正在管理自己焦虑的人，对他们来说焦虑并不是一个严重问题。",
+   "spk": ""
+  },
+  {
+   "s": 1088.34,
+   "e": 1092.28,
+   "en": "Questions 16 to 18 are based on the recording you have just heard.",
+   "zh": "第 16 至第 18 题基于你刚才听到的录音。",
+   "spk": ""
+  },
+  {
+   "s": 1093.51,
+   "e": 1097.93,
+   "en": "Questions 16. What does the speaker say the new study suggest?",
+   "zh": "第 16 题。说话人说这项新研究表明了什么？",
+   "spk": ""
+  },
+  {
+   "s": 1111.83,
+   "e": 1116.77,
+   "en": "Questions 17. What did researchers do first in the new study?",
+   "zh": "第 17 题。研究人员在这项新研究中首先做了什么？",
+   "spk": ""
+  },
+  {
+   "s": 1130.34,
+   "e": 1135.22,
+   "en": "Question 18. What do we learn from previous studies about anxiety?",
+   "zh": "第 18 题。关于焦虑，我们从以往研究中了解到什么？",
+   "spk": ""
+  },
+  {
+   "s": 1148.74,
+   "e": 1156.38,
+   "en": "According to, over the past 20 years, the internet has gradually become a dominant feature of our lives.",
+   "zh": "根据，在过去 20 年里，互联网逐渐成为我们生活中的一个主导特征。",
+   "spk": ""
+  },
+  {
+   "s": 1157.16,
+   "e": 1163.96,
+   "en": "It has changed how we communicate with each other, and it has definitely transformed the way we do business with each other.",
+   "zh": "它改变了我们彼此沟通的方式，也确实改变了我们彼此做生意的方式。",
+   "spk": ""
+  },
+  {
+   "s": 1164.7,
+   "e": 1167.46,
+   "en": "Marketing has also changed in a number of ways.",
+   "zh": "营销也在许多方面发生了变化。",
+   "spk": ""
+  },
+  {
+   "s": 1168.54,
+   "e": 1176.99,
+   "en": "For instance, in the past, consumers had to call a phone number and patiently wait on hold in order to get the information they wanted.",
+   "zh": "例如，过去消费者必须拨打一个电话号码，并耐心地等待，才能获得他们想要的信息。",
+   "spk": ""
+  },
+  {
+   "s": 1178.14,
+   "e": 1180.2,
+   "en": "Today, they want the information immediately.",
+   "zh": "如今，他们希望立刻得到信息。",
+   "spk": ""
+  },
+  {
+   "s": 1181.36,
+   "e": 1188.46,
+   "en": "They'll go to the company's social media page and post comments and questions expecting to receive an immediate response.",
+   "zh": "他们会到公司的社交媒体页面上发布评论和问题，期待立即得到回复。",
+   "spk": ""
+  },
+  {
+   "s": 1189.23,
+   "e": 1196.29,
+   "en": "If they don't get their questions answered soon, they'll move on to another company that will answer them quickly.",
+   "zh": "如果他们的问题没能很快得到解答，他们就会转向另一家能快速回答的公司。",
+   "spk": ""
+  },
+  {
+   "s": 1197.66,
+   "e": 1201.36,
+   "en": "Marketing departments today need to follow technological development.",
+   "zh": "如今的营销部门需要跟进技术发展。",
+   "spk": ""
+  },
+  {
+   "s": 1202.42,
+   "e": 1206.54,
+   "en": "For example, this year's smartphone is smarter than last years.",
+   "zh": "例如，今年的智能手机比去年的更智能。",
+   "spk": ""
+  },
+  {
+   "s": 1207.18,
+   "e": 1209.56,
+   "en": "Self -driving cars are now on the road.",
+   "zh": "自动驾驶汽车现在已经上路。",
+   "spk": ""
+  },
+  {
+   "s": 1210.3,
+   "e": 1219.42,
+   "en": "Marketers have to do research on which technologies are coming into being, otherwise they risk being left behind in the virtual dust.",
+   "zh": "营销人员必须研究哪些技术正在出现，否则就有被甩在虚拟尘埃中的风险。",
+   "spk": ""
+  },
+  {
+   "s": 1220.65,
+   "e": 1224.51,
+   "en": "Marketing has also changed due to the importance of video.",
+   "zh": "营销也因视频的重要性而发生了变化。",
+   "spk": ""
+  },
+  {
+   "s": 1225.31,
+   "e": 1230.09,
+   "en": "People don't just want to read text, they want to watch things happening.",
+   "zh": "人们不只是想读文字，他们想看事情发生。",
+   "spk": ""
+  },
+  {
+   "s": 1230.71,
+   "e": 1238.69,
+   "en": "Companies now have to explore how they can use video on a consistent basis to share information about their businesses.",
+   "zh": "公司现在必须探索如何持续地使用视频来分享有关其业务的信息。",
+   "spk": ""
+  },
+  {
+   "s": 1239.61,
+   "e": 1243.77,
+   "en": "Fortunately, it's extremely easy to shoot something these days.",
+   "zh": "幸运的是，如今拍摄东西极其容易。",
+   "spk": ""
+  },
+  {
+   "s": 1244.49,
+   "e": 1245.99,
+   "en": "All you need is a smartphone.",
+   "zh": "你只需要一部智能手机。",
+   "spk": ""
+  },
+  {
+   "s": 1247.56,
+   "e": 1249.26,
+   "en": "But what's the result of all this?",
+   "zh": "但这一切的结果是什么？",
+   "spk": ""
+  },
+  {
+   "s": 1250.31,
+   "e": 1251.89,
+   "en": "Shorter attention spans.",
+   "zh": "注意力持续时间变短了。",
+   "spk": ""
+  },
+  {
+   "s": 1252.91,
+   "e": 1256.25,
+   "en": "We are the the same people that we were 20 years ago.",
+   "zh": "我们和 20 年前的我们还是同样的人。",
+   "spk": ""
+  },
+  {
+   "s": 1257.17,
+   "e": 1265.81,
+   "en": "Not only have we grown accustomed to getting the information we want instantaneously, our attention spans are much shorter.",
+   "zh": "我们不仅已经习惯于即时获取想要的信息，我们的注意力持续时间也短得多。",
+   "spk": ""
+  },
+  {
+   "s": 1266.89,
+   "e": 1272.79,
+   "en": "If something doesn't capture our attention within a few seconds, we're on to the next piece of content.",
+   "zh": "如果某样东西不能在几秒钟内抓住我们的注意力，我们就会转向下一条内容。",
+   "spk": ""
+  },
+  {
+   "s": 1274.01,
+   "e": 1284.17,
+   "en": "Marketers need to figure out ways to speak directly to the customer's emotions, and they They need to figure out how to do that as quickly as possible.",
+   "zh": "营销人员需要想办法直接与顾客的情感对话，而且他们需要想办法尽快做到这一点。",
+   "spk": ""
+  },
+  {
+   "s": 1285.29,
+   "e": 1288.81,
+   "en": "Once people are emotionally engaged, they'll stick with you.",
+   "zh": "一旦人们在情感上投入，他们就会一直跟着你。",
+   "spk": ""
+  },
+  {
+   "s": 1290.04,
+   "e": 1296.88,
+   "en": "If marketing has changed this much in the past 20 years, imagine what the next 20 years will bring.",
+   "zh": "如果营销在过去 20 年里变化如此之大，想象一下未来 20 年会带来什么。",
+   "spk": ""
+  },
+  {
+   "s": 1297.65,
+   "e": 1306.55,
+   "en": "In a recent survey, only 9 % of marketers could say with confidence that their marketing efforts were actually working.",
+   "zh": "在最近的一项调查中，只有 9% 的营销人员能自信地说他们的营销努力确实在起作用。",
+   "spk": ""
+  },
+  {
+   "s": 1306.55,
+   "e": 1313.79,
+   "en": "Their confidence is being shaken because the rules of the game change every year.",
+   "zh": "他们的信心正在动摇，因为游戏规则每年都在变。",
+   "spk": ""
+  },
+  {
+   "s": 1314.47,
+   "e": 1324.15,
+   "en": "That's why it's important for marketers to pay attention to the latest technological developments and consider collaborating with technological innovators.",
+   "zh": "这就是为什么营销人员关注最新的技术发展、并考虑与技术创新者合作很重要。",
+   "spk": ""
+  },
+  {
+   "s": 1324.49,
+   "e": 1328.91,
+   "en": "That way they'll be moving at the same pace as the tech industry.",
+   "zh": "这样他们就能与科技行业保持同样的步调。",
+   "spk": ""
+  },
+  {
+   "s": 1330.07,
+   "e": 1334.67,
+   "en": "Questions 19 -21 are based on the recording you have just heard.",
+   "zh": "第 19 至第 21 题基于你刚才听到的录音。",
+   "spk": ""
+  },
+  {
+   "s": 1334.67,
+   "e": 1339.65,
+   "en": "Question 19. What does the speaker say about today's consumers?",
+   "zh": "第 19 题。说话人如何评价如今的消费者？",
+   "spk": ""
+  },
+  {
+   "s": 1353.53,
+   "e": 1359.25,
+   "en": "Question 20. How do marketers capture consumers' attention as quickly as possible?",
+   "zh": "第 20 题。营销人员如何尽快抓住消费者的注意力？",
+   "spk": ""
+  },
+  {
+   "s": 1373.13,
+   "e": 1378.87,
+   "en": "Question 21. What does the speaker suggest marketers do to meet future challenges?",
+   "zh": "第 21 题。说话人建议营销人员怎么做以应对未来挑战？",
+   "spk": ""
+  },
+  {
+   "s": 1392.82,
+   "e": 1393.52,
+   "en": "Recording 3.",
+   "zh": "录音三。",
+   "spk": ""
+  },
+  {
+   "s": 1394.98,
+   "e": 1413.4,
+   "en": "You might be surprised to learn that the benefits of friendships relationships, extend beyond people's social life and into their work, which is interesting when considering the extent to which people sacrifice friendships, or at least the time they spend with friends, because of the extended hours they're devoting to work.",
+   "zh": "你可能会惊讶地了解到，友谊关系的好处超出了人们的社交生活，延伸到了他们的工作中；考虑到人们为了投入工作的加班时间而在多大程度上牺牲了友谊，或者至少牺牲了与朋友相处的时间，这一点很有意思。",
+   "spk": ""
+  },
+  {
+   "s": 1414.14,
+   "e": 1425.2,
+   "en": "Just last week I was remarking to a colleague that I'm content with only one social engagement per week, but according to recent research that's, evidently, not enough.",
+   "zh": "就在上周，我还对一位同事说，我每周只有一次社交活动就很满足了，但根据最近的研究，这显然是不够的。",
+   "spk": ""
+  },
+  {
+   "s": 1425.2,
+   "e": 1438.81,
+   "en": "In an initial study of more than 700 respondents, scholars from an American university analyzed the impact that friends, as opposed to family, have on self -esteem and well -being.",
+   "zh": "在一项针对 700 多名受访者的初步研究中，一所美国大学的学者分析了朋友（而非家人）对自尊和幸福感的影响。",
+   "spk": ""
+  },
+  {
+   "s": 1439.73,
+   "e": 1442.13,
+   "en": "Friends came out substantially on top.",
+   "zh": "朋友明显胜出。",
+   "spk": ""
+  },
+  {
+   "s": 1442.97,
+   "e": 1449.61,
+   "en": "That's because, to be someone's mate, is a voluntary act, unlike family who people rarely get to choose.",
+   "zh": "这是因为，成为某人的朋友是一种自愿行为，而家人则是人们很少能选择的。",
+   "spk": ""
+  },
+  {
+   "s": 1450.45,
+   "e": 1456.63,
+   "en": "The researchers found that when people choose to cultivate and maintain supportive friendship relationships with an individual.",
+   "zh": "研究人员发现，当人们选择与某个人培养并维持支持性的友谊关系时。",
+   "spk": ""
+  },
+  {
+   "s": 1457.51,
+   "e": 1461.07,
+   "en": "It means that the person is valued and worthy of their limited time.",
+   "zh": "这意味着这个人受到重视，值得他们投入有限的时间。",
+   "spk": ""
+  },
+  {
+   "s": 1461.99,
+   "e": 1465.75,
+   "en": "Such sentiments of value and worthiness boost our self -esteem.",
+   "zh": "这种被重视和有价值的感受会提升我们的自尊。",
+   "spk": ""
+  },
+  {
+   "s": 1467.2,
+   "e": 1470.86,
+   "en": "The second study comprised more than three hundred participants.",
+   "zh": "第二项研究包含 300 多名参与者。",
+   "spk": ""
+  },
+  {
+   "s": 1471.8,
+   "e": 1478.6,
+   "en": "It proved that the better we feel about ourselves, the more likely we'll perform our job confidently and competently.",
+   "zh": "它证明，我们对自己感觉越好，就越有可能自信而胜任地完成工作。",
+   "spk": ""
+  },
+  {
+   "s": 1478.6,
+   "e": 1485.06,
+   "en": "This follow -up study found that non -work friends even improve people's job satisfaction.",
+   "zh": "这项后续研究发现，非工作场合的朋友甚至能提高人们对工作的满意度。",
+   "spk": ""
+  },
+  {
+   "s": 1486.06,
+   "e": 1495.36,
+   "en": "They have as much of an impact on how much they love their jobs as do the friends they have at work, despite not actually being at our place of work.",
+   "zh": "尽管他们并不在我们的工作场所，但他们对人们热爱自己工作的程度的影响，与工作中的朋友一样大。",
+   "spk": ""
+  },
+  {
+   "s": 1496.19,
+   "e": 1502.15,
+   "en": "These types of friends tend to be our preferred outlet for venting about work -related matters.",
+   "zh": "这类朋友往往是我们倾诉工作相关事务的首选出口。",
+   "spk": ""
+  },
+  {
+   "s": 1502.95,
+   "e": 1506.57,
+   "en": "This is an avenue that may not be available at the office.",
+   "zh": "而这在办公室里可能是没有的。",
+   "spk": ""
+  },
+  {
+   "s": 1506.57,
+   "e": 1519.32,
+   "en": "So even though friendships can be easy to neglect when confronted by pressures at work or even pressures at home, neglecting our friends can turn out to be harmful and counterproductive.",
+   "zh": "所以，尽管在面对工作压力甚至家庭压力时，友谊很容易被忽视，但忽视朋友最终可能是有害且适得其反的。",
+   "spk": ""
+  },
+  {
+   "s": 1520.87,
+   "e": 1534.67,
+   "en": "That's why when determining how to create a better work -life balance, we need to consider not only how to balance work and family demands, but also how to cultivate and sustain supportive friendships.",
+   "zh": "这就是为什么在决定如何创造更好的工作与生活平衡时，我们不仅需要考虑如何平衡工作和家庭的要求，还要考虑如何培养和维持支持性的友谊。",
+   "spk": ""
+  },
+  {
+   "s": 1535.71,
+   "e": 1543.21,
+   "en": "It's for this reason that managers should never discriminate when it comes to requests from employees for flexible work arrangements.",
+   "zh": "正因如此，管理者在面对员工提出的弹性工作安排请求时，绝不应区别对待。",
+   "spk": ""
+  },
+  {
+   "s": 1544.23,
+   "e": 1553.69,
+   "en": "It's irrelevant whether their need for a desired schedule is due to, say, parenting responsibilities or a craving to hang out with a best mate.",
+   "zh": "他们需要某个理想时间表的原因是因为育儿责任，还是因为渴望与最好的朋友相聚，这都无关紧要。",
+   "spk": ""
+  },
+  {
+   "s": 1554.49,
+   "e": 1559.71,
+   "en": "What matters is the opportunity to engage in a nourishing activity outside of work.",
+   "zh": "重要的是有机会在工作之外参与一项滋养心灵的活动。",
+   "spk": ""
+  },
+  {
+   "s": 1560.64,
+   "e": 1563.62,
+   "en": "That will definitely have a follow -on effect at work.",
+   "zh": "那肯定会在工作中产生后续影响。",
+   "spk": ""
+  },
+  {
+   "s": 1564.95,
+   "e": 1569.63,
+   "en": "Questions 22 to 25 are based on the recording you have just heard.",
+   "zh": "第 22 至第 25 题基于你刚才听到的录音。",
+   "spk": ""
+  },
+  {
+   "s": 1571.05,
+   "e": 1575.01,
+   "en": "Question 22. What does the speaker say is interesting?",
+   "zh": "第 22 题。说话人认为有趣的是什么？",
+   "spk": ""
+  },
+  {
+   "s": 1589.1,
+   "e": 1596.26,
+   "en": "Question 23. What did researchers from an American university analyze in their initial study?",
+   "zh": "第 23 题。美国一所大学的研究人员在其初步研究中分析了什么？",
+   "spk": ""
+  },
+  {
+   "s": 1596.26,
+   "e": 1616.32,
+   "en": "Question. What did the second study find about non -work friends?",
+   "zh": "第 24 题。第二项研究对非工作场合的朋友有什么发现？",
+   "spk": ""
+  },
+  {
+   "s": 1630.21,
+   "e": 1635.57,
+   "en": "Question 25. What does the speaker suggest managers do?",
+   "zh": "第 25 题。说话人建议管理者怎么做？",
+   "spk": ""
+  },
+  {
+   "s": 1649.03,
+   "e": 1651.15,
+   "en": "That's the end of listening comprehension.",
+   "zh": "听力理解部分到此结束。",
+   "spk": ""
+  }
+ ],
+ "zhSource": "llm-reviewed"
+}

@@ -1,0 +1,1433 @@
+{
+ "id": "2023-03-1",
+ "title": "2023年3月 六级听力 第1套",
+ "audio": "audio/2023-03-1.mp3",
+ "duration": 1575.24,
+ "source": "asr",
+ "model": "base.en",
+ "created": "2026-12-29T16:53:22",
+ "segments": [
+  {
+   "s": 0.85,
+   "e": 7.91,
+   "en": "College English Test, band 6, part 2, listening comprehension, section A, directions.",
+   "zh": "大学英语六级考试，第六级，第二部分，听力理解，Section A，指令。",
+   "spk": ""
+  },
+  {
+   "s": 9.03,
+   "e": 32.91,
+   "en": "In this section, you will hear two long conversations. At the end of each conversation, you will hear four questions. Both the conversation and the questions will be spoken only once. After you hear a question, you must choose the best answer from the four choices marked A, B, C, and me. Then, mark the corresponding letter on answer sheet one with a single line through the center.",
+   "zh": "在本部分中，你将听到两段长对话。每段对话结束后，你将听到四个问题。对话和问题都只读一遍。听完每个问题后，你必须从标有 A、B、C、D 的四个选项中选出最佳答案，然后在答题卡 1 上用一条横线划过相应字母。",
+   "spk": ""
+  },
+  {
+   "s": 34.39,
+   "e": 35.43,
+   "en": "Conversation one.",
+   "zh": "对话一。",
+   "spk": ""
+  },
+  {
+   "s": 36.41,
+   "e": 38.09,
+   "en": "Thanks for inviting me out tonight.",
+   "zh": "谢谢你今晚邀请我出来。",
+   "spk": ""
+  },
+  {
+   "s": 38.61,
+   "e": 40.63,
+   "en": "I've been wanting to try this place for weeks.",
+   "zh": "我好几个星期一直想试试这家店。",
+   "spk": ""
+  },
+  {
+   "s": 41.75,
+   "e": 46.27,
+   "en": "I usually pass it on my way home from work, but never seemed to have time to stop.",
+   "zh": "我下班回家路上通常会经过这里，但似乎从来没有时间停下来。",
+   "spk": ""
+  },
+  {
+   "s": 46.73,
+   "e": 48.65,
+   "en": "I've been dying to come here as well.",
+   "zh": "我也一直很想来这里。",
+   "spk": ""
+  },
+  {
+   "s": 49.21,
+   "e": 54.61,
+   "en": "I was worried that the menu might not be accommodating, but one of my close friends ate here last week.",
+   "zh": "我原本担心菜单可能不够照顾不同需求，但我的一位密友上周在这里吃过。",
+   "spk": ""
+  },
+  {
+   "s": 55.05,
+   "e": 55.63,
+   "en": "She's a vegetarian.",
+   "zh": "她是素食者。",
+   "spk": ""
+  },
+  {
+   "s": 56.49,
+   "e": 61.25,
+   "en": "She told me that that there were a lot of options for her, and they offered alternative dishes.",
+   "zh": "她告诉我这里有很多适合她的选择，而且他们提供替代菜品。",
+   "spk": ""
+  },
+  {
+   "s": 62.05,
+   "e": 64.13,
+   "en": "But you're not vegetarian, are you?",
+   "zh": "但你不是素食者，对吧？",
+   "spk": ""
+  },
+  {
+   "s": 64.39,
+   "e": 65.57,
+   "en": "Well, not entirely.",
+   "zh": "嗯，不完全是。",
+   "spk": ""
+  },
+  {
+   "s": 66.37,
+   "e": 71.49,
+   "en": "I don't eat meat at all, but I don't have a problem eating fish, seafood, or eggs.",
+   "zh": "我完全不吃肉，但吃鱼、海鲜或鸡蛋没问题。",
+   "spk": ""
+  },
+  {
+   "s": 72.13,
+   "e": 73.37,
+   "en": "Isn't that very difficult?",
+   "zh": "那不是很难吗？",
+   "spk": ""
+  },
+  {
+   "s": 74.09,
+   "e": 78.47,
+   "en": "I can't imagine giving up a premium juicy steak or bacon cheeseburgers.",
+   "zh": "我无法想象放弃一块上等多汁的牛排或培根芝士汉堡。",
+   "spk": ""
+  },
+  {
+   "s": 78.63,
+   "e": 79.45,
+   "en": "I wouldn't know.",
+   "zh": "我不清楚。",
+   "spk": ""
+  },
+  {
+   "s": 79.89,
+   "e": 81.61,
+   "en": "My parents followed the same diet.",
+   "zh": "我父母遵循同样的饮食。",
+   "spk": ""
+  },
+  {
+   "s": 82.43,
+   "e": 85.41,
+   "en": "Even when I was younger, we never had meat during meals.",
+   "zh": "甚至在我更小的时候，我们吃饭时就从没有肉。",
+   "spk": ""
+  },
+  {
+   "s": 85.65,
+   "e": 88.05,
+   "en": "and I never really had a craving to try it.",
+   "zh": "而且我从来没有真正想尝一尝的渴望。",
+   "spk": ""
+  },
+  {
+   "s": 88.78,
+   "e": 92.7,
+   "en": "I bet it would be hard, though, giving up something you're accustomed to eating.",
+   "zh": "不过我猜，放弃你习惯吃的东西会很难。",
+   "spk": ""
+  },
+  {
+   "s": 93.58,
+   "e": 96.88,
+   "en": "I tried cutting back on coffee in the morning, and it was awful.",
+   "zh": "我试过减少早上喝咖啡，结果糟透了。",
+   "spk": ""
+  },
+  {
+   "s": 97.6,
+   "e": 103.38,
+   "en": "Come to think of it, it was probably even worse for my colleagues that had to deal with me at morning meetings.",
+   "zh": "现在想来，对那些不得不在晨会上应付我的同事来说，可能更糟。",
+   "spk": ""
+  },
+  {
+   "s": 104.0,
+   "e": 105.48,
+   "en": "That's even harder to imagine.",
+   "zh": "那更难想象。",
+   "spk": ""
+  },
+  {
+   "s": 106.1,
+   "e": 107.38,
+   "en": "You, without coffee.",
+   "zh": "你，没有咖啡。",
+   "spk": ""
+  },
+  {
+   "s": 108.2,
+   "e": 111.78,
+   "en": "So you say your parents also followed a partially vegetarian diet?",
+   "zh": "所以你说你父母也遵循部分素食的饮食？",
+   "spk": ""
+  },
+  {
+   "s": 112.3,
+   "e": 114.02,
+   "en": "Why did they decide to do that?",
+   "zh": "他们为什么决定这么做？",
+   "spk": ""
+  },
+  {
+   "s": 114.02,
+   "e": 115.8,
+   "en": "That's an interesting question.",
+   "zh": "这是个有趣的问题。",
+   "spk": ""
+  },
+  {
+   "s": 116.44,
+   "e": 117.94,
+   "en": "I never thought to ask them, though.",
+   "zh": "不过我从没想过要问他们。",
+   "spk": ""
+  },
+  {
+   "s": 118.66,
+   "e": 120.7,
+   "en": "My best guess is for health reasons.",
+   "zh": "我最好的猜测是出于健康原因。",
+   "spk": ""
+  },
+  {
+   "s": 121.62,
+   "e": 127.92,
+   "en": "They're not terribly active or knowledgeable about animal preservation efforts, but they're serious about their health.",
+   "zh": "他们并不是特别活跃，也不太了解动物保护工作，但他们对自己的健康很认真。",
+   "spk": ""
+  },
+  {
+   "s": 128.6,
+   "e": 135.0,
+   "en": "Both are in their 70s now, but eat organic as often as possible, and take part in regular physical exercise.",
+   "zh": "两人现在都七十多岁了，但尽可能吃有机食品，并坚持定期体育锻炼。",
+   "spk": ""
+  },
+  {
+   "s": 136.0,
+   "e": 139.64,
+   "en": "Neither of them has any health problems, and they hardly ever get sick.",
+   "zh": "他们俩都没有任何健康问题，也几乎从不生病。",
+   "spk": ""
+  },
+  {
+   "s": 140.22,
+   "e": 142.46,
+   "en": "In that case, I might give it a try someday.",
+   "zh": "既然这样，我哪天也许可以试一试。",
+   "spk": ""
+  },
+  {
+   "s": 143.16,
+   "e": 144.56,
+   "en": "Now, back to the menu.",
+   "zh": "现在，回到菜单。",
+   "spk": ""
+  },
+  {
+   "s": 145.16,
+   "e": 145.92,
+   "en": "What are you going to have?",
+   "zh": "你打算吃点什么？",
+   "spk": ""
+  },
+  {
+   "s": 146.73,
+   "e": 150.61,
+   "en": "Questions 1 -4 are based on the conversation you have just heard.",
+   "zh": "第 1 至第 4 题基于你刚才听到的对话。",
+   "spk": ""
+  },
+  {
+   "s": 152.0,
+   "e": 156.08,
+   "en": "Question 1. Where does the conversation most probably take place?",
+   "zh": "第 1 题。这段对话最可能发生在哪里？",
+   "spk": ""
+  },
+  {
+   "s": 170.06,
+   "e": 173.13,
+   "en": "Question 2. What do we learn about the woman?",
+   "zh": "第 2 题。关于女士，我们了解到什么？",
+   "spk": ""
+  },
+  {
+   "s": 186.96,
+   "e": 191.56,
+   "en": "Question 3. What would be a difficult thing to do, according to the woman?",
+   "zh": "第 3 题。女士认为做什么会很难？",
+   "spk": ""
+  },
+  {
+   "s": 205.16,
+   "e": 208.86,
+   "en": "Question 4. What does the woman say about her parents?",
+   "zh": "第 4 题。女士如何评价她的父母？",
+   "spk": ""
+  },
+  {
+   "s": 225.06,
+   "e": 229.16,
+   "en": "How did your annual performance evaluation meeting with your manager go?",
+   "zh": "你和经理的年度绩效评估会议进行得怎么样？",
+   "spk": ""
+  },
+  {
+   "s": 229.7,
+   "e": 231.18,
+   "en": "Did you get much in the way of praise?",
+   "zh": "你得到很多表扬了吗？",
+   "spk": ""
+  },
+  {
+   "s": 231.74,
+   "e": 232.82,
+   "en": "Next to zero.",
+   "zh": "几乎没有。",
+   "spk": ""
+  },
+  {
+   "s": 233.64,
+   "e": 242.94,
+   "en": "When we came to the part about discussing my areas for growth, he bluntly told me that I had an attitude problem, but he wouldn't really expand on that description.",
+   "zh": "当我们谈到讨论我的成长空间那部分时，他直截了当地告诉我我态度有问题，但他并不愿意进一步展开说明。",
+   "spk": ""
+  },
+  {
+   "s": 243.82,
+   "e": 246.02,
+   "en": "He said it's the little things I do and say.",
+   "zh": "他说是我做的一些小事和说的一些话。",
+   "spk": ""
+  },
+  {
+   "s": 246.75,
+   "e": 249.69,
+   "en": "Did you ask him for a specific example?",
+   "zh": "你向他要具体例子了吗？",
+   "spk": ""
+  },
+  {
+   "s": 249.69,
+   "e": 253.29,
+   "en": "I did ask him a few more questions to try to narrow it down.",
+   "zh": "我确实又问了几个问题，试图把范围缩小。",
+   "spk": ""
+  },
+  {
+   "s": 254.03,
+   "e": 259.99,
+   "en": "He said my constant questioning of him and his decisions was the most obvious example he could give.",
+   "zh": "他说，我不断质疑他和他的决定，是他所能给出的最明显的例子。",
+   "spk": ""
+  },
+  {
+   "s": 260.53,
+   "e": 263.45,
+   "en": "Then our conversation was swiftly brought to a close.",
+   "zh": "然后我们的谈话很快就结束了。",
+   "spk": ""
+  },
+  {
+   "s": 264.21,
+   "e": 266.23,
+   "en": "I had a similar experience once.",
+   "zh": "我曾经有过类似的经历。",
+   "spk": ""
+  },
+  {
+   "s": 266.89,
+   "e": 268.81,
+   "en": "My manager told me I was too honest.",
+   "zh": "我的经理告诉我我太诚实了。",
+   "spk": ""
+  },
+  {
+   "s": 269.49,
+   "e": 273.41,
+   "en": "In most cases, I thought my honesty was helpful, as did my colleagues.",
+   "zh": "在大多数情况下，我认为我的诚实是有帮助的，我的同事也这么认为。",
+   "spk": ""
+  },
+  {
+   "s": 274.17,
+   "e": 275.65,
+   "en": "But my manager thought otherwise.",
+   "zh": "但我的经理却不这么看。",
+   "spk": ""
+  },
+  {
+   "s": 276.43,
+   "e": 282.59,
+   "en": "Some managers really adopt manipulative language to disguise the unreasonable choices they have made.",
+   "zh": "有些经理确实会采用操控性的语言来掩饰他们做出的不合理选择。",
+   "spk": ""
+  },
+  {
+   "s": 283.31,
+   "e": 290.49,
+   "en": "They don't use the rational power of arguments to resolve issues of conflict or complaints about unfairness.",
+   "zh": "他们不用论证的理性力量来解决冲突问题或对不公的抱怨。",
+   "spk": ""
+  },
+  {
+   "s": 290.93,
+   "e": 291.39,
+   "en": "Right.",
+   "zh": "没错。",
+   "spk": ""
+  },
+  {
+   "s": 291.91,
+   "e": 302.09,
+   "en": "Some employ their persuasive vocabulary and influential communication style to win workplace arguments by compelling people to perform the intended action.",
+   "zh": "有些人运用他们有说服力的词汇和影响他人的沟通风格，通过迫使人执行预期动作来赢得职场争论。",
+   "spk": ""
+  },
+  {
+   "s": 302.59,
+   "e": 303.09,
+   "en": "Exactly.",
+   "zh": "确实如此。",
+   "spk": ""
+  },
+  {
+   "s": 303.89,
+   "e": 304.65,
+   "en": "Too honest?",
+   "zh": "太诚实？",
+   "spk": ""
+  },
+  {
+   "s": 305.21,
+   "e": 306.23,
+   "en": "Isn't that a good thing?",
+   "zh": "那难道不是好事吗？",
+   "spk": ""
+  },
+  {
+   "s": 306.77,
+   "e": 312.71,
+   "en": "I thought that's surely something we should have covered earlier in the section discussing strength and talents.",
+   "zh": "我以为那肯定是我们在讨论优点和天赋那一部分就应该涵盖的内容。",
+   "spk": ""
+  },
+  {
+   "s": 313.47,
+   "e": 319.37,
+   "en": "But now, honesty was deemed to be more of a sin than a virtue, since it made people feel uncomfortable.",
+   "zh": "但现在，诚实被认为更像是一种罪过而不是美德，因为它让人感到不舒服。",
+   "spk": ""
+  },
+  {
+   "s": 320.35,
+   "e": 323.41,
+   "en": "Or at least it made the most powerful folks feel uncomfortable.",
+   "zh": "或者至少，它让那些最有权势的人感到不舒服。",
+   "spk": ""
+  },
+  {
+   "s": 324.17,
+   "e": 331.63,
+   "en": "Indeed, rhetoric is viewed by many philosophers as the method through which the powerful accumulate more power.",
+   "zh": "确实，许多哲学家把修辞视为有权势者积累更多权力的手段。",
+   "spk": ""
+  },
+  {
+   "s": 332.42,
+   "e": 342.74,
+   "en": "By virtue of having the loudest voice, they're able to command greater attention and to further assert their dominance, even when what they're saying doesn't really make much sense.",
+   "zh": "凭借嗓门最大，他们能够获得更多关注，并进一步强化自己的支配地位，即使他们说的话并不怎么有道理。",
+   "spk": ""
+  },
+  {
+   "s": 343.5,
+   "e": 346.78,
+   "en": "And retaining their power and prestige is their priority.",
+   "zh": "而保住自己的权力和威望是他们的首要任务。",
+   "spk": ""
+  },
+  {
+   "s": 347.54,
+   "e": 349.8,
+   "en": "It's what makes the most sense to a lot of them.",
+   "zh": "这对他们中的很多人来说是最合乎情理的。",
+   "spk": ""
+  },
+  {
+   "s": 350.77,
+   "e": 354.75,
+   "en": "Questions 5 to 8 are based on the conversation you have just heard.",
+   "zh": "第 5 至第 8 题基于你刚才听到的对话。",
+   "spk": ""
+  },
+  {
+   "s": 355.63,
+   "e": 356.29,
+   "en": "Question Question 5.",
+   "zh": "第 5 题。",
+   "spk": ""
+  },
+  {
+   "s": 356.79,
+   "e": 361.21,
+   "en": "What was the manager's reason for giving little praise for the man's performance?",
+   "zh": "经理对男士的表现很少给予表扬的理由是什么？",
+   "spk": ""
+  },
+  {
+   "s": 375.27,
+   "e": 379.07,
+   "en": "Question 6. What does the woman say about some managers?",
+   "zh": "第 6 题。女士如何评价一些经理？",
+   "spk": ""
+  },
+  {
+   "s": 393.16,
+   "e": 398.24,
+   "en": "Question 7. According to the woman, what do some managers think of honesty?",
+   "zh": "第 7 题。根据女士的说法，一些经理如何看待诚实？",
+   "spk": ""
+  },
+  {
+   "s": 412.39,
+   "e": 416.65,
+   "en": "Question 8. What does the woman think is the priority of many managers?",
+   "zh": "第 8 题。女士认为许多经理的首要任务是什么？",
+   "spk": ""
+  },
+  {
+   "s": 430.49,
+   "e": 456.51,
+   "en": "Section Directions In this section, you will hear two passages. at the end of each passage, you will hear three or four questions. Both the passage and the questions will be spoken only once. After you hear a question, you must choose the best answer from the four choices marked A, B, C, and Then mark the corresponding letter on answer sheet one with a single line through the center.",
+   "zh": "Section B 指令。在本部分中，你将听到两篇短文。每篇短文结束后，你将听到三到四个问题。短文和问题都只读一遍。听完每个问题后，你必须从标有 A、B、C、D 的四个选项中选出最佳答案，然后在答题卡 1 上用一条横线划过相应字母。",
+   "spk": "B"
+  },
+  {
+   "s": 457.73,
+   "e": 458.51,
+   "en": "Passage one.",
+   "zh": "短文一。",
+   "spk": ""
+  },
+  {
+   "s": 459.81,
+   "e": 464.23,
+   "en": "Athletes are seen as heroes because they can do things that most of us can't do.",
+   "zh": "运动员被视为英雄，因为他们能做到我们大多数人做不到的事。",
+   "spk": ""
+  },
+  {
+   "s": 464.23,
+   "e": 474.37,
+   "en": "They can hit fastballs coming at them at nearly 100 miles an hour, and leap and hang in the air, seemingly defying gravity.",
+   "zh": "他们能击中时速近 100 英里飞来的快球，能跃起并悬在空中，仿佛违抗了地心引力。",
+   "spk": ""
+  },
+  {
+   "s": 476.0,
+   "e": 484.4,
+   "en": "They get paid millions of dollars for their efforts, and their names and faces appear on everything from running shoes to advertising boards.",
+   "zh": "他们为自己的努力获得数百万美元的报酬，他们的姓名和面孔出现在从跑鞋到广告牌的各种东西上。",
+   "spk": ""
+  },
+  {
+   "s": 485.89,
+   "e": 494.11,
+   "en": "Athletes who are champions also show qualities such as perseverance, dedication, and the ability to keep their cool under pressure.",
+   "zh": "成为冠军的运动员还展现出坚韧、奉献以及在压力下保持冷静等品质。",
+   "spk": ""
+  },
+  {
+   "s": 495.15,
+   "e": 498.43,
+   "en": "Many show those same qualities off the playing field, too.",
+   "zh": "许多人在赛场之外也展现出同样的品质。",
+   "spk": ""
+  },
+  {
+   "s": 499.62,
+   "e": 507.7,
+   "en": "Stories about superstar athletes teach us about working hard and believing in ourselves, and in being passionate about what we do.",
+   "zh": "关于超级明星运动员的故事教会我们努力工作、相信自己，以及对自己所做的事充满热情。",
+   "spk": ""
+  },
+  {
+   "s": 508.56,
+   "e": 518.56,
+   "en": "Although it's usually bad behavior that gets an athlete a spot on the six o 'clock news, many high -profile players work hard to be positive role models to children.",
+   "zh": "虽然通常是bad行为让运动员登上六点钟的新闻，但许多知名选手努力成为孩子们的正面榜样。",
+   "spk": ""
+  },
+  {
+   "s": 518.56,
+   "e": 530.46,
+   "en": "They raise money for charities and act as mentors, talking to student groups and volunteering their time to programs that help children keep off drugs and stay in school.",
+   "zh": "他们为慈善机构筹款，担任导师，与学生团体交谈，并志愿投入时间参与帮助孩子远离毒品、留在学校的项目。",
+   "spk": ""
+  },
+  {
+   "s": 531.69,
+   "e": 534.73,
+   "en": "Still, even the greatest champions have flaws.",
+   "zh": "不过，即使最伟大的冠军也有缺点。",
+   "spk": ""
+  },
+  {
+   "s": 535.59,
+   "e": 542.15,
+   "en": "Just because an athlete has the perfect golf swing doesn't mean he is the perfect parent, friend, or spokesperson.",
+   "zh": "一名运动员拥有完美的高尔夫挥杆，并不意味着他就是完美的父母、朋友或代言人。",
+   "spk": ""
+  },
+  {
+   "s": 543.75,
+   "e": 545.33,
+   "en": "They also make mistakes.",
+   "zh": "他们也会犯错。",
+   "spk": ""
+  },
+  {
+   "s": 546.29,
+   "e": 550.53,
+   "en": "Separating an athlete's professional and personal lives can be tough.",
+   "zh": "把运动员的职业生活和个人生活分开可能很难。",
+   "spk": ""
+  },
+  {
+   "s": 551.7,
+   "e": 559.26,
+   "en": "When a sports star gets in trouble with the law, or does something wrong in their private life, fans are often left disappointed.",
+   "zh": "当一位体育明星触犯法律，或在私生活中做了错事时，球迷往往感到失望。",
+   "spk": ""
+  },
+  {
+   "s": 560.35,
+   "e": 570.27,
+   "en": "Before he died, baseball star Mickey Mantle, who was plagued with alcohol problems, told young ball players and the fans who admired him to play like me, me.",
+   "zh": "棒球明星米奇·曼特尔生前长期受酗酒问题困扰，他告诉年轻球员和崇拜他的球迷：要像我那样打球。",
+   "spk": ""
+  },
+  {
+   "s": 570.61,
+   "e": 576.42,
+   "en": "Don't be like me.\" Questions 9 -11 are based on the passage you have just heard.",
+   "zh": "别像我那样做人。\"第 9 至第 11 题基于你刚才听到的短文。",
+   "spk": ""
+  },
+  {
+   "s": 577.6,
+   "e": 581.68,
+   "en": "Question 9. Why does the speaker say athletes are often viewed as heroes?",
+   "zh": "第 9 题。说话人为什么说运动员常被视为英雄？",
+   "spk": ""
+  },
+  {
+   "s": 595.82,
+   "e": 600.04,
+   "en": "Question 10. What does the speaker say many high -profile players do?",
+   "zh": "第 10 题。说话人说许多知名选手做了什么？",
+   "spk": ""
+  },
+  {
+   "s": 613.85,
+   "e": 617.01,
+   "en": "Question 11. What does the speaker say can be difficult?",
+   "zh": "第 11 题。说话人认为什么事情可能很困难？",
+   "spk": ""
+  },
+  {
+   "s": 630.83,
+   "e": 631.55,
+   "en": "Passage 2.",
+   "zh": "短文二。",
+   "spk": ""
+  },
+  {
+   "s": 632.32,
+   "e": 635.38,
+   "en": "We don't need to tell you that weddings can get expensive.",
+   "zh": "我们不必告诉你婚礼可能变得很昂贵。",
+   "spk": ""
+  },
+  {
+   "s": 636.24,
+   "e": 641.76,
+   "en": "Even with the most meticulous budgeting, a few unexpected costs are bound to occur.",
+   "zh": "即使做最细致的预算，也必然会出现一些意外开支。",
+   "spk": ""
+  },
+  {
+   "s": 642.94,
+   "e": 651.52,
+   "en": "While most brides tend to accept this as fact, one Canadian woman, who is only known as Susan, attempted to avoid all wedding costs.",
+   "zh": "虽然大多数新娘倾向于把这当成事实接受，但一位只被称为苏珊的加拿大女性却试图避开所有婚礼开支。",
+   "spk": ""
+  },
+  {
+   "s": 652.68,
+   "e": 656.62,
+   "en": "She did this by asking her friends and family to pay up to attend her wedding.",
+   "zh": "她的做法是要求亲友付费才能参加她的婚礼。",
+   "spk": ""
+  },
+  {
+   "s": 657.44,
+   "e": 659.44,
+   "en": "It went about as well as you'd expect.",
+   "zh": "结果和你预想的差不多。",
+   "spk": ""
+  },
+  {
+   "s": 660.28,
+   "e": 668.24,
+   "en": "Susan is causing quite the debate online after posting a bizarre Facebook complaint about her now -cancelled wedding.",
+   "zh": "苏珊在 Facebook 上发布了一则关于她现已取消的婚礼的奇怪抱怨后，在网上引发了不小的争论。",
+   "spk": ""
+  },
+  {
+   "s": 669.27,
+   "e": 673.91,
+   "en": "Yes, the couple called off the wedding just days before their wedding vows.",
+   "zh": "是的，这对新人就在婚礼誓言前几天取消了婚礼。",
+   "spk": ""
+  },
+  {
+   "s": 674.87,
+   "e": 683.97,
+   "en": "Since the guests refused to pay the $1 ,500 attendance fee, the $60 ,000 dream wedding was put on permanent hold.",
+   "zh": "由于宾客拒绝支付 1500 美元的出席费，那场耗资 6 万美元的梦想婚礼被无限期搁置。",
+   "spk": ""
+  },
+  {
+   "s": 685.36,
+   "e": 693.86,
+   "en": "In her long explanation filled with cursing and swearing, the bride accused her friends and family of ruining her marriage and her life.",
+   "zh": "在她那篇充满咒骂的冗长解释中，新娘指责亲友毁了她的婚姻和她的人生。",
+   "spk": ""
+  },
+  {
+   "s": 694.82,
+   "e": 701.46,
+   "en": "She stated that each guest would only need to pay $1 ,500 while she sacrificed everything for the day.",
+   "zh": "她声称每位宾客只需支付 1500 美元，而她为这一天牺牲了一切。",
+   "spk": ""
+  },
+  {
+   "s": 702.4,
+   "e": 707.42,
+   "en": "Her maid of honor told her to stick to the budget as she was asking too much from her guest.",
+   "zh": "她的首席伴娘告诉她要遵守预算，因为她对宾客要求太多了。",
+   "spk": ""
+  },
+  {
+   "s": 708.4,
+   "e": 710.14,
+   "en": "But Susan ignored her.",
+   "zh": "但苏珊没有理会。",
+   "spk": ""
+  },
+  {
+   "s": 711.13,
+   "e": 717.49,
+   "en": "Not surprisingly, only eight people responded positively to the wedding invitations and money requests.",
+   "zh": "不出所料，只有八个人对婚礼邀请和要钱请求作出了积极回应。",
+   "spk": ""
+  },
+  {
+   "s": 719.13,
+   "e": 722.17,
+   "en": "Realizing they would not be able to afford their dream wedding.",
+   "zh": "意识到他们负担不起梦想中的婚礼。",
+   "spk": ""
+  },
+  {
+   "s": 722.97,
+   "e": 726.17,
+   "en": "Susan's future husband suggested getting married in Las Vegas.",
+   "zh": "苏珊的未婚夫建议去拉斯维加斯结婚。",
+   "spk": ""
+  },
+  {
+   "s": 727.23,
+   "e": 732.63,
+   "en": "The bride quickly shut down the idea, saying she did not want a wedding of gambling and having drinking.",
+   "zh": "新娘迅速否决了这个主意，说她不想要一场充满赌博和喝酒的婚礼。",
+   "spk": ""
+  },
+  {
+   "s": 734.04,
+   "e": 736.84,
+   "en": "It seems her dream wedding has now become a nightmare.",
+   "zh": "看来她的梦想婚礼如今已变成一场噩梦。",
+   "spk": ""
+  },
+  {
+   "s": 738.27,
+   "e": 742.33,
+   "en": "Questions 12 to 15 are based on the passage you have just heard.",
+   "zh": "第 12 至第 15 题基于你刚才听到的短文。",
+   "spk": ""
+  },
+  {
+   "s": 742.33,
+   "e": 746.64,
+   "en": "Question 12. What does the speaker say about weddings?",
+   "zh": "第 12 题。说话人如何评价婚礼？",
+   "spk": ""
+  },
+  {
+   "s": 760.51,
+   "e": 765.71,
+   "en": "Question 13. What do we learn about the wedding of the Canadian woman, Susan?",
+   "zh": "第 13 题。关于加拿大女性苏珊的婚礼，我们了解到什么？",
+   "spk": ""
+  },
+  {
+   "s": 779.74,
+   "e": 784.24,
+   "en": "Question 14. What did Susan's maid of honor advise her to do?",
+   "zh": "第 14 题。苏珊的首席伴娘建议她怎么做？",
+   "spk": ""
+  },
+  {
+   "s": 797.91,
+   "e": 802.86,
+   "en": "Question 15. How did Susan respond to her future husband's suggestion?",
+   "zh": "第 15 题。苏珊如何回应她未婚夫的建议？",
+   "spk": ""
+  },
+  {
+   "s": 816.75,
+   "e": 841.13,
+   "en": "Section Directions. In this section, you will hear three recordings of lectures or talks, followed by three or four questions. The recordings will be played only once. After you hear a question, you must choose the best answer from the four choices marked A, B, C, and D, then mark the corresponding letter on answer sheet one with a single line through the center.",
+   "zh": "Section C 指令。在本部分中，你将听到三段讲座或谈话的录音，每段后面有三到四个问题。录音只播放一遍。听完每个问题后，你必须从标有 A、B、C、D 的四个选项中选出最佳答案，然后在答题卡 1 上用一条横线划过相应字母。",
+   "spk": ""
+  },
+  {
+   "s": 842.72,
+   "e": 843.54,
+   "en": "Recording one.",
+   "zh": "录音一。",
+   "spk": ""
+  },
+  {
+   "s": 844.72,
+   "e": 850.26,
+   "en": "It has long been scientifically established that weather changes can affect affect people's moods.",
+   "zh": "天气变化会影响人的情绪，这一点在科学上早已确立。",
+   "spk": ""
+  },
+  {
+   "s": 851.1,
+   "e": 856.54,
+   "en": "Now a new study has provided evidence that temperature can influence people's personalities.",
+   "zh": "如今一项新研究提供了证据，表明温度会影响人的性格。",
+   "spk": ""
+  },
+  {
+   "s": 858.1,
+   "e": 866.28,
+   "en": "This study of over 1 .6 million people revealed that 22 degrees Celsius is the perfect air temperature to live in.",
+   "zh": "这项针对 160 多万人的研究发现，22 摄氏度是最适宜居住的空气温度。",
+   "spk": ""
+  },
+  {
+   "s": 867.04,
+   "e": 877.46,
+   "en": "A city with an average annual temperature closer to 22 tends to have a population who are more agreeable, conscientious, emotionally stable and outgoing.",
+   "zh": "年平均气温更接近 22 度的城市，其居民往往更随和、更认真、情绪更稳定也更外向。",
+   "spk": ""
+  },
+  {
+   "s": 878.7,
+   "e": 882.52,
+   "en": "It is the least taxing temperature for the body to regulate its own temperature.",
+   "zh": "这是身体调节自身体温负担最轻的温度。",
+   "spk": ""
+  },
+  {
+   "s": 884.02,
+   "e": 893.8,
+   "en": "The study was observational and didn't show cause and effect, but the scientists behind it theorize that better weather leads people to leave their home more often.",
+   "zh": "这项研究是观察性的，并未显示因果关系，但背后的科学家推测，更好的天气会促使人们更常出门。",
+   "spk": ""
+  },
+  {
+   "s": 894.48,
+   "e": 902.14,
+   "en": "This in turn leads to more social interaction, which encourages them to develop a friendlier here, and socially more acceptable personality.",
+   "zh": "这反过来会带来更多社交互动，从而促使他们形成更友善、更能为社会接受的性格。",
+   "spk": ""
+  },
+  {
+   "s": 903.53,
+   "e": 907.13,
+   "en": "Warmer climates also make people feel more positive in general.",
+   "zh": "温暖的气候也总体上让人感觉更积极。",
+   "spk": ""
+  },
+  {
+   "s": 908.01,
+   "e": 910.13,
+   "en": "They tend to be more agreeable and conscientious.",
+   "zh": "他们往往更随和、更认真。",
+   "spk": ""
+  },
+  {
+   "s": 911.71,
+   "e": 918.41,
+   "en": "The findings might help explain why colder and warmer countries tend to produce people with different personalities.",
+   "zh": "这些发现或许有助于解释为什么较冷和较暖的国家往往造就出性格不同的人。",
+   "spk": ""
+  },
+  {
+   "s": 919.64,
+   "e": 928.68,
+   "en": "Roughly speaking, about 40 % of a person's personality is determined by their genes, the other 60 % by their environment.",
+   "zh": "粗略地说，一个人约 40% 的性格由基因决定，另外 60% 由环境决定。",
+   "spk": ""
+  },
+  {
+   "s": 930.18,
+   "e": 935.18,
+   "en": "It was already well known that personality traits vary across geographic regions.",
+   "zh": "人们早已知道性格特征会因地理区域而异。",
+   "spk": ""
+  },
+  {
+   "s": 936.08,
+   "e": 943.62,
+   "en": "Scientists also knew that these geographic personality traits are associated with a broad range of consequential outcomes.",
+   "zh": "科学家也知道，这些地域性性格特征与一系列重要结果相关联。",
+   "spk": ""
+  },
+  {
+   "s": 944.68,
+   "e": 955.52,
+   "en": "These outcomes include economic activity, for example, entrepreneurial startup rates, and also crime rates, health behaviors, and health outcomes.",
+   "zh": "这些结果包括经济活动，例如创业率，也包括犯罪率、健康行为和健康结果。",
+   "spk": ""
+  },
+  {
+   "s": 956.73,
+   "e": 961.01,
+   "en": "And it is well established that personality traits differ between countries.",
+   "zh": "而且性格特征在国家之间存在差异，这一点已得到充分证实。",
+   "spk": ""
+  },
+  {
+   "s": 962.28,
+   "e": 965.52,
+   "en": "The research team speculated the two might be linked.",
+   "zh": "研究团队推测这两者可能存在关联。",
+   "spk": ""
+  },
+  {
+   "s": 966.73,
+   "e": 976.51,
+   "en": "To test this, they gave online personality tests to 5 ,587 Chinese students and 1 .66 million Americans.",
+   "zh": "为了验证这一点，他们对 5587 名中国学生和 166 万名美国人进行了在线性格测试。",
+   "spk": ""
+  },
+  {
+   "s": 977.31,
+   "e": 981.81,
+   "en": "They then compared the results with the average annual temperature where they grew up.",
+   "zh": "然后他们把结果与这些人成长地的年平均气温进行了比较。",
+   "spk": ""
+  },
+  {
+   "s": 982.03,
+   "e": 987.03,
+   "en": "The tests measured personality along five well -studied characteristics.",
+   "zh": "测试沿五个经过充分研究的特征来衡量性格。",
+   "spk": ""
+  },
+  {
+   "s": 988.31,
+   "e": 997.23,
+   "en": "The five were agreeability, conscientiousness, emotional stability, outgoingness, and openness to new experiences.",
+   "zh": "这五项是随和性、认真性、情绪稳定性、外向性和对新经验的开放性。",
+   "spk": ""
+  },
+  {
+   "s": 998.75,
+   "e": 1009.65,
+   "en": "In both groups, the researchers found the closer a town's average annual temperature was to 22 degrees, the moored's population exhibited those personality characteristics.",
+   "zh": "在两个群体中，研究人员都发现，一个城镇的年平均气温越接近 22 度，该地居民就越表现出这些性格特征。",
+   "spk": ""
+  },
+  {
+   "s": 1011.27,
+   "e": 1016.85,
+   "en": "However, the findings were much stronger for the Chinese group than the Americans studied.",
+   "zh": "然而，这些发现在中国群体中比在美国样本中要强得多。",
+   "spk": ""
+  },
+  {
+   "s": 1018.04,
+   "e": 1023.16,
+   "en": "Which suggests that though temperature plays a role, it does not play a dominant role.",
+   "zh": "这表明尽管温度起了一定作用，但它并不起主导作用。",
+   "spk": ""
+  },
+  {
+   "s": 1023.98,
+   "e": 1025.3,
+   "en": "The effects are fairly weak.",
+   "zh": "这些效应相当微弱。",
+   "spk": ""
+  },
+  {
+   "s": 1026.18,
+   "e": 1031.12,
+   "en": "It's unlikely to lead to many arguments over the temperature setting of the office air conditioner.",
+   "zh": "它不太可能引发关于办公室空调温度设置的大量争论。",
+   "spk": ""
+  },
+  {
+   "s": 1031.81,
+   "e": 1035.91,
+   "en": "Questions 16 -18 are based on the recording you have just heard.",
+   "zh": "第 16 至第 18 题基于你刚才听到的录音。",
+   "spk": ""
+  },
+  {
+   "s": 1035.91,
+   "e": 1040.75,
+   "en": "Question 16. What has a new study revealed about temperature?",
+   "zh": "第 16 题。关于温度，一项新研究揭示了什么？",
+   "spk": ""
+  },
+  {
+   "s": 1054.63,
+   "e": 1058.68,
+   "en": "Question 17. What does the speaker say about warmer climates?",
+   "zh": "第 17 题。说话人如何评价温暖的气候？",
+   "spk": ""
+  },
+  {
+   "s": 1072.41,
+   "e": 1076.81,
+   "en": "Question 18. What did the online personality test suggest?",
+   "zh": "第 18 题。在线性格测试表明了什么？",
+   "spk": ""
+  },
+  {
+   "s": 1090.52,
+   "e": 1091.26,
+   "en": "Recording 2.",
+   "zh": "录音二。",
+   "spk": ""
+  },
+  {
+   "s": 1093.02,
+   "e": 1096.42,
+   "en": "Today, we're talking about loneliness.",
+   "zh": "今天我们来谈谈孤独。",
+   "spk": ""
+  },
+  {
+   "s": 1096.42,
+   "e": 1102.84,
+   "en": "and social isolation are growing public health concerns for people of all ages in the United States.",
+   "zh": "孤独和社交隔离正成为美国各年龄段人群日益严重的公共卫生问题。",
+   "spk": ""
+  },
+  {
+   "s": 1102.84,
+   "e": 1105.34,
+   "en": "rates, from adolescence to the elderly.",
+   "zh": "从青少年到老年人，各年龄段都是如此。",
+   "spk": ""
+  },
+  {
+   "s": 1106.14,
+   "e": 1119.04,
+   "en": "Public health experts are worried because loneliness seems to be on the rise and studies have long found correlations between loneliness and an assortment of medical conditions that threaten health and longevity.",
+   "zh": "公共卫生专家感到担忧，因为孤独似乎在上升，而研究长期以来发现孤独与一系列威胁健康和寿命的疾病之间存在相关性。",
+   "spk": ""
+  },
+  {
+   "s": 1120.6,
+   "e": 1123.78,
+   "en": "The problem of loneliness may be even greater than we thought.",
+   "zh": "孤独问题可能比我们想象的更严重。",
+   "spk": ""
+  },
+  {
+   "s": 1124.44,
+   "e": 1131.84,
+   "en": "A new national poll found that about a third of older Americans are lonely, and almost as many seniors feel isolated.",
+   "zh": "一项新的全国性民调发现，约三分之一的美国老年人感到孤独，几乎同样多的老年人感到被隔离。",
+   "spk": ""
+  },
+  {
+   "s": 1131.84,
+   "e": 1139.74,
+   "en": "This is a serious problem as research shows that chronic loneliness is particularly harmful to senior citizens.",
+   "zh": "这是个严重问题，因为研究表明慢性孤独对老年人尤其有害。",
+   "spk": ""
+  },
+  {
+   "s": 1140.9,
+   "e": 1145.98,
+   "en": "That's because it can impair older adults' memory and damage their physical and mental health.",
+   "zh": "这是因为它会损害老年人的记忆，并损害他们的身心健康。",
+   "spk": ""
+  },
+  {
+   "s": 1147.41,
+   "e": 1154.41,
+   "en": "Chronic loneliness even impacts the life expectancy of seniors, increasing their risk of early mortality.",
+   "zh": "慢性孤独甚至会影响老年人的预期寿命，增加他们早逝的风险。",
+   "spk": ""
+  },
+  {
+   "s": 1156.31,
+   "e": 1158.49,
+   "en": "Let's take a closer look at that poll now.",
+   "zh": "现在让我们更仔细地看看那项民调。",
+   "spk": ""
+  },
+  {
+   "s": 1159.16,
+   "e": 1169.28,
+   "en": "more than a third of seniors in the poll said they felt lonely at least some of the time, and 27 % said they sometimes or often felt isolated.",
+   "zh": "民调中超过三分之一的老年人说他们至少有时感到孤独，27% 的人说他们有时或经常感到被隔离。",
+   "spk": ""
+  },
+  {
+   "s": 1170.75,
+   "e": 1174.03,
+   "en": "This reflects how much time the seniors spent with others.",
+   "zh": "这反映了老年人与他人共处的时间有多少。",
+   "spk": ""
+  },
+  {
+   "s": 1175.26,
+   "e": 1181.76,
+   "en": "Almost 30 % said they socialized with friends, family, or neighbors once a week or less.",
+   "zh": "近 30% 的人说他们每周与朋友、家人或邻居社交一次或更少。",
+   "spk": ""
+  },
+  {
+   "s": 1183.02,
+   "e": 1185.8,
+   "en": "Women were more likely than men to report loneliness.",
+   "zh": "女性比男性更可能报告感到孤独。",
+   "spk": ""
+  },
+  {
+   "s": 1187.1,
+   "e": 1188.3,
+   "en": "But there is good news.",
+   "zh": "但也有好消息。",
+   "spk": ""
+  },
+  {
+   "s": 1188.3,
+   "e": 1195.34,
+   "en": "It looks like loneliness can be reversed, but researchers are still trying to determine the best way to do so.",
+   "zh": "看来孤独是可以逆转的，不过研究人员仍在努力确定最佳方式。",
+   "spk": ""
+  },
+  {
+   "s": 1196.24,
+   "e": 1196.94,
+   "en": "Why is that?",
+   "zh": "这是为什么？",
+   "spk": ""
+  },
+  {
+   "s": 1197.88,
+   "e": 1206.22,
+   "en": "Resolving the problem of loneliness among seniors often isn't as simple as getting them together with others or moving them in with their children.",
+   "zh": "解决老年人孤独问题，往往并不像让他们与他人聚在一起或搬去和子女同住那么简单。",
+   "spk": ""
+  },
+  {
+   "s": 1206.92,
+   "e": 1215.02,
+   "en": "In fact, the poll found that seniors who lived with their children were more likely to report feeling lonely than those who didn't.",
+   "zh": "事实上，民调发现与子女同住的老年人比不同住的人更可能报告感到孤独。",
+   "spk": ""
+  },
+  {
+   "s": 1215.22,
+   "e": 1222.36,
+   "en": "This may be because loneliness refers to the discrepancy between actual and desired relationships.",
+   "zh": "这可能是因为孤独指的是实际关系与期望关系之间的差距。",
+   "spk": ""
+  },
+  {
+   "s": 1223.36,
+   "e": 1232.08,
+   "en": "So, it's possible that someone who lives alone doesn't meet that definition, while someone in a house full of busy people does.",
+   "zh": "所以，独居的人可能不符合这一定义，而住在一屋子忙碌的人中间的人却符合。",
+   "spk": ""
+  },
+  {
+   "s": 1233.5,
+   "e": 1234.88,
+   "en": "How can we solve the problem?",
+   "zh": "我们该如何解决这个问题？",
+   "spk": ""
+  },
+  {
+   "s": 1235.64,
+   "e": 1250.76,
+   "en": "Well, the researchers assert that it's important to address each person's underlying cause of loneliness, loneliness, whether it's the death of a spouse, medical problems, or social expectations that haven't been fulfilled.",
+   "zh": "嗯，研究人员断言，重要的是要针对每个人孤独的根本原因，无论那是配偶去世、健康问题，还是未被满足的社会期待。",
+   "spk": ""
+  },
+  {
+   "s": 1252.53,
+   "e": 1255.43,
+   "en": "It's noteworthy that there is one general recommendation.",
+   "zh": "值得注意的是，有一条普遍性的建议。",
+   "spk": ""
+  },
+  {
+   "s": 1256.56,
+   "e": 1267.64,
+   "en": "While finding solutions for loneliness is highly personal, research suggests the best interventions are those that involve meaningful social contact at least once a week.",
+   "zh": "虽然寻找孤独的解决办法高度因人而异，但研究表明，最好的干预措施是那些每周至少包含一次有意义社交接触的做法。",
+   "spk": ""
+  },
+  {
+   "s": 1267.64,
+   "e": 1274.61,
+   "en": "speak, depending on the person that could mean volunteering, seeing an old friend or something else.",
+   "zh": "具体来说，视个人情况而定，那可能意味着做志愿者、见一位老朋友或别的什么。",
+   "spk": ""
+  },
+  {
+   "s": 1276.24,
+   "e": 1280.6,
+   "en": "Questions 19 to 21 are based on the recording you have just heard.",
+   "zh": "第 19 至第 21 题基于你刚才听到的录音。",
+   "spk": ""
+  },
+  {
+   "s": 1282.08,
+   "e": 1288.72,
+   "en": "Question 19. Why does the speaker say the finding of a new national poll reveals a serious problem?",
+   "zh": "第 19 题。说话人为什么说一项新的全国性民调的发现揭示了一个严重问题？",
+   "spk": ""
+  },
+  {
+   "s": 1302.95,
+   "e": 1306.55,
+   "en": "Question 20. What is the good news the speaker talks about?",
+   "zh": "第 20 题。说话人谈到的好消息是什么？",
+   "spk": ""
+  },
+  {
+   "s": 1320.33,
+   "e": 1326.35,
+   "en": "Question 21. What is the key to solving the loneliness problem, according to the speaker?",
+   "zh": "第 21 题。说话人认为解决孤独问题的关键是什么？",
+   "spk": ""
+  },
+  {
+   "s": 1342.11,
+   "e": 1346.27,
+   "en": "Hello, I am co -founder of the popular female travel community.",
+   "zh": "大家好，我是这个热门女性旅行社区的联合创始人。",
+   "spk": ""
+  },
+  {
+   "s": 1346.87,
+   "e": 1347.97,
+   "en": "We are travel girls.",
+   "zh": "我们的社区叫\"我们是旅行女孩\"。",
+   "spk": ""
+  },
+  {
+   "s": 1348.95,
+   "e": 1352.95,
+   "en": "We collect and publish stories from women traveling all over the world.",
+   "zh": "我们收集并发布来自世界各地旅行女性的故事。",
+   "spk": ""
+  },
+  {
+   "s": 1354.14,
+   "e": 1364.0,
+   "en": "We promote women's blogs, we host meetings and events, and are getting ready to launch our travel with us trips in Bali, Japan, and Malawi.",
+   "zh": "我们推广女性的博客，举办聚会和活动，并正准备推出前往巴厘岛、日本和马拉维的\"与我们同行\"旅行。",
+   "spk": ""
+  },
+  {
+   "s": 1365.22,
+   "e": 1374.5,
+   "en": "Before I started We Are Travel Girls, I had a successful 10 -year career in finance in London, where I advised private clients on their investments.",
+   "zh": "在创办\"我们是旅行女孩\"之前，我在伦敦金融业有过成功的十年职业生涯，为私人客户提供投资建议。",
+   "spk": ""
+  },
+  {
+   "s": 1375.79,
+   "e": 1384.47,
+   "en": "Having always had a huge love for travel, I finally took the leap and left finance to pursue my dream of starting a travel company.",
+   "zh": "我一直非常热爱旅行，最终我纵身一跃，离开了金融业，去追寻创办一家旅行公司的梦想。",
+   "spk": ""
+  },
+  {
+   "s": 1385.47,
+   "e": 1388.99,
+   "en": "For as long as I can remember, I wanted to be a travel writer.",
+   "zh": "从我记事起，我就想成为一名旅行作家。",
+   "spk": ""
+  },
+  {
+   "s": 1390.1,
+   "e": 1399.06,
+   "en": "Before blogs existed and everything we read was online, I would go to travel writing seminars by writers who were published in travel magazines.",
+   "zh": "在博客还不存在、我们读到的一切都来自线上的年代，我会去参加那些在旅行杂志上发表作品的作家举办的旅行写作研讨会。",
+   "spk": ""
+  },
+  {
+   "s": 1400.42,
+   "e": 1405.84,
+   "en": "I was desperate to write for one of those magazines, but didn't know how to break into that industry.",
+   "zh": "我非常渴望为那些杂志撰稿，但不知道如何进入那个行业。",
+   "spk": ""
+  },
+  {
+   "s": 1406.88,
+   "e": 1412.8,
+   "en": "After university, I ended up working in finance, but always always had a desire to travel and write about it.",
+   "zh": "大学毕业后，我最终进了金融业，但始终渴望旅行并撰写相关内容。",
+   "spk": ""
+  },
+  {
+   "s": 1414.33,
+   "e": 1425.69,
+   "en": "In 2015, I was looking at ways to leave finance and my best friend Vanessa, who grew up on a ranch on the central coast of California, suggested starting a blog.",
+   "zh": "2015 年，我在寻找离开金融业的途径，我最好的朋友瓦妮莎——她在加利福尼亚州中海岸的一个牧场长大——建议开一个博客。",
+   "spk": ""
+  },
+  {
+   "s": 1426.63,
+   "e": 1435.89,
+   "en": "But when we started creating it, we realized that was the same thing every girl was doing, so we turned our attention to creating a community among these women.",
+   "zh": "但当我们开始创建时，我们意识到那是每个女孩都在做的同一件事，于是我们把注意力转向在这些女性之间建立一个社区。",
+   "spk": ""
+  },
+  {
+   "s": 1436.86,
+   "e": 1443.98,
+   "en": "This led us to start We Are Travel Girls, which has now grown into a community of over 200 ,000 followers.",
+   "zh": "这促使我们创办了\"我们是旅行女孩\"，如今它已发展成一个拥有超过 20 万粉丝的社区。",
+   "spk": ""
+  },
+  {
+   "s": 1445.32,
+   "e": 1453.32,
+   "en": "To anyone thinking about becoming a travel rider, I would suggest they first try and look for a unique way to enter the industry.",
+   "zh": "对于任何考虑成为旅行作家的人，我建议他们首先试着寻找一个进入这个行业的独特方式。",
+   "spk": ""
+  },
+  {
+   "s": 1454.16,
+   "e": 1461.58,
+   "en": "There are a lot of travel riders now, and it can be hard to stand out from the crowd, which is really why we started We Are Travel Girls.",
+   "zh": "现在旅行作家很多，很难从人群中脱颖而出，这也正是我们创办\"我们是旅行女孩\"的原因。",
+   "spk": ""
+  },
+  {
+   "s": 1462.65,
+   "e": 1473.23,
+   "en": "Be prepared to work hard if you want to turn it into a full -time time business, and try not to rush to selling advertising spaces before you have created a dedicated audience.",
+   "zh": "如果你想把它做成全职事业，就要做好努力工作的准备，并且不要在建立起忠实受众之前急于出售广告位。",
+   "spk": ""
+  },
+  {
+   "s": 1474.61,
+   "e": 1479.95,
+   "en": "The size of your audience doesn't necessarily need to be huge, but you want them to be engaged.",
+   "zh": "你的受众规模不一定需要很大，但你希望他们有参与度。",
+   "spk": ""
+  },
+  {
+   "s": 1480.91,
+   "e": 1485.25,
+   "en": "If you post too many promotions early on, you will turn many people off.",
+   "zh": "如果你过早发布太多推广内容，会让很多人反感。",
+   "spk": ""
+  },
+  {
+   "s": 1486.35,
+   "e": 1491.03,
+   "en": "Questions 22 -25 are based on the recording you have just heard.",
+   "zh": "第 22 至第 25 题基于你刚才听到的录音。",
+   "spk": ""
+  },
+  {
+   "s": 1492.49,
+   "e": 1497.59,
+   "en": "Question 22. What do we learn about the speaker before she created the community?",
+   "zh": "第 22 题。关于说话人创建这个社区之前的情况，我们了解到什么？",
+   "spk": ""
+  },
+  {
+   "s": 1498.21,
+   "e": 1498.97,
+   "en": "We are travel girls.",
+   "zh": "我们是旅行女孩。",
+   "spk": ""
+  },
+  {
+   "s": 1512.82,
+   "e": 1517.8,
+   "en": "Question 23. What did the speaker's friend suggest they do in 2015?",
+   "zh": "第 23 题。说话人的朋友在 2015 年建议她们做什么？",
+   "spk": ""
+  },
+  {
+   "s": 1532.3,
+   "e": 1538.34,
+   "en": "Question 24. What does the speaker advise people to do if they want to become travel writers?",
+   "zh": "第 24 题。说话人建议想成为旅行作家的人怎么做？",
+   "spk": ""
+  },
+  {
+   "s": 1552.84,
+   "e": 1557.62,
+   "en": "Question 25. What is the speaker's advice on winning a loyal audience?",
+   "zh": "第 25 题。说话人关于赢得忠实受众有什么建议？",
+   "spk": ""
+  },
+  {
+   "s": 1571.21,
+   "e": 1573.33,
+   "en": "That's the end of listening comprehension.",
+   "zh": "听力理解部分到此结束。",
+   "spk": ""
+  }
+ ],
+ "zhSource": "llm-reviewed"
+}

@@ -155,12 +155,20 @@ def merge_directions(cues: list[dict], max_dur: float = 80.0, max_words: int = 1
     return out
 
 
-Q_LABEL = re.compile(r"^(?:Question|Questions?|Q)\s*\d{1,2}\s*[.:]?$", re.I)
+Q_LABEL = re.compile(
+    r"^(?:Question|Questions?|Q)\s*"
+    r"(?:\d{0,2}|one|two|three|four|five|six|seven|eight|nine|ten|"
+    r"eleven|twelve|thirteen|fourteen|fifteen|sixteen|seventeen|eighteen|"
+    r"nineteen|twenty(?:\s*[- ]?\s*(?:one|two|three|four|five))?)?"
+    r"\s*[.:]?$",
+    re.I,
+)
 
 
 def merge_question_labels(cues: list[dict]) -> list[dict]:
     """The announcer's "Question 1." prefix often lands in its own cue because of the pause
-    after it; glue it back to the spoken question so a question is a single card."""
+    after it; glue it back to the spoken question so a question is a single card.
+    Whisper sometimes drops the number, leaving a bare "Question" — match that too."""
     out: list[dict] = []
     i = 0
     while i < len(cues):
@@ -179,6 +187,30 @@ def merge_question_labels(cues: list[dict]) -> list[dict]:
         out.append(c)
         i += 1
     return out
+
+
+# A cue this short that starts exactly where the previous one ended is a whisper
+# word-boundary artefact (e.g. "...more stable." + "table."), not real speech.
+ARTIFACT_MAX_DUR = 0.45
+ARTIFACT_MAX_GAP = 0.05
+
+
+def drop_boundary_artifacts(cues: list[dict]) -> tuple[list[dict], int]:
+    """Remove zero-gap, sub-0.45s cues that merely repeat the tail of the previous cue.
+
+    Whisper occasionally emits the last syllable of a word as its own cue with a
+    near-zero duration, glued to the previous cue's end time. Real short replies
+    ("Hi.", "Sure.") always have a gap of 0.2s or more, so they are kept."""
+    out: list[dict] = []
+    dropped = 0
+    for c in cues:
+        dur = c["e"] - c["s"]
+        gap = c["s"] - out[-1]["e"] if out else 1.0
+        if out and dur < ARTIFACT_MAX_DUR and gap < ARTIFACT_MAX_GAP:
+            dropped += 1
+            continue
+        out.append(c)
+    return out, dropped
 
 
 def main() -> int:
@@ -276,8 +308,11 @@ def main() -> int:
     before = len(cues)
     cues = merge_directions(cues)
     cues = merge_question_labels(cues)
+    cues, n_art = drop_boundary_artifacts(cues)
     if len(cues) != before:
-        print(f"    merged {before - len(cues)} fragment(s) (directions / question labels)")
+        print(f"    merged {before - len(cues) - n_art} fragment(s) (directions / question labels)")
+    if n_art:
+        print(f"    dropped {n_art} whisper boundary artefact(s)")
 
     try:
         rel_audio = audio.resolve().relative_to(ROOT.resolve()).as_posix()

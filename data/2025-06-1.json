@@ -981,13 +981,6 @@
    "spk": ""
   },
   {
-   "s": 1000.24,
-   "e": 1000.4,
-   "en": "reading.",
-   "zh": "阅读。",
-   "spk": ""
-  },
-  {
    "s": 1001.81,
    "e": 1007.35,
    "en": "Part of what's exciting about this finding is that the babies didn't just imitate the adult's actions.",
@@ -1146,13 +1139,6 @@
    "e": 1175.14,
    "en": "Aim to be out the door and on your way, before the second alarm rings.",
    "zh": "争取在第二个闹钟响之前就出门上路。",
-   "spk": ""
-  },
-  {
-   "s": 1175.14,
-   "e": 1175.4,
-   "en": "things.",
-   "zh": "事情。",
    "spk": ""
   },
   {
@@ -1479,16 +1465,9 @@
   },
   {
    "s": 1482.84,
-   "e": 1483.82,
-   "en": "question",
-   "zh": "第 23 题。",
-   "spk": ""
-  },
-  {
-   "s": 1498.13,
    "e": 1503.43,
-   "en": "What did one city find about Bostonians compared with residents of other US cities?",
-   "zh": "一项研究对比美国其他城市的居民，发现了关于波士顿人的什么？",
+   "en": "question. What did one city find about Bostonians compared with residents of other US cities?",
+   "zh": "第 23 题。 一项研究对比美国其他城市的居民，发现了关于波士顿人的什么？",
    "spk": ""
   },
   {

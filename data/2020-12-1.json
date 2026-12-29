@@ -1,0 +1,1391 @@
+{
+ "id": "2020-12-1",
+ "title": "2020年12月 六级听力 第1套",
+ "audio": "audio/2020-12-1.mp3",
+ "duration": 1542.46,
+ "source": "asr",
+ "model": "base.en",
+ "created": "2026-12-29T16:46:57",
+ "segments": [
+  {
+   "s": 1.42,
+   "e": 10.41,
+   "en": "College English Test, Band 6, Part 2, Listening Comprehension, Section A, Directions.",
+   "zh": "大学英语六级考试，第二部分，听力理解，Section A，指令。",
+   "spk": ""
+  },
+  {
+   "s": 11.77,
+   "e": 37.41,
+   "en": "In this section, you will hear two long conversations. At the end of each conversation, you will hear four questions. Both the conversation and the questions will be spoken only once. After you hear a question, you must choose the best answer from the four choices marked A, B, C, and Then mark the corresponding letter on answer sheet one with a single line through the center.",
+   "zh": "在本部分中，你将听到两段长对话。每段对话结束后，你将听到四个问题。对话和问题都只读一遍。听完每个问题后，你必须从标有 A、B、C、D 的四个选项中选出最佳答案，然后在答题卡 1 上用一条横线划过相应字母。",
+   "spk": ""
+  },
+  {
+   "s": 38.94,
+   "e": 39.82,
+   "en": "Conversation one.",
+   "zh": "对话一。",
+   "spk": ""
+  },
+  {
+   "s": 41.34,
+   "e": 41.64,
+   "en": "Good morning.",
+   "zh": "早上好。",
+   "spk": ""
+  },
+  {
+   "s": 42.18,
+   "e": 42.9,
+   "en": "Safe house insurance.",
+   "zh": "安全之家保险公司。",
+   "spk": ""
+  },
+  {
+   "s": 43.68,
+   "e": 44.26,
+   "en": "My name is Paul.",
+   "zh": "我叫保罗。",
+   "spk": ""
+  },
+  {
+   "s": 44.88,
+   "e": 46.1,
+   "en": "How can I help you today?",
+   "zh": "今天有什么可以帮您？",
+   "spk": ""
+  },
+  {
+   "s": 46.68,
+   "e": 47.24,
+   "en": "Morning.",
+   "zh": "早上好。",
+   "spk": ""
+  },
+  {
+   "s": 47.88,
+   "e": 50.6,
+   "en": "I wouldn't say that it's good from where I am standing.",
+   "zh": "从我现在的处境来看，我可说不出\"好\"这个字。",
+   "spk": ""
+  },
+  {
+   "s": 51.42,
+   "e": 58.14,
+   "en": "This is Ms. Wilson, and this is the third time I've called this week, since receiving your letter about our insurance claim.",
+   "zh": "我是威尔逊女士，这是我这周第三次打电话了，自从收到你们关于保险理赔的信之后。",
+   "spk": ""
+  },
+  {
+   "s": 59.06,
+   "e": 63.84,
+   "en": "I'm getting a little fed up with my calls about my claim being completely disregarded.",
+   "zh": "我打电话询问理赔事宜却完全被忽视，这让我有点受够了。",
+   "spk": ""
+  },
+  {
+   "s": 64.87,
+   "e": 67.11,
+   "en": "Miss Wilson, thank you for calling back.",
+   "zh": "威尔逊小姐，感谢您回电。",
+   "spk": ""
+  },
+  {
+   "s": 67.83,
+   "e": 70.41,
+   "en": "Can I take some details to help me look at your claim?",
+   "zh": "我能记下一些细节，好帮您查一下您的理赔吗？",
+   "spk": ""
+  },
+  {
+   "s": 71.47,
+   "e": 80.63,
+   "en": "It's Miss May Wilson of 15 South Sea Road in Cornwall and the details are that our village was extensively flooded two months ago.",
+   "zh": "我是住在康沃尔郡南海路 15 号的梅·威尔逊小姐，情况是这样的：两个月前我们村大面积被淹。",
+   "spk": ""
+  },
+  {
+   "s": 81.23,
+   "e": 84.91,
+   "en": "The entire ground floor of our cottage was submerged in water.",
+   "zh": "我们小屋的整个底层都被水淹没了。",
+   "spk": ""
+  },
+  {
+   "s": 85.77,
+   "e": 88.75,
+   "en": "And five of us have been living in a caravan ever since.",
+   "zh": "从那以后，我们五个人一直住在一辆大篷车里。",
+   "spk": ""
+  },
+  {
+   "s": 89.69,
+   "e": 97.15,
+   "en": "You people are still withholding the money we are entitled to over a bizarre technical detail, and it's not acceptable, Paul.",
+   "zh": "你们这些人因为一个荒谬的技术细节，仍然扣着本该付给我们的钱，这不可接受，保罗。",
+   "spk": ""
+  },
+  {
+   "s": 97.77,
+   "e": 110.21,
+   "en": "Ms. Wilson, according to the notes on your account, the bizarre technical detail that you mentioned refers to the fact that you hadn't paid house insurance the month before the incident.",
+   "zh": "威尔逊女士，根据您账户上的记录，您提到的那个荒谬的技术细节，是指事故发生前一个月您没有缴纳房屋保险费。",
+   "spk": ""
+  },
+  {
+   "s": 111.17,
+   "e": 118.05,
+   "en": "That money left our account, and now that you should be paying out, you are suddenly saying that you didn't receive it on time.",
+   "zh": "那笔钱已经离开我们的账户了，而现在该你们赔付了，你们却突然说没有按时收到。",
+   "spk": ""
+  },
+  {
+   "s": 118.75,
+   "e": 120.99,
+   "en": "I'm really skeptical about this claim.",
+   "zh": "我对这项理赔深表怀疑。",
+   "spk": ""
+  },
+  {
+   "s": 121.83,
+   "e": 130.53,
+   "en": "The contract does say that any missed payment in a year will affect the terms and conditions of the insurance contract and may affect claims.",
+   "zh": "合同确实规定，一年内任何漏缴都会影响保险合同的条款和条件，也可能影响理赔。",
+   "spk": ""
+  },
+  {
+   "s": 131.35,
+   "e": 135.97,
+   "en": "Of course, I can pass you on to my manager to talk to you more about this.",
+   "zh": "当然，我可以把您转接给我的经理，让他和您进一步谈这件事。",
+   "spk": ""
+  },
+  {
+   "s": 136.75,
+   "e": 143.41,
+   "en": "I've already spoken to him, and you can tell him I'm furious now, and that your company has a lawsuit on its hands.",
+   "zh": "我已经跟他说过了，你可以告诉他我现在很愤怒，你们公司要吃官司了。",
+   "spk": ""
+  },
+  {
+   "s": 144.19,
+   "e": 145.69,
+   "en": "You will be hearing from my lawyer.",
+   "zh": "你会收到我律师的消息。",
+   "spk": ""
+  },
+  {
+   "s": 146.33,
+   "e": 146.45,
+   "en": "Goodbye.",
+   "zh": "再见。",
+   "spk": ""
+  },
+  {
+   "s": 148.16,
+   "e": 152.04,
+   "en": "Questions 1 -4 are based on the conversation you have just heard.",
+   "zh": "第 1 至第 4 题基于你刚才听到的对话。",
+   "spk": ""
+  },
+  {
+   "s": 153.38,
+   "e": 156.35,
+   "en": "Question 1. What is the woman complaining about?",
+   "zh": "第 1 题。女士在抱怨什么？",
+   "spk": ""
+  },
+  {
+   "s": 169.97,
+   "e": 174.33,
+   "en": "Question 2. What is the problem the woman's family encountered?",
+   "zh": "第 2 题。女士一家遇到了什么问题？",
+   "spk": ""
+  },
+  {
+   "s": 188.12,
+   "e": 195.06,
+   "en": "Question 3. What has caused the so -called bizarre technical detail, according to the man?",
+   "zh": "第 3 题。男士认为所谓的\"荒谬的技术细节\"是由什么造成的？",
+   "spk": ""
+  },
+  {
+   "s": 208.5,
+   "e": 227.31,
+   "en": "Question four, what does the woman say she will do at the end of the conversation?",
+   "zh": "第 4 题。女士在对话结尾说她要做什么？",
+   "spk": ""
+  },
+  {
+   "s": 227.31,
+   "e": 228.03,
+   "en": "two.",
+   "zh": "对话二。",
+   "spk": ""
+  },
+  {
+   "s": 229.31,
+   "e": 231.95,
+   "en": "How do you feel about the future of artificial intelligence?",
+   "zh": "你如何看待人工智能的未来？",
+   "spk": ""
+  },
+  {
+   "s": 233.01,
+   "e": 235.53,
+   "en": "Personally, I feel quite optimistic about it.",
+   "zh": "就我个人而言，我对此相当乐观。",
+   "spk": ""
+  },
+  {
+   "s": 236.17,
+   "e": 236.53,
+   "en": "AI?",
+   "zh": "人工智能？",
+   "spk": ""
+  },
+  {
+   "s": 237.37,
+   "e": 239.51,
+   "en": "I'm not so optimistic actually.",
+   "zh": "其实我没那么乐观。",
+   "spk": ""
+  },
+  {
+   "s": 239.97,
+   "e": 242.87,
+   "en": "In fact, it's something we should be concerned about.",
+   "zh": "事实上，这是我们应该担心的事。",
+   "spk": ""
+  },
+  {
+   "s": 242.87,
+   "e": 251.33,
+   "en": "Well, it will help us humans understand ourselves better, and when we have a better understanding of ourselves, we can improve the world.",
+   "zh": "嗯，它会帮助我们人类更好地理解自己，而当我们对自己有了更好的理解，我们就能改善世界。",
+   "spk": ""
+  },
+  {
+   "s": 252.01,
+   "e": 261.11,
+   "en": "Well one thing is for sure, technology is evolving faster than our ability to understand it, and in the future AI will make jobs kind of pointless.",
+   "zh": "嗯，有一点是肯定的：技术发展的速度超过了我们理解它的能力，而在未来，人工智能会让工作变得毫无意义。",
+   "spk": ""
+  },
+  {
+   "s": 261.91,
+   "e": 270.93,
+   "en": "I think artificial intelligence will actually help create new kinds of jobs, which would require less of our time, and allow us to be centered on creative tasks.",
+   "zh": "我认为人工智能实际上会帮助创造新的工作类型，这些工作需要我们投入的时间更少，让我们能够专注于创造性任务。",
+   "spk": ""
+  },
+  {
+   "s": 270.93,
+   "e": 273.05,
+   "en": "I doubt that very much.",
+   "zh": "我非常怀疑这一点。",
+   "spk": ""
+  },
+  {
+   "s": 273.69,
+   "e": 277.29,
+   "en": "Probably the last job that will remain will be writing AI software.",
+   "zh": "大概最后剩下的工作就是编写人工智能软件了。",
+   "spk": ""
+  },
+  {
+   "s": 277.95,
+   "e": 281.47,
+   "en": "And then eventually, AI will just write its own software.",
+   "zh": "然后最终，人工智能会自己编写自己的软件。",
+   "spk": ""
+  },
+  {
+   "s": 281.79,
+   "e": 285.79,
+   "en": "At that time, we are going to have a lot of jobs which nobody will want to do.",
+   "zh": "到那时，我们会有很多没人愿意做的工作。",
+   "spk": ""
+  },
+  {
+   "s": 286.33,
+   "e": 291.29,
+   "en": "So, we'll need artificial intelligence for the robots to take care of the old guys like us.",
+   "zh": "所以，我们需要人工智能来让机器人照顾像我们这样的老家伙。",
+   "spk": ""
+  },
+  {
+   "s": 292.21,
+   "e": 292.77,
+   "en": "I don't know.",
+   "zh": "我不知道。",
+   "spk": ""
+  },
+  {
+   "s": 293.25,
+   "e": 298.29,
+   "en": "There's a risk that human civilization could be replaced by a superior type of digital life.",
+   "zh": "存在这样的风险：人类文明可能会被一种更高级的数字生命形式取代。",
+   "spk": ""
+  },
+  {
+   "s": 298.83,
+   "e": 303.21,
+   "en": "AI will be able to completely simulate a person in every way possible.",
+   "zh": "人工智能将能够在各方面完全模拟一个人。",
+   "spk": ""
+  },
+  {
+   "s": 304.01,
+   "e": 307.45,
+   "en": "In fact, some people think we're in a simulation right now.",
+   "zh": "事实上，有些人认为我们现在就生活在一个模拟世界里。",
+   "spk": ""
+  },
+  {
+   "s": 307.79,
+   "e": 308.41,
+   "en": "That's impossible.",
+   "zh": "那不可能。",
+   "spk": ""
+  },
+  {
+   "s": 309.23,
+   "e": 310.83,
+   "en": "Humans can't even make a mosquito.",
+   "zh": "人类连一只蚊子都造不出来。",
+   "spk": ""
+  },
+  {
+   "s": 311.85,
+   "e": 313.33,
+   "en": "Computers only have chips.",
+   "zh": "电脑只有芯片。",
+   "spk": ""
+  },
+  {
+   "s": 314.27,
+   "e": 317.23,
+   "en": "People have brains and that's where the wisdom comes from.",
+   "zh": "人有大脑，智慧就来自那里。",
+   "spk": ""
+  },
+  {
+   "s": 317.75,
+   "e": 325.89,
+   "en": "Once it's fully developed, AI will become tired of trying to communicate with humans as we would be much slower thinkers in comparison.",
+   "zh": "一旦完全发展成熟，人工智能会厌倦与人类交流，因为相比之下我们的思维要慢得多。",
+   "spk": ""
+  },
+  {
+   "s": 326.63,
+   "e": 327.45,
+   "en": "I'm not so sure.",
+   "zh": "我不太确定。",
+   "spk": ""
+  },
+  {
+   "s": 327.95,
+   "e": 331.53,
+   "en": "A computer is a computer and a computer is just a toy.",
+   "zh": "电脑就是电脑，电脑只是个玩具。",
+   "spk": ""
+  },
+  {
+   "s": 332.33,
+   "e": 335.37,
+   "en": "Computers can easily communicate incredibly fast.",
+   "zh": "电脑可以极其快速地交流。",
+   "spk": ""
+  },
+  {
+   "s": 335.99,
+   "e": 338.99,
+   "en": "So the computer will just get impatient talking to humans.",
+   "zh": "所以电脑在和人类说话时会变得不耐烦。",
+   "spk": ""
+  },
+  {
+   "s": 339.73,
+   "e": 342.27,
+   "en": "It will be barely getting any information out.",
+   "zh": "它几乎获取不到任何信息。",
+   "spk": ""
+  },
+  {
+   "s": 342.83,
+   "e": 345.83,
+   "en": "Well, I believe there's a benevolent future with AI.",
+   "zh": "嗯，我相信人工智能会带来一个仁慈的未来。",
+   "spk": ""
+  },
+  {
+   "s": 346.55,
+   "e": 349.55,
+   "en": "I also think you watch too many science fiction films.",
+   "zh": "我还觉得你科幻电影看太多了。",
+   "spk": ""
+  },
+  {
+   "s": 350.82,
+   "e": 354.44,
+   "en": "Questions 5 -8 are based on the conversation you have just heard.",
+   "zh": "第 5 至第 8 题基于你刚才听到的对话。",
+   "spk": ""
+  },
+  {
+   "s": 355.49,
+   "e": 359.89,
+   "en": "Question 5. What do we learn about the speakers from the conversation?",
+   "zh": "第 5 题。我们从对话中了解到两位说话人的什么情况？",
+   "spk": ""
+  },
+  {
+   "s": 373.64,
+   "e": 377.53,
+   "en": "Question 6. What will new kinds of jobs be like?",
+   "zh": "第 6 题。新的工作类型会是什么样的？",
+   "spk": ""
+  },
+  {
+   "s": 377.89,
+   "e": 393.03,
+   "en": "According to the Question 7.",
+   "zh": "根据第 7 题。",
+   "spk": ""
+  },
+  {
+   "s": 393.65,
+   "e": 396.23,
+   "en": "What is the risk the man anticipates?",
+   "zh": "男士预见的风险是什么？",
+   "spk": ""
+  },
+  {
+   "s": 409.78,
+   "e": 413.98,
+   "en": "Question 8. What is the man's concern about AI technology?",
+   "zh": "第 8 题。男士对人工智能技术有什么担忧？",
+   "spk": ""
+  },
+  {
+   "s": 427.36,
+   "e": 454.86,
+   "en": "Section B, directions. In this section you'll hear two passages. At the end of each passage you'll hear three or four questions. Both the passage and the questions will be spoken only once. After you hear a question, you must choose the best answer from the four choices marked A, B, C and Then mark the corresponding letter on answer sheet one with a single line through the center.",
+   "zh": "Section B，指令。在本部分中，你将听到两篇短文。每篇短文结束后，你将听到三到四个问题。短文和问题都只读一遍。听完每个问题后，你必须从标有 A、B、C、D 的四个选项中选出最佳答案，然后在答题卡 1 上用一条横线划过相应字母。",
+   "spk": ""
+  },
+  {
+   "s": 456.25,
+   "e": 456.91,
+   "en": "Passage 1.",
+   "zh": "短文一。",
+   "spk": ""
+  },
+  {
+   "s": 457.9,
+   "e": 466.3,
+   "en": "To achieve financial security, how much you save is always more important than the amount you earn or how shrewdly you invest.",
+   "zh": "要实现财务安全，你存下多少钱，永远比你赚多少或投资得多精明更重要。",
+   "spk": ""
+  },
+  {
+   "s": 467.14,
+   "e": 473.84,
+   "en": "If you're under 30 years old, your goal should be to save 20 % of your monthly income after tax deductions.",
+   "zh": "如果你不到 30 岁，你的目标应该是把税后月收入的 20% 存起来。",
+   "spk": ""
+  },
+  {
+   "s": 475.12,
+   "e": 478.12,
+   "en": "This is irrespective of how much you earn.",
+   "zh": "这与你赚多少钱无关。",
+   "spk": ""
+  },
+  {
+   "s": 478.88,
+   "e": 483.7,
+   "en": "Approximately 50 % should be reserved for essentials like food and accommodation.",
+   "zh": "大约 50% 应该留给食物和住宿等必需品。",
+   "spk": ""
+  },
+  {
+   "s": 484.9,
+   "e": 495.86,
+   "en": "The remaining 30 % is for recreation and entertainment, but for many young people it will be difficult to designate such a large proportion of their income for savings.",
+   "zh": "剩下的 30% 用于休闲娱乐，但对许多年轻人来说，要拿出这么大比例的收入作为储蓄会很困难。",
+   "spk": ""
+  },
+  {
+   "s": 496.96,
+   "e": 503.0,
+   "en": "If you find it hard to save any money at all, start by cutting all unnecessary spending.",
+   "zh": "如果你发现根本存不下钱，就先砍掉所有不必要的开支。",
+   "spk": ""
+  },
+  {
+   "s": 503.93,
+   "e": 510.49,
+   "en": "Allocate a tiny amount of 1 % or 2 % for savings and gradually increase that amount.",
+   "zh": "先拨出 1% 或 2% 的小额资金用于储蓄，然后逐步增加这个数额。",
+   "spk": ""
+  },
+  {
+   "s": 511.25,
+   "e": 516.71,
+   "en": "Always keep that 20 % goal in mind to prevent yourself from becoming complacent.",
+   "zh": "始终牢记 20% 这个目标，防止自己变得自满。",
+   "spk": ""
+  },
+  {
+   "s": 517.51,
+   "e": 520.63,
+   "en": "It can mean challenging to stick to such a strict plan.",
+   "zh": "坚持如此严格的计划可能很有挑战性。",
+   "spk": ""
+  },
+  {
+   "s": 521.33,
+   "e": 525.45,
+   "en": "But if you adopt the right mindset you should be able to make it work for you.",
+   "zh": "但如果你采取正确的心态，你就应该能让它为你所用。",
+   "spk": ""
+  },
+  {
+   "s": 526.11,
+   "e": 529.21,
+   "en": "So what should you be doing with the money that you are saving?",
+   "zh": "那么，你应该怎么使用存下来的钱呢？",
+   "spk": ""
+  },
+  {
+   "s": 530.01,
+   "e": 534.23,
+   "en": "Some must be kept easily accessible in case you need some cash in an emergency.",
+   "zh": "其中一部分必须保持易于支取，以防你在紧急情况下需要一些现金。",
+   "spk": ""
+  },
+  {
+   "s": 535.31,
+   "e": 546.75,
+   "en": "The largest proportion should be invested in retirement plans, either through your employer or privately, and you can keep some money for high risk but potentially lucrative investments.",
+   "zh": "最大的一部分应该投入退休计划，无论是通过雇主还是自己办理；你也可以留一些钱用于高风险但可能有利可图的投资。",
+   "spk": ""
+  },
+  {
+   "s": 547.79,
+   "e": 551.79,
+   "en": "Dividends can be reinvested or used to purchase something you like.",
+   "zh": "红利可以再投资，也可以用来买你喜欢的东西。",
+   "spk": ""
+  },
+  {
+   "s": 552.59,
+   "e": 559.75,
+   "en": "By following this plan you should hopefully be able to enjoy your life now and still be financially essentially secure in the future.",
+   "zh": "按照这个计划，你有望既能享受当下生活，又能在未来基本实现财务安全。",
+   "spk": ""
+  },
+  {
+   "s": 560.78,
+   "e": 564.48,
+   "en": "Questions 9 to 11 are based on the passage you have just heard.",
+   "zh": "第 9 至第 11 题基于你刚才听到的短文。",
+   "spk": ""
+  },
+  {
+   "s": 565.66,
+   "e": 571.42,
+   "en": "Question 9. What are people under 30 advice to do to achieve financial security?",
+   "zh": "第 9 题。为了实现财务安全，建议 30 岁以下的人怎么做？",
+   "spk": ""
+  },
+  {
+   "s": 585.35,
+   "e": 592.24,
+   "en": "Question 10. What should people do if they find it difficult to follow the speaker's advice on their financial plan?",
+   "zh": "第 10 题。如果人们发现很难遵循说话人关于财务计划的建议，应该怎么做？",
+   "spk": ""
+  },
+  {
+   "s": 605.86,
+   "e": 611.3,
+   "en": "Question 11. What does the speaker think is important for achieving financial security?",
+   "zh": "第 11 题。说话人认为实现财务安全什么最重要？",
+   "spk": ""
+  },
+  {
+   "s": 626.11,
+   "e": 635.06,
+   "en": "I work in advertising, and I like to keep up with current trends, mainly because I'm aware that we live in an image -obsessed world.",
+   "zh": "我在广告业工作，喜欢紧跟当下潮流，主要是因为我意识到我们生活在一个痴迷形象的世界里。",
+   "spk": ""
+  },
+  {
+   "s": 635.82,
+   "e": 644.4,
+   "en": "However, when I first started my job, occasionally I'd catch a glimpse of myself in the lifts and find myself thinking that I looked a total mess.",
+   "zh": "然而，刚入行时，我偶尔会在电梯里瞥见自己，发现自己看起来一团糟。",
+   "spk": ""
+  },
+  {
+   "s": 645.3,
+   "e": 647.66,
+   "en": "Was I being held back by my choice of clothing?",
+   "zh": "我的着装选择是否拖了我的后腿？",
+   "spk": ""
+  },
+  {
+   "s": 648.78,
+   "e": 654.72,
+   "en": "The short answer is yes, especially when clients are quick to judge you on your style, rather than your work.",
+   "zh": "简短的回答是：是的，尤其是当客户很快根据你的风格而不是你的工作来评判你的时候。",
+   "spk": ""
+  },
+  {
+   "s": 655.58,
+   "e": 658.24,
+   "en": "But no one can be unique with their outfit every day.",
+   "zh": "但没有人能每天穿得都不重样。",
+   "spk": ""
+  },
+  {
+   "s": 658.9,
+   "e": 661.06,
+   "en": "I mean that's why uniforms were invented.",
+   "zh": "我的意思是，制服就是这么被发明出来的。",
+   "spk": ""
+  },
+  {
+   "s": 662.05,
+   "e": 663.61,
+   "en": "So here's what I did.",
+   "zh": "所以我是这么做的。",
+   "spk": ""
+  },
+  {
+   "s": 664.25,
+   "e": 665.69,
+   "en": "I created my own uniform.",
+   "zh": "我创造了自己的制服。",
+   "spk": ""
+  },
+  {
+   "s": 667.05,
+   "e": 669.47,
+   "en": "To do this I chose an appropriate outfit.",
+   "zh": "为此我挑选了一套合适的行头。",
+   "spk": ""
+  },
+  {
+   "s": 670.23,
+   "e": 673.73,
+   "en": "Then I bought multiple items of the same style in different shades.",
+   "zh": "然后我买了多件同款、不同色调的衣服。",
+   "spk": ""
+  },
+  {
+   "s": 674.57,
+   "e": 681.35,
+   "en": "Now I never worry about what I'm wearing in the morning, even if I do get a bit tired of just wearing the same classic pieces.",
+   "zh": "现在我早上再也不用担心穿什么，尽管总是穿同样的经典款确实有点腻。",
+   "spk": ""
+  },
+  {
+   "s": 682.67,
+   "e": 689.47,
+   "en": "Overall, when it comes to work, you have to ask yourself, would looking smarter enhance my ability to do my job?",
+   "zh": "总的来说，在工作方面，你必须问自己：穿得更精神能否提升我做好工作的能力？",
+   "spk": ""
+  },
+  {
+   "s": 690.17,
+   "e": 698.25,
+   "en": "For some, this question may not be an issue at all, especially if you work remotely and rarely see your colleagues or clients face -to -face.",
+   "zh": "对有些人来说，这个问题可能完全不是问题，尤其是如果你远程办公、很少与同事或客户面对面。",
+   "spk": ""
+  },
+  {
+   "s": 699.01,
+   "e": 704.67,
+   "en": "But if your job involves interacting with other people, the answer to this is often yes.",
+   "zh": "但如果你的工作涉及与人打交道，这个问题的答案往往是肯定的。",
+   "spk": ""
+  },
+  {
+   "s": 705.63,
+   "e": 711.43,
+   "en": "So rather than fighting the system, them, I think we should just do whatever helps us to achieve our goals at work.",
+   "zh": "所以我认为，与其对抗这个体系，我们不如做任何有助于实现工作目标的事。",
+   "spk": ""
+  },
+  {
+   "s": 712.45,
+   "e": 717.49,
+   "en": "If that means playing it safe with your image, then let's face it, it's probably worth it.",
+   "zh": "如果这意味着在形象上求稳，那么说实话，这可能是值得的。",
+   "spk": ""
+  },
+  {
+   "s": 718.5,
+   "e": 722.42,
+   "en": "Questions 12 -15 are based on the passage you have just heard.",
+   "zh": "第 12 至第 15 题基于你刚才听到的短文。",
+   "spk": ""
+  },
+  {
+   "s": 723.81,
+   "e": 728.55,
+   "en": "Question 12. What do we learn about the speaker when she first started her job?",
+   "zh": "第 12 题。关于说话人刚入行时的情况，我们了解到什么？",
+   "spk": ""
+  },
+  {
+   "s": 742.4,
+   "e": 746.64,
+   "en": "Question 13. Why were uniforms invented according to the speaker?",
+   "zh": "第 13 题。说话人认为制服为什么被发明出来？",
+   "spk": ""
+  },
+  {
+   "s": 746.64,
+   "e": 764.47,
+   "en": "Question. What does the speaker say about looking smarter?",
+   "zh": "第 14 题。说话人如何评价穿得更精神？",
+   "spk": ""
+  },
+  {
+   "s": 778.08,
+   "e": 784.08,
+   "en": "Question 15. What does the speaker advise people to do in an image -obsessed world?",
+   "zh": "第 15 题。说话人建议人们在一个痴迷形象的世界里怎么做？",
+   "spk": ""
+  },
+  {
+   "s": 797.81,
+   "e": 822.88,
+   "en": "Section Directions. In this section you'll hear three recordings of lectures or talks, followed by three or four questions. The recordings will be played only once. After you hear a question, you must choose the best answer from the four choices marked A, B, C, and Then mark the corresponding letter and answer sheet one with a single line through the center.",
+   "zh": "Section C 指令。在本部分中，你将听到三段讲座或谈话的录音，每段后面有三到四个问题。录音只播放一遍。听完每个问题后，你必须从标有 A、B、C、D 的四个选项中选出最佳答案，然后在答题卡 1 上用一条横线划过相应字母。",
+   "spk": ""
+  },
+  {
+   "s": 824.02,
+   "e": 831.34,
+   "en": "Recording One Did you know that Americans have approximately three times the amount of space we had 50 years ago?",
+   "zh": "录音一。你知道美国人现在拥有的空间大约是 50 年前的三倍吗？",
+   "spk": ""
+  },
+  {
+   "s": 832.04,
+   "e": 836.32,
+   "en": "Therefore, you'd think we'd have sufficient room for all of our possessions.",
+   "zh": "因此，你会以为我们有足够的空间容纳所有家当。",
+   "spk": ""
+  },
+  {
+   "s": 836.32,
+   "e": 841.26,
+   "en": "On the contrary, the personal storage business is now a growing industry.",
+   "zh": "恰恰相反，个人仓储业务如今是一个不断增长的行业。",
+   "spk": ""
+  },
+  {
+   "s": 842.1,
+   "e": 849.04,
+   "en": "We've got triple the space, but we've become such enthusiastic consumers that we require even more.",
+   "zh": "我们的空间多了两倍，但我们变成了如此狂热的消费者，以至于需要更多。",
+   "spk": ""
+  },
+  {
+   "s": 849.68,
+   "e": 862.8,
+   "en": "This phenomenon has resulted in significant credit card debt, enormous environmental footprints and perhaps not coincidentally, our happiness levels have failed to increase over the same half century.",
+   "zh": "这一现象导致了巨额信用卡债务、巨大的环境足迹，而且或许并非巧合的是，在这半个世纪里我们的幸福水平并未提高。",
+   "spk": ""
+  },
+  {
+   "s": 862.8,
+   "e": 869.49,
+   "en": "I'm here to suggest an alternative that having less might actually be a preferable decision.",
+   "zh": "我在这里想提出另一种选择：拥有得更少实际上可能是个更好的决定。",
+   "spk": ""
+  },
+  {
+   "s": 870.29,
+   "e": 874.79,
+   "en": "Many of us have experienced at some stage the pleasure of possessing less.",
+   "zh": "我们许多人在人生某个阶段都体验过拥有更少所带来的愉悦。",
+   "spk": ""
+  },
+  {
+   "s": 875.57,
+   "e": 883.21,
+   "en": "I propose that less staff and less space can not only help you economise but also simplify your life.",
+   "zh": "我主张，更少的物品和更小的空间不仅能帮你省钱，还能简化你的生活。",
+   "spk": ""
+  },
+  {
+   "s": 883.89,
+   "e": 891.07,
+   "en": "I recently started an innovative project to discover some creative solutions that offered me everything I required.",
+   "zh": "最近我启动了一个创新项目，想找出一些能提供我所需一切的创造性方案。",
+   "spk": ""
+  },
+  {
+   "s": 891.65,
+   "e": 899.21,
+   "en": "By purchasing an apartment that was 40 square meters instead of 60, I immediately saved $200 ,000.",
+   "zh": "通过买一套 40 平方米而不是 60 平方米的公寓，我立刻省下了 20 万美元。",
+   "spk": ""
+  },
+  {
+   "s": 900.15,
+   "e": 905.99,
+   "en": "Smaller space leads to reduced utility bills, and also a smaller carbon footprint.",
+   "zh": "更小的空间意味着更低的水电账单，也意味着更小的碳足迹。",
+   "spk": ""
+  },
+  {
+   "s": 906.89,
+   "e": 915.05,
+   "en": "Because it's designed around an edited collection and possessions, limited to my favorite stuff, I'm really excited to live there.",
+   "zh": "因为它是围绕一套经过精简的收藏和物品设计的，只保留我最喜欢的东西，所以我非常期待住在那里。",
+   "spk": ""
+  },
+  {
+   "s": 915.73,
+   "e": 917.27,
+   "en": "How can we live more basically?",
+   "zh": "我们怎样才能活得更简单？",
+   "spk": ""
+  },
+  {
+   "s": 918.01,
+   "e": 923.35,
+   "en": "Firstly, we must ruthlessly cut the unnecessary objects out of our lives.",
+   "zh": "首先，我们必须无情地把不必要的物品从生活中剔除。",
+   "spk": ""
+  },
+  {
+   "s": 924.23,
+   "e": 930.57,
+   "en": "To stem consumption, we should think before we buy and ask ourselves, will it truly make me happier?",
+   "zh": "为了遏制消费，我们应该在购买前先想一想，问问自己：它真的能让我更快乐吗？",
+   "spk": ""
+  },
+  {
+   "s": 931.33,
+   "e": 937.43,
+   "en": "Obviously, we should possess some great stuff, but we want the longings that we're going to love for years.",
+   "zh": "显然，我们应该拥有一些好东西，但我们想要的是那些我们会喜欢很多年的东西。",
+   "spk": ""
+  },
+  {
+   "s": 938.55,
+   "e": 941.47,
+   "en": "Secondly, we require space efficiency.",
+   "zh": "其次，我们需要空间效率。",
+   "spk": ""
+  },
+  {
+   "s": 942.45,
+   "e": 947.77,
+   "en": "We want appliances that are designed for use most of the time, time, not for occasional use.",
+   "zh": "我们想要的是设计成大部分时间都在使用的电器，而不是偶尔才用的。",
+   "spk": ""
+  },
+  {
+   "s": 948.51,
+   "e": 953.77,
+   "en": "Why own a six burner stove when you rarely use even three burners?",
+   "zh": "如果你连三个灶头都很少用，为什么要拥有六个灶头的炉子呢？",
+   "spk": ""
+  },
+  {
+   "s": 954.51,
+   "e": 958.25,
+   "en": "Finally, we need multifunctional spacers and housewares.",
+   "zh": "最后，我们需要多功能的隔断和家居用品。",
+   "spk": ""
+  },
+  {
+   "s": 958.89,
+   "e": 964.37,
+   "en": "I combined a movable wall with transforming furniture to get more out of my limited space.",
+   "zh": "我把可移动的墙和可变形家具结合起来，从有限的空间中获得更多。",
+   "spk": ""
+  },
+  {
+   "s": 965.05,
+   "e": 966.39,
+   "en": "Consider my coffee table.",
+   "zh": "看看我的咖啡桌。",
+   "spk": ""
+  },
+  {
+   "s": 966.95,
+   "e": 969.31,
+   "en": "It increases in size to accommodate 10.",
+   "zh": "它可以变大，容纳 10 个人。",
+   "spk": ""
+  },
+  {
+   "s": 970.22,
+   "e": 972.96,
+   "en": "My office is tucked away, easily hidden.",
+   "zh": "我的办公区被收纳起来，很容易隐藏。",
+   "spk": ""
+  },
+  {
+   "s": 972.96,
+   "e": 976.1,
+   "en": "My bed simply pops out of the wall.",
+   "zh": "我的床可以直接从墙里弹出来。",
+   "spk": ""
+  },
+  {
+   "s": 976.74,
+   "e": 982.94,
+   "en": "For guests, I can relocate the movable wall and utilize the foldable guest beds I installed.",
+   "zh": "有客人时，我可以挪动那面可移动的墙，并使用我安装的折叠客床。",
+   "spk": ""
+  },
+  {
+   "s": 983.98,
+   "e": 990.64,
+   "en": "I'm not saying we should all live in tiny apartments, but consider the benefits of an edited life.",
+   "zh": "我不是说我们都应该住在小公寓里，但请考虑一下精简生活的好处。",
+   "spk": ""
+  },
+  {
+   "s": 991.34,
+   "e": 996.22,
+   "en": "When you return home and walk through your front door, take a moment to ask yourselves.",
+   "zh": "当你回到家、走进家门时，花一点时间问问自己。",
+   "spk": ""
+  },
+  {
+   "s": 996.86,
+   "e": 999.14,
+   "en": "Could I do with a little life editing?",
+   "zh": "我能不能对生活做一点精简？",
+   "spk": ""
+  },
+  {
+   "s": 999.84,
+   "e": 1007.46,
+   "en": "Would Would that give me more freedom and more time?\" Question 16 -18 are based on the recording you have just heard.",
+   "zh": "那样会给我更多自由和更多时间吗？第 16 至第 18 题基于你刚才听到的录音。",
+   "spk": ""
+  },
+  {
+   "s": 1008.71,
+   "e": 1013.65,
+   "en": "Question 16. What has prevented Americans' happiness levels from increasing?",
+   "zh": "第 16 题。是什么阻碍了美国人幸福水平的提高？",
+   "spk": ""
+  },
+  {
+   "s": 1027.8,
+   "e": 1032.06,
+   "en": "Question 17. What things should we possess according to the speaker?",
+   "zh": "第 17 题。说话人认为我们应该拥有什么样的东西？",
+   "spk": ""
+  },
+  {
+   "s": 1045.74,
+   "e": 1050.18,
+   "en": "Question 18. What do we learn about the items in the speaker's home?",
+   "zh": "第 18 题。关于说话人家里的物品，我们了解到什么？",
+   "spk": ""
+  },
+  {
+   "s": 1063.69,
+   "e": 1064.39,
+   "en": "Recording 2.",
+   "zh": "录音二。",
+   "spk": ""
+  },
+  {
+   "s": 1064.39,
+   "e": 1074.18,
+   "en": "Now, believe it or not, people sometimes lie in order to maintain a good, honest reputation, even if it hurts them to do so.",
+   "zh": "信不信由你，人们有时会说谎来维护自己良好、诚实的声誉，即使这样做会伤害自己。",
+   "spk": ""
+  },
+  {
+   "s": 1075.04,
+   "e": 1080.32,
+   "en": "At least, this is what a team of scientists is suggesting, with evidence to prove it.",
+   "zh": "至少，这是一个科学家团队提出的观点，并且有证据支持。",
+   "spk": ""
+  },
+  {
+   "s": 1081.39,
+   "e": 1082.35,
+   "en": "Picture this scenario.",
+   "zh": "设想这样一个场景。",
+   "spk": ""
+  },
+  {
+   "s": 1083.33,
+   "e": 1087.85,
+   "en": "You often drive for work and can be compensated for up to 400 miles per month.",
+   "zh": "你经常因公开车，每月最多可以报销 400 英里。",
+   "spk": ""
+  },
+  {
+   "s": 1088.59,
+   "e": 1092.57,
+   "en": "Most people at your company drive about 300 miles each month.",
+   "zh": "你们公司大多数人每月开车约 300 英里。",
+   "spk": ""
+  },
+  {
+   "s": 1092.85,
+   "e": 1095.47,
+   "en": "but this month you drove 400 miles.",
+   "zh": "但这个月你开了 400 英里。",
+   "spk": ""
+  },
+  {
+   "s": 1096.75,
+   "e": 1099.75,
+   "en": "How many miles do you think you'd claim in your expense report?",
+   "zh": "你认为自己会在报销单上申报多少英里？",
+   "spk": ""
+  },
+  {
+   "s": 1101.06,
+   "e": 1106.82,
+   "en": "The scientists asked this exact question as part of the study we're discussing today, with surprising results.",
+   "zh": "科学家们在我们今天讨论的这项研究中正是问了这个问题，结果令人惊讶。",
+   "spk": ""
+  },
+  {
+   "s": 1108.1,
+   "e": 1117.9,
+   "en": "They found that 12 % of respondents reported the distance they drove as less than the actual figure, giving an average answer of 384 miles.",
+   "zh": "他们发现，12% 的受访者申报的里程低于实际数字，平均答案为 384 英里。",
+   "spk": ""
+  },
+  {
+   "s": 1118.8,
+   "e": 1124.44,
+   "en": "In other words, they lied about the number of miles, even though they would forfeit money they were owed.",
+   "zh": "换句话说，他们谎报了里程数，尽管这样会让自己损失应得的钱。",
+   "spk": ""
+  },
+  {
+   "s": 1125.74,
+   "e": 1133.14,
+   "en": "The researchers believe this was to seem honest, with the assumption being that others would be suspicious of a high expense claim.",
+   "zh": "研究人员认为，这是为了显得诚实，因为人们假定别人会对高额报销产生怀疑。",
+   "spk": ""
+  },
+  {
+   "s": 1134.52,
+   "e": 1137.3,
+   "en": "But why would people fabricate numbers to their own detriment?",
+   "zh": "但为什么人们会编造对自己不利的数字呢？",
+   "spk": ""
+  },
+  {
+   "s": 1138.86,
+   "e": 1145.14,
+   "en": "The researchers explain that many people care a great deal about their reputation and how they'll be judged by others.",
+   "zh": "研究人员解释说，许多人非常在意自己的声誉以及别人会如何评价自己。",
+   "spk": ""
+  },
+  {
+   "s": 1145.14,
+   "e": 1154.34,
+   "en": "If they care enough, their concern about appearing honest and not losing the respect of others may be greater than their desire to actually be honest.",
+   "zh": "如果他们在意到一定程度，那么对\"显得诚实、不失去他人尊重\"的关注，可能会超过\"真正诚实\"的愿望。",
+   "spk": ""
+  },
+  {
+   "s": 1155.78,
+   "e": 1170.6,
+   "en": "The researchers assert that the findings suggest that when people obtain very favorable outcomes, they anticipate other people's suspicious reactions and prefer lying and appearing honest to telling the truth and appearing as selfish liars.",
+   "zh": "研究人员断言，这些发现表明：当人们获得非常有利的结果时，他们会预判他人的怀疑反应，因而宁可说谎并显得诚实，也不愿说真话而显得像自私的骗子。",
+   "spk": ""
+  },
+  {
+   "s": 1171.34,
+   "e": 1173.26,
+   "en": "So why is this research important?",
+   "zh": "那么这项研究为什么重要？",
+   "spk": ""
+  },
+  {
+   "s": 1173.26,
+   "e": 1181.63,
+   "en": "Well, experts generally agree there are two main types of lie, selfish lies and lies that are meant to benefit others.",
+   "zh": "嗯，专家们普遍认为主要有两种谎言：自私的谎言和旨在使他人受益的谎言。",
+   "spk": ""
+  },
+  {
+   "s": 1182.94,
+   "e": 1194.2,
+   "en": "The first, as you may predict, is for selfish gain, such as submitting a fraudulent claim to an insurance company, while the second involves lying to help others or not offend others.",
+   "zh": "第一种，如你所料，是为了个人利益，比如向保险公司提交虚假理赔；第二种则是为了帮助他人或避免冒犯他人而说谎。",
+   "spk": ""
+  },
+  {
+   "s": 1194.88,
+   "e": 1198.9,
+   "en": "For example, telling a friend whose outfit you don't like that they look great.",
+   "zh": "例如，对一位穿着你不喜欢的衣服的朋友说\"你看起来很棒\"。",
+   "spk": ""
+  },
+  {
+   "s": 1198.9,
+   "e": 1205.6,
+   "en": "But the researchers are suggesting a third type of line, lying to maintain a good reputation.",
+   "zh": "但研究人员提出了第三种谎言：为维护良好声誉而说谎。",
+   "spk": ""
+  },
+  {
+   "s": 1206.62,
+   "e": 1215.0,
+   "en": "Now, this hypothesis is new and some skeptics argue that this isn't a whole new category of lie, but the findings seem intuitive to me.",
+   "zh": "这个假设是新的，一些怀疑者认为这算不上一个全新的谎言类别，但这些发现在我看来很符合直觉。",
+   "spk": ""
+  },
+  {
+   "s": 1215.82,
+   "e": 1225.48,
+   "en": "After all, one of the main motivations for lying is to increase our worth in the eyes of others, so it seems highly likely that people will lie to seem honest.",
+   "zh": "毕竟，说谎的主要动机之一就是提高我们在他人眼中的价值，因此人们为了显得诚实而说谎，似乎非常可能。",
+   "spk": ""
+  },
+  {
+   "s": 1225.48,
+   "e": 1231.17,
+   "en": "Question 19 to 21, a base in the recording you have just heard.",
+   "zh": "第 19 至第 21 题基于你刚才听到的录音。",
+   "spk": ""
+  },
+  {
+   "s": 1232.09,
+   "e": 1236.45,
+   "en": "Question 19, what did a team of scientists find in their study?",
+   "zh": "第 19 题。一个科学家团队在研究中发现了什么？",
+   "spk": ""
+  },
+  {
+   "s": 1249.74,
+   "e": 1255.73,
+   "en": "Question 20, why would people fabricate numbers to their own detriment according to the researchers?",
+   "zh": "第 20 题。研究人员认为人们为什么会编造对自己不利的数字？",
+   "spk": ""
+  },
+  {
+   "s": 1269.48,
+   "e": 1273.54,
+   "en": "Question 21, what does the speaker think of the researchers findings?",
+   "zh": "第 21 题。说话人如何看待研究人员的发现？",
+   "spk": ""
+  },
+  {
+   "s": 1287.56,
+   "e": 1291.78,
+   "en": "Recording free, why do old people dislike new music?",
+   "zh": "录音三。为什么老年人不喜欢新音乐？",
+   "spk": ""
+  },
+  {
+   "s": 1292.34,
+   "e": 1300.78,
+   "en": "As I've grown older, I often hear people my age say things like, they just don't make good music like they used to.",
+   "zh": "随着年龄增长，我经常听到同龄人说诸如\"他们再也做不出像从前那样的好音乐了\"这样的话。",
+   "spk": ""
+  },
+  {
+   "s": 1301.4,
+   "e": 1302.36,
+   "en": "Why does this happen?",
+   "zh": "为什么会这样？",
+   "spk": ""
+  },
+  {
+   "s": 1302.96,
+   "e": 1306.66,
+   "en": "Luckily, psychology can give us some insights into this puzzle.",
+   "zh": "幸运的是，心理学能让我们对这个问题有一些洞察。",
+   "spk": ""
+  },
+  {
+   "s": 1307.76,
+   "e": 1318.54,
+   "en": "Musical tastes begin to crystallize as early as age 13 or 14, and by the time we're in our early 20s, these tastes get locked into place pretty firmly.",
+   "zh": "音乐品味早在 13 或 14 岁就开始定型，而到我们 20 岁出头时，这些品味就已经相当牢固地固定下来了。",
+   "spk": ""
+  },
+  {
+   "s": 1319.42,
+   "e": 1326.18,
+   "en": "In fact, studies have found that by the time we turn 33, most of us have stopped listening to new music.",
+   "zh": "事实上，研究发现，到我们 33 岁时，大多数人已经不再听新音乐了。",
+   "spk": ""
+  },
+  {
+   "s": 1326.88,
+   "e": 1334.52,
+   "en": "Meanwhile, popular songs released when you're in your early teens are likely to remain quite popular among your age group for the rest of your life.",
+   "zh": "与此同时，你在十几岁初期发行的流行歌曲，很可能在你的同龄群体中终生都相当受欢迎。",
+   "spk": ""
+  },
+  {
+   "s": 1335.38,
+   "e": 1347.8,
+   "en": "There could be a biological explanation for this, as there's evidence that the brain's ability to make subtle distinctions between different chords, rhythms, and melodies deteriorates with age.",
+   "zh": "这可能有一种生物学解释：有证据表明，大脑区分不同和弦、节奏和旋律细微差别的能力会随年龄退化。",
+   "spk": ""
+  },
+  {
+   "s": 1348.66,
+   "e": 1353.86,
+   "en": "So to older people, newer, less familiar songs might all sound the same.",
+   "zh": "因此对老年人来说，更新、更不熟悉的歌曲可能听起来都一样。",
+   "spk": ""
+  },
+  {
+   "s": 1354.75,
+   "e": 1371.23,
+   "en": "But there may be some simpler reasons for older people's aversion to new music, one of the most researched laws of social psychology is something called the mere exposure effect, which in essence means that the more we're exposed to something, the more we tend to like it.",
+   "zh": "但老年人排斥新音乐可能有一些更简单的原因。社会心理学中研究最多的规律之一叫做\"单纯曝光效应\"，其本质是：我们接触某样东西越多，就越倾向于喜欢它。",
+   "spk": ""
+  },
+  {
+   "s": 1371.67,
+   "e": 1376.75,
+   "en": "This happens with people we know, the advertisements we see, and the songs we listen to.",
+   "zh": "这发生在我们认识的人、看到的广告和听到的歌曲上。",
+   "spk": ""
+  },
+  {
+   "s": 1377.39,
+   "e": 1383.47,
+   "en": "When you're in your early teens, you probably spend a fair amount of time listening to music or watching music videos.",
+   "zh": "在你十几岁初期，你可能会花相当多的时间听音乐或看音乐视频。",
+   "spk": ""
+  },
+  {
+   "s": 1384.57,
+   "e": 1388.95,
+   "en": "Your favorite songs and artists become familiar, comforting parts of your routine.",
+   "zh": "你最喜欢的歌曲和艺人会成为你日常生活中熟悉而安心的一部分。",
+   "spk": ""
+  },
+  {
+   "s": 1389.95,
+   "e": 1394.43,
+   "en": "For many people, over 30, job and family obligations increase.",
+   "zh": "对许多 30 岁以上的人来说，工作和家庭责任增加了。",
+   "spk": ""
+  },
+  {
+   "s": 1395.45,
+   "e": 1398.19,
+   "en": "So there's less time to spend discovering new music.",
+   "zh": "所以用来发掘新音乐的时间就少了。",
+   "spk": ""
+  },
+  {
+   "s": 1398.91,
+   "e": 1405.97,
+   "en": "Instead, many will simply listen to old, familiar favorites from that period of their lives when they had more free time.",
+   "zh": "相反，许多人只会听他们人生中空闲时间更多那段时期的旧日熟悉最爱。",
+   "spk": ""
+  },
+  {
+   "s": 1405.97,
+   "e": 1411.03,
+   "en": "Of course, those teen years weren't necessarily carefree.",
+   "zh": "当然，那些青少年岁月未必是无忧无虑的。",
+   "spk": ""
+  },
+  {
+   "s": 1411.74,
+   "e": 1418.42,
+   "en": "They're famously confusing, which is why so many TV shows and movies revolve around high school turmoil.",
+   "zh": "众所周知，那段时期令人困惑，这也正是为什么如此多的电视剧和电影都围绕高中时期的混乱展开。",
+   "spk": ""
+  },
+  {
+   "s": 1419.2,
+   "e": 1426.58,
+   "en": "Psychology research has shown that the emotions that we experience as teens seem more intense than those that come later.",
+   "zh": "心理学研究表明，我们在青少年时期体验到的情绪，似乎比之后体验到的更强烈。",
+   "spk": ""
+  },
+  {
+   "s": 1427.2,
+   "e": 1433.72,
+   "en": "And we also know that intense emotions are associated with stronger memories and preferences.",
+   "zh": "而我们也知道，强烈的情绪与更深刻的记忆和偏好相关联。",
+   "spk": ""
+  },
+  {
+   "s": 1434.78,
+   "e": 1441.04,
+   "en": "Both of these might explain why the songs we listen to during this period become so memorable and beloved.",
+   "zh": "这两点或许可以解释，为什么我们在这一时期听的歌曲会如此令人难忘、如此受人喜爱。",
+   "spk": ""
+  },
+  {
+   "s": 1442.27,
+   "e": 1450.07,
+   "en": "So there's nothing wrong with your parents because they don't like your music, rather it's all part of the natural order of things.",
+   "zh": "所以，你父母不喜欢你的音乐并没有什么问题，这不过是事物自然规律的一部分。",
+   "spk": ""
+  },
+  {
+   "s": 1451.42,
+   "e": 1455.92,
+   "en": "Questions 22 to 25 are based on the recording you have just heard.",
+   "zh": "第 22 至第 25 题基于你刚才听到的录音。",
+   "spk": ""
+  },
+  {
+   "s": 1455.92,
+   "e": 1462.15,
+   "en": "Question 22. What does the speaker mainly discuss in this talk?",
+   "zh": "第 22 题。说话人在这场讲座中主要讨论什么？",
+   "spk": ""
+  },
+  {
+   "s": 1475.65,
+   "e": 1482.14,
+   "en": "Question 23. What have studies found about most people by the time they turn 33?",
+   "zh": "第 23 题。关于大多数人在 33 岁时的情况，研究发现了什么？",
+   "spk": ""
+  },
+  {
+   "s": 1495.91,
+   "e": 1502.72,
+   "en": "Question 24. What do we learn from one of the most researched laws of social psychology?",
+   "zh": "第 24 题。我们从社会心理学中研究最多的规律之一了解到什么？",
+   "spk": ""
+  },
+  {
+   "s": 1516.32,
+   "e": 1524.52,
+   "en": "Question 25. What might explain the fact that songs people listen to in their teen years are memorable and beloved.",
+   "zh": "第 25 题。什么或许可以解释人们在青少年时期听的歌曲为何令人难忘、备受喜爱？",
+   "spk": ""
+  },
+  {
+   "s": 1538.11,
+   "e": 1540.17,
+   "en": "That's the end of listening comprehension.",
+   "zh": "听力理解部分到此结束。",
+   "spk": ""
+  }
+ ],
+ "zhSource": "llm-reviewed"
+}

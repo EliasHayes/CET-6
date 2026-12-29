@@ -7,7 +7,9 @@
 CET6-Listening/
 ├─ index.html              离线播放器（单文件，无外部依赖，file:// 直接打开）
 ├─ data/
-│  ├─ 2025-06-1.json       每套一份：标题 + 音频路径 + [{s, e, en, zh}] 句子时间轴
+│  ├─ 2019-06-1.json       每套一份：标题 + 音频路径 + [{s, e, en, zh}] 句子时间轴
+│  ├─ papers/<id>.json     听力 1–25 题选项与答案（parse_paper.py / ocr_paper.py / ocr_answers.py 生成）
+│  ├─ _zh_out/<id>.txt     逐句审校译文源（"index|中文"，apply_zh.py 校验后写回）
 │  └─ bundle.js            由 tools/build.py 生成，播放器通过 <script> 读取（绕过 file:// 的 fetch 限制）
 ├─ audio/                  真题音频（mp3 / m4a / wav）
 ├─ papers/                 试卷 PDF、答案解析 PDF（含听力原文，原件照搬）
@@ -19,8 +21,10 @@ CET6-Listening/
    ├─ batch.py             批量处理 audio/ 下所有新音频并自动 build
    ├─ parse_paper.py       从试卷 PDF 解析听力 1–25 题（选项 A–D）-> data/papers/<id>.json
    ├─ ocr_answers.py       对扫描版解析册 OCR，抽取 1–25 题答案 -> 合并进 data/papers/<id>.json
-   ├─ translate_zh.py      离线英译中兜底（argos-translate，小模型质量一般）
+   ├─ ocr_paper.py         扫描版试卷 OCR 解析听力 1–25 题（无文本层的 PDF 用）
+   ├─ translate_zh.py      离线英译中兜底（argos-translate，小模型质量一般，不推荐）
    ├─ apply_zh.py          把 data/_zh_out/<id>.txt 的审校译文写回 data/<id>.json（校验逐句对齐）
+   ├─ check_zh.py          回填前校验译文与源句对齐（题号锚点 + 相邻重复检测）
    ├─ build.py             校验并打包 data/bundle.js
    └─ make_demo.py         生成 18 秒双人对话合成示例（流程验证用，已从播放列表移除）
 ```
@@ -178,8 +182,9 @@ python tools/build.py
 ## 已知边界
 
 - 方式 A 的 ASR 文本会有少量同音词/大小写/标点错误，考究请用方式 B 的原文对齐。
-- 中文译文由大模型逐句审校（非 Argos 机翻）；如发现个别句子不理想，直接改 `data/_zh_out/<id>.txt` 对应行，再 `python tools/apply_zh.py --id <id> && python tools/build.py` 即可，无需重跑其他步骤。
+- 中文译文由大模型逐句审校（非 Argos 机翻）；如发现个别句子不理想，直接改 `data/_zh_out/<id>.txt` 对应行，再 `python tools/check_zh.py --id <id> && python tools/apply_zh.py --id <id> && python tools/build.py` 即可，无需重跑其他步骤。
 - 解析册为扫描件，OCR 抽答案约 11–25 / 25 题可识别，未识别的题在页面显示「答案未识别（见解析 PDF）」，请以 PDF 原件为准。
+- 2019–2023 的试卷多为扫描件，题目由 `ocr_paper.py` 解析；个别题目因双栏排版交错导致选项缺失（共约 2%），页面会显示「答案未识别（见解析 PDF）」，请以试卷 PDF 原件为准。
 - 解析册里的听力原文 OCR 后存在丢空格/错字，未用于替换 AI 转写原文；有干净文稿时用 `--text` 对齐即可替换。
 - 句子级时间戳来自词级对齐，句首尾通常有 ±0.2–0.4 秒偏差；`align.py` 已做单调性与插值处理。
 - 纯浏览器 `file://` 下 `localStorage` 在个别浏览器可能被禁，届时仅失去「记住进度/偏好」，其余功能不受影响。

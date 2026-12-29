@@ -1,0 +1,1468 @@
+{
+ "id": "2019-12-2",
+ "title": "2019年12月 六级听力 第2套",
+ "audio": "audio/2019-12-2.mp3",
+ "duration": 1687.25,
+ "source": "asr",
+ "model": "base.en",
+ "created": "2026-12-29T16:27:57",
+ "segments": [
+  {
+   "s": 0.53,
+   "e": 8.35,
+   "en": "College English Test Band 6, Part 2, Listening Comprehension, Section A, Directions.",
+   "zh": "大学英语六级考试，第二部分，听力理解，Section A，指令。",
+   "spk": ""
+  },
+  {
+   "s": 9.65,
+   "e": 36.69,
+   "en": "In this section you will hear two long conversations. At the end of each conversation you will hear four questions. Both the conversation and the questions will be spoken only once. After you hear a question you must choose the best answer from the four choices marked A, B, C and Then mark the corresponding letter on answer sheet one with a single line through the center.",
+   "zh": "在本部分中，你将听到两段长对话。每段对话结束后，你将听到四个问题。对话和问题都只读一遍。听完每个问题后，你必须从标有 A、B、C、D 的四个选项中选出最佳答案，然后在答题卡 1 上用一条横线划过相应字母。",
+   "spk": ""
+  },
+  {
+   "s": 37.59,
+   "e": 38.79,
+   "en": "Conversation one.",
+   "zh": "对话一。",
+   "spk": ""
+  },
+  {
+   "s": 39.97,
+   "e": 46.45,
+   "en": "Today our guest is Rosie Mullinder who works as a features editor for a fashion magazine.",
+   "zh": "今天的嘉宾是罗茜·马林德，她在一家时尚杂志担任专题编辑。",
+   "spk": ""
+  },
+  {
+   "s": 46.83,
+   "e": 47.53,
+   "en": "Hi Rosie.",
+   "zh": "你好，罗茜。",
+   "spk": ""
+  },
+  {
+   "s": 48.33,
+   "e": 53.27,
+   "en": "Your features editor at one of the most widely read women's magazines in the UK.",
+   "zh": "你是英国最畅销的女性杂志之一的专题编辑。",
+   "spk": ""
+  },
+  {
+   "s": 54.23,
+   "e": 56.95,
+   "en": "What kind of responsibilities does that job entail?",
+   "zh": "这份工作需要承担哪些职责？",
+   "spk": ""
+  },
+  {
+   "s": 56.95,
+   "e": 66.32,
+   "en": "We spend our days looking at ideas from journalists writing copy for the magazine and website and editing.",
+   "zh": "我们每天都在看记者提供的选题、为杂志和网站撰写文案，以及做编辑工作。",
+   "spk": ""
+  },
+  {
+   "s": 67.22,
+   "e": 72.98,
+   "en": "We do random things like asking people in the street questions and testing sports clothing.",
+   "zh": "我们还会做一些随意的事，比如在街上向人们提问、测试运动服装。",
+   "spk": ""
+  },
+  {
+   "s": 73.68,
+   "e": 78.06,
+   "en": "We also do less tangible things like understanding what our readers want.",
+   "zh": "我们也做一些不那么具体的事，比如了解读者想要什么。",
+   "spk": ""
+  },
+  {
+   "s": 78.6,
+   "e": 81.56,
+   "en": "It's certainly varied and sometimes bizarre.",
+   "zh": "工作内容确实多种多样，有时甚至很怪异。",
+   "spk": ""
+  },
+  {
+   "s": 82.61,
+   "e": 86.97,
+   "en": "During your working day, what kind of work might you typically do?",
+   "zh": "在你的工作日里，你通常会做些什么？",
+   "spk": ""
+  },
+  {
+   "s": 87.67,
+   "e": 95.87,
+   "en": "My day mainly incorporates responding to emails, writing and editing stories and coming up with new feature ideas.",
+   "zh": "我的一天主要包括回复邮件、撰写和编辑稿件，以及想出新的专题点子。",
+   "spk": ""
+  },
+  {
+   "s": 97.02,
+   "e": 103.42,
+   "en": "How does the job of features editor differ from that of fashion editor or other editorial positions?",
+   "zh": "专题编辑的工作与时尚编辑或其他编辑职位有什么不同？",
+   "spk": ""
+  },
+  {
+   "s": 103.42,
+   "e": 110.4,
+   "en": "The features team deals with articles such as careers, reports, confidence, and confessions.",
+   "zh": "专题团队负责的是职业、报道、自信和自白这类文章。",
+   "spk": ""
+  },
+  {
+   "s": 111.34,
+   "e": 113.52,
+   "en": "Everything except fashion and beauty.",
+   "zh": "除了时尚和美容之外的所有内容。",
+   "spk": ""
+  },
+  {
+   "s": 114.28,
+   "e": 118.76,
+   "en": "A lot of people believe that working out of magazine is a glamorous job.",
+   "zh": "很多人认为在杂志社工作是一份光鲜亮丽的工作。",
+   "spk": ""
+  },
+  {
+   "s": 119.42,
+   "e": 122.52,
+   "en": "Is this an accurate representation of what you do?",
+   "zh": "这是否准确反映了你的工作？",
+   "spk": ""
+  },
+  {
+   "s": 123.08,
+   "e": 128.94,
+   "en": "I'd say it's glamorous to an extent, but not in a way it's portrayed in films.",
+   "zh": "我会说它在某种程度上确实光鲜，但并不是电影里描绘的那种方式。",
+   "spk": ""
+  },
+  {
+   "s": 129.42,
+   "e": 136.22,
+   "en": "We do have our moments, such as interviewing celebrities and attending parties, which is a huge thrill.",
+   "zh": "我们确实有一些高光时刻，比如采访名人和参加派对，这让人非常兴奋。",
+   "spk": ""
+  },
+  {
+   "s": 136.86,
+   "e": 143.16,
+   "en": "Ultimately, though, we're the same as our readers, but working in a job we're all very lucky to have.",
+   "zh": "不过归根结底，我们和读者一样，只是从事着一份我们都很幸运才能拥有的工作。",
+   "spk": ""
+  },
+  {
+   "s": 143.64,
+   "e": 148.1,
+   "en": "Did you have to overcome any difficulties to reach this point in your career?",
+   "zh": "为了走到职业生涯的这一步，你有没有克服过什么困难？",
+   "spk": ""
+  },
+  {
+   "s": 148.72,
+   "e": 150.2,
+   "en": "How did you manage to do this?",
+   "zh": "你是怎么做到的？",
+   "spk": ""
+  },
+  {
+   "s": 150.9,
+   "e": 155.12,
+   "en": "I had to be really persistent, and it was very hard work.",
+   "zh": "我必须非常坚持不懈，而且工作非常辛苦。",
+   "spk": ""
+  },
+  {
+   "s": 155.74,
+   "e": 160.4,
+   "en": "After three years of working working in a petrol station and doing unpaid work.",
+   "zh": "在加油站工作了三年、同时做无薪工作之后。",
+   "spk": ""
+  },
+  {
+   "s": 160.96,
+   "e": 164.02,
+   "en": "I still hadn't managed to get an entry -level job.",
+   "zh": "我仍然没能找到一份入门级的工作。",
+   "spk": ""
+  },
+  {
+   "s": 164.88,
+   "e": 168.66,
+   "en": "I was lucky that my last desperate attempt led to a job.",
+   "zh": "我很幸运，最后一次孤注一掷的尝试带来了这份工作。",
+   "spk": ""
+  },
+  {
+   "s": 169.34,
+   "e": 176.38,
+   "en": "I told myself that all experiences make you a better journalist in the long run, and luckily I was right.",
+   "zh": "我告诉自己，从长远来看，所有经历都会让你成为更好的记者，幸运的是我说对了。",
+   "spk": ""
+  },
+  {
+   "s": 177.41,
+   "e": 181.65,
+   "en": "Questions 1 -4 are based on the conversation you have just heard.",
+   "zh": "第 1 至第 4 题基于你刚才听到的对话。",
+   "spk": ""
+  },
+  {
+   "s": 183.76,
+   "e": 185.58,
+   "en": "What is the woman's profession?",
+   "zh": "第 1 题。女士的职业是什么？",
+   "spk": ""
+  },
+  {
+   "s": 200.38,
+   "e": 203.1,
+   "en": "What is one of the woman's main responsibilities?",
+   "zh": "第 2 题。女士的主要职责之一是什么？",
+   "spk": ""
+  },
+  {
+   "s": 218.17,
+   "e": 221.49,
+   "en": "What do many people think about the woman's job?",
+   "zh": "第 3 题。很多人如何看待女士的工作？",
+   "spk": ""
+  },
+  {
+   "s": 235.88,
+   "e": 239.24,
+   "en": "What helped the woman to get her current position?",
+   "zh": "第 4 题。是什么帮助女士获得了现在的职位？",
+   "spk": ""
+  },
+  {
+   "s": 254.44,
+   "e": 257.2,
+   "en": "Are you watching any good shows these days?",
+   "zh": "你最近在看什么好剧吗？",
+   "spk": ""
+  },
+  {
+   "s": 257.2,
+   "e": 258.94,
+   "en": "Actually, yes.",
+   "zh": "事实上，有的。",
+   "spk": ""
+  },
+  {
+   "s": 259.62,
+   "e": 262.24,
+   "en": "I'm watching a great satire called Frankie.",
+   "zh": "我在看一部很棒的讽刺剧，叫《弗兰基》。",
+   "spk": ""
+  },
+  {
+   "s": 262.94,
+   "e": 263.96,
+   "en": "I think you'd like it.",
+   "zh": "我想你会喜欢。",
+   "spk": ""
+  },
+  {
+   "s": 264.36,
+   "e": 264.88,
+   "en": "Really?",
+   "zh": "真的吗？",
+   "spk": ""
+  },
+  {
+   "s": 265.46,
+   "e": 266.18,
+   "en": "What's it about?",
+   "zh": "讲的是什么？",
+   "spk": ""
+  },
+  {
+   "s": 266.86,
+   "e": 269.24,
+   "en": "It's about a real guy named Frankie.",
+   "zh": "讲的是一个叫弗兰基的真实人物。",
+   "spk": ""
+  },
+  {
+   "s": 269.96,
+   "e": 277.64,
+   "en": "He's a famous comedian in New York and shows a mixture of comedy and drama, loosely depicting his life.",
+   "zh": "他是纽约一位著名的喜剧演员，剧中融合了喜剧和剧情元素，大致描绘了他的生活。",
+   "spk": ""
+  },
+  {
+   "s": 278.28,
+   "e": 279.14,
+   "en": "I'm sorry.",
+   "zh": "抱歉。",
+   "spk": ""
+  },
+  {
+   "s": 279.66,
+   "e": 283.84,
+   "en": "Do you mean to say it's a real life series about a real person?",
+   "zh": "你的意思是，这是一部关于真实人物的真人系列剧吗？",
+   "spk": ""
+  },
+  {
+   "s": 284.44,
+   "e": 285.94,
+   "en": "It's nonfiction, is it?",
+   "zh": "它是非虚构的，是吗？",
+   "spk": ""
+  },
+  {
+   "s": 286.74,
+   "e": 293.14,
+   "en": "No, not really, no. It's fiction as what happens in every episode is made up.",
+   "zh": "不，不完全是。它是虚构的，因为每一集里发生的事都是编出来的。",
+   "spk": ""
+  },
+  {
+   "s": 293.72,
+   "e": 298.34,
+   "en": "However, the lead role is a comedian by the name of Frankie and he plays himself.",
+   "zh": "不过，主角是一位名叫弗兰基的喜剧演员，由他本人出演。",
+   "spk": ""
+  },
+  {
+   "s": 299.1,
+   "e": 304.34,
+   "en": "So Frankie in both real life and in the TV show lives in New York City.",
+   "zh": "所以弗兰基在现实生活和剧中都住在纽约市。",
+   "spk": ""
+  },
+  {
+   "s": 305.06,
+   "e": 308.5,
+   "en": "Is a comic, is divorced and has two little daughters.",
+   "zh": "是喜剧演员，离了婚，有两个小女儿。",
+   "spk": ""
+  },
+  {
+   "s": 309.52,
+   "e": 315.94,
+   "en": "All those things are true, but aside from him, all his friends and family are played by actors.",
+   "zh": "这些都属实，但除了他之外，他所有的朋友和家人都由演员扮演。",
+   "spk": ""
+  },
+  {
+   "s": 316.88,
+   "e": 320.16,
+   "en": "And the plot and events that take place are also invented.",
+   "zh": "剧情和发生的事件也都是虚构的。",
+   "spk": ""
+  },
+  {
+   "s": 320.96,
+   "e": 322.9,
+   "en": "Oh, I think I see now.",
+   "zh": "哦，我想我明白了。",
+   "spk": ""
+  },
+  {
+   "s": 323.52,
+   "e": 325.94,
+   "en": "That sounds like a very original concept.",
+   "zh": "听起来是个非常新颖的概念。",
+   "spk": ""
+  },
+  {
+   "s": 326.68,
+   "e": 327.56,
+   "en": "Yes, it is.",
+   "zh": "是的，确实如此。",
+   "spk": ""
+  },
+  {
+   "s": 328.14,
+   "e": 333.3,
+   "en": "In fact, the whole show is written, directed, edited, and produced by him.",
+   "zh": "事实上，整部剧都由他本人编剧、导演、剪辑和制作。",
+   "spk": ""
+  },
+  {
+   "s": 333.72,
+   "e": 336.26,
+   "en": "And it's very funny and has won many awards.",
+   "zh": "而且它非常有趣，赢过很多奖项。",
+   "spk": ""
+  },
+  {
+   "s": 337.16,
+   "e": 337.9,
+   "en": "That's cool.",
+   "zh": "太酷了。",
+   "spk": ""
+  },
+  {
+   "s": 338.5,
+   "e": 339.96,
+   "en": "I would try to download it.",
+   "zh": "我会试着下载来看看。",
+   "spk": ""
+  },
+  {
+   "s": 340.36,
+   "e": 343.22,
+   "en": "I'm watching a comedy called The Big Bang Theory.",
+   "zh": "我在看一部叫《生活大爆炸》的喜剧。",
+   "spk": ""
+  },
+  {
+   "s": 343.22,
+   "e": 345.44,
+   "en": "it's a huge hit around the world.",
+   "zh": "它在全世界都是个巨大的热门。",
+   "spk": ""
+  },
+  {
+   "s": 345.88,
+   "e": 349.14,
+   "en": "Oh yes, I've heard of it, but never actually watched it.",
+   "zh": "哦对，我听说过，但从来没真正看过。",
+   "spk": ""
+  },
+  {
+   "s": 349.5,
+   "e": 351.54,
+   "en": "Well, then you should check it out.",
+   "zh": "那你应该去看看。",
+   "spk": ""
+  },
+  {
+   "s": 352.02,
+   "e": 353.5,
+   "en": "It's also very funny.",
+   "zh": "它也非常有趣。",
+   "spk": ""
+  },
+  {
+   "s": 354.08,
+   "e": 357.5,
+   "en": "It's about four male scientists and a female waitress.",
+   "zh": "讲的是四位男性科学家和一位女服务员的故事。",
+   "spk": ""
+  },
+  {
+   "s": 358.3,
+   "e": 366.44,
+   "en": "The men are very socially awkward, but very bright, and this is contrasted by the ladies social skills and common sense.",
+   "zh": "这些男性在社交上非常笨拙，但非常聪明，这与那位女士的社交能力和常识形成对比。",
+   "spk": ""
+  },
+  {
+   "s": 367.12,
+   "e": 375.22,
+   "en": "The show has been running for over ten years, and some of the actors are practically global Global Superstars, now that there are such famous celebrities.",
+   "zh": "这部剧已经播出了十多年，有些演员实际上已经是全球超级明星了，如今都是这么出名的名人。",
+   "spk": ""
+  },
+  {
+   "s": 376.84,
+   "e": 380.72,
+   "en": "Questions 5 -8 are based on the conversation you have just heard.",
+   "zh": "第 5 至第 8 题基于你刚才听到的对话。",
+   "spk": ""
+  },
+  {
+   "s": 381.62,
+   "e": 387.4,
+   "en": "Question 5. What does the man think of the satire Frankie he recently watched?",
+   "zh": "第 5 题。男士如何看待他最近看的那部讽刺剧《弗兰基》？",
+   "spk": ""
+  },
+  {
+   "s": 400.84,
+   "e": 406.12,
+   "en": "Question 6. What does the man say is special about the satire Frankie?",
+   "zh": "第 6 题。男士说讽刺剧《弗兰基》有什么特别之处？",
+   "spk": ""
+  },
+  {
+   "s": 419.42,
+   "e": 425.3,
+   "en": "Question 7. What does the woman say she is going to do with the satire Frankie?",
+   "zh": "第 7 题。女士说她打算怎么处理这部讽刺剧《弗兰基》？",
+   "spk": ""
+  },
+  {
+   "s": 425.3,
+   "e": 444.99,
+   "en": "Question. What does the woman say about the comedy The Big Bang Theory?",
+   "zh": "第 8 题。女士如何评价喜剧《生活大爆炸》？",
+   "spk": ""
+  },
+  {
+   "s": 458.4,
+   "e": 486.86,
+   "en": "Section Directions. In this section you will hear two passages. At the end of each passage you will hear three or four questions. Both the passage and the questions will be spoken only once. After you hear a question you must choose the best answer from the four choices marked A, B, C, and D, then mark the corresponding letter on answer sheet 1 with a single line through the center.",
+   "zh": "Section B 指令。在本部分中，你将听到两篇短文。每篇短文结束后，你将听到三到四个问题。短文和问题都只读一遍。听完每个问题后，你必须从标有 A、B、C、D 的四个选项中选出最佳答案，然后在答题卡 1 上用一条横线划过相应字母。",
+   "spk": ""
+  },
+  {
+   "s": 488.06,
+   "e": 494.45,
+   "en": "Passage 1 related to the use it or lose it law is a keep moving principle.",
+   "zh": "短文一。与\"用进废退\"法则相关的是\"保持运动\"原则。",
+   "spk": ""
+  },
+  {
+   "s": 495.35,
+   "e": 497.47,
+   "en": "We learn about stagnation from nature.",
+   "zh": "我们从大自然中了解到停滞不前的后果。",
+   "spk": ""
+  },
+  {
+   "s": 498.45,
+   "e": 500.91,
+   "en": "A river that stops moving gets smelly.",
+   "zh": "一条停止流动的河会发臭。",
+   "spk": ""
+  },
+  {
+   "s": 501.67,
+   "e": 506.11,
+   "en": "The same thing happens to people who stop moving, either mentally or physically.",
+   "zh": "停止活动的人也是如此，无论是精神上还是身体上。",
+   "spk": ""
+  },
+  {
+   "s": 507.17,
+   "e": 513.95,
+   "en": "Those who play contact sports know that the player who usually gets hurt the most is the one who is standing still.",
+   "zh": "打过对抗性运动的人都知道，通常受伤最重的，是那个站着不动的球员。",
+   "spk": ""
+  },
+  {
+   "s": 514.59,
+   "e": 524.03,
+   "en": "Of course, you'll need some time to catch your breath every so often, but the essential message is keep moving, extending, and learning.",
+   "zh": "当然，你每隔一段时间都需要喘口气，但核心信息是：保持运动、不断伸展、不断学习。",
+   "spk": ""
+  },
+  {
+   "s": 524.93,
+   "e": 530.47,
+   "en": "Ships last a lot longer when they go to sea than when they stay in a harbor.",
+   "zh": "船出海航行时比停在港口里能维持得久得多。",
+   "spk": ""
+  },
+  {
+   "s": 531.6,
+   "e": 532.76,
+   "en": "The same Same is true for airplanes.",
+   "zh": "飞机也是同样的道理。",
+   "spk": ""
+  },
+  {
+   "s": 533.62,
+   "e": 536.2,
+   "en": "You don't preserve an airplane by keeping it on the ground.",
+   "zh": "你无法通过把飞机停在地面上来保存它。",
+   "spk": ""
+  },
+  {
+   "s": 536.78,
+   "e": 539.38,
+   "en": "You preserve it by keeping it in service.",
+   "zh": "你要通过让它持续服役来保存它。",
+   "spk": ""
+  },
+  {
+   "s": 540.16,
+   "e": 544.54,
+   "en": "We also get to live a long healthy life by staying in service.",
+   "zh": "我们也要通过持续参与事务来过上健康长寿的生活。",
+   "spk": ""
+  },
+  {
+   "s": 545.4,
+   "e": 552.58,
+   "en": "Long Japanese statistics reveal that the average person doesn't last very long after retirement.",
+   "zh": "日本的长期统计数据显示，普通人在退休后活不了太久。",
+   "spk": ""
+  },
+  {
+   "s": 553.34,
+   "e": 555.54,
+   "en": "The moral here is don't retire.",
+   "zh": "这里的寓意是：不要退休。",
+   "spk": ""
+  },
+  {
+   "s": 555.54,
+   "e": 567.88,
+   "en": "If a fellow says, I'm 94 years old, and I've worked all my life, we need to realize that is how he got to be 94, by staying involved.",
+   "zh": "如果有人说\"我 94 岁了，一辈子都在工作\"，我们要意识到，正是通过持续参与，他才活到了 94 岁。",
+   "spk": ""
+  },
+  {
+   "s": 568.8,
+   "e": 573.44,
+   "en": "George Bernard Shaw won a Nobel Prize when he was nearly 70.",
+   "zh": "萧伯纳将近 70 岁时获得了诺贝尔奖。",
+   "spk": ""
+  },
+  {
+   "s": 574.68,
+   "e": 578.88,
+   "en": "Benjamin Franklin produced some of his best writings at the age of 84.",
+   "zh": "本杰明·富兰克林在 84 岁时写出了他最好的几篇作品。",
+   "spk": ""
+  },
+  {
+   "s": 579.52,
+   "e": 584.78,
+   "en": "And Pablo Picasso put brush to canvas right through his 80s.",
+   "zh": "巴勃罗·毕加索直到 80 多岁仍在挥笔作画。",
+   "spk": ""
+  },
+  {
+   "s": 585.46,
+   "e": 587.74,
+   "en": "Isn't the issue how old we think we are?",
+   "zh": "问题难道不在于我们认为自己有多老吗？",
+   "spk": ""
+  },
+  {
+   "s": 588.68,
+   "e": 594.9,
+   "en": "A bonus with the Keep Moving Principle is that while we keep moving, we don't have a chance to worry.",
+   "zh": "\"保持运动\"原则的另一个好处是，当我们不断活动时，就没有机会去担忧。",
+   "spk": ""
+  },
+  {
+   "s": 595.84,
+   "e": 599.0,
+   "en": "Hence, we avoid the dreaded paralysis by analysis.",
+   "zh": "因此，我们避免了令人畏惧的\"分析瘫痪\"。",
+   "spk": ""
+  },
+  {
+   "s": 600.37,
+   "e": 604.95,
+   "en": "Questions 9 to 11 are based on the passage you have just heard.",
+   "zh": "第 9 至第 11 题基于你刚才听到的短文。",
+   "spk": ""
+  },
+  {
+   "s": 604.95,
+   "e": 611.64,
+   "en": "Question 9. What does the speaker say about players of contact sports?",
+   "zh": "第 9 题。说话人如何评价对抗性运动的参与者？",
+   "spk": ""
+  },
+  {
+   "s": 625.1,
+   "e": 631.3,
+   "en": "Question 10. What do longevity statistics reveal about the average person?",
+   "zh": "第 10 题。长寿统计数据揭示了普通人的什么情况？",
+   "spk": ""
+  },
+  {
+   "s": 644.48,
+   "e": 651.08,
+   "en": "Question 11. What bonus does the keep moving principal bring us according to the speaker?",
+   "zh": "第 11 题。说话人认为\"保持运动\"原则给我们带来什么额外好处？",
+   "spk": ""
+  },
+  {
+   "s": 665.16,
+   "e": 672.42,
+   "en": "In 2014, one in 16 Americans visited the hospital emergency room for home injuries.",
+   "zh": "2014 年，每 16 个美国人中就有 1 人因家庭伤害去过医院急诊室。",
+   "spk": ""
+  },
+  {
+   "s": 673.24,
+   "e": 676.82,
+   "en": "One of the main causes of these accidents is wandering mind.",
+   "zh": "这些事故的主要原因之一是心不在焉。",
+   "spk": ""
+  },
+  {
+   "s": 677.54,
+   "e": 682.56,
+   "en": "By one estimate, people daydream through nearly half of their waking hours.",
+   "zh": "据一项估算，人们在清醒的时间里，有将近一半都在做白日梦。",
+   "spk": ""
+  },
+  {
+   "s": 683.42,
+   "e": 690.38,
+   "en": "Psychologists have recently focused on the tendency to think about something other than the task one is doing.",
+   "zh": "心理学家最近关注的是，人们倾向于去想手头任务之外的事情。",
+   "spk": ""
+  },
+  {
+   "s": 691.22,
+   "e": 697.96,
+   "en": "For one experiment, researchers developed an app to analyze the relationship between daydreaming and happiness.",
+   "zh": "在一项实验中，研究人员开发了一款应用，用来分析白日梦与幸福感之间的关系。",
+   "spk": ""
+  },
+  {
+   "s": 699.02,
+   "e": 711.42,
+   "en": "They found that the average person's mind wandered most frequently, about 65 % of the time, during personal activities, such as brushing their teeth and combing their hair.",
+   "zh": "他们发现，普通人在刷牙、梳头这类个人活动时，心思游离得最频繁，约占 65% 的时间。",
+   "spk": ""
+  },
+  {
+   "s": 712.28,
+   "e": 718.68,
+   "en": "Respondents, minds tended to wander more or when they felt upset rather than happy.",
+   "zh": "受访者的心思在感到沮丧时比感到快乐时更容易游离。",
+   "spk": ""
+  },
+  {
+   "s": 719.5,
+   "e": 724.84,
+   "en": "They were more likely to wander toward pleasant topics than unpleasant ones.",
+   "zh": "他们的思绪更可能飘向愉快的话题，而不是不愉快的话题。",
+   "spk": ""
+  },
+  {
+   "s": 726.06,
+   "e": 728.22,
+   "en": "How do daydreams affect daydreamers?",
+   "zh": "白日梦对做白日梦的人有什么影响？",
+   "spk": ""
+  },
+  {
+   "s": 729.1,
+   "e": 732.08,
+   "en": "A wandering mind leaves us vulnerable when driving.",
+   "zh": "开车时心思游离会让我们处于危险之中。",
+   "spk": ""
+  },
+  {
+   "s": 733.06,
+   "e": 739.08,
+   "en": "In one study, researchers interviewed 955 people involved in traffic accidents.",
+   "zh": "在一项研究中，研究人员采访了 955 名卷入交通事故的人。",
+   "spk": ""
+  },
+  {
+   "s": 739.68,
+   "e": 744.08,
+   "en": "The majority of them reported having daydream just before the accident.",
+   "zh": "其中大多数人报告说，事故发生前刚刚在做白日梦。",
+   "spk": ""
+  },
+  {
+   "s": 744.8,
+   "e": 748.56,
+   "en": "Yet other research suggests that daydreaming has benefits.",
+   "zh": "然而其他研究表明，白日梦是有好处的。",
+   "spk": ""
+  },
+  {
+   "s": 749.4,
+   "e": 756.1,
+   "en": "Research has found that it gives us a chance to think about our goals, and it also seems to increase creativity.",
+   "zh": "研究发现，它给了我们思考目标的机会，而且似乎还能提升创造力。",
+   "spk": ""
+  },
+  {
+   "s": 757.08,
+   "e": 769.62,
+   "en": "In one experiment, 145 undergraduates completed four unusual users' tasks, each requiring them to list as many users as possible for an everyday object.",
+   "zh": "在一项实验中，145 名本科生完成了四项不寻常的\"用途\"任务，每项都要求他们尽可能多地列出一件日常物品的用途。",
+   "spk": ""
+  },
+  {
+   "s": 769.62,
+   "e": 779.84,
+   "en": "After the first pair of tasks was completed, one group of participants was assigned an undemanding activity intended to cause their minds to wander.",
+   "zh": "在完成前两项任务后，其中一组参与者被安排做一项轻松的活动，目的是让他们的心思游离。",
+   "spk": ""
+  },
+  {
+   "s": 780.76,
+   "e": 788.94,
+   "en": "When all the participants proceeded to the second pair of tasks, the daydream has performed 40 % better than the others.",
+   "zh": "当所有参与者继续完成后两项任务时，做白日梦的那组表现比其他组好 40%。",
+   "spk": ""
+  },
+  {
+   "s": 789.89,
+   "e": 795.35,
+   "en": "Questions 12 -15 are based on the passage you have just heard.",
+   "zh": "第 12 至第 15 题基于你刚才听到的短文。",
+   "spk": ""
+  },
+  {
+   "s": 795.35,
+   "e": 801.29,
+   "en": "Question 12. What does the passage say about people's mind?",
+   "zh": "第 12 题。短文如何评价人们的心智？",
+   "spk": ""
+  },
+  {
+   "s": 814.83,
+   "e": 819.73,
+   "en": "Question 13. For what purpose did the researchers develop the new app?",
+   "zh": "第 13 题。研究人员开发这款新应用的目的是什么？",
+   "spk": ""
+  },
+  {
+   "s": 833.17,
+   "e": 839.15,
+   "en": "Question 14. How does daydreaming benefit people according to some researchers?",
+   "zh": "第 14 题。一些研究者认为白日梦对人有什么好处？",
+   "spk": ""
+  },
+  {
+   "s": 852.86,
+   "e": 860.08,
+   "en": "Question 15. What was the finding of the experiment with 145 undergraduates?",
+   "zh": "第 15 题。那项有 145 名本科生参与的实验有什么发现？",
+   "spk": ""
+  },
+  {
+   "s": 860.08,
+   "e": 874.78,
+   "en": "Section C, directions.",
+   "zh": "Section C，指令。",
+   "spk": ""
+  },
+  {
+   "s": 876.1,
+   "e": 899.56,
+   "en": "In this section you'll hear three recordings of lectures or talks, followed by three or four questions. The recordings will be played only once. After you hear a question, you must choose the best answer from the four choices marked A, B, C and Then mark the corresponding letter on answer sheet one with a single line through through the Centre.",
+   "zh": "在本部分中，你将听到三段讲座或谈话的录音，每段后面有三到四个问题。录音只播放一遍。听完每个问题后，你必须从标有 A、B、C、D 的四个选项中选出最佳答案，然后在答题卡 1 上用一条横线划过相应字母。",
+   "spk": ""
+  },
+  {
+   "s": 900.97,
+   "e": 910.75,
+   "en": "Recording one, dating from as far back as the 12th century, they are claimed to be the rarest historic buildings in Western Europe.",
+   "zh": "录音一。它们的历史最早可追溯到 12 世纪，据称是西欧最罕见的历史建筑。",
+   "spk": ""
+  },
+  {
+   "s": 911.45,
+   "e": 927.65,
+   "en": "These buildings offer vital insights into Scandinavia's Viking past, but now, with only 30 wooden churches remaining and their condition deteriorating, experts are working to preserve the structures for future generations.",
+   "zh": "这些建筑为了解斯堪的纳维亚的维京历史提供了重要线索，但如今只剩下 30 座木制教堂，而且状况不断恶化，专家们正努力为后代保存这些建筑。",
+   "spk": ""
+  },
+  {
+   "s": 927.65,
+   "e": 936.59,
+   "en": "Some of these spectacular churches are no more than small buildings, barely 4 meters wide and 6 meters tall.",
+   "zh": "其中一些壮观的教堂不过是小建筑，宽仅 4 米，高仅 6 米。",
+   "spk": ""
+  },
+  {
+   "s": 937.25,
+   "e": 942.61,
+   "en": "Others are much larger structures that soar up to 40 meters into the cold air.",
+   "zh": "另一些则是大得多的建筑，高耸入寒冷的天空，可达 40 米。",
+   "spk": ""
+  },
+  {
+   "s": 943.21,
+   "e": 947.51,
+   "en": "Most consist of timber frames that rest on stone blocks.",
+   "zh": "大多数由搁在石块上的木框架构成。",
+   "spk": ""
+  },
+  {
+   "s": 948.19,
+   "e": 950.91,
+   "en": "This means that they have no foundations.",
+   "zh": "这意味着它们没有地基。",
+   "spk": ""
+  },
+  {
+   "s": 952.06,
+   "e": 962.38,
+   "en": "Although many of the churches appear from the outside to be complex structures, They normally feature only a single story, but numerous different roof levels.",
+   "zh": "虽然许多教堂从外面看结构复杂，但它们通常只有一层，只是屋顶层次繁多。",
+   "spk": ""
+  },
+  {
+   "s": 963.26,
+   "e": 971.02,
+   "en": "Staff from the Norwegian Government have carried out conservation work on ten of the churches over the past two years.",
+   "zh": "挪威政府的工作人员在过去两年里对其中十座教堂进行了保护工作。",
+   "spk": ""
+  },
+  {
+   "s": 971.75,
+   "e": 976.07,
+   "en": "Most of these churches date from between the 12th and 14th centuries.",
+   "zh": "这些教堂大多建于 12 至 14 世纪之间。",
+   "spk": ""
+  },
+  {
+   "s": 976.81,
+   "e": 979.69,
+   "en": "Other churches were conserved in previous years.",
+   "zh": "其他教堂则是在往年完成保护的。",
+   "spk": ""
+  },
+  {
+   "s": 979.69,
+   "e": 986.37,
+   "en": "So far, specialists have worked to add preservative materials to the church's exteriors.",
+   "zh": "到目前为止，专家们一直在为教堂外部添加防护材料。",
+   "spk": ""
+  },
+  {
+   "s": 987.13,
+   "e": 992.61,
+   "en": "They also replaced rotting roofs and halted the sinking of the churches into the ground.",
+   "zh": "他们还更换了腐朽的屋顶，并阻止了教堂向地下下沉。",
+   "spk": ""
+  },
+  {
+   "s": 993.43,
+   "e": 1001.15,
+   "en": "In two cases, huge machines have been used to lift the buildings up to 30 cm into the air.",
+   "zh": "在其中两个案例中，人们动用了大型机械把建筑抬升到离地 30 厘米的空中。",
+   "spk": ""
+  },
+  {
+   "s": 1001.75,
+   "e": 1008.03,
+   "en": "This was accomplished so that the team could examine and repair the church's original medieval stone blocks.",
+   "zh": "这样做是为了让团队能够检查并修复教堂原有的中世纪石块。",
+   "spk": ""
+  },
+  {
+   "s": 1008.03,
+   "e": 1015.49,
+   "en": "The team plans to return to around a dozen of the buildings to assess progress and consider further action.",
+   "zh": "该团队计划重返大约十几座建筑，评估进展并考虑进一步行动。",
+   "spk": ""
+  },
+  {
+   "s": 1016.52,
+   "e": 1022.24,
+   "en": "The earliest three standing wooden church was probably built in Norway in around 1080.",
+   "zh": "现存最早的三座木制教堂可能建于 1080 年前后的挪威。",
+   "spk": ""
+  },
+  {
+   "s": 1022.94,
+   "e": 1027.94,
+   "en": "However, the largest known wooden churches were built from the 1130s onwards.",
+   "zh": "不过，已知最大的木制教堂是从 1130 年代起建造的。",
+   "spk": ""
+  },
+  {
+   "s": 1028.84,
+   "e": 1038.42,
+   "en": "This period was one of inter -elite rivalry, in which nobles sought to increase their influence excellence by funding the construction of churches and other buildings.",
+   "zh": "这一时期是精英之间相互竞争的时期，贵族们试图通过资助建造教堂和其他建筑来扩大自己的影响力。",
+   "spk": ""
+  },
+  {
+   "s": 1039.32,
+   "e": 1051.88,
+   "en": "The reason for constructing the buildings from wood is probably that ideally proportioned straight and slender timber was available in large quantities in Scandinavia's vast pine forests.",
+   "zh": "用木头建造这些建筑的原因，可能是斯堪的纳维亚广袤的松林中大量出产比例匀称、笔直修长的木材。",
+   "spk": ""
+  },
+  {
+   "s": 1052.93,
+   "e": 1059.79,
+   "en": "As wood was so plentiful, it was cheaper to use than the stone used in the buildings of other European cultures.",
+   "zh": "由于木材极为丰富，使用木材比使用其他欧洲文化建筑中的石材更便宜。",
+   "spk": ""
+  },
+  {
+   "s": 1059.79,
+   "e": 1070.93,
+   "en": "The area's shipbuilding tradition, partly established by the Vikings, also meant that sophisticated carpentry was a major aspect of the local culture.",
+   "zh": "该地区部分由维京人建立的造船传统，也意味着精湛的木工技艺是当地文化的一个重要方面。",
+   "spk": ""
+  },
+  {
+   "s": 1071.71,
+   "e": 1081.31,
+   "en": "The complex style of the medieval wooden church carvings and the skills used to make them almost certainly to arrive from the ancient Viking tradition.",
+   "zh": "中世纪木制教堂雕刻的复杂风格及其制作技艺，几乎可以肯定源自古老的维京传统。",
+   "spk": ""
+  },
+  {
+   "s": 1081.31,
+   "e": 1087.56,
+   "en": "Question 16 -18 are based on the recording you have just heard.",
+   "zh": "第 16 至第 18 题基于你刚才听到的录音。",
+   "spk": ""
+  },
+  {
+   "s": 1088.98,
+   "e": 1094.12,
+   "en": "Question 16, what does the speakers say about the Viking wooden churches?",
+   "zh": "第 16 题。说话人如何评价维京木制教堂？",
+   "spk": ""
+  },
+  {
+   "s": 1107.73,
+   "e": 1113.37,
+   "en": "Question 17, what is special about most of the Viking wooden churches?",
+   "zh": "第 17 题。大多数维京木制教堂有什么特别之处？",
+   "spk": ""
+  },
+  {
+   "s": 1127.0,
+   "e": 1131.98,
+   "en": "Question 18, why were the Viking churches constructed from wood?",
+   "zh": "第 18 题。维京教堂为什么用木头建造？",
+   "spk": ""
+  },
+  {
+   "s": 1145.7,
+   "e": 1153.87,
+   "en": "In last week's lecture, we discussed the characteristics of the newly born offspring of several mammals.",
+   "zh": "在上周的讲座中，我们讨论了几种哺乳动物新生幼崽的特征。",
+   "spk": ""
+  },
+  {
+   "s": 1154.71,
+   "e": 1162.37,
+   "en": "You probably remember that human infants are less developed physically than other mammals of the same age.",
+   "zh": "你们可能还记得，人类婴儿在身体发育上不如同龄的其他哺乳动物。",
+   "spk": ""
+  },
+  {
+   "s": 1163.17,
+   "e": 1172.39,
+   "en": "But in today's lecture, we'll look at three very interesting studies that hint at the surprising abilities of human babies.",
+   "zh": "但在今天的讲座中，我们将看看三项非常有趣的研究，它们暗示了人类婴儿令人惊讶的能力。",
+   "spk": ""
+  },
+  {
+   "s": 1172.39,
+   "e": 1185.73,
+   "en": "In the first study, three -year -olds watched two videos shown side by side, each featuring a different researcher, one of whom they'd met once, two years earlier.",
+   "zh": "在第一项研究中，三岁儿童观看了并排播放的两段视频，每段视频里都有一位不同的研究人员，其中一位他们在两年前见过一次。",
+   "spk": ""
+  },
+  {
+   "s": 1186.51,
+   "e": 1191.91,
+   "en": "The children spent longer watching the video showing the researcher they hadn't met.",
+   "zh": "孩子们花更长时间观看那段他们没见过的研究人员的视频。",
+   "spk": ""
+  },
+  {
+   "s": 1192.55,
+   "e": 1199.87,
+   "en": "This is consistent with young children's usual tendency to look longer at things that aren't familiar.",
+   "zh": "这与幼儿通常对不熟悉的事物注视更久的倾向一致。",
+   "spk": ""
+  },
+  {
+   "s": 1200.85,
+   "e": 1202.67,
+   "en": "And really, this is amazing.",
+   "zh": "而这确实令人惊叹。",
+   "spk": ""
+  },
+  {
+   "s": 1203.49,
+   "e": 1211.33,
+   "en": "It suggests the children remembered the researcher they'd met just one time when they were only one -year -olds.",
+   "zh": "这表明，孩子们还记得他们在一岁多时只见过一次的那位研究人员。",
+   "spk": ""
+  },
+  {
+   "s": 1211.93,
+   "e": 1223.13,
+   "en": "Of course, as most of us forget memories from our first few years as we grow older, these early, long -term memories will likely be lost in subsequent years.",
+   "zh": "当然，由于我们大多数人在长大后都会忘记最初几年的记忆，这些早期的长期记忆很可能在随后的岁月里消失。",
+   "spk": ""
+  },
+  {
+   "s": 1224.15,
+   "e": 1226.17,
+   "en": "Our second study is about music.",
+   "zh": "我们的第二项研究是关于音乐的。",
+   "spk": ""
+  },
+  {
+   "s": 1226.87,
+   "e": 1234.05,
+   "en": "For this study, researchers played music to babies through speakers located on either side of a human face.",
+   "zh": "在这项研究中，研究人员通过位于一张人脸两侧的扬声器给婴儿播放音乐。",
+   "spk": ""
+  },
+  {
+   "s": 1234.97,
+   "e": 1239.69,
+   "en": "They waited until the babies got bored and averted their gaze from the face.",
+   "zh": "他们等到婴儿感到无聊、把目光从人脸上移开。",
+   "spk": ""
+  },
+  {
+   "s": 1240.72,
+   "e": 1246.78,
+   "en": "And then they changed the mood of the music, either from sad to happy or the other way around.",
+   "zh": "然后他们改变音乐的情绪，要么从悲伤变为快乐，要么反过来。",
+   "spk": ""
+  },
+  {
+   "s": 1247.68,
+   "e": 1260.54,
+   "en": "This mood switch made no difference to the three -month -olds, but for the nine -month -olds, fields, it was enough to renew their interest, and they started looking again in the direction of the face.",
+   "zh": "这种情绪转换对三个月大的婴儿没有影响，但对九个月大的婴儿来说，足以重新引起他们的兴趣，他们又开始朝人脸的方向看。",
+   "spk": ""
+  },
+  {
+   "s": 1261.59,
+   "e": 1268.71,
+   "en": "This suggests that babies of that age can tell the difference between a happy melody and a sad tune.",
+   "zh": "这表明这个年龄的婴儿能够分辨欢快的旋律和悲伤的曲调。",
+   "spk": ""
+  },
+  {
+   "s": 1269.99,
+   "e": 1275.01,
+   "en": "Our final study is from 1980, but it's still relevant today.",
+   "zh": "我们的最后一项研究来自 1980 年，但今天依然具有现实意义。",
+   "spk": ""
+  },
+  {
+   "s": 1275.65,
+   "e": 1282.49,
+   "en": "In fact, it's one of the most famous pieces of research about infant emotion ever published.",
+   "zh": "事实上，它是有史以来发表的关于婴儿情绪最著名的研究之一。",
+   "spk": ""
+  },
+  {
+   "s": 1283.13,
+   "e": 1289.81,
+   "en": "The study involved ordinary adults watching video clips of babies nine months or younger.",
+   "zh": "该研究让普通成年人观看九个月或更小婴儿的视频片段。",
+   "spk": ""
+  },
+  {
+   "s": 1290.71,
+   "e": 1302.31,
+   "en": "In the video clips, the babies made various facial expressions in response to real -life events, including playful interactions and painful ones.",
+   "zh": "在这些视频片段中，婴儿针对现实生活中的事件做出各种面部表情，包括嬉戏互动和疼痛的事件。",
+   "spk": ""
+  },
+  {
+   "s": 1303.11,
+   "e": 1310.11,
+   "en": "The adult observers were able to reliably discern an assortment of emotions on the babies' faces.",
+   "zh": "成年观察者能够可靠地辨别出婴儿脸上的各种情绪。",
+   "spk": ""
+  },
+  {
+   "s": 1310.11,
+   "e": 1320.45,
+   "en": "These emotions included interest, joy, surprise, sadness, anger, disgust, contempt, and fear.",
+   "zh": "这些情绪包括兴趣、喜悦、惊讶、悲伤、愤怒、厌恶、轻蔑和恐惧。",
+   "spk": ""
+  },
+  {
+   "s": 1321.49,
+   "e": 1325.63,
+   "en": "Next week we'll be looking at this last study more closely.",
+   "zh": "下周我们将更仔细地研究最后这项研究。",
+   "spk": ""
+  },
+  {
+   "s": 1326.39,
+   "e": 1336.71,
+   "en": "In fact, we will be viewing some of the video clips from that study and to gather, see how well we do in discerning the baby's emotions.",
+   "zh": "事实上，我们会观看那项研究中的一些视频片段，一起看看我们在辨别婴儿情绪方面做得如何。",
+   "spk": ""
+  },
+  {
+   "s": 1336.71,
+   "e": 1342.66,
+   "en": "Questions 19 -21 are based on the recording you have just heard.",
+   "zh": "第 19 至第 21 题基于你刚才听到的录音。",
+   "spk": ""
+  },
+  {
+   "s": 1343.57,
+   "e": 1348.25,
+   "en": "Question 19, what are the three interesting studies about?",
+   "zh": "第 19 题。这三项有趣的研究是关于什么的？",
+   "spk": ""
+  },
+  {
+   "s": 1361.34,
+   "e": 1367.88,
+   "en": "Question 20, what does the second study find about 9 -month -old babies?",
+   "zh": "第 20 题。第二项研究对九个月大的婴儿有什么发现？",
+   "spk": ""
+  },
+  {
+   "s": 1381.29,
+   "e": 1387.09,
+   "en": "Question 21, what is the 1980 study about recording",
+   "zh": "第 21 题。那项 1980 年的研究是关于什么的？",
+   "spk": ""
+  },
+  {
+   "s": 1400.35,
+   "e": 1405.56,
+   "en": "Today, I'd like to talk about the dangers of being too collaborative.",
+   "zh": "今天，我想谈谈过度协作的危险。",
+   "spk": ""
+  },
+  {
+   "s": 1407.09,
+   "e": 1410.75,
+   "en": "Being a good team player is an essential skill in our modern workplace.",
+   "zh": "在现代职场中，做一名优秀的团队成员是一项必备技能。",
+   "spk": ""
+  },
+  {
+   "s": 1411.71,
+   "e": 1418.65,
+   "en": "The ability to work well with others and collaborate on projects is a sought after ability in nearly every position.",
+   "zh": "与他人良好合作并协作完成项目的能力，几乎是每个职位都看重的。",
+   "spk": ""
+  },
+  {
+   "s": 1419.37,
+   "e": 1427.31,
+   "en": "However, placing too much emphasis on being a good team player can negatively affect your career growth.",
+   "zh": "然而，过分强调做一名优秀的团队成员，会对你的职业成长产生负面影响。",
+   "spk": ""
+  },
+  {
+   "s": 1428.59,
+   "e": 1431.47,
+   "en": "Don't be overly focused on gaining consensus.",
+   "zh": "不要过度专注于达成共识。",
+   "spk": ""
+  },
+  {
+   "s": 1432.47,
+   "e": 1435.69,
+   "en": "Don't be too concerned with the opinions of others.",
+   "zh": "不要太在意别人的看法。",
+   "spk": ""
+  },
+  {
+   "s": 1436.37,
+   "e": 1444.09,
+   "en": "This can hinder your ability to make decisions, speak up and gain recognition for your individual skills and strengths.",
+   "zh": "这会妨碍你做决定、表达意见，以及让你的个人技能和长处获得认可。",
+   "spk": ""
+  },
+  {
+   "s": 1445.4,
+   "e": 1460.7,
+   "en": "Some people are too subordinate to others' opinions, too focused on decision consensus, too silent about their own points of view, too agreeable to take things on when they don't have time or energy.",
+   "zh": "有些人过于顺从他人的意见，过于专注于决策共识，对自己的观点过于沉默，在没有时间或精力时也过于随和地揽下事情。",
+   "spk": ""
+  },
+  {
+   "s": 1461.6,
+   "e": 1471.32,
+   "en": "This leads to building a brand of under -confident, submissive, low -impact, non -leaders, and hampers their growth and career advancement.",
+   "zh": "这会塑造出一种缺乏自信、顺从、影响力低、非领导者的形象，并阻碍他们的成长和职业发展。",
+   "spk": ""
+  },
+  {
+   "s": 1472.6,
+   "e": 1479.56,
+   "en": "Collaboration certainly makes your individual competencies and contributions more difficult for outsiders to identify.",
+   "zh": "协作确实会让外人更难识别你的个人能力和贡献。",
+   "spk": ""
+  },
+  {
+   "s": 1480.38,
+   "e": 1484.24,
+   "en": "Collaborative projects mean you're sharing the spotlight like with others.",
+   "zh": "协作项目意味着你要与他人分享聚光灯。",
+   "spk": ""
+  },
+  {
+   "s": 1485.04,
+   "e": 1490.44,
+   "en": "Outsiders may then find it difficult to determine your contributions and strengths.",
+   "zh": "外人可能会因此难以判断你的贡献和长处。",
+   "spk": ""
+  },
+  {
+   "s": 1491.27,
+   "e": 1495.33,
+   "en": "This may end up costing you opportunity for promotions or pay raises.",
+   "zh": "这最终可能让你失去晋升或加薪的机会。",
+   "spk": ""
+  },
+  {
+   "s": 1496.34,
+   "e": 1498.3,
+   "en": "You certainly shouldn't ditch teamwork.",
+   "zh": "你当然不应该抛弃团队合作。",
+   "spk": ""
+  },
+  {
+   "s": 1499.12,
+   "e": 1503.12,
+   "en": "But how can you avoid the hazards of being an over -collaborator?",
+   "zh": "但如何避免成为过度协作者的隐患呢？",
+   "spk": ""
+  },
+  {
+   "s": 1503.89,
+   "e": 1506.57,
+   "en": "Working in a team can have huge benefits.",
+   "zh": "团队合作能带来巨大的好处。",
+   "spk": ""
+  },
+  {
+   "s": 1507.51,
+   "e": 1511.77,
+   "en": "Your team may have repeated successes and often gain recognition.",
+   "zh": "你的团队可能屡获成功，并常常获得认可。",
+   "spk": ""
+  },
+  {
+   "s": 1511.77,
+   "e": 1517.91,
+   "en": "You'll then have more opportunities to expand your professional network than if you worked alone.",
+   "zh": "那样你就会有比独自工作时更多的机会来拓展职业人脉。",
+   "spk": ""
+  },
+  {
+   "s": 1518.59,
+   "e": 1531.31,
+   "en": "However, finding a balance between team efforts and individual projects that give you independent recognition is important for making a name for yourself and providing opportunities for advancement.",
+   "zh": "然而，在团队努力与能让你获得独立认可的个人项目之间找到平衡，对于树立个人名声和获得晋升机会都很重要。",
+   "spk": ""
+  },
+  {
+   "s": 1532.42,
+   "e": 1535.16,
+   "en": "Be selective in who you work with.",
+   "zh": "要有选择地挑选合作对象。",
+   "spk": ""
+  },
+  {
+   "s": 1535.16,
+   "e": 1541.02,
+   "en": "This will maximize the benefits and minimize the downsides of being a team player.",
+   "zh": "这会让团队成员身份的好处最大化、不利之处最小化。",
+   "spk": ""
+  },
+  {
+   "s": 1541.62,
+   "e": 1544.84,
+   "en": "Collaborate with people who have complementary expertise.",
+   "zh": "与拥有互补专长的人合作。",
+   "spk": ""
+  },
+  {
+   "s": 1545.4,
+   "e": 1549.18,
+   "en": "Select projects where there's potential for mutual benefit.",
+   "zh": "选择那些有互利潜力的项目。",
+   "spk": ""
+  },
+  {
+   "s": 1550.02,
+   "e": 1555.96,
+   "en": "Perhaps you're bringing your unique knowledge and getting access to someone else's professional network.",
+   "zh": "也许你能带来自己独特的知识，并接触到别人的职业人脉。",
+   "spk": ""
+  },
+  {
+   "s": 1556.76,
+   "e": 1560.5,
+   "en": "Or maybe you're able to learn a new skill by working with someone.",
+   "zh": "又或者，你可以通过与某人合作学到一项新技能。",
+   "spk": ""
+  },
+  {
+   "s": 1561.07,
+   "e": 1567.57,
+   "en": "Seek out your teammates purposefully rather than jumping on every new group project opportunity.",
+   "zh": "要有目的地寻找队友，而不是抓住每一个新的团队项目机会。",
+   "spk": ""
+  },
+  {
+   "s": 1568.55,
+   "e": 1574.07,
+   "en": "When we are too collaborative, we want everyone to agree with a decision before we proceed.",
+   "zh": "当我们过度协作时，我们希望每个人在推进之前都同意某项决定。",
+   "spk": ""
+  },
+  {
+   "s": 1574.95,
+   "e": 1580.37,
+   "en": "This can create unnecessary delays as you hold meetings trying to achieve a consensus.",
+   "zh": "这会造成不必要的延误，因为你要不断开会试图达成共识。",
+   "spk": ""
+  },
+  {
+   "s": 1581.23,
+   "e": 1592.47,
+   "en": "It's fine to be collaborative when seeking input, but put a deadline on the input stage and arrive at a decision, even if it's a decision that doesn't have consensus.",
+   "zh": "在征求意见时保持协作是好的，但要给征求意见阶段设定期限并做出决定，即使这个决定并未达成共识。",
+   "spk": ""
+  },
+  {
+   "s": 1593.87,
+   "e": 1599.15,
+   "en": "Questions 22 -25 are based on the recording you have just heard.",
+   "zh": "第 22 至第 25 题基于你刚才听到的录音。",
+   "spk": ""
+  },
+  {
+   "s": 1600.47,
+   "e": 1605.91,
+   "en": "Question 22. What does the speaker say about being over -collaborative?",
+   "zh": "第 22 题。说话人如何评价过度协作？",
+   "spk": ""
+  },
+  {
+   "s": 1619.27,
+   "e": 1626.11,
+   "en": "Question 23. What does the speaker say about people engaged in collaborative projects?",
+   "zh": "第 23 题。说话人如何评价参与协作项目的人？",
+   "spk": ""
+  },
+  {
+   "s": 1626.11,
+   "e": 1644.9,
+   "en": "Question. How do people benefit from working in a team?",
+   "zh": "第 24 题。人们如何从团队合作中受益？",
+   "spk": ""
+  },
+  {
+   "s": 1658.62,
+   "e": 1665.88,
+   "en": "Question 25. Why is it undesirable to spend too much time trying to reach consensus?",
+   "zh": "第 25 题。为什么花太多时间试图达成共识是不可取的？",
+   "spk": ""
+  },
+  {
+   "s": 1665.88,
+   "e": 1667.4,
+   "en": "This",
+   "zh": "这是",
+   "spk": ""
+  },
+  {
+   "s": 1679.82,
+   "e": 1682.08,
+   "en": "is the end of listening comprehension.",
+   "zh": "听力理解部分到此结束。",
+   "spk": ""
+  }
+ ],
+ "zhSource": "llm-reviewed"
+}

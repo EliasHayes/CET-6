@@ -1,0 +1,1377 @@
+{
+ "id": "2021-12-1",
+ "title": "2021年12月 六级听力 第1套",
+ "audio": "audio/2021-12-1.mp3",
+ "duration": 1573.85,
+ "source": "asr",
+ "model": "base.en",
+ "created": "2026-12-29T16:49:15",
+ "segments": [
+  {
+   "s": 0.75,
+   "e": 7.27,
+   "en": "College English Test Band 6, Part 2, Listening comprehension, Section A, Directions.",
+   "zh": "大学英语六级考试，第二部分，听力理解，Section A，指令。",
+   "spk": ""
+  },
+  {
+   "s": 8.33,
+   "e": 32.61,
+   "en": "In this section, you'll hear two long conversations. At the end of each conversation, you'll hear four questions. Both the conversation and the questions will be spoken only once. After you hear a question, you must choose the best answer from the four choices marked, A, B, C and Then, mark the corresponding letter on answer sheet one with a single line through the centre.",
+   "zh": "在本部分中，你将听到两段长对话。每段对话结束后，你将听到四个问题。对话和问题都只读一遍。听完每个问题后，你必须从标有 A、B、C、D 的四个选项中选出最佳答案，然后在答题卡 1 上用一条横线划过相应字母。",
+   "spk": ""
+  },
+  {
+   "s": 33.81,
+   "e": 34.93,
+   "en": "Conversation one.",
+   "zh": "对话一。",
+   "spk": ""
+  },
+  {
+   "s": 35.79,
+   "e": 36.45,
+   "en": "Hi David.",
+   "zh": "嗨，大卫。",
+   "spk": ""
+  },
+  {
+   "s": 37.07,
+   "e": 39.73,
+   "en": "I haven't seen you in class for almost two weeks.",
+   "zh": "我差不多两周没在课上见到你了。",
+   "spk": ""
+  },
+  {
+   "s": 40.31,
+   "e": 43.35,
+   "en": "We thought you had disappeared on holiday early or something.",
+   "zh": "我们还以为你提前去度假了或者什么的。",
+   "spk": ""
+  },
+  {
+   "s": 43.89,
+   "e": 44.45,
+   "en": "Hi Sarah.",
+   "zh": "嗨，萨拉。",
+   "spk": ""
+  },
+  {
+   "s": 45.07,
+   "e": 47.61,
+   "en": "Well, it's a bit of a long story, I'm afraid.",
+   "zh": "嗯，恐怕说来话长。",
+   "spk": ""
+  },
+  {
+   "s": 48.11,
+   "e": 54.99,
+   "en": "I got a throat infection last week and had to go to the hospital to get some antibiotics as I really wasn't getting any better.",
+   "zh": "我上周得了咽喉感染，不得不去医院开些抗生素，因为我实在一点也没好转。",
+   "spk": ""
+  },
+  {
+   "s": 54.99,
+   "e": 59.45,
+   "en": "Oh yeah, there have been so many viruses going around this winter.",
+   "zh": "哦，是啊，这个冬天有太多病毒在流行。",
+   "spk": ""
+  },
+  {
+   "s": 60.01,
+   "e": 62.95,
+   "en": "The weather has been so awful for the last few weeks.",
+   "zh": "过去几周天气一直很糟糕。",
+   "spk": ""
+  },
+  {
+   "s": 63.61,
+   "e": 73.97,
+   "en": "And, on the way back from the hospital, I slipped on some ice and felt, and then had to go to the hospital to get an X -ray because I basically thought I'd broken my wrist.",
+   "zh": "而且，从医院回来的路上，我在冰上滑了一跤摔倒了，然后不得不又去医院拍 X 光，因为我基本上以为自己摔断了手腕。",
+   "spk": ""
+  },
+  {
+   "s": 74.67,
+   "e": 80.05,
+   "en": "Although thankfully, it's not broken, but I need to be careful with it for the next few weeks.",
+   "zh": "好在并没有骨折，但接下来几周我得小心着点。",
+   "spk": ""
+  },
+  {
+   "s": 80.61,
+   "e": 82.29,
+   "en": "Oh, that's too bad.",
+   "zh": "哦，那太糟了。",
+   "spk": ""
+  },
+  {
+   "s": 82.89,
+   "e": 83.79,
+   "en": "How unfortunate.",
+   "zh": "真不走运。",
+   "spk": ""
+  },
+  {
+   "s": 83.79,
+   "e": 96.93,
+   "en": "To make things worse, I managed to fall right in front of four girls from the 9th grade, so it was utterly humiliated, plus the laptop in my bag was broken too.",
+   "zh": "更糟的是，我正好摔在九年级四个女生面前，所以尴尬极了，另外我包里的笔记本电脑也摔坏了。",
+   "spk": ""
+  },
+  {
+   "s": 97.57,
+   "e": 99.45,
+   "en": "Now what a complete catastrophe.",
+   "zh": "真是一场彻头彻尾的灾难。",
+   "spk": ""
+  },
+  {
+   "s": 100.33,
+   "e": 102.01,
+   "en": "Is the laptop still under warranty?",
+   "zh": "那台笔记本还在保修期内吗？",
+   "spk": ""
+  },
+  {
+   "s": 102.87,
+   "e": 109.61,
+   "en": "If it is, then you can easily send it back to the manufacturer, and they'll send you a brand new one for free, surely.",
+   "zh": "如果在的话，你可以很容易地把它寄回制造商那里，他们肯定会免费给你寄一台全新的。",
+   "spk": ""
+  },
+  {
+   "s": 109.61,
+   "e": 119.81,
+   "en": "The warranty ran out 3 days before I broke it and all my essays are in there and I need to hand them in before we break for the Christmas holidays.",
+   "zh": "保修期在我摔坏它之前三天就过了，而且我所有的论文都在里面，我得在圣诞假期开始前交上去。",
+   "spk": ""
+  },
+  {
+   "s": 120.43,
+   "e": 125.93,
+   "en": "Listen, I have the number of a really good affordable computer repair shop at home.",
+   "zh": "听着，我家里有一家非常不错又实惠的电脑维修店的电话。",
+   "spk": ""
+  },
+  {
+   "s": 126.49,
+   "e": 130.11,
+   "en": "My dad has used this guy before and he can work miracles.",
+   "zh": "我爸爸以前用过这个人，他能创造奇迹。",
+   "spk": ""
+  },
+  {
+   "s": 130.99,
+   "e": 136.55,
+   "en": "Let's go back to my house and we can call the repair shop and you can have some tea and cookies too.",
+   "zh": "我们回我家吧，可以给维修店打电话，你还能喝点茶、吃些饼干。",
+   "spk": ""
+  },
+  {
+   "s": 136.55,
+   "e": 138.43,
+   "en": "Wow, thanks Sarah.",
+   "zh": "哇，谢谢你，萨拉。",
+   "spk": ""
+  },
+  {
+   "s": 138.79,
+   "e": 139.47,
+   "en": "That would be great.",
+   "zh": "那太好了。",
+   "spk": ""
+  },
+  {
+   "s": 140.01,
+   "e": 144.27,
+   "en": "Let me just call my mom and let her know I'll be home a little bit later.",
+   "zh": "我先给我妈妈打个电话，告诉她我会晚一点回家。",
+   "spk": ""
+  },
+  {
+   "s": 145.24,
+   "e": 149.86,
+   "en": "Questions 1 -4 are based on the conversation you have just heard.",
+   "zh": "第 1 至第 4 题基于你刚才听到的对话。",
+   "spk": ""
+  },
+  {
+   "s": 151.2,
+   "e": 155.28,
+   "en": "Question 1. What did Sarah think David was doing for the last two weeks?",
+   "zh": "第 1 题。萨拉以为大卫过去两周在做什么？",
+   "spk": ""
+  },
+  {
+   "s": 169.05,
+   "e": 173.47,
+   "en": "Question 2. What happened to David on his way back from the hospital?",
+   "zh": "第 2 题。大卫从医院回来的路上发生了什么？",
+   "spk": ""
+  },
+  {
+   "s": 173.47,
+   "e": 191.75,
+   "en": "Question. What does Sarah say they should do with the damaged computer?",
+   "zh": "第 3 题。萨拉说他们应该怎么处理那台损坏的电脑？",
+   "spk": ""
+  },
+  {
+   "s": 205.43,
+   "e": 209.19,
+   "en": "Question 4. What does Sarah say she is going to do?",
+   "zh": "第 4 题。萨拉说她打算做什么？",
+   "spk": ""
+  },
+  {
+   "s": 222.57,
+   "e": 223.73,
+   "en": "Conversation 2.",
+   "zh": "对话二。",
+   "spk": ""
+  },
+  {
+   "s": 224.34,
+   "e": 227.74,
+   "en": "Welcome to this week's episode of BookTalk.",
+   "zh": "欢迎收听本周的《读书会》。",
+   "spk": ""
+  },
+  {
+   "s": 228.46,
+   "e": 235.66,
+   "en": "With me today is Heidi Brown, a historian who has written five critically acclaimed books about military history.",
+   "zh": "今天和我一起的是海蒂·布朗，她是一位历史学家，写过五本广受好评的军事史著作。",
+   "spk": ""
+  },
+  {
+   "s": 236.1,
+   "e": 237.56,
+   "en": "Thanks for having me, John.",
+   "zh": "谢谢你邀请我，约翰。",
+   "spk": ""
+  },
+  {
+   "s": 237.68,
+   "e": 242.76,
+   "en": "I'm so excited to talk about my latest book, which was published last month.",
+   "zh": "我很兴奋能谈谈我上个月出版的最新作品。",
+   "spk": ""
+  },
+  {
+   "s": 243.32,
+   "e": 249.38,
+   "en": "So, this book is a novel, you'll first attempt at that genre, and thus a bit of a departure for you.",
+   "zh": "那么，这本书是一部小说，是你第一次尝试这种体裁，因此对你来说是个不小的转变。",
+   "spk": ""
+  },
+  {
+   "s": 249.74,
+   "e": 256.98,
+   "en": "I'd say it's a major departure, as it's not just a work of fiction, it's set 200 years in the future.",
+   "zh": "我会说这是个重大转变，因为它不只是一部虚构作品，它还设定在 200 年后的未来。",
+   "spk": ""
+  },
+  {
+   "s": 257.62,
+   "e": 259.72,
+   "en": "Right, so how did that happen?",
+   "zh": "对，那么这是怎么发生的呢？",
+   "spk": ""
+  },
+  {
+   "s": 260.14,
+   "e": 269.08,
+   "en": "You spent three decades writing about the past and focusing on the 18th and 19th centuries, countries, and now you're speculating about the future.",
+   "zh": "你花了三十年时间书写过去，专注于 18 和 19 世纪，而现在你在推测未来。",
+   "spk": ""
+  },
+  {
+   "s": 269.66,
+   "e": 281.7,
+   "en": "Well, after years of researching soldiers and chronicling their lives during battle, I just started wondering about other facets of their lives, especially their personal lives.",
+   "zh": "嗯，在多年研究士兵、记录他们在战场上的生活之后，我开始对他们生活的其他方面产生好奇，尤其是他们的个人生活。",
+   "spk": ""
+  },
+  {
+   "s": 282.22,
+   "e": 283.1,
+   "en": "I can see that.",
+   "zh": "我明白。",
+   "spk": ""
+  },
+  {
+   "s": 283.62,
+   "e": 292.36,
+   "en": "Your novel is about soldiers, but it focuses on their relationships, especially the bonds between sons and mothers and men and their wives.",
+   "zh": "你的小说写的是士兵，但聚焦于他们的关系，尤其是儿子与母亲、男人与妻子之间的纽带。",
+   "spk": ""
+  },
+  {
+   "s": 292.36,
+   "e": 298.4,
+   "en": "Yes, that focus came about when I still intended to write another book of history.",
+   "zh": "是的，这个关注点是在我还打算再写一本历史书时产生的。",
+   "spk": ""
+  },
+  {
+   "s": 298.98,
+   "e": 304.44,
+   "en": "I started by researching soldiers actual personal lives, studying their letters home.",
+   "zh": "我一开始是研究士兵真实的个人生活，研读他们寄回家的信。",
+   "spk": ""
+  },
+  {
+   "s": 305.12,
+   "e": 307.8,
+   "en": "So how did that history book become a novel?",
+   "zh": "那么那本历史书是怎么变成小说的呢？",
+   "spk": ""
+  },
+  {
+   "s": 308.26,
+   "e": 319.36,
+   "en": "Well, I realized that the historical record was incomplete, so I'd either have to leave a lot of gaps or make a lot more assumptions than a historian should.",
+   "zh": "嗯，我意识到历史记录并不完整，所以我要么得留下很多空白，要么得做出比历史学家应有的多得多的假设。",
+   "spk": ""
+  },
+  {
+   "s": 319.86,
+   "e": 325.46,
+   "en": "But But why write a novel set in the future when your credentials are perfect for a historical novel?",
+   "zh": "但是，既然你的资历非常适合写历史小说，为什么要把小说设定在未来呢？",
+   "spk": ""
+  },
+  {
+   "s": 326.1,
+   "e": 331.16,
+   "en": "As a historian, any historical novel you write would have a lot of credibility.",
+   "zh": "作为历史学家，你写的任何历史小说都会有很高的可信度。",
+   "spk": ""
+  },
+  {
+   "s": 332.02,
+   "e": 344.04,
+   "en": "I felt too constrained, working with the past, like what I wrote needed to be fact as opposed to fiction, but writing about the future gave me more freedom to imagine, to invent.",
+   "zh": "我觉得在处理过去时受到太多束缚，好像我写的东西必须是事实而不是虚构，而写未来给了我更多想象和创造的自由。",
+   "spk": ""
+  },
+  {
+   "s": 344.04,
+   "e": 349.84,
+   "en": "Well, having read your book, I'm glad you made that choice to move into fiction.",
+   "zh": "嗯，读过你的书之后，我很高兴你做出了转向虚构作品的选择。",
+   "spk": ""
+  },
+  {
+   "s": 350.68,
+   "e": 355.78,
+   "en": "Questions 5 -8 are based on the conversation you have just heard.",
+   "zh": "第 5 至第 8 题基于你刚才听到的对话。",
+   "spk": ""
+  },
+  {
+   "s": 356.82,
+   "e": 360.4,
+   "en": "Question 5. What does the man say about the woman?",
+   "zh": "第 5 题。男士如何评价女士？",
+   "spk": ""
+  },
+  {
+   "s": 373.7,
+   "e": 378.4,
+   "en": "Question 6. What does the woman say about her newly published book?",
+   "zh": "第 6 题。女士如何评价她新出版的书？",
+   "spk": ""
+  },
+  {
+   "s": 392.04,
+   "e": 396.24,
+   "en": "Question 7. What did the woman do before writing her new book?",
+   "zh": "第 7 题。女士在写新书之前做了什么？",
+   "spk": ""
+  },
+  {
+   "s": 409.43,
+   "e": 414.17,
+   "en": "Question 8. What does the woman say about her writing history books?",
+   "zh": "第 8 题。女士如何评价她写历史书这件事？",
+   "spk": ""
+  },
+  {
+   "s": 427.72,
+   "e": 453.56,
+   "en": "Section B, Directions. In this section you'll hear two passages. At the end of each passage you'll hear three or four questions. Both the passage and the questions will be spoken only once. After you hear a question you must choose the best answer from the four choices marked A, B, C and Then mark the corresponding letter on answer sheet 1 with a single line through the center.",
+   "zh": "Section B，指令。在本部分中，你将听到两篇短文。每篇短文结束后，你将听到三到四个问题。短文和问题都只读一遍。听完每个问题后，你必须从标有 A、B、C、D 的四个选项中选出最佳答案，然后在答题卡 1 上用一条横线划过相应字母。",
+   "spk": ""
+  },
+  {
+   "s": 454.61,
+   "e": 455.39,
+   "en": "Passage 1.",
+   "zh": "短文一。",
+   "spk": ""
+  },
+  {
+   "s": 455.99,
+   "e": 466.31,
+   "en": "Whether it's in the hands of animated polar bears or Santa Claus, there's one thing you'll find in nearly all ads for Coca -Cola, the characteristic glass bottle.",
+   "zh": "无论是在动画北极熊还是圣诞老人手中，可口可乐几乎所有的广告里都有一样东西：那个标志性的玻璃瓶。",
+   "spk": ""
+  },
+  {
+   "s": 467.03,
+   "e": 472.41,
+   "en": "Most Americans don't drink soda out of the glass bottles seen in Coke's ads anymore.",
+   "zh": "如今大多数美国人已经不再用可口可乐广告里出现的那种玻璃瓶喝汽水了。",
+   "spk": ""
+  },
+  {
+   "s": 473.15,
+   "e": 479.99,
+   "en": "But this week, the company is celebrating a century of the bottle that's been sold in more than 200 countries.",
+   "zh": "但本周，这家公司正在庆祝这个在 200 多个国家销售的瓶子诞生一百周年。",
+   "spk": ""
+  },
+  {
+   "s": 480.83,
+   "e": 486.61,
+   "en": "Flashback to 1915, when a bottle of Coca -Cola cost just a nickel.",
+   "zh": "让我们回到 1915 年，那时一瓶可口可乐只要五美分。",
+   "spk": ""
+  },
+  {
+   "s": 487.23,
+   "e": 496.13,
+   "en": "As the soft drink gained in popularity, it faced a growing number of competitors, counterfeits even trying to copy Coke's logo.",
+   "zh": "随着这种软饮料越来越受欢迎，它面临越来越多的竞争者，仿冒品甚至试图模仿可口可乐的标志。",
+   "spk": ""
+  },
+  {
+   "s": 496.95,
+   "e": 504.75,
+   "en": "So according to Coca -Cola historian Ted Ryan, the company decided to come up with packaging that couldn't be duplicated.",
+   "zh": "因此，据可口可乐历史学家泰德·瑞安说，公司决定设计一种无法被仿制的包装。",
+   "spk": ""
+  },
+  {
+   "s": 505.29,
+   "e": 508.81,
+   "en": "A product request was sent to eight different glass makers.",
+   "zh": "一份产品需求被发给了八家不同的玻璃制造商。",
+   "spk": ""
+  },
+  {
+   "s": 509.65,
+   "e": 518.49,
+   "en": "Workers at the Root Glass Company got the request and began flipping through the encyclopedia at the local library, Landy Gang Cocoa Seed.",
+   "zh": "鲁特玻璃公司的工人收到需求后，开始翻阅当地图书馆的百科全书，寻找可可豆荚。",
+   "spk": ""
+  },
+  {
+   "s": 519.15,
+   "e": 527.09,
+   "en": "Though Cocoa Seed is not an ingredient of the soda, they designed their bottle based on the seed's shape and large middle.",
+   "zh": "虽然可可豆荚并不是这种汽水的成分，但他们还是根据这种豆荚的形状和宽大的中部设计了瓶子。",
+   "spk": ""
+  },
+  {
+   "s": 527.75,
+   "e": 541.39,
+   "en": "It won over coke executives in Atlanta and would go on to receive its own trademark, spur collections, and earned Coca -Cola an iconic image that made it part of American culture for a century.",
+   "zh": "它赢得了亚特兰大可口可乐高管的青睐，随后获得了自己的商标，催生了收藏热潮，并为可口可乐赢得了一个标志性形象，使它在一个世纪里成为美国文化的一部分。",
+   "spk": ""
+  },
+  {
+   "s": 542.21,
+   "e": 545.79,
+   "en": "It was one hundred years ago this week that the bottle earned a patent.",
+   "zh": "正是在一百年前的本周，这个瓶子获得了专利。",
+   "spk": ""
+  },
+  {
+   "s": 546.41,
+   "e": 550.59,
+   "en": "By World War II, Coke bottle sales had ballooned into billions.",
+   "zh": "到第二次世界大战时，可口可乐瓶的销量已激增至数十亿瓶。",
+   "spk": ""
+  },
+  {
+   "s": 551.57,
+   "e": 561.85,
+   "en": "Americans mostly consumed Coke out of aluminum or plastic today, but the glass bottle remains means a symbol of America that's readily recognized around the world.",
+   "zh": "如今美国人主要用铝罐或塑料瓶喝可乐，但玻璃瓶仍然是美国的一个象征，在全世界都很容易被认出。",
+   "spk": ""
+  },
+  {
+   "s": 562.71,
+   "e": 566.39,
+   "en": "Questions nine to 11 are based on the passage you have just heard.",
+   "zh": "第 9 至第 11 题基于你刚才听到的短文。",
+   "spk": ""
+  },
+  {
+   "s": 567.27,
+   "e": 573.01,
+   "en": "Question nine, what does the passage say appears in almost all ads for Coca -Cola?",
+   "zh": "第 9 题，短文说几乎所有可口可乐广告中都出现了什么？",
+   "spk": ""
+  },
+  {
+   "s": 586.54,
+   "e": 591.86,
+   "en": "Question 10, why did the Coca -Cola company decide to have special packaging designed?",
+   "zh": "第 10 题，可口可乐公司为什么决定设计特殊的包装？",
+   "spk": ""
+  },
+  {
+   "s": 605.62,
+   "e": 611.72,
+   "en": "Question 11, what do we learn about the Coca -Cola bottle or designed by the root glass company.",
+   "zh": "第 11 题，关于鲁特玻璃公司设计的可口可乐瓶，我们了解到什么？",
+   "spk": ""
+  },
+  {
+   "s": 625.25,
+   "e": 625.99,
+   "en": "Passage Two.",
+   "zh": "短文二。",
+   "spk": ""
+  },
+  {
+   "s": 626.82,
+   "e": 632.42,
+   "en": "Research shows that a few moments of conversation with a stranger creates a measurable improvement in mood.",
+   "zh": "研究表明，与陌生人聊上几分钟会让情绪有可测量的改善。",
+   "spk": ""
+  },
+  {
+   "s": 633.08,
+   "e": 637.9,
+   "en": "But most of us are reluctant to start these conversations because we presume the opposite.",
+   "zh": "但我们大多数人不愿意开启这些对话，因为我们预设结果恰恰相反。",
+   "spk": ""
+  },
+  {
+   "s": 639.18,
+   "e": 646.46,
+   "en": "In an experiment, commuters who talk to nearby strangers found their commute more enjoyable than those who didn't.",
+   "zh": "在一项实验中，与附近陌生人交谈的通勤者，比不交谈的人觉得通勤更愉快。",
+   "spk": ""
+  },
+  {
+   "s": 646.9,
+   "e": 651.94,
+   "en": "They were asked to predict whether they'd enjoy the commute more if they conversed with other people.",
+   "zh": "他们被要求预测，如果与他人交谈，通勤是否会更愉快。",
+   "spk": ""
+  },
+  {
+   "s": 652.78,
+   "e": 657.4,
+   "en": "Intriguingly, most expected the more solitary experience to be more pleasurable.",
+   "zh": "耐人寻味的是，大多数人预期更独处的体验会更愉悦。",
+   "spk": ""
+  },
+  {
+   "s": 658.1,
+   "e": 658.74,
+   "en": "Why is this?",
+   "zh": "这是为什么？",
+   "spk": ""
+  },
+  {
+   "s": 659.72,
+   "e": 662.76,
+   "en": "Social anxiety appears to be the problem.",
+   "zh": "社交焦虑似乎是问题所在。",
+   "spk": ""
+  },
+  {
+   "s": 663.32,
+   "e": 671.18,
+   "en": "People's reluctance to start conversations with nearby strangers comes partly from underestimating others' interest in connecting.",
+   "zh": "人们不愿与附近的陌生人开启对话，部分原因是低估了他人建立联系的兴趣。",
+   "spk": ""
+  },
+  {
+   "s": 672.04,
+   "e": 679.12,
+   "en": "The sad thing is that people presume that a near my stranger, doesn't want to converse, and don't start a conversation.",
+   "zh": "可悲的是，人们预设附近的陌生人不想交谈，于是就没有开启对话。",
+   "spk": ""
+  },
+  {
+   "s": 680.14,
+   "e": 687.62,
+   "en": "Only those who forced themselves to chat because it was acquired by the experiment found out what a pleasant experience it could be.",
+   "zh": "只有那些因为实验要求而强迫自己聊天的人，才发现这可能是多么愉快的体验。",
+   "spk": ""
+  },
+  {
+   "s": 688.46,
+   "e": 690.16,
+   "en": "Human beings are social animals.",
+   "zh": "人类是社会性动物。",
+   "spk": ""
+  },
+  {
+   "s": 691.1,
+   "e": 694.66,
+   "en": "Those who misunderstand the impact of social interactions may not.",
+   "zh": "那些误解社交互动影响的人，可能不会。",
+   "spk": ""
+  },
+  {
+   "s": 695.38,
+   "e": 698.34,
+   "en": "In some context, be social enough for their own well -being.",
+   "zh": "在某些情境下，为了自己的幸福感而足够善于社交。",
+   "spk": ""
+  },
+  {
+   "s": 699.28,
+   "e": 701.66,
+   "en": "You should be chatting with the strangers you encounter.",
+   "zh": "你应该和你遇到的陌生人聊天。",
+   "spk": ""
+  },
+  {
+   "s": 702.46,
+   "e": 706.06,
+   "en": "You may occasionally have a negative encounter that might stick in your memory.",
+   "zh": "你偶尔可能会遇到一次不愉快的经历，它会留在你的记忆里。",
+   "spk": ""
+  },
+  {
+   "s": 706.62,
+   "e": 716.08,
+   "en": "This is because the human brain is biased to dwell on negative events, but starting conversations with strangers is still well worth the risk of rejection.",
+   "zh": "这是因为人脑倾向于纠结负面事件，但与陌生人开启对话仍然值得冒被拒绝的风险。",
+   "spk": ""
+  },
+  {
+   "s": 717.31,
+   "e": 721.93,
+   "en": "It may surprise you that conversing with strangers will make them happier too.",
+   "zh": "也许会让你惊讶的是，与陌生人交谈也会让他们更快乐。",
+   "spk": ""
+  },
+  {
+   "s": 722.63,
+   "e": 724.93,
+   "en": "The pleasure of connection seems contagious.",
+   "zh": "联结的愉悦似乎具有传染性。",
+   "spk": ""
+  },
+  {
+   "s": 725.91,
+   "e": 732.23,
+   "en": "People who are talked too have equally positive experiences experiences as those who initiate a conversation.",
+   "zh": "被搭话的人与主动开启对话的人一样有同样积极的体验。",
+   "spk": ""
+  },
+  {
+   "s": 733.17,
+   "e": 737.95,
+   "en": "Questions 12 to 15 are based on the passage you have just heard.",
+   "zh": "第 12 至第 15 题基于你刚才听到的短文。",
+   "spk": ""
+  },
+  {
+   "s": 739.24,
+   "e": 744.1,
+   "en": "Question 12, what does research show about a conversation between strangers?",
+   "zh": "第 12 题，研究表明陌生人之间的对话有什么作用？",
+   "spk": ""
+  },
+  {
+   "s": 758.02,
+   "e": 763.14,
+   "en": "Question 13, what prevents people from starting a conversation with strangers?",
+   "zh": "第 13 题，是什么阻碍了人们与陌生人开启对话？",
+   "spk": ""
+  },
+  {
+   "s": 777.0,
+   "e": 782.56,
+   "en": "Question 14, why does a negative encounter with strangers stick in one's memory?",
+   "zh": "第 14 题，为什么与陌生人的不愉快经历会留在记忆里？",
+   "spk": ""
+  },
+  {
+   "s": 782.56,
+   "e": 801.47,
+   "en": "Question. What does the passage say the pleasure of connection seems to be?",
+   "zh": "第 15 题。短文说联结的愉悦似乎是什么样的？",
+   "spk": ""
+  },
+  {
+   "s": 814.84,
+   "e": 839.5,
+   "en": "Section C, directions. In this section you'll hear three recordings of lectures or talks followed by three or four questions. The recordings will be played only once. After you hear a question you must choose the best answer from the four choices, marked A, B, C and D, then Mark the corresponding letter on answer sheet 1 with a single line through the center.",
+   "zh": "Section C，指令。在本部分中，你将听到三段讲座或谈话的录音，每段后面有三到四个问题。录音只播放一遍。听完每个问题后，你必须从标有 A、B、C、D 的四个选项中选出最佳答案，然后在答题卡 1 上用一条横线划过相应字母。",
+   "spk": ""
+  },
+  {
+   "s": 840.77,
+   "e": 848.24,
+   "en": "Recording 1 The Caribbean islands are divided into two worlds, a rich one and a poor one.",
+   "zh": "录音一。加勒比群岛分为两个世界：一个富有的世界和一个贫穷的世界。",
+   "spk": ""
+  },
+  {
+   "s": 848.74,
+   "e": 852.62,
+   "en": "This tropical region's economy is based mainly on farming.",
+   "zh": "这个热带地区的经济主要以农业为基础。",
+   "spk": ""
+  },
+  {
+   "s": 853.38,
+   "e": 854.76,
+   "en": "Farmers are of two types.",
+   "zh": "农民分为两类。",
+   "spk": ""
+  },
+  {
+   "s": 855.56,
+   "e": 860.0,
+   "en": "One is the plantation owner who may have hundreds of thousands of acres.",
+   "zh": "一类是种植园主，他们可能拥有几十万英亩土地。",
+   "spk": ""
+  },
+  {
+   "s": 860.48,
+   "e": 865.84,
+   "en": "In contrast, the small cultivator is working only a few acres of land.",
+   "zh": "相比之下，小农耕作者只耕种几英亩土地。",
+   "spk": ""
+  },
+  {
+   "s": 866.62,
+   "e": 871.08,
+   "en": "Most visitors, too, the Caribbean are rich, like the plantation owner.",
+   "zh": "大多数到访加勒比地区的游客也都是富人，就像种植园主一样。",
+   "spk": ""
+  },
+  {
+   "s": 871.58,
+   "e": 879.54,
+   "en": "They do not realize, or do not want to realize, that many farm families barely manage to get by on what they grow.",
+   "zh": "他们没有意识到，或者不想意识到，许多农家仅靠自己种的东西勉强维持生计。",
+   "spk": ""
+  },
+  {
+   "s": 880.56,
+   "e": 882.66,
+   "en": "The Caribbean produces many things.",
+   "zh": "加勒比地区出产很多东西。",
+   "spk": ""
+  },
+  {
+   "s": 883.3,
+   "e": 884.74,
+   "en": "Sugar is the main product.",
+   "zh": "糖是主要产品。",
+   "spk": ""
+  },
+  {
+   "s": 884.74,
+   "e": 894.06,
+   "en": "Other export crops are tobacco, coffee, bananas, spices, and citrus fruits, such as orange, lemon, or grapefruit.",
+   "zh": "其他出口作物有烟草、咖啡、香蕉、香料和柑橘类水果，如橙子、柠檬或西柚。",
+   "spk": ""
+  },
+  {
+   "s": 894.72,
+   "e": 899.78,
+   "en": "From the West Indies, also come oil, mineral pitch, and many forest products.",
+   "zh": "西印度群岛还出产石油、矿物沥青和许多林产品。",
+   "spk": ""
+  },
+  {
+   "s": 900.72,
+   "e": 904.04,
+   "en": "Jamaica's aluminum ore supplies are the world's largest.",
+   "zh": "牙买加的铝矿储量居世界首位。",
+   "spk": ""
+  },
+  {
+   "s": 904.62,
+   "e": 907.68,
+   "en": "Oil comes from Trinidad, Aruba, and Caraco.",
+   "zh": "石油来自特立尼达、阿鲁巴和库拉索。",
+   "spk": ""
+  },
+  {
+   "s": 908.34,
+   "e": 912.24,
+   "en": "But for many of the smaller islands, sugar is the only export.",
+   "zh": "但对许多较小的岛屿来说，糖是唯一的出口品。",
+   "spk": ""
+  },
+  {
+   "s": 912.24,
+   "e": 919.22,
+   "en": "rum, a strong alcoholic drink, which is distilled from sugar cane, is also an export.",
+   "zh": "朗姆酒是一种由甘蔗蒸馏而成的烈性酒，也是一种出口品。",
+   "spk": ""
+  },
+  {
+   "s": 920.06,
+   "e": 922.28,
+   "en": "The world's best rum comes from this area.",
+   "zh": "世界上最好的朗姆酒就产自这个地区。",
+   "spk": ""
+  },
+  {
+   "s": 923.12,
+   "e": 930.02,
+   "en": "Local kinds vary from the light rums of Puerto Rico to the heavier darker rums of Barbados and Jamaica.",
+   "zh": "当地的种类各不相同，从波多黎各的清淡朗姆酒，到巴巴多斯和牙买加的更浓、更深色的朗姆酒。",
+   "spk": ""
+  },
+  {
+   "s": 930.88,
+   "e": 938.12,
+   "en": "American tourists enjoy stocking up on inexpensive high -quality Caribbean rum while they are on vacation.",
+   "zh": "美国游客喜欢在度假时囤积价格低廉、品质上乘的加勒比朗姆酒。",
+   "spk": ""
+  },
+  {
+   "s": 939.36,
+   "e": 946.38,
+   "en": "In Caracal, the well -known liquor of that name is made from the thick outer skin of a native orange.",
+   "zh": "在库拉索，那种同名的著名利口酒是用一种本地橙子的厚外皮酿制的。",
+   "spk": ""
+  },
+  {
+   "s": 947.26,
+   "e": 953.06,
+   "en": "Ever since America's colonial days, the Caribbean islands have been favorite places to visit.",
+   "zh": "自美国殖民地时期以来，加勒比群岛一直是人们喜爱造访的地方。",
+   "spk": ""
+  },
+  {
+   "s": 953.72,
+   "e": 956.82,
+   "en": "Since World War II, tourism has increased rapidly.",
+   "zh": "第二次世界大战以来，旅游业迅速发展。",
+   "spk": ""
+  },
+  {
+   "s": 957.64,
+   "e": 969.66,
+   "en": "Because great numbers of people go there, the islanders have built elaborate elaborate resorts, developed harbors and airfields, improved beaches and have expanded sea and air routes.",
+   "zh": "由于去那里的人数众多，岛民们修建了精致的度假村，开发了港口和机场，改善了海滩，并扩展了海空航线。",
+   "spk": ""
+  },
+  {
+   "s": 970.44,
+   "e": 975.62,
+   "en": "Everything is at the resort, hotel, beach, shopping, and recreation.",
+   "zh": "度假村里有了一切：酒店、海滩、购物和娱乐。",
+   "spk": ""
+  },
+  {
+   "s": 976.64,
+   "e": 980.0,
+   "en": "The vacationer never has any reason to explore the island.",
+   "zh": "度假者根本没有理由去探索这座岛。",
+   "spk": ""
+  },
+  {
+   "s": 981.0,
+   "e": 985.24,
+   "en": "As in most places, those who have money live well indeed.",
+   "zh": "和大多数地方一样，有钱人确实生活得很好。",
+   "spk": ""
+  },
+  {
+   "s": 986.04,
+   "e": 993.56,
+   "en": "Those who don't have money live at various levels of poverty, but here the poor greatly outnumber the wealthy.",
+   "zh": "没钱的人生活在不同程度的贫困之中，但在这里穷人远远多于富人。",
+   "spk": ""
+  },
+  {
+   "s": 994.65,
+   "e": 1001.17,
+   "en": "A visitor will find rich people living in apartments or Spanish houses at the seaside or in the countryside.",
+   "zh": "游客会看到富人住在海边或乡间的公寓或西班牙式房子里。",
+   "spk": ""
+  },
+  {
+   "s": 1002.23,
+   "e": 1006.51,
+   "en": "Their servants might include a cook, a maid, and a nurse for the children.",
+   "zh": "他们的佣人可能包括一名厨师、一名女佣和一名照看孩子的保姆。",
+   "spk": ""
+  },
+  {
+   "s": 1007.42,
+   "e": 1010.14,
+   "en": "Most of the people live well below the poverty level.",
+   "zh": "大多数人生活在远低于贫困线的水平。",
+   "spk": ""
+  },
+  {
+   "s": 1010.88,
+   "e": 1013.96,
+   "en": "In towns they live crowded together in tiny houses.",
+   "zh": "在城镇里，他们拥挤地住在狭小的房子中。",
+   "spk": ""
+  },
+  {
+   "s": 1014.82,
+   "e": 1017.58,
+   "en": "Islanders make the best they can of what they have.",
+   "zh": "岛民们尽力利用自己所拥有的东西。",
+   "spk": ""
+  },
+  {
+   "s": 1018.3,
+   "e": 1019.68,
+   "en": "Their homes are quite shabby.",
+   "zh": "他们的住所相当破旧。",
+   "spk": ""
+  },
+  {
+   "s": 1020.24,
+   "e": 1024.12,
+   "en": "Sadly, most tourists never see this side of the Caribbean.",
+   "zh": "可悲的是，大多数游客从未见过加勒比地区的这一面。",
+   "spk": ""
+  },
+  {
+   "s": 1025.39,
+   "e": 1029.13,
+   "en": "Question 16 -18 are based on the recording you have just heard.",
+   "zh": "第 16 至第 18 题基于你刚才听到的录音。",
+   "spk": ""
+  },
+  {
+   "s": 1030.05,
+   "e": 1035.39,
+   "en": "Question 16. What does the speaker say about the economy of the Caribbean islands?",
+   "zh": "第 16 题。说话人如何评价加勒比群岛的经济？",
+   "spk": ""
+  },
+  {
+   "s": 1049.34,
+   "e": 1053.58,
+   "en": "Question 17. What is the main product of the Caribbean islands?",
+   "zh": "第 17 题。加勒比群岛的主要产品是什么？",
+   "spk": ""
+  },
+  {
+   "s": 1067.7,
+   "e": 1073.04,
+   "en": "Question 18. What do we learn about the majority of people in the Caribbean Islands?",
+   "zh": "第 18 题。关于加勒比群岛的大多数人，我们了解到什么？",
+   "spk": ""
+  },
+  {
+   "s": 1086.78,
+   "e": 1087.56,
+   "en": "Recording 2.",
+   "zh": "录音二。",
+   "spk": ""
+  },
+  {
+   "s": 1088.49,
+   "e": 1095.29,
+   "en": "Talk to anyone who is a generation or two older, and they would most likely comment that children are more spoiled these days.",
+   "zh": "和任何年长一两代的人交谈，他们很可能会评论说现在的孩子更被宠坏了。",
+   "spk": ""
+  },
+  {
+   "s": 1096.11,
+   "e": 1107.37,
+   "en": "No one wants to have or be around demanding, selfish and spoiled children, those who get bad tempered or silently brewed when they're not given everything thing they want immediately.",
+   "zh": "没有人想要或愿意待在要求多、自私、被宠坏的孩子身边，那些一旦不能立刻得到想要的一切就发脾气或闷闷不乐的孩子。",
+   "spk": ""
+  },
+  {
+   "s": 1108.81,
+   "e": 1119.15,
+   "en": "Paradoxically, the parents of such children encourage this demanding behaviour in the mistaken belief that by giving their children everything they can, their children will be happy.",
+   "zh": "矛盾的是，这类孩子的父母却在鼓励这种索取行为，他们错误地相信，只要尽可能给孩子一切，孩子就会快乐。",
+   "spk": ""
+  },
+  {
+   "s": 1119.91,
+   "e": 1122.13,
+   "en": "In the short term, perhaps they are right.",
+   "zh": "短期来看，也许他们是对的。",
+   "spk": ""
+  },
+  {
+   "s": 1122.87,
+   "e": 1132.59,
+   "en": "But in the longer term, such children end up lonely, dependent, chronically dissatisfied and resentful of the parents who tried so hard to please them.",
+   "zh": "但从长远来看，这样的孩子最终会孤独、依赖、长期不满，并怨恨那些如此努力讨好他们的父母。",
+   "spk": ""
+  },
+  {
+   "s": 1133.48,
+   "e": 1140.88,
+   "en": "Undoubtedly, parents want to raise happy children, who are confident, capable, and likable, rather than spoiled and miserable.",
+   "zh": "毫无疑问，父母想养育快乐的孩子，他们自信、有能力、讨人喜欢，而不是被宠坏、痛苦不堪。",
+   "spk": ""
+  },
+  {
+   "s": 1141.68,
+   "e": 1153.42,
+   "en": "One factor hindering this is that parents can't, or don't spend enough quality time with their kids, and substitute this deficit with toys, games, gadgets, and the like.",
+   "zh": "阻碍这一目标的一个因素是，父母不能或不愿花足够多的优质时间陪伴孩子，而是用玩具、游戏、电子产品之类的东西来弥补这种缺失。",
+   "spk": ""
+  },
+  {
+   "s": 1154.08,
+   "e": 1158.7,
+   "en": "Rather than getting material things, children need parents devoted attention.",
+   "zh": "比起得到物质的东西，孩子更需要父母全心的关注。",
+   "spk": ""
+  },
+  {
+   "s": 1159.66,
+   "e": 1164.6,
+   "en": "The quantity of time spent together is less important than the content of that time.",
+   "zh": "共处时间的长短不如这段时间的内容重要。",
+   "spk": ""
+  },
+  {
+   "s": 1165.36,
+   "e": 1172.96,
+   "en": "Instead of instantly satisfying their wishes, parents should help them work out a plan to earn things they'd like to have.",
+   "zh": "父母不应立刻满足孩子的愿望，而应帮助他们制定一个计划，通过努力去赢得他们想要的东西。",
+   "spk": ""
+  },
+  {
+   "s": 1173.46,
+   "e": 1177.54,
+   "en": "This teaches them to value their effort as well as what it achieves.",
+   "zh": "这会教会他们珍视自己的努力以及努力所取得的成果。",
+   "spk": ""
+  },
+  {
+   "s": 1178.59,
+   "e": 1180.41,
+   "en": "Allow them to enjoy anticipation.",
+   "zh": "让他们享受期待的过程。",
+   "spk": ""
+  },
+  {
+   "s": 1181.43,
+   "e": 1190.51,
+   "en": "Numerous psychological studies have demonstrated that children who learn to wait for things they desire are more likely to succeed in a number of ways later in life.",
+   "zh": "大量心理学研究表明，学会等待自己渴望之物的孩子，在日后生活的多个方面更有可能成功。",
+   "spk": ""
+  },
+  {
+   "s": 1191.21,
+   "e": 1196.89,
+   "en": "One famous experiment in the 1960s involved three to six -year -old children.",
+   "zh": "20 世纪 60 年代一项著名实验的对象是三到六岁的儿童。",
+   "spk": ""
+  },
+  {
+   "s": 1197.37,
+   "e": 1206.01,
+   "en": "They were given a choice between receiving a small reward, such as a cookie, immediately, or if they waited 15 minutes, they could have two.",
+   "zh": "他们可以选择立刻得到一份小奖励，比如一块饼干，或者如果等 15 分钟，就可以得到两块。",
+   "spk": ""
+  },
+  {
+   "s": 1206.73,
+   "e": 1217.33,
+   "en": "Follow -up studies have found that that those who chose to delay satisfaction are now more academically successful have greater self -worth and even tend to be healthier.",
+   "zh": "后续研究发现，那些选择延迟满足的人，如今在学业上更成功，自我价值感更强，甚至往往更健康。",
+   "spk": ""
+  },
+  {
+   "s": 1218.5,
+   "e": 1225.7,
+   "en": "If they fail, children should be encouraged to keep trying rather than to give up if they really want the desired result.",
+   "zh": "如果孩子失败了，应该鼓励他们继续尝试，而不是在真正想要结果时放弃。",
+   "spk": ""
+  },
+  {
+   "s": 1226.52,
+   "e": 1238.1,
+   "en": "This teaches them how to handle and recover from disappointment, which is associated with greater success and and satisfaction academically, financially and in personal relationships.",
+   "zh": "这会教会他们如何应对并从失望中恢复过来，而这与学业、财务和人际关系上更大的成功和满足感相关。",
+   "spk": ""
+  },
+  {
+   "s": 1239.21,
+   "e": 1245.41,
+   "en": "And lastly, parents should encourage their children to look at life from other points of view as well as their own.",
+   "zh": "最后，父母应该鼓励孩子从他人以及自己的视角来看待生活。",
+   "spk": ""
+  },
+  {
+   "s": 1246.11,
+   "e": 1254.17,
+   "en": "This teaches them to be understanding of and sympathetic towards others, qualities sure to take them a long way in life.",
+   "zh": "这会教会他们理解和同情他人，这些品质必定会让他们在人生中走得更远。",
+   "spk": ""
+  },
+  {
+   "s": 1255.08,
+   "e": 1260.28,
+   "en": "Questions 19 -21 are based on the recording you have just heard.",
+   "zh": "第 19 至第 21 题基于你刚才听到的录音。",
+   "spk": ""
+  },
+  {
+   "s": 1260.28,
+   "e": 1267.42,
+   "en": "Question 19. What will happen to children if they always get immediate satisfaction?",
+   "zh": "第 19 题。如果孩子总是得到即时满足，会发生什么？",
+   "spk": ""
+  },
+  {
+   "s": 1281.36,
+   "e": 1287.4,
+   "en": "Question 20. What may prevent parents from raising confident and capable children?",
+   "zh": "第 20 题。什么可能阻碍父母养育出自信、有能力的孩子？",
+   "spk": ""
+  },
+  {
+   "s": 1300.93,
+   "e": 1306.77,
+   "en": "Question 21. Why should children be encouraged to keep trying when they fail?",
+   "zh": "第 21 题。为什么应该鼓励孩子在失败时继续尝试？",
+   "spk": ""
+  },
+  {
+   "s": 1320.47,
+   "e": 1321.13,
+   "en": "Recording 3.",
+   "zh": "录音三。",
+   "spk": ""
+  },
+  {
+   "s": 1322.0,
+   "e": 1323.9,
+   "en": "It's not hard to mess up an interview.",
+   "zh": "把一场面试搞砸并不难。",
+   "spk": ""
+  },
+  {
+   "s": 1324.62,
+   "e": 1342.92,
+   "en": "Most people feel nervous sitting including a cross from a hiring manager, answering questions that effectively open themselves up for judgment, and your chances of being more carefully considered for the job can quickly go downhill just by saying the wrong thing at the wrong time.",
+   "zh": "大多数人坐在招聘经理对面、回答那些实际上让自己接受评判的问题时都会感到紧张，而只要在错误的时间说错话，你被更认真考虑这份工作的机会就会迅速下滑。",
+   "spk": ""
+  },
+  {
+   "s": 1343.86,
+   "e": 1346.54,
+   "en": "The most obvious thing not to do is complain.",
+   "zh": "最明显的禁忌是抱怨。",
+   "spk": ""
+  },
+  {
+   "s": 1347.62,
+   "e": 1349.36,
+   "en": "Employers want to hire positive people.",
+   "zh": "雇主想雇用积极的人。",
+   "spk": ""
+  },
+  {
+   "s": 1349.86,
+   "e": 1355.82,
+   "en": "Talking about a previous job negatively raises concerns that you might be difficult to manage.",
+   "zh": "负面地谈论上一份工作会引发担忧：你可能难以管理。",
+   "spk": ""
+  },
+  {
+   "s": 1355.82,
+   "e": 1360.98,
+   "en": "or you might be someone that blames management for your own poor performance.",
+   "zh": "或者你可能是那种把自己表现不佳归咎于管理层的人。",
+   "spk": ""
+  },
+  {
+   "s": 1361.94,
+   "e": 1368.54,
+   "en": "Don't say that you've moved around in jobs because you haven't found the right fit or feel that you were not challenged enough.",
+   "zh": "不要说你在不同工作间辗转是因为没找到合适的岗位，或者觉得挑战不够。",
+   "spk": ""
+  },
+  {
+   "s": 1369.24,
+   "e": 1372.94,
+   "en": "Statements like these will make you sound aimless and lost.",
+   "zh": "这类说法会让你听起来漫无目的、迷失方向。",
+   "spk": ""
+  },
+  {
+   "s": 1373.88,
+   "e": 1378.98,
+   "en": "An interviewer may well think, why would this role be any different for you?",
+   "zh": "面试官很可能会想：这个岗位对你来说又会有什么不同呢？",
+   "spk": ""
+  },
+  {
+   "s": 1378.98,
+   "e": 1380.98,
+   "en": "will probably leave here in six months.",
+   "zh": "你大概六个月后就会离开这里。",
+   "spk": ""
+  },
+  {
+   "s": 1380.98,
+   "e": 1385.92,
+   "en": "It also begs the question of what type of relationship you had with your manager.",
+   "zh": "这也会引出另一个问题：你和你的经理关系如何。",
+   "spk": ""
+  },
+  {
+   "s": 1386.96,
+   "e": 1390.8,
+   "en": "It doesn't sound like you had open communication with him or her.",
+   "zh": "听起来你和他或她并没有良好的沟通。",
+   "spk": ""
+  },
+  {
+   "s": 1391.4,
+   "e": 1403.52,
+   "en": "Managers usually love people who can self -sustain and enable growth through taking initiative, who are strong at following through their work and who bring ideas and solutions to the table.",
+   "zh": "经理通常喜欢那些能自我维持、通过主动作为促进成长、善于把工作贯彻到底，并能把想法和解决方案带到桌面上的人。",
+   "spk": ""
+  },
+  {
+   "s": 1404.53,
+   "e": 1412.61,
+   "en": "If you were in a management or leadership position, When discussing your current role, never take all the credit for accomplishments or achievements.",
+   "zh": "如果你曾担任管理或领导职位，在谈论目前的角色时，绝不要把成就或业绩全部归功于自己。",
+   "spk": ""
+  },
+  {
+   "s": 1413.47,
+   "e": 1417.99,
+   "en": "Emphasize your team and how through their talents, your vision was realized.",
+   "zh": "要强调你的团队，以及你的愿景是如何通过他们的才华实现的。",
+   "spk": ""
+  },
+  {
+   "s": 1418.87,
+   "e": 1422.63,
+   "en": "Most successful leaders know that they are only as good as their team.",
+   "zh": "大多数成功的领导者都知道，自己优秀与否取决于团队。",
+   "spk": ""
+  },
+  {
+   "s": 1423.43,
+   "e": 1432.49,
+   "en": "And acknowledging this in an interview will go a long way towards suggesting that you might be the right person for the position you are applying for.",
+   "zh": "在面试中承认这一点，会大大有助于表明你可能就是所申请岗位的合适人选。",
+   "spk": ""
+  },
+  {
+   "s": 1432.49,
+   "e": 1440.45,
+   "en": "Lastly, have a good idea of what your role will be, and try and convey the idea that you're flexible.",
+   "zh": "最后，要对自己的角色有一个好的认识，并努力传达出你很灵活这一想法。",
+   "spk": ""
+  },
+  {
+   "s": 1441.37,
+   "e": 1446.93,
+   "en": "Asking what your role will be suggests you will limit yourself purely to what is expected of you.",
+   "zh": "询问你的角色将是什么，会让人觉得你把自己仅仅局限于别人对你的期待。",
+   "spk": ""
+  },
+  {
+   "s": 1447.73,
+   "e": 1450.75,
+   "en": "In reality, your role is whatever you make of it.",
+   "zh": "实际上，你的角色取决于你如何去塑造它。",
+   "spk": ""
+  },
+  {
+   "s": 1451.31,
+   "e": 1459.07,
+   "en": "This is especially true in small companies, where the ability to adapt and take on new responsibilities is highly valued.",
+   "zh": "在小公司里尤其如此，因为适应能力和承担新责任的能力受到高度重视。",
+   "spk": ""
+  },
+  {
+   "s": 1459.07,
+   "e": 1462.99,
+   "en": "And this is equally important if you're just starting out.",
+   "zh": "如果你刚刚起步，这一点同样重要。",
+   "spk": ""
+  },
+  {
+   "s": 1463.81,
+   "e": 1470.23,
+   "en": "Entry -level interviewees would do well to demonstrate a broad set of skills in most interviews.",
+   "zh": "入门级面试者在大多数面试中最好展示一套广泛的技能。",
+   "spk": ""
+  },
+  {
+   "s": 1471.05,
+   "e": 1473.47,
+   "en": "It's important to have a wide skill set.",
+   "zh": "拥有广泛的技能组合很重要。",
+   "spk": ""
+  },
+  {
+   "s": 1474.19,
+   "e": 1485.09,
+   "en": "As many startups and small companies are moving really fast, employers are looking for candidates that are intelligent and can quickly adapt and excel in a growing company.",
+   "zh": "由于许多初创公司和小公司发展得非常快，雇主正在寻找那些聪明、能迅速适应并在成长中的公司里表现出色的候选人。",
+   "spk": ""
+  },
+  {
+   "s": 1485.09,
+   "e": 1490.72,
+   "en": "Question 22 to 25 are based on the recording you have just heard.",
+   "zh": "第 22 至第 25 题基于你刚才听到的录音。",
+   "spk": ""
+  },
+  {
+   "s": 1491.98,
+   "e": 1498.02,
+   "en": "Question 22. What does the speaker say can easily prevent an interviewee from getting a job?",
+   "zh": "第 22 题。说话人认为什么很容易让面试者得不到工作？",
+   "spk": ""
+  },
+  {
+   "s": 1511.92,
+   "e": 1517.36,
+   "en": "Question 23. What should the interviewee avoid doing in an interview?",
+   "zh": "第 23 题。面试者在面试中应该避免做什么？",
+   "spk": ""
+  },
+  {
+   "s": 1531.16,
+   "e": 1536.5,
+   "en": "Question 24. What kind of employees do companies like to recruit?",
+   "zh": "第 24 题。公司喜欢招聘什么样的员工？",
+   "spk": ""
+  },
+  {
+   "s": 1550.83,
+   "e": 1556.77,
+   "en": "What is especially important for those working in a small company?",
+   "zh": "第 25 题。对在小公司工作的人来说，什么尤其重要？",
+   "spk": ""
+  },
+  {
+   "s": 1570.23,
+   "e": 1572.47,
+   "en": "That's the end of listening comprehension.",
+   "zh": "听力理解部分到此结束。",
+   "spk": ""
+  }
+ ],
+ "zhSource": "llm-reviewed"
+}

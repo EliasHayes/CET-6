@@ -646,16 +646,9 @@
   },
   {
    "s": 590.16,
-   "e": 591.18,
-   "en": "Question",
-   "zh": "第 10 题。",
-   "spk": ""
-  },
-  {
-   "s": 605.11,
    "e": 608.79,
-   "en": "How was the study carried out on 750 participants?",
-   "zh": "这项针对 750 名参与者的研究是如何进行的？",
+   "en": "Question. How was the study carried out on 750 participants?",
+   "zh": "第 10 题。 这项针对 750 名参与者的研究是如何进行的？",
    "spk": ""
   },
   {
@@ -719,13 +712,6 @@
    "e": 710.0,
    "en": "When outdoor air quality is poor, people tend to spend even more time indoors, but outdoor pollution also leads to indoor pollution and people still suffer.",
    "zh": "当室外空气质量差时，人们往往更长时间待在室内，但室外污染也会导致室内污染，人们仍然受害。",
-   "spk": ""
-  },
-  {
-   "s": 710.0,
-   "e": 710.12,
-   "en": "effort.",
-   "zh": "努力。",
    "spk": ""
   },
   {
@@ -1381,16 +1367,9 @@
   },
   {
    "s": 1482.29,
-   "e": 1483.25,
-   "en": "Question",
-   "zh": "第 23 题。",
-   "spk": ""
-  },
-  {
-   "s": 1497.37,
    "e": 1501.45,
-   "en": "What does the speaker say about every single decision we've ever made?",
-   "zh": "说话人说我们做过的每一个决定都怎样？",
+   "en": "Question. What does the speaker say about every single decision we've ever made?",
+   "zh": "第 23 题。 说话人说我们做过的每一个决定都怎样？",
    "spk": ""
   },
   {

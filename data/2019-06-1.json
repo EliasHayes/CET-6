@@ -1,0 +1,1405 @@
+{
+ "id": "2019-06-1",
+ "title": "2019年6月 六级听力 第1套",
+ "audio": "audio/2019-06-1.mp3",
+ "duration": 1653.54,
+ "source": "asr",
+ "model": "base.en",
+ "created": "2026-12-29T16:24:04",
+ "segments": [
+  {
+   "s": 1.84,
+   "e": 10.64,
+   "en": "College English Test, Ban 6, Part 2, Listening Comprehension, Section A, Directions.",
+   "zh": "大学英语六级考试，第二部分，听力理解，Section A，指令。",
+   "spk": ""
+  },
+  {
+   "s": 12.04,
+   "e": 38.85,
+   "en": "In this section, you will hear two long conversations. At the end of each conversation, you will hear four questions. Both the conversation and the questions will be spoken only once. After you hear a question, you must choose the best answer from the four choices marked marked A, B, C, and Then marked the corresponding letter on answer sheet one with a single line through the center.",
+   "zh": "在本部分中，你将听到两段长对话。每段对话结束后，你将听到四个问题。对话和问题都只读一遍。听完每个问题后，你必须从标有 A、B、C、D 的四个选项中选出最佳答案，然后在答题卡 1 上用一条横线划过相应字母。",
+   "spk": ""
+  },
+  {
+   "s": 40.29,
+   "e": 41.33,
+   "en": "Conversation one.",
+   "zh": "对话一。",
+   "spk": ""
+  },
+  {
+   "s": 42.11,
+   "e": 42.53,
+   "en": "Hi.",
+   "zh": "你好。",
+   "spk": ""
+  },
+  {
+   "s": 42.85,
+   "e": 43.61,
+   "en": "My name's Kathy.",
+   "zh": "我叫凯西。",
+   "spk": ""
+  },
+  {
+   "s": 44.15,
+   "e": 45.03,
+   "en": "Nice to meet you.",
+   "zh": "很高兴认识你。",
+   "spk": ""
+  },
+  {
+   "s": 45.45,
+   "e": 46.87,
+   "en": "Nice to meet you too, Kathy.",
+   "zh": "我也很高兴认识你，凯西。",
+   "spk": ""
+  },
+  {
+   "s": 47.59,
+   "e": 48.29,
+   "en": "My name's John.",
+   "zh": "我叫约翰。",
+   "spk": ""
+  },
+  {
+   "s": 49.03,
+   "e": 50.91,
+   "en": "I'm a university friend of the bride.",
+   "zh": "我是新娘的大学同学。",
+   "spk": ""
+  },
+  {
+   "s": 51.79,
+   "e": 52.47,
+   "en": "What about you?",
+   "zh": "你呢？",
+   "spk": ""
+  },
+  {
+   "s": 53.11,
+   "e": 54.39,
+   "en": "Who do you know at this party?",
+   "zh": "在这场派对上你认识谁？",
+   "spk": ""
+  },
+  {
+   "s": 54.93,
+   "e": 56.09,
+   "en": "I'm a colleague of Brenda.",
+   "zh": "我是布伦达的同事。",
+   "spk": ""
+  },
+  {
+   "s": 56.81,
+   "e": 59.73,
+   "en": "I was a little surprised to be invited, to be honest.",
+   "zh": "说实话，收到邀请我有点意外。",
+   "spk": ""
+  },
+  {
+   "s": 60.07,
+   "e": 65.19,
+   "en": "We've only been working together the last six months, but we quickly became good friends.",
+   "zh": "我们才一起工作了六个月，但很快就成了好朋友。",
+   "spk": ""
+  },
+  {
+   "s": 65.83,
+   "e": 69.39,
+   "en": "We just wrapped up a project with a difficult client last week.",
+   "zh": "上周我们刚结束一个难缠客户的项目。",
+   "spk": ""
+  },
+  {
+   "s": 70.13,
+   "e": 74.33,
+   "en": "I bet Brenda is glad it's done with, and she can focus on wedding preparations.",
+   "zh": "我猜布伦达一定很高兴项目结束了，这样她就能专心筹备婚礼。",
+   "spk": ""
+  },
+  {
+   "s": 75.35,
+   "e": 78.39,
+   "en": "Oh yes, so you're Cathy from the office.",
+   "zh": "哦，那你就是办公室的凯西了。",
+   "spk": ""
+  },
+  {
+   "s": 79.03,
+   "e": 82.05,
+   "en": "Actually, I've heard a lot about you and that project.",
+   "zh": "其实，我听说过很多关于你和那个项目的事。",
+   "spk": ""
+  },
+  {
+   "s": 82.69,
+   "e": 85.11,
+   "en": "The client sounded like a real nightmare.",
+   "zh": "那个客户听起来真是个噩梦。",
+   "spk": ""
+  },
+  {
+   "s": 85.11,
+   "e": 86.47,
+   "en": "Oh, he was.",
+   "zh": "哦，确实是。",
+   "spk": ""
+  },
+  {
+   "s": 87.01,
+   "e": 90.57,
+   "en": "I mean, we deal with all kinds of people on a regular basis.",
+   "zh": "我的意思是，我们经常要和各种各样的人打交道。",
+   "spk": ""
+  },
+  {
+   "s": 91.03,
+   "e": 92.03,
+   "en": "It's part of the job.",
+   "zh": "这是工作的一部分。",
+   "spk": ""
+  },
+  {
+   "s": 92.53,
+   "e": 94.27,
+   "en": "But he was especially particular.",
+   "zh": "但他格外挑剔。",
+   "spk": ""
+  },
+  {
+   "s": 95.13,
+   "e": 95.85,
+   "en": "Enough about that.",
+   "zh": "别说这个了。",
+   "spk": ""
+  },
+  {
+   "s": 96.27,
+   "e": 97.75,
+   "en": "What line of work are you in?",
+   "zh": "你是做什么工作的？",
+   "spk": ""
+  },
+  {
+   "s": 98.13,
+   "e": 101.77,
+   "en": "Well, right out of college, I worked in advertising for a while.",
+   "zh": "嗯，刚毕业时我做过一段时间广告。",
+   "spk": ""
+  },
+  {
+   "s": 102.51,
+   "e": 106.55,
+   "en": "Recently, though, I turned my photography hobby into a small business.",
+   "zh": "不过最近，我把摄影爱好做成了一门小生意。",
+   "spk": ""
+  },
+  {
+   "s": 107.31,
+   "e": 111.33,
+   "en": "I'll actually be taking photos during the big event as a wedding gift.",
+   "zh": "实际上，我会在这场盛大的活动上拍照，作为结婚礼物。",
+   "spk": ""
+  },
+  {
+   "s": 111.33,
+   "e": 114.69,
+   "en": "That sounds wonderful and very thoughtful of you.",
+   "zh": "听起来太棒了，你真是用心。",
+   "spk": ""
+  },
+  {
+   "s": 115.15,
+   "e": 120.21,
+   "en": "I bake, just as a hobby, but Brenda has asked me to do the cake for the wedding.",
+   "zh": "我烘焙只是当作爱好，但布伦达请我为婚礼做蛋糕。",
+   "spk": ""
+  },
+  {
+   "s": 120.81,
+   "e": 124.77,
+   "en": "I was a bit nervous saying yes, because I'm far from a professional.",
+   "zh": "答应下来时我有点紧张，因为我还远算不上专业。",
+   "spk": ""
+  },
+  {
+   "s": 125.39,
+   "e": 127.79,
+   "en": "Did you bake the cookies here at the party tonight?",
+   "zh": "今晚派对上的饼干是你烤的吗？",
+   "spk": ""
+  },
+  {
+   "s": 128.25,
+   "e": 130.45,
+   "en": "Yes, I got the idea from a magazine.",
+   "zh": "是的，我从一本杂志上得到的灵感。",
+   "spk": ""
+  },
+  {
+   "s": 130.95,
+   "e": 131.61,
+   "en": "They're delicious!",
+   "zh": "它们太好吃了！",
+   "spk": ""
+  },
+  {
+   "s": 132.49,
+   "e": 134.11,
+   "en": "You've got nothing to worry about.",
+   "zh": "你完全不用担心。",
+   "spk": ""
+  },
+  {
+   "s": 134.43,
+   "e": 135.21,
+   "en": "You're a natural.",
+   "zh": "你很有天赋。",
+   "spk": ""
+  },
+  {
+   "s": 135.63,
+   "e": 136.61,
+   "en": "You really think so?",
+   "zh": "你真这么想？",
+   "spk": ""
+  },
+  {
+   "s": 136.61,
+   "e": 141.11,
+   "en": "If you hadn't told me that, I would have guessed they were baked by the restaurant.",
+   "zh": "要不是你告诉我，我会以为这些饼干是餐厅烤的。",
+   "spk": ""
+  },
+  {
+   "s": 141.87,
+   "e": 146.79,
+   "en": "You know, with your event planning experience, you could very well open your own shop.",
+   "zh": "你知道吗，凭你的活动策划经验，你完全可以开一家自己的店。",
+   "spk": ""
+  },
+  {
+   "s": 147.85,
+   "e": 149.45,
+   "en": "One step at a time.",
+   "zh": "一步一步来。",
+   "spk": ""
+  },
+  {
+   "s": 149.83,
+   "e": 152.61,
+   "en": "First, I'll see how baking the wedding cake goes.",
+   "zh": "首先，我要看看做婚礼蛋糕的结果如何。",
+   "spk": ""
+  },
+  {
+   "s": 153.25,
+   "e": 156.61,
+   "en": "If it's not a disaster, maybe I'll give it some more thought.",
+   "zh": "如果不算灾难，也许我会再认真考虑一下。",
+   "spk": ""
+  },
+  {
+   "s": 157.85,
+   "e": 162.23,
+   "en": "Questions one to four are based on the conversation you have just heard.",
+   "zh": "第 1 至第 4 题基于你刚才听到的对话。",
+   "spk": ""
+  },
+  {
+   "s": 163.57,
+   "e": 168.29,
+   "en": "Question one. What did Kathy and Brenda finish doing last week?",
+   "zh": "第 1 题。凯西和布伦达上周完成了什么事？",
+   "spk": ""
+  },
+  {
+   "s": 181.52,
+   "e": 185.36,
+   "en": "Question 2. What is John going to do for Brenda?",
+   "zh": "第 2 题。约翰打算为布伦达做什么？",
+   "spk": ""
+  },
+  {
+   "s": 198.56,
+   "e": 203.35,
+   "en": "Question 3. How did Kathy feel when asked to bake the cake?",
+   "zh": "第 3 题。被邀请做蛋糕时，凯西是什么心情？",
+   "spk": ""
+  },
+  {
+   "s": 216.48,
+   "e": 220.5,
+   "en": "Question 4. What does the man suggest the woman do?",
+   "zh": "第 4 题。男士建议女士做什么？",
+   "spk": ""
+  },
+  {
+   "s": 233.72,
+   "e": 234.92,
+   "en": "Conversation 2.",
+   "zh": "对话二。",
+   "spk": ""
+  },
+  {
+   "s": 236.16,
+   "e": 241.1,
+   "en": "You're heading for a completely different world now that you're about to graduate from high school.",
+   "zh": "你即将从高中毕业，现在正走向一个完全不同的世界。",
+   "spk": ""
+  },
+  {
+   "s": 241.1,
+   "e": 251.86,
+   "en": "I know it's the end of high school, but many of my classmates are going on to the same university and we are still required to study hard, so what's the difference?",
+   "zh": "我知道高中生活结束了，但我的很多同学都要去同一所大学，而且我们仍然需要努力学习，那有什么不同呢？",
+   "spk": ""
+  },
+  {
+   "s": 252.5,
+   "e": 255.26,
+   "en": "Many aspects are different here at university.",
+   "zh": "大学里有很多方面都不一样。",
+   "spk": ""
+  },
+  {
+   "s": 256.68,
+   "e": 262.6,
+   "en": "The most important one is that you have to take more individual responsibility for your actions.",
+   "zh": "最重要的一点是，你要为自己的行为承担更多个人责任。",
+   "spk": ""
+  },
+  {
+   "s": 263.56,
+   "e": 268.02,
+   "en": "It's up to your own self -discipline, how much effort you put into study.",
+   "zh": "你在学习上投入多少努力，取决于你自己的自律。",
+   "spk": ""
+  },
+  {
+   "s": 268.34,
+   "e": 275.42,
+   "en": "Living in college dormitories, there are no parents to tell you to study harder or stop wasting time.",
+   "zh": "住在大学宿舍里，没有父母督促你更努力地学习，或者别再浪费时间。",
+   "spk": ""
+  },
+  {
+   "s": 276.23,
+   "e": 283.65,
+   "en": "Lecturers have hundreds of students, and they're not going to follow you up or question you if you miss their lectures.",
+   "zh": "讲师面对的是几百名学生，如果你缺课，他们不会来追问你。",
+   "spk": ""
+  },
+  {
+   "s": 284.19,
+   "e": 285.83,
+   "en": "Nobody cares, you mean?",
+   "zh": "你的意思是没人关心？",
+   "spk": ""
+  },
+  {
+   "s": 286.57,
+   "e": 289.01,
+   "en": "It's not that nobody is concerned about you.",
+   "zh": "并不是没人关心你。",
+   "spk": ""
+  },
+  {
+   "s": 289.51,
+   "e": 294.37,
+   "en": "It's just that suddenly, at university, you are expected to behave like an adult.",
+   "zh": "只是到了大学，你突然被期待像成年人那样行事。",
+   "spk": ""
+  },
+  {
+   "s": 294.37,
+   "e": 302.11,
+   "en": "that means concentrating on the direction of your life in general and your own academic performance specifically.",
+   "zh": "这意味着要专注于你人生的大方向，尤其是你自己的学业表现。",
+   "spk": ""
+  },
+  {
+   "s": 302.69,
+   "e": 311.35,
+   "en": "For example, well, like you need to manage your daily, weekly and monthly schedules so that you'll study regularly.",
+   "zh": "举个例子，你需要管理好每天、每周、每月的日程，这样才能规律地学习。",
+   "spk": ""
+  },
+  {
+   "s": 312.48,
+   "e": 318.86,
+   "en": "Be sure to attend all classes and leave enough time to finish assignments and prepare prepare well for examinations.",
+   "zh": "一定要出席所有课程，并留出足够时间完成作业、充分备考。",
+   "spk": ""
+  },
+  {
+   "s": 319.58,
+   "e": 322.2,
+   "en": "Okay, and what else is different?",
+   "zh": "好，还有什么不同？",
+   "spk": ""
+  },
+  {
+   "s": 322.76,
+   "e": 328.74,
+   "en": "Well, in college, there are lots of distractions and you need to control yourself.",
+   "zh": "嗯，大学里有很多干扰，你需要自我控制。",
+   "spk": ""
+  },
+  {
+   "s": 329.43,
+   "e": 335.73,
+   "en": "You will make interesting friends, but you need only keep the friends who respect your student commitments.",
+   "zh": "你会交到有趣的朋友，但你只需要留住那些尊重你学生身份的朋友。",
+   "spk": ""
+  },
+  {
+   "s": 336.84,
+   "e": 347.18,
+   "en": "Also, there are a lot of wonderful clubs, but you shouldn't allocate too much time to club activities unless they're directly related stated to your study.",
+   "zh": "另外，大学里有许多很棒的社团，但除非与你的学业直接相关，否则不该在社团活动上投入太多时间。",
+   "spk": ""
+  },
+  {
+   "s": 348.36,
+   "e": 356.92,
+   "en": "It's also your choice if you want to go out at night, but you would be foolish to let that affect your class performance during the day.",
+   "zh": "晚上要不要出门也由你自己决定，但如果因此影响白天的课堂表现，那就太愚蠢了。",
+   "spk": ""
+  },
+  {
+   "s": 357.5,
+   "e": 363.7,
+   "en": "Well, I'm determined to do well at university, and I guess I'm going to have to grow up fast.",
+   "zh": "嗯，我下定决心要在大学里表现好，看来我得快点长大了。",
+   "spk": ""
+  },
+  {
+   "s": 364.84,
+   "e": 369.48,
+   "en": "Questions five to eight are based on the conversation you have just heard.",
+   "zh": "第 5 至第 8 题基于你刚才听到的对话。",
+   "spk": ""
+  },
+  {
+   "s": 370.66,
+   "e": 377.15,
+   "en": "Question five. What does the man say about college students as compared with high schoolers?",
+   "zh": "第 5 题。男士认为大学生与高中生相比有什么不同？",
+   "spk": ""
+  },
+  {
+   "s": 377.15,
+   "e": 395.83,
+   "en": "Question. What are college students expected to do according to the man?",
+   "zh": "第 6 题。男士认为大学生应该怎么做？",
+   "spk": ""
+  },
+  {
+   "s": 409.16,
+   "e": 415.18,
+   "en": "Question 7. What kind of friends does the man suggest the woman make as a college student?",
+   "zh": "第 7 题。男士建议女士在大学里结交什么样的朋友？",
+   "spk": ""
+  },
+  {
+   "s": 428.55,
+   "e": 435.67,
+   "en": "Question 8. What kind of club activities should college students engage in according to the man?",
+   "zh": "第 8 题。男士认为大学生应该参加什么样的社团活动？",
+   "spk": ""
+  },
+  {
+   "s": 449.0,
+   "e": 478.28,
+   "en": "Section Directions. In this section you will hear are two passages. At the end of each passage, you will hear three or four questions. Both the passage and the questions will be spoken only once. After you hear a question, you must choose the best answer from the four choices marked A, B, C, and Then mark the corresponding letter on answer sheet one with a single line through the center.",
+   "zh": "Section B 指令。在本部分中，你将听到两篇短文。每篇短文结束后，你将听到三到四个问题。短文和问题都只读一遍。听完每个问题后，你必须从标有 A、B、C、D 的四个选项中选出最佳答案，然后在答题卡 1 上用一条横线划过相应字母。",
+   "spk": ""
+  },
+  {
+   "s": 478.95,
+   "e": 480.57,
+   "en": "passage one.",
+   "zh": "短文一。",
+   "spk": ""
+  },
+  {
+   "s": 482.14,
+   "e": 488.96,
+   "en": "Most successful people are unorthodox persons whose minds wonder outside traditional ways of thinking.",
+   "zh": "大多数成功人士都是不墨守成规的人，他们的思维游走在传统思维方式之外。",
+   "spk": ""
+  },
+  {
+   "s": 490.37,
+   "e": 494.87,
+   "en": "Instead of trying to refine old formulas, they invent new ones.",
+   "zh": "他们不是去改进旧公式，而是发明新的。",
+   "spk": ""
+  },
+  {
+   "s": 496.33,
+   "e": 507.09,
+   "en": "When John Claude Killie made the French National Ski Team in the early 1960s, he was prepared to work harder than anyone else to be the the best.",
+   "zh": "20 世纪 60 年代初，当让-克洛德·基利入选法国国家滑雪队时，他做好了比任何人都更努力、成为最好的准备。",
+   "spk": ""
+  },
+  {
+   "s": 508.37,
+   "e": 515.55,
+   "en": "At the crack of dawn, he would run up the slopes with his skis on, an unbelievably backbreaking activity.",
+   "zh": "黎明时分，他会穿着滑雪板跑上雪坡，这是一项令人难以置信的艰苦运动。",
+   "spk": ""
+  },
+  {
+   "s": 516.92,
+   "e": 519.78,
+   "en": "In the evening he would do weightlifting and running.",
+   "zh": "晚上他会举重和跑步。",
+   "spk": ""
+  },
+  {
+   "s": 520.96,
+   "e": 525.22,
+   "en": "But the other team members were working as hard and long as he was.",
+   "zh": "但其他队员训练得和他一样刻苦、一样久。",
+   "spk": ""
+  },
+  {
+   "s": 526.35,
+   "e": 531.77,
+   "en": "He realized instinctively that simply training harder would never be enough.",
+   "zh": "他本能地意识到，单纯更刻苦地训练永远不够。",
+   "spk": ""
+  },
+  {
+   "s": 533.05,
+   "e": 537.11,
+   "en": "Kelly then began and challenging the basic theories of racing technique.",
+   "zh": "于是基利开始挑战竞速技术的基本理论。",
+   "spk": ""
+  },
+  {
+   "s": 539.11,
+   "e": 545.27,
+   "en": "Each week he would try something different to see if he could find a better, faster way down the mountain.",
+   "zh": "每周他都会尝试不同的做法，看看能否找到更好、更快的下山方式。",
+   "spk": ""
+  },
+  {
+   "s": 546.72,
+   "e": 554.2,
+   "en": "His experiments resulted in a new style that was almost exactly opposite the accepted technique of the time.",
+   "zh": "他的实验带来了一种新风格，几乎与当时公认的技术完全相反。",
+   "spk": ""
+  },
+  {
+   "s": 555.6,
+   "e": 563.0,
+   "en": "It involved skiing with his legs apart for better balance, and sitting back on the skis when he came to a turn.",
+   "zh": "这种风格要求滑雪时双腿分开以保持更好的平衡，并在转弯时身体后坐。",
+   "spk": ""
+  },
+  {
+   "s": 563.0,
+   "e": 570.31,
+   "en": "he also used ski poles in an unorthodox way to propel himself as he skied.",
+   "zh": "他还以非传统的方式使用滑雪杖，在滑行时推动自己前进。",
+   "spk": ""
+  },
+  {
+   "s": 571.46,
+   "e": 575.84,
+   "en": "The explosive new style helped cut Kelly's racing time dramatically.",
+   "zh": "这种爆发性的新风格使基利的比赛用时大幅缩短。",
+   "spk": ""
+  },
+  {
+   "s": 577.09,
+   "e": 583.53,
+   "en": "In 1966 and 1967 he captured virtually every major skiing trophy.",
+   "zh": "1966 年和 1967 年，他几乎包揽了所有重要的滑雪奖杯。",
+   "spk": ""
+  },
+  {
+   "s": 584.96,
+   "e": 592.76,
+   "en": "The next year he won three gold medals in the Winter Olympics a record in ski racing that has never been topped.",
+   "zh": "次年，他在冬奥会上赢得三枚金牌，创下滑雪比赛中至今无人打破的纪录。",
+   "spk": ""
+  },
+  {
+   "s": 594.39,
+   "e": 598.53,
+   "en": "Killy learned an important secret shared by many creative people.",
+   "zh": "基利领悟了众多富有创造力的人共同拥有的一项重要秘诀。",
+   "spk": ""
+  },
+  {
+   "s": 599.54,
+   "e": 601.8,
+   "en": "Innovations don't require genius.",
+   "zh": "创新并不需要天才。",
+   "spk": ""
+  },
+  {
+   "s": 602.82,
+   "e": 606.84,
+   "en": "Just a willingness to question the way things have always been done.",
+   "zh": "只需要愿意质疑事情一贯的做法。",
+   "spk": ""
+  },
+  {
+   "s": 608.18,
+   "e": 612.42,
+   "en": "Questions 9 -11 are based on the passage you have just heard.",
+   "zh": "第 9 至第 11 题基于你刚才听到的短文。",
+   "spk": ""
+  },
+  {
+   "s": 613.68,
+   "e": 618.6,
+   "en": "Question 9. What does the speaker say about most successful people?",
+   "zh": "第 9 题。说话人如何评价大多数成功人士？",
+   "spk": ""
+  },
+  {
+   "s": 632.0,
+   "e": 636.28,
+   "en": "Question 10. What does the speaker say about Kylie's experiments?",
+   "zh": "第 10 题。说话人如何评价基利的实验？",
+   "spk": ""
+  },
+  {
+   "s": 649.85,
+   "e": 655.32,
+   "en": "Question 11. What is said to be Kylie's biggest honour in his skiing career?",
+   "zh": "第 11 题。基利滑雪生涯中最大的荣誉是什么？",
+   "spk": ""
+  },
+  {
+   "s": 668.74,
+   "e": 669.48,
+   "en": "Passage 2.",
+   "zh": "短文二。",
+   "spk": ""
+  },
+  {
+   "s": 670.28,
+   "e": 677.66,
+   "en": "Scientific experiments have demonstrated incredible ways to kill a guinea pig, a small furry animal.",
+   "zh": "科学实验已经证明了杀死豚鼠这种毛茸茸的小动物的惊人方式。",
+   "spk": ""
+  },
+  {
+   "s": 678.65,
+   "e": 683.47,
+   "en": "Emotional upsets generate powerful and deadly toxic substances.",
+   "zh": "情绪波动会产生强效且致命的有毒物质。",
+   "spk": ""
+  },
+  {
+   "s": 684.45,
+   "e": 694.29,
+   "en": "Blood samples taken from persons experiencing intense fear -eye anger when injected into guinea pigs have killed them in less than two minutes.",
+   "zh": "从处于极度恐惧或愤怒状态的人身上抽取的血液样本，注射到豚鼠体内后，不到两分钟就杀死了它们。",
+   "spk": ""
+  },
+  {
+   "s": 695.48,
+   "e": 699.44,
+   "en": "Imagine what these poisonous substances can do to your own body.",
+   "zh": "想想这些有毒物质会对你自己的身体造成什么影响。",
+   "spk": ""
+  },
+  {
+   "s": 700.54,
+   "e": 706.04,
+   "en": "Every thought that you have affects your body chemistry within a split second.",
+   "zh": "你的每一个念头都会在一瞬间影响你的身体化学反应。",
+   "spk": ""
+  },
+  {
+   "s": 706.76,
+   "e": 714.66,
+   "en": "Remember how you feel when you are speeding leading down the highway, and a big truck suddenly breaks twenty metres in front of you.",
+   "zh": "回想一下你在高速公路上高速行驶时，一辆大卡车突然在你前方二十米处刹停的那种感受。",
+   "spk": ""
+  },
+  {
+   "s": 715.4,
+   "e": 717.94,
+   "en": "A shockwave shoots through your whole system.",
+   "zh": "一股冲击波贯穿你的整个身体系统。",
+   "spk": ""
+  },
+  {
+   "s": 718.7,
+   "e": 721.86,
+   "en": "Your mind produces instant reactions in your body.",
+   "zh": "你的大脑会在体内产生即时的反应。",
+   "spk": ""
+  },
+  {
+   "s": 723.08,
+   "e": 733.96,
+   "en": "The toxic substances that fear, anger, frustration, and stress produce not only kill guinea pigs, but kill us off in a similar manner.",
+   "zh": "恐惧、愤怒、挫败和压力产生的有毒物质不仅能杀死豚鼠，也会以类似的方式杀死我们。",
+   "spk": ""
+  },
+  {
+   "s": 734.76,
+   "e": 741.32,
+   "en": "It is impossible to be fearful, careful, anxious, irritated and healthy at the same time.",
+   "zh": "不可能同时既恐惧、谨慎、焦虑、烦躁，又保持健康。",
+   "spk": ""
+  },
+  {
+   "s": 742.26,
+   "e": 744.48,
+   "en": "It is not just difficult, it is impossible.",
+   "zh": "这不只是困难，而是不可能。",
+   "spk": ""
+  },
+  {
+   "s": 745.52,
+   "e": 750.12,
+   "en": "Simply put, your body's health is a reflection of your mental health.",
+   "zh": "简而言之，你身体的健康状况是你心理健康的反映。",
+   "spk": ""
+  },
+  {
+   "s": 750.94,
+   "e": 758.42,
+   "en": "Sickness will often then be a result of unresolved inner conflicts, which in time show up in the body.",
+   "zh": "疾病往往是未解决的内在冲突的结果，这些冲突最终会在身体上显现出来。",
+   "spk": ""
+  },
+  {
+   "s": 759.69,
+   "e": 764.65,
+   "en": "It is also fascinating how our subconscious mind shapes our health.",
+   "zh": "我们的潜意识如何塑造我们的健康，同样令人着迷。",
+   "spk": ""
+  },
+  {
+   "s": 765.51,
+   "e": 769.99,
+   "en": "Do you recall falling sick on a day when you didn't want to go to school.",
+   "zh": "你还记得在不想去上学的那天生病的情形吗？",
+   "spk": ""
+  },
+  {
+   "s": 770.92,
+   "e": 772.76,
+   "en": "Headaches brought on by fear.",
+   "zh": "由恐惧引起的头痛。",
+   "spk": ""
+  },
+  {
+   "s": 773.76,
+   "e": 783.8,
+   "en": "The mind -body connection is such that if, for example, we want to avoid something, very often our subconscious mind will arrange it.",
+   "zh": "身心之间的联系是这样的：例如，如果我们想逃避某件事，潜意识往往就会安排它发生。",
+   "spk": ""
+  },
+  {
+   "s": 784.78,
+   "e": 790.6,
+   "en": "Once we recognize that these things happen to us, we are half way to doing something about them.",
+   "zh": "一旦我们认识到这些事会发生在自己身上，我们就已经走在解决它们的路上了。",
+   "spk": ""
+  },
+  {
+   "s": 792.65,
+   "e": 796.41,
+   "en": "Questions 12 to 15 are based on the passage you have just heard.",
+   "zh": "第 12 至第 15 题基于你刚才听到的短文。",
+   "spk": ""
+  },
+  {
+   "s": 797.93,
+   "e": 804.32,
+   "en": "Question 12. What happens to guinea pigs when blood samples of angry people are injected into them?",
+   "zh": "第 12 题。把愤怒者的血液样本注射到豚鼠体内后会发生什么？",
+   "spk": ""
+  },
+  {
+   "s": 817.63,
+   "e": 822.2,
+   "en": "Question 13. What does the speaker say about every thought you have?",
+   "zh": "第 13 题。说话人认为你的每一个念头会怎样？",
+   "spk": ""
+  },
+  {
+   "s": 835.56,
+   "e": 839.34,
+   "en": "Question 14. What does the speaker say is impossible?",
+   "zh": "第 14 题。说话人认为什么是不可能的？",
+   "spk": ""
+  },
+  {
+   "s": 852.91,
+   "e": 857.49,
+   "en": "Question 15. What does the passage say about our mind and body?",
+   "zh": "第 15 题。短文如何论述我们的身心关系？",
+   "spk": ""
+  },
+  {
+   "s": 870.78,
+   "e": 899.35,
+   "en": "section C, directions. In this section, you will hear three recordings of lectures or talks, followed by three or four questions. The recordings will be played only once. After you hear a question, you must choose the best answer from the four choices marked A, B, C, and Then, mark the corresponding letter on answer sheet 1 with a single line through the center.",
+   "zh": "Section C 指令。在本部分中，你将听到三段讲座或谈话的录音，每段后面有三到四个问题。录音只播放一遍。听完每个问题后，你必须从标有 A、B、C、D 的四个选项中选出最佳答案，然后在答题卡 1 上用一条横线划过相应字母。",
+   "spk": ""
+  },
+  {
+   "s": 900.68,
+   "e": 916.84,
+   "en": "Recording One Teachers and students alike have experienced the curious paradox that beginners, as a rule, tend to think too little about what they are doing because they think too much about what they are doing.",
+   "zh": "录音一。教师和学生都经历过一个奇怪的悖论：初学者通常对自己正在做的事想得太少，因为他们想得太多。",
+   "spk": ""
+  },
+  {
+   "s": 917.91,
+   "e": 922.39,
+   "en": "Take for example, people who are learning to play basketball or the piano.",
+   "zh": "以学习打篮球或弹钢琴的人为例。",
+   "spk": ""
+  },
+  {
+   "s": 923.29,
+   "e": 939.77,
+   "en": "They have to give so much thought and attention to the low -level mechanics of handling the wall, or fingering the keys or reading the music, that they are unable to give any thought to the thing that matters—the game, or the music, respectively.",
+   "zh": "他们必须把大量心思和注意力放在控球、指法或识谱这些低层次的技术细节上，以至于无法去思考真正重要的东西——分别是比赛本身或音乐本身。",
+   "spk": ""
+  },
+  {
+   "s": 940.55,
+   "e": 943.03,
+   "en": "With experts, it's just the other way around.",
+   "zh": "而专家则恰恰相反。",
+   "spk": ""
+  },
+  {
+   "s": 943.83,
+   "e": 955.45,
+   "en": "They're open to the tactical possibilities and the musical challenges precisely because they're freed through skill, from the need to pay attention to the low -level details of how to play.",
+   "zh": "他们之所以能对战术可能性和音乐挑战保持开放，正是因为技能让他们摆脱了对如何演奏这类低层次细节的关注。",
+   "spk": ""
+  },
+  {
+   "s": 956.38,
+   "e": 962.76,
+   "en": "Indeed, when the expert pays attention to the mechanics, this is liable to disrupt performance.",
+   "zh": "事实上，当专家把注意力放在技术动作上时，反而容易干扰表现。",
+   "spk": ""
+  },
+  {
+   "s": 964.48,
+   "e": 971.14,
+   "en": "This has led some to say that the expert operates in a zone beyond thought, in a state of flow.",
+   "zh": "这让有些人说，专家的运作处于思维之外的区域，处于一种\"心流\"状态。",
+   "spk": ""
+  },
+  {
+   "s": 972.66,
+   "e": 973.64,
+   "en": "But this is misleading.",
+   "zh": "但这种说法有误导性。",
+   "spk": ""
+  },
+  {
+   "s": 974.85,
+   "e": 977.49,
+   "en": "Expert performance is not beyond thought.",
+   "zh": "专家的表现并非超越思维。",
+   "spk": ""
+  },
+  {
+   "s": 978.43,
+   "e": 987.79,
+   "en": "Smart basketball players or skilled musicians need to pay close attention to the demands hands of high performance, to the challenges to be overcome.",
+   "zh": "聪明的篮球运动员或技艺娴熟的音乐家，需要密切关注高水平表现的要求，以及有待克服的挑战。",
+   "spk": ""
+  },
+  {
+   "s": 989.54,
+   "e": 998.56,
+   "en": "What they don't need to do, what would be a distraction, is to have to think about where their fingers are or how to control the ball while running.",
+   "zh": "他们不需要做的、会分散注意力的，是去思考自己的手指在哪里，或者奔跑时如何控球。",
+   "spk": ""
+  },
+  {
+   "s": 999.92,
+   "e": 1004.64,
+   "en": "It's not mechanics, but the play itself that absorbs the expert's intelligence.",
+   "zh": "吸引专家智慧的，不是技术动作，而是演奏或比赛本身。",
+   "spk": ""
+  },
+  {
+   "s": 1006.36,
+   "e": 1013.1,
+   "en": "A nice video, published online last month, sheds light on expertise in the conscious mind.",
+   "zh": "上个月在网上发布的一段精彩视频，揭示了有意识思维中的专业技能。",
+   "spk": ""
+  },
+  {
+   "s": 1014.46,
+   "e": 1018.38,
+   "en": "The video reports a new study using an eye -tracking device.",
+   "zh": "该视频报道了一项使用眼动追踪设备的新研究。",
+   "spk": ""
+  },
+  {
+   "s": 1019.44,
+   "e": 1034.42,
+   "en": "It turns out that the less skilled pianist spends more time looking at her fingers than does the expert who, in contrast, is more likely to be looking at the sheet music or looking ahead at keys he's not yet playing.",
+   "zh": "结果显示，技艺较差的钢琴演奏者比专家花更多时间看自己的手指；相比之下，专家更可能看乐谱，或者看向前方尚未弹奏的琴键。",
+   "spk": ""
+  },
+  {
+   "s": 1035.71,
+   "e": 1039.85,
+   "en": "In general, the expert's gaze was calmer and more stable.",
+   "zh": "总体而言，专家的视线更平静、更稳定。",
+   "spk": ""
+  },
+  {
+   "s": 1041.14,
+   "e": 1042.88,
+   "en": "This is not a surprising finding.",
+   "zh": "这一发现并不令人意外。",
+   "spk": ""
+  },
+  {
+   "s": 1043.76,
+   "e": 1051.44,
+   "en": "It supports what we might almost think of as conventional wisdom, but it's remarkable for all that, nonetheless.",
+   "zh": "它印证了我们几乎可以视为常识的看法，但尽管如此，仍然了不起。",
+   "spk": ""
+  },
+  {
+   "s": 1052.84,
+   "e": 1059.54,
+   "en": "The eye -tracker gives expert and learning performers a glimpse into what they do without thinking about it.",
+   "zh": "眼动仪让专家和学习中的演奏者得以一窥自己在不假思索时究竟在做什么。",
+   "spk": ""
+  },
+  {
+   "s": 1060.43,
+   "e": 1070.63,
+   "en": "The topic of the nature of skill and the differences between beginners and experts experts, has been one of considerable discussion in cognitive science and philosophy.",
+   "zh": "技能的本质以及初学者与专家之间的差异，一直是认知科学和哲学中大量讨论的话题。",
+   "spk": ""
+  },
+  {
+   "s": 1072.12,
+   "e": 1076.7,
+   "en": "Questions 16 -18 are based on the recording you have just heard.",
+   "zh": "第 16 至第 18 题基于你刚才听到的录音。",
+   "spk": ""
+  },
+  {
+   "s": 1078.1,
+   "e": 1084.44,
+   "en": "Questions 16. What does the speaker say about beginners and expert pianists?",
+   "zh": "第 16 题。说话人如何评价初学者和钢琴专家？",
+   "spk": ""
+  },
+  {
+   "s": 1097.79,
+   "e": 1103.87,
+   "en": "Question 17. What do smart basketball players do, according to the speaker?",
+   "zh": "第 17 题。说话人认为聪明的篮球运动员会怎么做？",
+   "spk": ""
+  },
+  {
+   "s": 1103.87,
+   "e": 1123.2,
+   "en": "Question. What do we learn about the new study published in an online video?",
+   "zh": "第 18 题。关于网上视频中发布的新研究，我们了解到什么？",
+   "spk": ""
+  },
+  {
+   "s": 1136.51,
+   "e": 1137.39,
+   "en": "Recording 2.",
+   "zh": "录音二。",
+   "spk": ""
+  },
+  {
+   "s": 1138.76,
+   "e": 1147.74,
+   "en": "Every summer, when I top up my selection of summer outfits from the department stores, my eyes would nearly pop out of my head.",
+   "zh": "每年夏天，当我在百货公司补充夏装时，我的眼睛几乎都要瞪出来。",
+   "spk": ""
+  },
+  {
+   "s": 1148.48,
+   "e": 1153.42,
+   "en": "I'm overwhelmed with a wide range of different slimming products each year.",
+   "zh": "每年面对琳琅满目的各种减肥产品，我都会不知所措。",
+   "spk": ""
+  },
+  {
+   "s": 1154.25,
+   "e": 1159.81,
+   "en": "And more shockingly, Interestingly, these products are often advocated by very slim models.",
+   "zh": "更令人震惊也颇有意思的是，这些产品往往由非常纤瘦的模特代言。",
+   "spk": ""
+  },
+  {
+   "s": 1160.81,
+   "e": 1167.55,
+   "en": "Having lived in Asia for almost ten years now, I've seen various dieting tips come and go.",
+   "zh": "我在亚洲生活了将近十年，见过各种减肥秘诀你方唱罢我登场。",
+   "spk": ""
+  },
+  {
+   "s": 1168.17,
+   "e": 1177.35,
+   "en": "I remember in Japan people heading directly to the fruit section in the supermarket when the banana diet was at its peak.",
+   "zh": "我记得在日本，香蕉减肥法最盛行的时候，人们会直奔超市的水果区。",
+   "spk": ""
+  },
+  {
+   "s": 1178.16,
+   "e": 1187.24,
+   "en": "Then there was the black tea and oolong tea diet, followed by the soybean diet, and the tomato juice diet.",
+   "zh": "接着是红茶和乌龙茶减肥法，随后是大豆减肥法和番茄汁减肥法。",
+   "spk": ""
+  },
+  {
+   "s": 1187.88,
+   "e": 1190.08,
+   "en": "The list goes on and on.",
+   "zh": "这样的名单没完没了。",
+   "spk": ""
+  },
+  {
+   "s": 1190.96,
+   "e": 1196.38,
+   "en": "Apart from what people eat, I've also seen many interesting slimming products.",
+   "zh": "除了吃的东西，我还见过许多有趣的减肥产品。",
+   "spk": ""
+  },
+  {
+   "s": 1197.12,
+   "e": 1208.8,
+   "en": "In Hong Kong, I've seen girls wrapping their whole body or both legs up with a special type of slimming tape, which is supposed to help make them thinner.",
+   "zh": "在香港，我见过女孩用一种特殊的减肥胶带把全身或双腿缠起来，据说这样能让自己更瘦。",
+   "spk": ""
+  },
+  {
+   "s": 1209.54,
+   "e": 1215.54,
+   "en": "But it just reminded me of the roasted ham my mother usually puts on the dinner table at Christmas.",
+   "zh": "但这只会让我想起母亲在圣诞节常摆上餐桌的烤火腿。",
+   "spk": ""
+  },
+  {
+   "s": 1216.92,
+   "e": 1225.52,
+   "en": "Then there were the face -slimming rollers that were said to improve your blood circulation and make your face smaller.",
+   "zh": "还有瘦脸滚轮，据说能改善血液循环、让脸变小。",
+   "spk": ""
+  },
+  {
+   "s": 1226.8,
+   "e": 1238.7,
+   "en": "Personally, I do not believe in any of these slimming gadgets, and I think I have a very different perspective when it comes to the definition of what is beautiful.",
+   "zh": "就我个人而言，我不相信任何这些减肥小工具，而且在\"什么是美\"的定义上，我认为自己有着非常不同的视角。",
+   "spk": ""
+  },
+  {
+   "s": 1239.85,
+   "e": 1252.89,
+   "en": "Asian women prefer to avoid the sun, because being pale or white is considered beautiful, whereas a tanned complexion is considered much more beautiful and sexy in the West.",
+   "zh": "亚洲女性倾向于避开阳光，因为皮肤苍白或白皙被视为美，而在西方，古铜色的肤色被认为更美、更性感。",
+   "spk": ""
+  },
+  {
+   "s": 1253.59,
+   "e": 1260.33,
+   "en": "It is most certainly shaped by a person's culture, as well as how they were raised in their childhood.",
+   "zh": "这无疑受到一个人所处文化以及童年成长方式的塑造。",
+   "spk": ""
+  },
+  {
+   "s": 1261.38,
+   "e": 1265.7,
+   "en": "As each summer season approaches, there is no escape from from it.",
+   "zh": "随着每个夏季临近，人们都无法逃避它。",
+   "spk": ""
+  },
+  {
+   "s": 1266.56,
+   "e": 1270.7,
+   "en": "But it's not only women who are affected by this pressure to look good.",
+   "zh": "但承受这种\"要好看\"压力的不只是女性。",
+   "spk": ""
+  },
+  {
+   "s": 1271.48,
+   "e": 1281.78,
+   "en": "Men aspire to be able to show off their six packs, or their V -shaped bags, and there's a growing market of slimming pills aimed at men too.",
+   "zh": "男性也渴望能秀出自己的六块腹肌或 V 字形背肌，针对男性的减肥药市场也在不断增长。",
+   "spk": ""
+  },
+  {
+   "s": 1282.84,
+   "e": 1294.32,
+   "en": "I think no matter what diets we follow or what slimming products we obsess ourselves with, at the end of the day there's no magic trick to shape up for the summer.",
+   "zh": "我认为，无论我们遵循什么饮食法，或者痴迷于什么减肥产品，归根结底都没有什么能让人在夏天塑形的魔法。",
+   "spk": ""
+  },
+  {
+   "s": 1295.12,
+   "e": 1300.2,
+   "en": "Eat in a balanced way and incorporate the right level of physical activity.",
+   "zh": "均衡饮食，并配合适当强度的体育活动。",
+   "spk": ""
+  },
+  {
+   "s": 1301.28,
+   "e": 1304.7,
+   "en": "For me, this still seems to be the best plan.",
+   "zh": "对我来说，这似乎仍然是最好的方案。",
+   "spk": ""
+  },
+  {
+   "s": 1306.04,
+   "e": 1310.86,
+   "en": "Questions 19 -21 are based on the recording you have just heard.",
+   "zh": "第 19 至第 21 题基于你刚才听到的录音。",
+   "spk": ""
+  },
+  {
+   "s": 1312.22,
+   "e": 1318.23,
+   "en": "Question 19. What overwhelms the speaker when she buys her summer outfits each year?",
+   "zh": "第 19 题。说话人每年购买夏装时被什么弄得不知所措？",
+   "spk": ""
+  },
+  {
+   "s": 1318.23,
+   "e": 1337.44,
+   "en": "Question. What does the speaker think of girls wrapping their legs up with slimming tape?",
+   "zh": "第 20 题。说话人如何看待女孩用减肥胶带缠腿？",
+   "spk": ""
+  },
+  {
+   "s": 1351.05,
+   "e": 1356.84,
+   "en": "Question 21. What does the speaker think affects people's interpretation of beauty?",
+   "zh": "第 21 题。说话人认为什么影响了人们对美的理解？",
+   "spk": ""
+  },
+  {
+   "s": 1370.24,
+   "e": 1371.0,
+   "en": "Recording 3.",
+   "zh": "录音三。",
+   "spk": ""
+  },
+  {
+   "s": 1372.95,
+   "e": 1379.67,
+   "en": "Skin may seem like a superficial human attribute, but it's the first thing we notice about anyone we meet.",
+   "zh": "皮肤看似是人体表面的一个特征，但它是我们见到任何人时首先注意到的东西。",
+   "spk": ""
+  },
+  {
+   "s": 1380.73,
+   "e": 1393.46,
+   "en": "As a zoologist focusing on the studies of apes and monkeys, I've been studying why humans humans evolved to become the naked ape, and why skin comes in so many different shades around the world.",
+   "zh": "作为一名专注于猿和猴研究的动物学家，我一直在研究人类为何演化成\"裸猿\"，以及为什么世界各地的皮肤有如此多不同的色调。",
+   "spk": ""
+  },
+  {
+   "s": 1395.21,
+   "e": 1407.97,
+   "en": "We can make a very good estimate from the fossil record that humans probably evolved naked skin around a million and a half years ago, and meanwhile they mostly lost their coat of fur.",
+   "zh": "根据化石记录，我们可以很好地估算，人类大概在 150 万年前演化出裸露的皮肤，同时大部分毛发也随之脱去。",
+   "spk": ""
+  },
+  {
+   "s": 1409.56,
+   "e": 1418.58,
+   "en": "Today we have a few patches of hair remaining on various parts of our bodies, but compared Compared with apes and monkeys, we have very little.",
+   "zh": "如今我们身体各部位还残留着几处毛发，但与猿和猴相比，我们身上的毛非常少。",
+   "spk": ""
+  },
+  {
+   "s": 1419.94,
+   "e": 1426.86,
+   "en": "Basically, we turned our skin darker to serve as a natural sun protector in the place of the hair we lost.",
+   "zh": "基本上，我们把皮肤变黑，用来替代失去的毛发，充当天然的防晒屏障。",
+   "spk": ""
+  },
+  {
+   "s": 1428.12,
+   "e": 1435.56,
+   "en": "We think we lost this hair because of the need to keep ourselves cool when we were moving around vigorously in a hot environment.",
+   "zh": "我们认为失去毛发，是因为在炎热环境中剧烈活动时需要保持身体凉爽。",
+   "spk": ""
+  },
+  {
+   "s": 1436.49,
+   "e": 1440.75,
+   "en": "We can't really lose heat by breathing quickly and loudly like dogs.",
+   "zh": "我们无法像狗那样通过又急又响的喘气来散热。",
+   "spk": ""
+  },
+  {
+   "s": 1441.37,
+   "e": 1443.23,
+   "en": "We have to do it by sweating.",
+   "zh": "我们必须靠出汗来散热。",
+   "spk": ""
+  },
+  {
+   "s": 1443.79,
+   "e": 1448.73,
+   "en": "so we evolved the ability to sweat plantifully and lost most of our fur.",
+   "zh": "因此我们演化出了大量出汗的能力，并脱去了大部分毛发。",
+   "spk": ""
+  },
+  {
+   "s": 1450.31,
+   "e": 1453.57,
+   "en": "Most animals protect themselves from the sun with fur.",
+   "zh": "大多数动物用毛发来保护自己免受阳光照射。",
+   "spk": ""
+  },
+  {
+   "s": 1454.5,
+   "e": 1460.76,
+   "en": "What we did in our ancestry was to produce more permanent natural coloring in our skin cells.",
+   "zh": "我们祖先的做法，是在皮肤细胞中产生更持久的天然色素。",
+   "spk": ""
+  },
+  {
+   "s": 1461.89,
+   "e": 1470.55,
+   "en": "This was really an important revolution in human history, because it allowed us to continue to evolve in equatorial environments.",
+   "zh": "这确实是人类历史上的一次重要革命，因为它让我们得以在赤道环境中继续演化。",
+   "spk": ""
+  },
+  {
+   "s": 1471.72,
+   "e": 1477.54,
+   "en": "It really made it possible for us to continue along the path toward modern humans in Africa.",
+   "zh": "它真正让我们能够沿着通往非洲现代人类的道路继续走下去。",
+   "spk": ""
+  },
+  {
+   "s": 1479.25,
+   "e": 1482.73,
+   "en": "For most of human history, we all had dark skin.",
+   "zh": "在人类历史的大部分时间里，我们所有人都是深色皮肤。",
+   "spk": ""
+  },
+  {
+   "s": 1483.6,
+   "e": 1496.32,
+   "en": "What we see today is the product of evolutionary events resulting from the dispersal of a few human populations out of Africa around 60 ,000 to 70 ,000 years ago.",
+   "zh": "我们今天所看到的，是大约 6 万到 7 万年前少数人类群体走出非洲所引发的一系列演化事件的产物。",
+   "spk": ""
+  },
+  {
+   "s": 1497.82,
+   "e": 1513.54,
+   "en": "Our species originated around 200 ,000 years ago, and underwent tremendous diversification, culturally, technologically, linguistically, artistically, for 130 ,000 years.",
+   "zh": "我们这个物种大约起源于 20 万年前，并在 13 万年间经历了文化、技术、语言、艺术上的巨大分化。",
+   "spk": ""
+  },
+  {
+   "s": 1514.74,
+   "e": 1521.04,
+   "en": "After that, a few small populations left Africa to populate the rest of the world.",
+   "zh": "此后，一些小规模的人群离开非洲，去繁衍世界其他地区的人口。",
+   "spk": ""
+  },
+  {
+   "s": 1522.2,
+   "e": 1532.28,
+   "en": "These early ancestors of modern Eurasians dispersed into parts of world that have more seasonal sunshine and much lower levels of sun radiation.",
+   "zh": "这些现代欧亚人的早期祖先分散到世界上一些季节性日照更强、太阳辐射水平低得多的地区。",
+   "spk": ""
+  },
+  {
+   "s": 1534.04,
+   "e": 1540.48,
+   "en": "It's in these populations that we begin to see real changes in the genetic makeup of natural coloring.",
+   "zh": "正是在这些人群中，我们开始看到天然色素的基因构成发生真正的变化。",
+   "spk": ""
+  },
+  {
+   "s": 1541.68,
+   "e": 1550.44,
+   "en": "Today, skin color is evolving via new mixtures of people coming together and having children with new mixtures of skin color genes.",
+   "zh": "如今，肤色正通过不同人群的融合以及带有新的肤色基因组合的后代而不断演化。",
+   "spk": ""
+  },
+  {
+   "s": 1551.5,
+   "e": 1555.36,
+   "en": "We can see this in almost every large city worldwide.",
+   "zh": "我们几乎可以在世界上每一座大城市看到这一点。",
+   "spk": ""
+  },
+  {
+   "s": 1556.4,
+   "e": 1561.36,
+   "en": "Not only the colouring jeans, but lots of other jeans are getting mixed up too.",
+   "zh": "不仅是色素基因，许多其他基因也在不断混合。",
+   "spk": ""
+  },
+  {
+   "s": 1562.93,
+   "e": 1567.99,
+   "en": "Questions 22 -25 are based on the recording you have just heard.",
+   "zh": "第 22 至第 25 题基于你刚才听到的录音。",
+   "spk": ""
+  },
+  {
+   "s": 1569.45,
+   "e": 1573.65,
+   "en": "Question 22. What does the speaker mainly talk about?",
+   "zh": "第 22 题。说话人主要谈论什么？",
+   "spk": ""
+  },
+  {
+   "s": 1587.01,
+   "e": 1595.71,
+   "en": "Question 23. What had probably caused humans to lose most of their hair one and a half million years ago.",
+   "zh": "第 23 题。大约 150 万年前，是什么可能导致人类失去了大部分毛发？",
+   "spk": ""
+  },
+  {
+   "s": 1609.27,
+   "e": 1615.63,
+   "en": "Question 24. What does the speaker say protected early humans from the sun?",
+   "zh": "第 24 题。说话人认为是什么保护了早期人类免受阳光照射？",
+   "spk": ""
+  },
+  {
+   "s": 1628.94,
+   "e": 1636.74,
+   "en": "Question 25. What happened after humans migrated from Africa to other parts of the world?",
+   "zh": "第 25 题。人类从非洲迁徙到世界其他地区后发生了什么？",
+   "spk": ""
+  },
+  {
+   "s": 1649.77,
+   "e": 1652.21,
+   "en": "This is the end of listening comprehension.",
+   "zh": "听力理解部分到此结束。",
+   "spk": ""
+  }
+ ],
+ "zhSource": "llm-reviewed"
+}
