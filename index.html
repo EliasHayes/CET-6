@@ -67,6 +67,16 @@ svg{display:block;flex:none}
 .set-item .m{font-size:11.5px;color:var(--muted);margin-top:4px;display:flex;gap:8px;align-items:center}
 .set-item .bar{height:2px;background:var(--line);border-radius:2px;margin-top:8px;overflow:hidden}
 .set-item .bar i{display:block;height:100%;background:var(--accent);border-radius:2px}
+.year-group{margin:4px 0 10px}
+.year-head{
+  display:flex;align-items:center;gap:7px;width:100%;padding:6px 8px;margin-bottom:2px;border-radius:9px;
+  color:var(--muted);font-size:12px;font-weight:600;letter-spacing:.08em;text-align:left;transition:.15s;
+}
+.year-head:hover{background:var(--panel);color:var(--text)}
+.year-head .ch{display:grid;place-items:center;width:14px;height:14px;color:var(--muted);transition:transform .18s}
+.year-group.closed .year-head .ch{transform:rotate(-90deg)}
+.year-head .yc{margin-left:auto;font-weight:500;font-size:10.5px;letter-spacing:0;color:var(--muted);background:var(--panel);border:1px solid var(--line);border-radius:20px;padding:1px 7px}
+.year-group.closed .year-items{display:none}
 .side-foot{margin-top:18px;padding:0 8px;font-size:11.5px;color:var(--muted);line-height:1.7}
 
 .main{padding:26px 30px 80px; max-width:980px; width:100%; margin:0 auto; min-width:0}
@@ -493,8 +503,11 @@ body.mini #miniBar{display:block}
   function lsSet(k, v) { try { localStorage.setItem("cet6." + k, JSON.stringify(v)); } catch (e) { /* file:// may block */ } }
 
   /* ---------- state ---------- */
+  var closedYears = lsGet("closedYears", []);
+  if (!Array.isArray(closedYears)) closedYears = [];
   var st = {
     idx: 0, set: null, segs: [], cur: -1, playing: false,
+    closedYears: closedYears,
     speed: lsGet("speed", 1), loop: lsGet("loop", false), auto: lsGet("auto", false),
     mask: lsGet("mask", false), zh: lsGet("zh", true), theme: lsGet("theme", null),
     pendingNext: null, autoPausedAt: -1, revealed: {}, dragging: false,
@@ -543,20 +556,62 @@ body.mini #miniBar{display:block}
     st.lastSave = now;
     if (audio.currentTime > 1 && st.metaReady) lsSet(posKey(st.set.id), Math.round(audio.currentTime * 10) / 10);
   }
+  function yearOf(s) {
+    var m = /^(\d{4})\s*年/.exec(s.title || "");
+    return m ? m[1] : String(s.id || "").slice(0, 4);
+  }
   function renderSetList() {
     els.setCount.textContent = sets.length;
     els.setList.innerHTML = "";
+    var groups = [], byYear = {};
     sets.forEach(function (s, i) {
-      var b = document.createElement("button");
-      b.className = "set-item" + (i === st.idx ? " active" : "");
-      b.type = "button";
-      var pos = lsGet(posKey(s.id), 0) || 0;
-      var pct = s.duration > 0 ? Math.min(100, Math.max(0, pos / s.duration * 100)) : 0;
-      b.innerHTML = '<div class="t">' + esc(s.title) + '</div>' +
-        '<div class="m"><span>' + fmt(s.duration) + '</span><span>' + s.segments.length + ' 句</span></div>' +
-        '<div class="bar"><i style="width:' + pct.toFixed(1) + '%"></i></div>';
-      b.onclick = function () { loadSet(i); closeSide(); };
-      els.setList.appendChild(b);
+      var y = yearOf(s);
+      if (!byYear.hasOwnProperty(y)) { byYear[y] = { year: y, items: [] }; groups.push(byYear[y]); }
+      byYear[y].items.push({ s: s, i: i });
+    });
+    groups.forEach(function (g) {
+      var hasActive = g.items.some(function (it) { return it.i === st.idx; });
+      var closed = !hasActive && st.closedYears.indexOf(g.year) >= 0;
+      var group = document.createElement("div");
+      group.className = "year-group" + (closed ? " closed" : "");
+      group.setAttribute("data-year", g.year);
+
+      var head = document.createElement("button");
+      head.type = "button";
+      head.className = "year-head";
+      head.setAttribute("aria-expanded", closed ? "false" : "true");
+      head.innerHTML = '<span class="ch"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg></span>' +
+        '<span>' + esc(g.year) + '年</span><span class="yc">' + g.items.length + ' 套</span>';
+      head.onclick = function () {
+        var nowClosed = !group.classList.contains("closed");
+        group.classList.toggle("closed", nowClosed);
+        head.setAttribute("aria-expanded", nowClosed ? "false" : "true");
+        var k = st.closedYears.indexOf(g.year);
+        if (nowClosed && k < 0) st.closedYears.push(g.year);
+        if (!nowClosed && k >= 0) st.closedYears.splice(k, 1);
+        lsSet("closedYears", st.closedYears);
+      };
+      group.appendChild(head);
+
+      var box = document.createElement("div");
+      box.className = "year-items";
+      g.items.forEach(function (it) {
+        var s = it.s, i = it.i;
+        var b = document.createElement("button");
+        b.className = "set-item" + (i === st.idx ? " active" : "");
+        b.type = "button";
+        b.title = s.title;
+        var pos = lsGet(posKey(s.id), 0) || 0;
+        var pct = s.duration > 0 ? Math.min(100, Math.max(0, pos / s.duration * 100)) : 0;
+        var label = String(s.title || "").replace(/^\d{4}\s*年\s*/, "");
+        b.innerHTML = '<div class="t">' + esc(label) + '</div>' +
+          '<div class="m"><span>' + fmt(s.duration) + '</span><span>' + s.segments.length + ' 句</span></div>' +
+          '<div class="bar"><i style="width:' + pct.toFixed(1) + '%"></i></div>';
+        b.onclick = function () { loadSet(i); closeSide(); };
+        box.appendChild(b);
+      });
+      group.appendChild(box);
+      els.setList.appendChild(group);
     });
   }
 
