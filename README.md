@@ -3,6 +3,9 @@
 把「真题音频 + 逐句原文/时间轴」做成一个双击即可打开的离线精听页面：点句子跳播、
 单句循环、句末自动停顿、遮罩原文听写、变速、断点续听，全部在本机运行，不联网、不上传。
 
+- 仓库：<https://github.com/EliasHayes/CET-6>
+- 下载：[Release v1.0.0](https://github.com/EliasHayes/CET-6/releases/tag/v1.0.0) —— `CET6-Listening.apk`（Android 安装包）与 `CET6-Listening.zip`（Windows / 桌面离线包，解压后双击 `index.html`）
+
 ```
 CET6-Listening/
 ├─ index.html              离线播放器（单文件，无外部依赖，file:// 直接打开）
