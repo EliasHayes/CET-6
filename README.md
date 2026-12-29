@@ -4,7 +4,10 @@
 单句循环、句末自动停顿、遮罩原文听写、变速、断点续听，全部在本机运行，不联网、不上传。
 
 - 仓库：<https://github.com/EliasHayes/CET-6>
-- 下载：[Release v1.0.0](https://github.com/EliasHayes/CET-6/releases/tag/v1.0.0) —— `CET6-Listening.apk`（Android 安装包）与 `CET6-Listening.zip`（Windows / 桌面离线包，解压后双击 `index.html`）
+- 下载：[Release v1.0.0](https://github.com/EliasHayes/CET-6/releases/tag/v1.0.0)
+  - `CET6-Listening-Windows.zip` —— **Windows 桌面软件**：解压后双击 `CET6-Listening.exe`（独立窗口，自带图标，无需浏览器）
+  - `CET6-Listening.apk` —— **Android 安装包**：安装后是独立 App，离线可用
+  - `CET6-Listening.zip` —— 纯网页离线包：解压后双击 `index.html` 用浏览器打开即可
 
 ```
 CET6-Listening/
@@ -208,3 +211,20 @@ python android/build_apk.py            # 产物：android/out/CET6-Listening.apk
 - 使用自动生成的 debug 密钥签名（`android/debug.keystore`，口令 `android`），仅供自行安装；
   如需上架应用商店，请改用自有签名密钥。
 - 最低 Android 5.0（API 21），目标 API 34。
+
+## Windows 桌面版
+
+`desktop/` 是一个原生窗口壳（pywebview + WebView2 + PyInstaller），把同一份
+`index.html` 装进独立窗口：自带图标与任务栏条目，无地址栏、无标签页，离线可用。
+
+```bash
+python -m venv .win-venv && .win-venv/Scripts/pip install pywebview pyinstaller
+.win-venv/Scripts/pyinstaller --noconfirm --clean --onedir --windowed \
+  --name CET6-Listening --icon desktop/icon.ico --collect-all webview desktop/app.py
+```
+
+- 打包后把 `CET6-Listening.exe`、`_internal/` 与 `index.html`、`data/`、`audio/`、`papers/` 放在同一目录，
+  双击 exe 即可启动；`desktop/icon.ico` 为应用图标（16–256 px 多尺寸）。
+- 资源全部走本地 `file://`，不启动本地服务器、不联网。
+- 运行环境需要系统自带 Edge WebView2 Runtime（Windows 11 默认已装；Windows 10 一般随 Edge 安装）。
+- 发布包 `CET6-Listening-Windows.zip` 解压即用，不需要安装 Python。
