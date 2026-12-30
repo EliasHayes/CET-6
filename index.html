@@ -551,7 +551,7 @@ body.mini #miniBar{display:block}
     closedYears: Array.isArray(storedClosed) ? storedClosed : null,   // null = 默认全部收起
     speed: lsGet("speed", 1), loop: lsGet("loop", false), auto: lsGet("auto", false),
     mask: lsGet("mask", false), zh: lsGet("zh", true), theme: lsGet("theme", null),
-    pendingNext: null, autoPausedAt: -1, revealed: {}, dragging: false,
+    pendingNext: null, autoPausedAt: -1, playEnd: 0, revealed: {}, dragging: false,
     lastUserScroll: 0, lastSave: 0, pendingSeek: -1, metaReady: false,
     tab: "text", showAns: lsGet("showAns", false)
   };
@@ -573,6 +573,12 @@ body.mini #miniBar{display:block}
     var a = st.segs, lo = 0, hi = a.length - 1, ans = -1;
     while (lo <= hi) { var mid = (lo + hi) >> 1; if (a[mid].s <= t + 0.02) { ans = mid; lo = mid + 1; } else hi = mid - 1; }
     return ans;
+  }
+  // cue end = end of the spoken tail (data e is refined to the real acoustic end)
+  function segEnd(i) {
+    var seg = st.segs[i]; if (!seg) return 0;
+    var e = +seg.e || 0, d = (st.set && st.set.duration) || 0;
+    return d && e > d ? d : e;
   }
 
   /* ---------- theme ---------- */
@@ -736,6 +742,7 @@ body.mini #miniBar{display:block}
       audio.currentTime = st.segs[i].s + 0.01;
       if (wasPlaying) { var p = audio.play(); if (p && p.catch) p.catch(function () {}); }
     }
+    st.playEnd = segEnd(i);
     setActive(i, false);
     var row = rowOf(i);
     if (row) {
@@ -839,6 +846,7 @@ body.mini #miniBar{display:block}
     st.pendingNext = null; st.autoPausedAt = -1;
     var seg = st.segs[i];
     audio.currentTime = seg.s + 0.01;
+    st.playEnd = segEnd(i);
     setActive(i, true);
     if (autoPlay !== false) {
       var p = audio.play();
@@ -853,6 +861,7 @@ body.mini #miniBar{display:block}
         if (nxt < st.segs.length) { playSeg(nxt); return; }
       }
       if (st.cur < 0) { playSeg(segIndexAt(audio.currentTime)); return; }
+      if (st.cur >= 0) st.playEnd = segEnd(st.cur);
       var p = audio.play(); if (p && p.catch) p.catch(function () {});
     } else {
       audio.pause();
@@ -897,8 +906,16 @@ body.mini #miniBar{display:block}
     els.speed.value = String(st.speed);
     els.speed.onchange();
   }
-  els.loop.onclick = function () { st.loop = !st.loop; lsSet("loop", st.loop); syncChips(); toast(st.loop ? "单句循环：开" : "单句循环：关"); };
-  els.auto.onclick = function () { st.auto = !st.auto; st.pendingNext = null; lsSet("auto", st.auto); syncChips(); toast(st.auto ? "句末自动暂停：开" : "句末自动暂停：关"); };
+  els.loop.onclick = function () {
+    st.loop = !st.loop; lsSet("loop", st.loop); syncChips();
+    if (st.loop && st.cur >= 0) { st.playEnd = segEnd(st.cur); st.autoPausedAt = -1; }
+    toast(st.loop ? "单句循环：开" : "单句循环：关");
+  };
+  els.auto.onclick = function () {
+    st.auto = !st.auto; st.pendingNext = null; lsSet("auto", st.auto); syncChips();
+    if (st.auto && st.cur >= 0) st.playEnd = segEnd(st.cur);
+    toast(st.auto ? "句末自动暂停：开" : "句末自动暂停：关");
+  };
   els.zh.onclick = function () { st.zh = !st.zh; lsSet("zh", st.zh); syncChips(); };
   els.mask.onclick = function () { applyMask(!st.mask); };
   function applyMask(on) {
@@ -997,6 +1014,7 @@ body.mini #miniBar{display:block}
     audio.currentTime = r * d;
     tickUI();
     setActive(segIndexAt(audio.currentTime), true);
+    st.playEnd = st.cur >= 0 ? segEnd(st.cur) : 0;
   }
   els.progress.addEventListener("pointerdown", function (ev) {
     st.dragging = true; els.progress.setPointerCapture(ev.pointerId); seekRatio(ratioFromEvent(ev));
@@ -1075,23 +1093,30 @@ body.mini #miniBar{display:block}
   audio.addEventListener("loadedmetadata", function () { st.metaReady = true; tickUI(); });
   audio.addEventListener("durationchange", tickUI);
   audio.addEventListener("progress", tickUI);
-  // boundary checks run every animation frame (~16 ms) so loop / auto-pause land tightly on the cue edge
-  function handleBoundaries() {
-    if (audio.paused || !st.segs.length) return;
-    var t = audio.currentTime, i = segIndexAt(t);
-    if (i < 0) return;
-    var seg = st.segs[i];
-    if (st.loop && t >= seg.e - 0.03) { audio.currentTime = seg.s + 0.01; if (i !== st.cur) setActive(i, true); return; }
-    if (!st.loop && st.auto && t >= seg.e - 0.03 && st.autoPausedAt !== i) {
-      st.autoPausedAt = i; st.pendingNext = i;
-      audio.pause();
+  // boundary checks run every animation frame (~16 ms) so loop / auto-pause land tightly on the cue edge;
+  // anchored on st.cur (not segIndexAt) so a cue whose real end runs past the next cue's start still loops cleanly
+  function checkBoundary(t) {
+    if (!st.segs.length || st.cur < 0) return false;
+    var seg = st.segs[st.cur];
+    if (!seg || t < seg.s - 0.05) return false;
+    var end = st.playEnd || segEnd(st.cur);
+    if (t < end) return false;
+    if (st.loop) {
+      audio.currentTime = seg.s + 0.01;
+      return true;
     }
+    if (st.auto && st.autoPausedAt !== st.cur) {
+      st.autoPausedAt = st.cur; st.pendingNext = st.cur;
+      audio.pause();
+      return true;
+    }
+    return false;
   }
   var rafId = 0;
   function frame() {
     rafId = 0;
     if (audio.paused) return;
-    handleBoundaries();
+    checkBoundary(audio.currentTime);
     tickUI();
     if (!audio.paused) rafId = requestAnimationFrame(frame);
   }
@@ -1102,8 +1127,15 @@ body.mini #miniBar{display:block}
   audio.addEventListener("timeupdate", function () {
     if (!st.segs.length) return;
     var t = audio.currentTime;
+    if (checkBoundary(t)) { tickUI(); savePos(false); return; }
     var i = segIndexAt(t);
-    if (i >= 0 && i !== st.cur) setActive(i, true);
+    if (i >= 0 && i !== st.cur) {
+      // loop / auto-pause: keep the active cue until the current cue's tail has finished
+      if (!(st.loop || st.auto) || !st.playEnd || t >= st.playEnd) {
+        setActive(i, true);
+        if (st.loop || st.auto) st.playEnd = segEnd(i);
+      }
+    }
     tickUI();
     savePos(false);
   });
@@ -1157,7 +1189,7 @@ body.mini #miniBar{display:block}
     if (prev) { savePos(true); }
     audio.pause();
     st.idx = i; st.set = sets[i]; st.segs = st.set.segments || [];
-    st.cur = -1; st.pendingNext = null; st.autoPausedAt = -1; st.revealed = {}; st.metaReady = false;
+    st.cur = -1; st.pendingNext = null; st.autoPausedAt = -1; st.playEnd = 0; st.revealed = {}; st.metaReady = false;
     st.savedPos = lsGet(posKey(st.set.id), 0) || 0;
 
     // header
@@ -1210,6 +1242,7 @@ body.mini #miniBar{display:block}
     if (pos > 3 && pos < d - 3) {
       audio.currentTime = pos;
       setActive(segIndexAt(pos), false);
+      st.playEnd = st.cur >= 0 ? segEnd(st.cur) : 0;
       tickUI();
       toast("已从上次位置 " + fmt(pos) + " 继续（空格播放）");
     }

@@ -147,7 +147,7 @@ def main() -> int:
         "--min-sdk-version", "21",
         "--target-sdk-version", "34",
         "--version-code", "5",
-        "--version-name", "1.0.4",
+        "--version-name", "1.0.5",
         "-o", OUT / "base.apk",
         OUT / "res.zip",
     ])

@@ -9,448 +9,448 @@
  "segments": [
   {
    "s": 0.46,
-   "e": 8.7,
+   "e": 9.29,
    "en": "College English Test, then 6, Part 2, Listening comprehension, Section A, Directions.",
    "zh": "大学英语六级考试，第六级，第二部分，听力理解，Section A，指令。",
    "spk": ""
   },
   {
    "s": 9.96,
-   "e": 37.02,
+   "e": 37.07,
    "en": "In this section, you will hear two long conversations. At the end of each conversation, you will hear four questions. Both the conversation and the questions will be spoken only once. After you hear a question, you must choose the best answer from the four choices marked Mark A, E, C, and Then mark the corresponding letter on answer sheet 1 with a single line through the center.",
    "zh": "在本部分中，你将听到两段长对话。每段对话结束后，你将听到四个问题。对话和问题都只读一遍。听完每个问题后，你必须从标有 A、B、C、D 的四个选项中选出最佳答案，然后在答题卡 1 上用一条横线划过相应字母。",
    "spk": ""
   },
   {
    "s": 38.19,
-   "e": 45.53,
+   "e": 45.54,
    "en": "Conversation 1 Welcome to Money Matters, a weekly program that helps you manage your money.",
    "zh": "对话一。欢迎收听《理财有道》，这是一档帮助你管理钱财的每周节目。",
    "spk": ""
   },
   {
    "s": 46.07,
-   "e": 50.29,
+   "e": 50.33,
    "en": "Tonight, I'll be talking to Mary Johnson about budgeting.",
    "zh": "今晚，我将和玛丽·约翰逊谈谈预算问题。",
    "spk": ""
   },
   {
    "s": 50.67,
-   "e": 51.31,
+   "e": 51.69,
    "en": "Hello everyone.",
    "zh": "大家好。",
    "spk": ""
   },
   {
    "s": 52.35,
-   "e": 53.89,
+   "e": 53.96,
    "en": "There's a magic about money.",
    "zh": "钱有一种魔力。",
    "spk": ""
   },
   {
    "s": 53.89,
-   "e": 59.67,
+   "e": 60.27,
    "en": "When it's not planned for, tracked and kept a record of, it literally disappears.",
    "zh": "如果不为它做计划、不追踪、不做记录，它真的会凭空消失。",
    "spk": ""
   },
   {
    "s": 60.63,
-   "e": 64.01,
+   "e": 64.08,
    "en": "What are some of the steps we can take to prevent this from happening?",
    "zh": "我们可以采取哪些步骤来防止这种情况发生？",
    "spk": ""
   },
   {
    "s": 64.47,
-   "e": 67.41,
+   "e": 67.53,
    "en": "Well, it's all about keeping track of your money.",
    "zh": "嗯，关键在于追踪你的钱。",
    "spk": ""
   },
   {
    "s": 68.09,
-   "e": 74.31,
+   "e": 74.45,
    "en": "If you don't do that, you'll never be able to set any goals for your budget, or have the discipline to stick to them.",
    "zh": "如果你不这么做，就永远无法为预算设定任何目标，也没有自律去坚持这些目标。",
    "spk": ""
   },
   {
    "s": 74.79,
-   "e": 76.69,
+   "e": 76.94,
    "en": "That's easier said than done.",
    "zh": "这说起来容易做起来难。",
    "spk": ""
   },
   {
    "s": 77.41,
-   "e": 82.71,
+   "e": 82.79,
    "en": "I read recently that only 41 % of Americans adhere to a budget.",
    "zh": "我最近读到，只有 41% 的美国人遵守预算。",
    "spk": ""
   },
   {
    "s": 82.71,
-   "e": 90.43,
+   "e": 90.53,
    "en": "Yes, but knowing what you earn and what you spend can give you reassurance that you won't get into debt in the first place.",
    "zh": "是的，但了解自己赚多少、花多少，能让你安心，确保自己一开始就不会负债。",
    "spk": ""
   },
   {
    "s": 91.17,
-   "e": 97.45,
+   "e": 97.55,
    "en": "You can do this by adding up all of your sources of income you have, and writing them all down on a piece of paper.",
    "zh": "你可以通过把所有收入来源加起来，并把它们都写在一张纸上来做到这一点。",
    "spk": ""
   },
   {
    "s": 97.99,
-   "e": 101.35,
+   "e": 101.72,
    "en": "On the same page, write down all of your monthly expenses.",
    "zh": "在同一张纸上，写下你每月的全部支出。",
    "spk": ""
   },
   {
    "s": 102.11,
-   "e": 114.47,
+   "e": 114.58,
    "en": "I'm always amazed at how much my expenses add up, but designating each item as an income income, or an expense, really helps me have a much better sense of all my spending.",
    "zh": "我总是惊讶于自己的开支加起来有这么多，但把每一项都标明是收入还是支出，确实能让我对自己的全部花销有更清楚的认识。",
    "spk": ""
   },
   {
    "s": 114.95,
-   "e": 115.35,
+   "e": 115.47,
    "en": "Right.",
    "zh": "没错。",
    "spk": ""
   },
   {
    "s": 115.95,
-   "e": 123.17,
+   "e": 123.27,
    "en": "Most people have no idea how much they spend each day, let alone each week or month, no matter how careful they are.",
    "zh": "大多数人不知道自己每天花多少钱，更不用说每周或每月了，无论他们多么小心。",
    "spk": ""
   },
   {
    "s": 123.97,
-   "e": 127.15,
+   "e": 127.37,
    "en": "Next, subtract your monthly expenses from income.",
    "zh": "接下来，用收入减去你的月度支出。",
    "spk": ""
   },
   {
    "s": 127.79,
-   "e": 130.75,
+   "e": 131.0,
    "en": "If the result is positive, you are living within your means.",
    "zh": "如果结果是正数，说明你量入为出。",
    "spk": ""
   },
   {
    "s": 131.41,
-   "e": 136.07,
+   "e": 136.36,
    "en": "If the result is a negative number, you're going to have to cut back on your spending.",
    "zh": "如果结果是负数，你就必须削减开支。",
    "spk": ""
   },
   {
    "s": 136.07,
-   "e": 138.69,
+   "e": 138.88,
    "en": "I'm usually a negative number.",
    "zh": "我通常是负数。",
    "spk": ""
   },
   {
    "s": 139.29,
-   "e": 143.29,
+   "e": 143.57,
    "en": "I just can't resist the allure of all those prestigious goods.",
    "zh": "我就是抵挡不住那些名牌商品的诱惑。",
    "spk": ""
   },
   {
    "s": 143.93,
-   "e": 148.01,
+   "e": 148.21,
    "en": "Well, it's not a catastrophe, but you do have to make some changes.",
    "zh": "嗯，这不是灾难，但你确实得做些改变。",
    "spk": ""
   },
   {
    "s": 148.85,
-   "e": 151.53,
+   "e": 151.69,
    "en": "Try cutting back on those non -essential items.",
    "zh": "试着减少那些非必需品。",
    "spk": ""
   },
   {
    "s": 152.33,
-   "e": 158.37,
+   "e": 158.65,
    "en": "Sell some stuff in your attic, or shop online to avoid unnecessary temptations like chocolate.",
    "zh": "把阁楼里的一些东西卖掉，或者网上购物以避免不必要的诱惑，比如巧克力。",
    "spk": ""
   },
   {
    "s": 159.49,
-   "e": 162.91,
+   "e": 163.11,
    "en": "Failing that, you can always find yourself a part -time job.",
    "zh": "如果这些都不行，你总可以给自己找一份兼职。",
    "spk": ""
   },
   {
    "s": 164.32,
-   "e": 168.34,
+   "e": 168.49,
    "en": "Questions 1 -4 are based on the conversation you have just heard.",
    "zh": "第 1 至第 4 题基于你刚才听到的对话。",
    "spk": ""
   },
   {
    "s": 169.74,
-   "e": 173.22,
+   "e": 173.34,
    "en": "Question 1. What does the man say about the weekly program?",
    "zh": "第 1 题。男士如何评价这档每周节目？",
    "spk": ""
   },
   {
    "s": 186.79,
-   "e": 189.75,
+   "e": 189.99,
    "en": "Question 2. What did the man read recently?",
    "zh": "第 2 题。男士最近读到了什么？",
    "spk": ""
   },
   {
    "s": 203.81,
-   "e": 209.81,
+   "e": 209.9,
    "en": "Question 3. What does the woman suggest the man do first to avoid getting into debt?",
    "zh": "第 3 题。女士建议男士首先做什么以避免负债？",
    "spk": ""
   },
   {
    "s": 223.7,
-   "e": 227.5,
+   "e": 227.73,
    "en": "Question 4. What does the woman say about online shopping?",
    "zh": "第 4 题。女士如何评价网上购物？",
    "spk": ""
   },
   {
    "s": 241.59,
-   "e": 242.53,
+   "e": 242.83,
    "en": "Conversation 2.",
    "zh": "对话二。",
    "spk": ""
   },
   {
    "s": 243.64,
-   "e": 244.36,
+   "e": 244.44,
    "en": "Hi there.",
    "zh": "你好。",
    "spk": ""
   },
   {
    "s": 244.92,
-   "e": 246.14,
+   "e": 246.29,
    "en": "I've come to see the flap.",
    "zh": "我是来看那套公寓的。",
    "spk": ""
   },
   {
    "s": 246.86,
-   "e": 247.92,
+   "e": 248.31,
    "en": "My name is Mark Adams.",
    "zh": "我叫马克·亚当斯。",
    "spk": ""
   },
   {
    "s": 248.66,
-   "e": 250.12,
+   "e": 250.31,
    "en": "We spoke on the phone on Wednesday.",
    "zh": "我们周三通过电话。",
    "spk": ""
   },
   {
    "s": 250.56,
-   "e": 251.08,
+   "e": 251.26,
    "en": "Hi Mark.",
    "zh": "嗨，马克。",
    "spk": ""
   },
   {
    "s": 251.62,
-   "e": 252.06,
+   "e": 252.11,
    "en": "Come on up.",
    "zh": "上来吧。",
    "spk": ""
   },
   {
    "s": 252.54,
-   "e": 253.44,
+   "e": 253.51,
    "en": "I'll buzz you in.",
    "zh": "我给你开门。",
    "spk": ""
   },
   {
    "s": 253.86,
-   "e": 256.8,
+   "e": 256.91,
    "en": "Green door on the second floor on the right side.",
    "zh": "二楼右手边的绿色门。",
    "spk": ""
   },
   {
    "s": 259.7,
-   "e": 260.7,
+   "e": 260.78,
    "en": "Nice to meet you.",
    "zh": "很高兴认识你。",
    "spk": ""
   },
   {
    "s": 261.12,
-   "e": 264.42,
+   "e": 264.67,
    "en": "I spoke to all your references and they all checked out okay.",
    "zh": "我和你所有的推荐人都谈过了，他们都说没问题。",
    "spk": ""
   },
   {
    "s": 265.12,
-   "e": 266.34,
+   "e": 266.57,
    "en": "So let me show you around.",
    "zh": "那么我带你四处看看。",
    "spk": ""
   },
   {
    "s": 267.16,
-   "e": 276.32,
+   "e": 276.39,
    "en": "The place actually belongs to my mother, but her health isn't great, so we finally managed to persuade her to move in with us and rent this old place out.",
    "zh": "这地方其实是我母亲的，但她身体不太好，所以我们最终说服她搬来和我们一起住，把这套老房子租出去。",
    "spk": ""
   },
   {
    "s": 276.94,
-   "e": 281.12,
+   "e": 281.37,
    "en": "It's a great size, plenty of space, very versatile.",
    "zh": "面积很大，空间充足，用途灵活。",
    "spk": ""
   },
   {
    "s": 282.04,
-   "e": 283.5,
+   "e": 283.64,
    "en": "I think it's a winner for us.",
    "zh": "我觉得对我们来说很合适。",
    "spk": ""
   },
   {
    "s": 284.02,
-   "e": 286.64,
+   "e": 286.78,
    "en": "Yes, all the appliances are brand new.",
    "zh": "是的，所有家电都是全新的。",
    "spk": ""
   },
   {
    "s": 287.08,
-   "e": 291.34,
+   "e": 291.62,
    "en": "There's a washing machine and a tumble dryer in the utility room next to the kitchen.",
    "zh": "厨房旁边的杂物间里有洗衣机和滚筒烘干机。",
    "spk": ""
   },
   {
    "s": 292.0,
-   "e": 295.08,
+   "e": 295.54,
    "en": "Lots of closet space too, which is fabulous.",
    "zh": "衣柜空间也很多，非常棒。",
    "spk": ""
   },
   {
    "s": 296.02,
-   "e": 298.6,
+   "e": 298.91,
    "en": "My wife wife has a ridiculous number of shoes.",
    "zh": "我妻子的鞋子多得出奇。",
    "spk": ""
   },
   {
    "s": 299.46,
-   "e": 303.52,
+   "e": 303.83,
    "en": "Now, the big question, what about noise and the neighbors?",
    "zh": "现在，最大的问题：噪音和邻居怎么样？",
    "spk": ""
   },
   {
    "s": 304.08,
-   "e": 311.64,
+   "e": 311.86,
    "en": "Well, all the neighbors are elderly, so no noisy kids and the back of the house overlooks a clear and peaceful pond.",
    "zh": "嗯，邻居都是老年人，所以没有吵闹的孩子，而且房子后面俯瞰一个清澈宁静的池塘。",
    "spk": ""
   },
   {
    "s": 312.22,
-   "e": 315.58,
+   "e": 315.75,
    "en": "So it's perfect if tranquility is what you are looking for.",
    "zh": "所以如果你追求的是宁静，这里再合适不过了。",
    "spk": ""
   },
   {
    "s": 316.0,
-   "e": 316.96,
+   "e": 317.27,
    "en": "That's good news.",
    "zh": "这是个好消息。",
    "spk": ""
   },
   {
    "s": 317.78,
-   "e": 325.38,
+   "e": 325.61,
    "en": "We've been living in a less than glamorous part of Aberdeen, constantly her last day and night by noisy neighbors.",
    "zh": "我们一直住在阿伯丁一个不那么体面的地方，日夜不停地被吵闹的邻居折磨。",
    "spk": ""
   },
   {
    "s": 326.12,
-   "e": 333.74,
+   "e": 333.98,
    "en": "Getting to work was a nightmare, too, as we only have one car, and my wife has to use it as she works nights at the hospital.",
    "zh": "上班也是场噩梦，因为我们只有一辆车，而我妻子在值夜班，必须用车。",
    "spk": ""
   },
   {
    "s": 334.4,
-   "e": 340.28,
+   "e": 340.6,
    "en": "Well, if you like the place, it's yours as soon as I get a contract drawn up with the solicitor.",
    "zh": "嗯，如果你喜欢这地方，等我让律师拟好合同就是你的了。",
    "spk": ""
   },
   {
    "s": 340.98,
-   "e": 344.88,
+   "e": 345.09,
    "en": "The first month's rent and a deposit are mandatory on signing the contract.",
    "zh": "签合同时必须支付首月租金和押金。",
    "spk": ""
   },
   {
    "s": 345.72,
-   "e": 349.72,
+   "e": 349.87,
    "en": "Then we can work out when is the best day for you to pay rent each month.",
    "zh": "然后我们可以商量你每月哪一天付租金最合适。",
    "spk": ""
   },
   {
    "s": 349.72,
-   "e": 353.26,
+   "e": 353.66,
    "en": "will be incredibly happy to be your new tenants.",
    "zh": "我们会成为你的新租户，这让我们无比高兴。",
    "spk": ""
   },
   {
    "s": 354.14,
-   "e": 355.42,
+   "e": 355.66,
    "en": "Thank you so much.",
    "zh": "非常感谢。",
    "spk": ""
   },
   {
    "s": 356.3,
-   "e": 364.34,
+   "e": 364.72,
    "en": "My wife will be thrilled to get out of the shabby place we are now in and start filling those wardrobes with all those shoes.",
    "zh": "我妻子会为能搬出我们现在住的那个破地方、开始用那些鞋子把衣柜填满而兴奋不已。",
    "spk": ""
   },
   {
    "s": 366.03,
-   "e": 370.29,
+   "e": 370.46,
    "en": "Questions five to eight are based on the conversation you have just heard.",
    "zh": "第 5 至第 8 题基于你刚才听到的对话。",
    "spk": ""
@@ -464,560 +464,560 @@
   },
   {
    "s": 387.22,
-   "e": 394.06,
+   "e": 394.16,
    "en": "about the for a flat.",
    "zh": "这套公寓。",
    "spk": ""
   },
   {
    "s": 407.88,
-   "e": 412.52,
+   "e": 412.63,
    "en": "Question 7. What does the man have to do on signing the contract?",
    "zh": "第 7 题。男士在签合同时必须做什么？",
    "spk": ""
   },
   {
    "s": 426.44,
-   "e": 433.32,
+   "e": 433.43,
    "en": "Question 8. Why does the man say his wife will feel very excited if they move into the flat?",
    "zh": "第 8 题。男士为什么说如果搬进这套公寓，他妻子会非常兴奋？",
    "spk": ""
   },
   {
    "s": 447.68,
-   "e": 476.22,
+   "e": 476.27,
    "en": "Section Directions In this section, you will hear two passages. At the end of each passage, you will hear three or four questions. Both the passage and the questions will be spoken only once. after you hear a question, you must choose the best answer from the four choices marked A, B, C, and Then, mark the corresponding letter on answer sheet 1 with a single line through the center.",
    "zh": "Section B 指令。在本部分中，你将听到两篇短文。每篇短文结束后，你将听到三到四个问题。短文和问题都只读一遍。听完每个问题后，你必须从标有 A、B、C、D 的四个选项中选出最佳答案，然后在答题卡 1 上用一条横线划过相应字母。",
    "spk": "B"
   },
   {
    "s": 476.97,
-   "e": 477.91,
+   "e": 478.09,
    "en": "Passage 1.",
    "zh": "短文一。",
    "spk": ""
   },
   {
    "s": 478.83,
-   "e": 486.57,
+   "e": 486.76,
    "en": "A new study has found a positive correlation between how much television children watch and their parents' stress levels.",
    "zh": "一项新研究发现，孩子看多少电视与父母的压力水平之间存在正相关。",
    "spk": ""
   },
   {
    "s": 487.61,
-   "e": 488.09,
+   "e": 488.26,
    "en": "Why?",
    "zh": "为什么？",
    "spk": ""
   },
   {
    "s": 488.57,
-   "e": 492.99,
+   "e": 493.57,
    "en": "Because the more television kids watch, the more they're exposed to advertising.",
    "zh": "因为孩子看电视越多，接触到的广告就越多。",
    "spk": ""
   },
   {
    "s": 494.34,
-   "e": 501.66,
+   "e": 501.86,
    "en": "The more advertising they see, the more likely they are to insist on purchasing items when they go with their parents to the store.",
    "zh": "他们看到的广告越多，和父母一起去商店时就越可能坚持要买某些东西。",
    "spk": ""
   },
   {
    "s": 502.62,
-   "e": 505.4,
+   "e": 505.77,
    "en": "This could generate conflict if the parents refuse.",
    "zh": "如果父母拒绝，就可能产生冲突。",
    "spk": ""
   },
   {
    "s": 506.72,
-   "e": 511.46,
+   "e": 511.68,
    "en": "All that researchers say can contribute to parents overall stress levels.",
    "zh": "研究人员说，这一切都可能加剧父母的整体压力水平。",
    "spk": ""
   },
   {
    "s": 512.63,
-   "e": 513.43,
+   "e": 513.8,
    "en": "What's the solution?",
    "zh": "解决办法是什么？",
    "spk": ""
   },
   {
    "s": 514.41,
-   "e": 517.53,
+   "e": 517.76,
    "en": "Perhaps the most obvious is curtailing screen time.",
    "zh": "也许最明显的办法是减少屏幕时间。",
    "spk": ""
   },
   {
    "s": 518.53,
-   "e": 522.83,
+   "e": 523.21,
    "en": "Commercial content is there for a reason, to elicit purchasing behavior.",
    "zh": "商业内容的存在是有原因的，就是为了引发购买行为。",
    "spk": ""
   },
   {
    "s": 524.01,
-   "e": 526.87,
+   "e": 527.24,
    "en": "So, parents might want to shut off the TV.",
    "zh": "所以，父母可能想关掉电视。",
    "spk": ""
   },
   {
    "s": 527.79,
-   "e": 533.53,
+   "e": 533.75,
    "en": "Researchers concede that this is easier said than done, so they suggest another option.",
    "zh": "研究人员承认这说起来容易做起来难，所以他们提出了另一个选择。",
    "spk": ""
   },
   {
    "s": 534.25,
-   "e": 537.73,
+   "e": 538.11,
    "en": "Parents can change how they talk to their kids about purchases.",
    "zh": "父母可以改变与孩子谈论购物的方式。",
    "spk": ""
   },
   {
    "s": 539.13,
-   "e": 544.79,
+   "e": 544.98,
    "en": "The researchers suggest that parents seek input from their children on family purchasing decisions.",
    "zh": "研究人员建议父母在家庭购物决策上征求孩子的意见。",
    "spk": ""
   },
   {
    "s": 545.33,
-   "e": 547.79,
+   "e": 548.12,
    "en": "They shouldn't try to control all purchases.",
    "zh": "他们不应试图控制所有购买行为。",
    "spk": ""
   },
   {
    "s": 548.71,
-   "e": 556.07,
+   "e": 556.36,
    "en": "Instead, parents might tell their children things like, I will listen to your advice on certain products or brands.",
    "zh": "相反，父母可以对孩子说诸如\"某些产品或品牌我会听取你的建议\"这样的话。",
    "spk": ""
   },
   {
    "s": 557.05,
-   "e": 563.43,
+   "e": 563.73,
    "en": "This type of communication, the researchers assert, can lead to children making fewer purchasing demands.",
    "zh": "研究人员断言，这种沟通方式能让孩子提出更少的购买要求。",
    "spk": ""
   },
   {
    "s": 564.31,
-   "e": 566.27,
+   "e": 566.4,
    "en": "That means less parent stress.",
    "zh": "这意味着父母的压力更小。",
    "spk": ""
   },
   {
    "s": 567.16,
-   "e": 574.16,
+   "e": 574.71,
    "en": "However, the protective effect of this kind of communication diminishes with greater exposure to television.",
    "zh": "然而，这类沟通的保护作用会随着电视接触量的增加而减弱。",
    "spk": ""
   },
   {
    "s": 575.4,
-   "e": 579.72,
+   "e": 579.91,
    "en": "This is because advertising aimed at children is especially persuasive.",
    "zh": "这是因为针对儿童的广告尤其具有说服力。",
    "spk": ""
   },
   {
    "s": 580.64,
-   "e": 589.52,
+   "e": 589.78,
    "en": "Advertisers use an assortment of tactics, such as bright colors, happy music, and celebrity endorsements, to appeal to children.",
    "zh": "广告商使用各种手段，比如鲜艳的色彩、欢快的音乐和名人代言，来吸引儿童。",
    "spk": ""
   },
   {
    "s": 590.16,
-   "e": 596.2,
+   "e": 596.51,
    "en": "Plus, children don't have the cognitive ability to fully understand advertising's intent.",
    "zh": "此外，儿童还不具备完全理解广告意图的认知能力。",
    "spk": ""
   },
   {
    "s": 597.48,
-   "e": 600.5,
+   "e": 600.78,
    "en": "That makes them particularly vulnerable to advertisements.",
    "zh": "这使他们特别容易受到广告的影响。",
    "spk": ""
   },
   {
    "s": 601.63,
-   "e": 606.15,
+   "e": 606.29,
    "en": "Questions 9 -11 are based on the passage you have just heard.",
    "zh": "第 9 至第 11 题基于你刚才听到的短文。",
    "spk": ""
   },
   {
    "s": 607.48,
-   "e": 612.04,
+   "e": 612.49,
    "en": "Question 9. What has the new study found about children watching television?",
    "zh": "第 9 题。这项新研究对孩子看电视有什么发现？",
    "spk": ""
   },
   {
    "s": 626.07,
-   "e": 632.29,
+   "e": 632.77,
    "en": "Question 10. What are parents advised to do to reduce the impact of TV commercials?",
    "zh": "第 10 题。建议父母怎么做以减少电视广告的影响？",
    "spk": ""
   },
   {
    "s": 646.86,
-   "e": 652.02,
+   "e": 652.32,
    "en": "Question 11. What makes children particularly vulnerable to TV commercials?",
    "zh": "第 11 题。是什么让孩子特别容易受到电视广告的影响？",
    "spk": ""
   },
   {
    "s": 665.99,
-   "e": 666.93,
+   "e": 667.05,
    "en": "Passage 2.",
    "zh": "短文二。",
    "spk": ""
   },
   {
    "s": 667.99,
-   "e": 672.93,
+   "e": 673.14,
    "en": "Everyone is opposed to cheer for good guys, and we should only punish the bad guys.",
    "zh": "每个人都赞成奖励好人，而且我们应该只惩罚坏人。",
    "spk": ""
   },
   {
    "s": 673.63,
-   "e": 675.49,
+   "e": 675.68,
    "en": "But that's not what we always do.",
    "zh": "但我们并不总是这么做。",
    "spk": ""
   },
   {
    "s": 676.23,
-   "e": 679.83,
+   "e": 679.89,
    "en": "Most of the time, we do indeed reward good people.",
    "zh": "大多数时候，我们确实会奖励好人。",
    "spk": ""
   },
   {
    "s": 680.45,
-   "e": 686.01,
+   "e": 686.13,
    "en": "We also often punish people who harm others, or who aren't good team players.",
    "zh": "我们也常常惩罚那些伤害他人或不是好的团队成员的人。",
    "spk": ""
   },
   {
    "s": 687.02,
-   "e": 695.0,
+   "e": 695.11,
    "en": "But sometimes the good guys also get punished or criticized, specifically because they are are so good.",
    "zh": "但有时候好人也受到惩罚或批评，恰恰是因为他们太优秀了。",
    "spk": ""
   },
   {
    "s": 695.72,
-   "e": 699.98,
+   "e": 700.56,
    "en": "This seems baffling, because it's detrimental to group cooperation.",
    "zh": "这似乎令人费解，因为这对群体合作有害。",
    "spk": ""
   },
   {
    "s": 701.12,
-   "e": 707.84,
+   "e": 708.02,
    "en": "However, the phenomenon has been discovered in multiple fields, and it has been found in every society.",
    "zh": "然而，这一现象已在多个领域被发现，而且在每个社会中都存在。",
    "spk": ""
   },
   {
    "s": 708.6,
-   "e": 709.58,
+   "e": 709.7,
    "en": "Why does this happen?",
    "zh": "为什么会这样？",
    "spk": ""
   },
   {
    "s": 710.24,
-   "e": 712.1,
+   "e": 712.3,
    "en": "Research suggests a simple reason.",
    "zh": "研究表明原因很简单。",
    "spk": ""
   },
   {
    "s": 712.92,
-   "e": 717.02,
+   "e": 717.45,
    "en": "When one person looks really good, others look bad by comparison.",
    "zh": "当一个人看起来非常出色时，其他人在比较之下就显得糟糕。",
    "spk": ""
   },
   {
    "s": 717.94,
-   "e": 726.32,
+   "e": 726.48,
    "en": "Those others then have an incentive in stopping Stopping that person from looking good, especially if they can't or won't compete.",
    "zh": "于是这些人就有动机去阻止那个人显得出色，尤其是当他们无法或不愿竞争时。",
    "spk": ""
   },
   {
    "s": 727.28,
-   "e": 730.56,
+   "e": 730.66,
    "en": "After all, we're all judged in comparison with others.",
    "zh": "毕竟，我们所有人都是在与他人的比较中被评判的。",
    "spk": ""
   },
   {
    "s": 731.34,
-   "e": 735.0,
+   "e": 735.18,
    "en": "When faced with someone better, what can a normal person do?",
    "zh": "面对更优秀的人，一个普通人能做什么？",
    "spk": ""
   },
   {
    "s": 735.88,
-   "e": 738.06,
+   "e": 738.23,
    "en": "One option is to actively compete.",
    "zh": "一个选择是积极竞争。",
    "spk": ""
   },
   {
    "s": 738.9,
-   "e": 751.54,
+   "e": 751.95,
    "en": "A second option is to bring that person down, that is, to suppress their cooperation or work ethic, and first selfish motives for their actions, or imply real or imagined hypocrisy.",
    "zh": "第二个选择是把那个人拉下来，也就是压制他的合作精神或工作 ethic，为他的行为寻找自私的动机，或者暗示他存在真实或想象的虚伪。",
    "spk": ""
   },
   {
    "s": 752.68,
-   "e": 758.86,
+   "e": 759.14,
    "en": "Other tactics include attacking them on unrelated dimensions, or punishing them outright.",
    "zh": "其他手段包括在无关的维度上攻击他们，或者直接惩罚他们。",
    "spk": ""
   },
   {
    "s": 759.84,
-   "e": 760.76,
+   "e": 760.84,
    "en": "Why does this matter?",
    "zh": "这为什么重要？",
    "spk": ""
   },
   {
    "s": 761.64,
-   "e": 768.98,
+   "e": 769.01,
    "en": "Critics often attack the motives of people who protect the environment, donate money, or work too hard.",
    "zh": "批评者常常攻击那些保护环境、捐钱或工作太努力的人的动机。",
    "spk": ""
   },
   {
    "s": 769.62,
-   "e": 776.42,
+   "e": 776.76,
    "en": "Such good deeds are dismissed as naive or hypocritical by those who do not perform those deeds.",
    "zh": "这些善举被那些不做这些事的人斥为天真或虚伪。",
    "spk": ""
   },
   {
    "s": 777.56,
-   "e": 782.44,
+   "e": 782.6,
    "en": "This criticism may ultimately discourage people from doing good deeds.",
    "zh": "这种批评最终可能会让人们不再去做好事。",
    "spk": ""
   },
   {
    "s": 783.1,
-   "e": 787.06,
+   "e": 787.13,
    "en": "So it's important to recognize these attacks for what they are.",
    "zh": "所以重要的是要认清这些攻击的本质。",
    "spk": ""
   },
   {
    "s": 788.37,
-   "e": 792.75,
+   "e": 792.99,
    "en": "Questions 12 to 15 are based on the passage you have just heard.",
    "zh": "第 12 至第 15 题基于你刚才听到的短文。",
    "spk": ""
   },
   {
    "s": 792.75,
-   "e": 798.66,
+   "e": 798.88,
    "en": "Question 12. What baffling phenomenon is discussed in the passage?",
    "zh": "第 12 题。短文讨论了什么令人费解的现象？",
    "spk": ""
   },
   {
    "s": 812.83,
-   "e": 817.47,
+   "e": 817.82,
    "en": "Question 13. How are we all judged according to the passage?",
    "zh": "第 13 题。根据短文，我们所有人是如何被评判的？",
    "spk": ""
   },
   {
    "s": 831.45,
-   "e": 837.37,
+   "e": 837.57,
    "en": "Question 14. What can a normal person do when faced with people who perform better?",
    "zh": "第 14 题。面对表现更优秀的人，普通人可以做什么？",
    "spk": ""
   },
   {
    "s": 851.61,
-   "e": 856.21,
+   "e": 856.51,
    "en": "Question 15. What may discourage people from performing good deeds?",
    "zh": "第 15 题。什么可能会让人们不再去做好事？",
    "spk": ""
   },
   {
    "s": 869.74,
-   "e": 879.76,
+   "e": 880.02,
    "en": "this section, you will hear three recordings of lectures or talks, followed by three or four questions.",
    "zh": "在本部分中，你将听到三段讲座或谈话的录音，每段后面有三到四个问题。",
    "spk": ""
   },
   {
    "s": 880.62,
-   "e": 882.68,
+   "e": 882.96,
    "en": "The recordings will be played only once.",
    "zh": "录音只播放一遍。",
    "spk": ""
   },
   {
    "s": 883.56,
-   "e": 890.22,
+   "e": 890.57,
    "en": "After you hear a question, you must choose the best answer from the four choices marked A, B, C, and",
    "zh": "听完每个问题后，你必须从标有 A、B、C、D 的四个选项中选出最佳答案，",
    "spk": ""
   },
   {
    "s": 891.69,
-   "e": 896.85,
+   "e": 896.97,
    "en": "Then mark the corresponding letter on answer sheet one, with a single line through the center.",
    "zh": "然后在答题卡 1 上用一条横线划过相应字母。",
    "spk": "D"
   },
   {
    "s": 896.85,
-   "e": 898.95,
+   "e": 899.21,
    "en": "• Recording one.",
    "zh": "录音一。",
    "spk": ""
   },
   {
    "s": 900.06,
-   "e": 910.42,
+   "e": 910.52,
    "en": "In America, most researchers concede that boys and girls are brought up in different ways, taught different skills, and rewarded for different acts.",
    "zh": "在美国，大多数研究人员承认，男孩和女孩的养育方式不同、被教授的技能不同、因不同的行为而受到奖励。",
    "spk": ""
   },
   {
    "s": 911.82,
-   "e": 916.04,
+   "e": 916.19,
    "en": "Women, it is agreed, excel at certain tasks, men at others.",
    "zh": "人们公认，女性擅长某些任务，男性擅长另一些。",
    "spk": ""
   },
   {
    "s": 916.92,
-   "e": 922.58,
+   "e": 922.79,
    "en": "There is little argument that some personality traits appear more dominant in one sex than in the other.",
    "zh": "有些性格特征在一种性别中比在另一种性别中显得更占主导地位，这一点几乎没有争议。",
    "spk": ""
   },
   {
    "s": 923.32,
-   "e": 928.38,
+   "e": 928.54,
    "en": "All of this notwithstanding, with standing, gender differences are very much in the media these days.",
    "zh": "尽管如此，如今性别差异在媒体上受到极大关注。",
    "spk": ""
   },
   {
    "s": 929.38,
-   "e": 934.68,
+   "e": 935.01,
    "en": "Since the rise of the women's movement, gender role behavior has come under closer scrutiny.",
    "zh": "自妇女运动兴起以来，性别角色行为受到了更密切的审视。",
    "spk": ""
   },
   {
    "s": 935.82,
-   "e": 937.02,
+   "e": 937.4,
    "en": "How has this affected friendship?",
    "zh": "这如何影响了友谊？",
    "spk": ""
   },
   {
    "s": 938.04,
-   "e": 940.6,
+   "e": 941.14,
    "en": "How do the sexes differ in their friendship relations?",
    "zh": "两性在友谊关系上有何不同？",
    "spk": ""
   },
   {
    "s": 942.08,
-   "e": 948.4,
+   "e": 948.48,
    "en": "Most preteen children have a best friend who is usually someone of the same sex and similar age.",
    "zh": "大多数青春期前的孩子都有一位最好的朋友，通常是同性、年龄相近的人。",
    "spk": ""
   },
   {
    "s": 948.4,
-   "e": 954.22,
+   "e": 954.59,
    "en": "Both sexes share an essentially positive recollection of these childhood friendships.",
    "zh": "两性对这些童年友谊都怀有基本上积极的回忆。",
    "spk": ""
   },
   {
    "s": 955.12,
-   "e": 956.74,
+   "e": 956.82,
    "en": "They do not differ in this respect.",
    "zh": "在这方面他们没有差别。",
    "spk": ""
   },
   {
    "s": 957.81,
-   "e": 964.19,
+   "e": 964.39,
    "en": "However, the type of play engaged in during these early friendships is telling of the difference to come.",
    "zh": "然而，这些早期友谊中所进行的游戏类型，预示了日后差异的出现。",
    "spk": ""
   },
   {
    "s": 965.2,
-   "e": 968.8,
+   "e": 968.98,
    "en": "Boys tend to form play groups that are competitive in nature.",
    "zh": "男孩往往形成本质上具有竞争性的游戏群体。",
    "spk": ""
   },
   {
    "s": 969.56,
-   "e": 973.38,
+   "e": 973.78,
    "en": "Girls' groups more frequently revolve around cooperative enterprises.",
    "zh": "女孩的群体则更常围绕合作性的活动展开。",
    "spk": ""
   },
   {
    "s": 974.21,
-   "e": 987.09,
+   "e": 987.27,
    "en": "Thus, at an early age, boys become concerned with trying hard and winning, while girls, by contrast, playhouse and school, engaging in roles that require complementary support.",
    "zh": "因此在很小的时候，男孩就开始关心努力和获胜，而女孩则相反，玩过家家和上学游戏，扮演需要互补支持的角色。",
    "spk": ""
   },
   {
    "s": 988.13,
-   "e": 995.81,
+   "e": 995.96,
    "en": "Speaking of their childhood, men recall being highly responsive to and aware of the gender role opinions of other boys.",
    "zh": "谈起童年，男性回忆说自己对其他男孩的性别角色看法高度敏感并十分在意。",
    "spk": ""
   },
   {
    "s": 996.85,
-   "e": 1001.79,
+   "e": 1001.99,
    "en": "Girls in preteen years appear to be less susceptible to gender role pressure.",
    "zh": "青春期前的女孩似乎不太容易受到性别角色压力的影响。",
    "spk": ""
   },
   {
    "s": 1001.79,
-   "e": 1007.65,
+   "e": 1008.0,
    "en": "It is not until the dating years that women report being concerned with feminine behavior.",
    "zh": "直到开始约会的年纪，女性才报告说自己开始在意女性化的举止。",
    "spk": ""
@@ -1031,287 +1031,287 @@
   },
   {
    "s": 1016.23,
-   "e": 1024.79,
+   "e": 1025.31,
    "en": "These early attitudes, reinforced by social conditioning, continue to play an active part in the friendships of both sexes during adolescence.",
    "zh": "这些早期态度在社会教化的强化下，在青春期两性的友谊中继续发挥积极作用。",
    "spk": ""
   },
   {
    "s": 1026.25,
-   "e": 1032.35,
+   "e": 1032.53,
    "en": "This is a period when the majority of males once again report a close alliance with same same -sex friends.",
    "zh": "这一时期，大多数男性再次报告说自己与同性朋友结成了紧密的同盟。",
    "spk": ""
   },
   {
    "s": 1033.11,
-   "e": 1044.31,
+   "e": 1044.6,
    "en": "Now, however, with heightened intensity, considerable energy is devoted to competing for position, and a definite undercurrent of competition permeates the relationship.",
    "zh": "但现在强度更高，大量精力被投入到争夺地位上，关系中弥漫着一股明显的竞争暗流。",
    "spk": ""
   },
   {
    "s": 1045.4,
-   "e": 1051.36,
+   "e": 1051.48,
    "en": "Although in dissimilar fashion, females share equally fragile relationships at this age.",
    "zh": "尽管方式不同，女性在这个年龄同样有着脆弱的关系。",
    "spk": ""
   },
   {
    "s": 1052.31,
-   "e": 1056.99,
+   "e": 1057.3,
    "en": "For them, the bond of loyalty extends only to the line of romantic involvement.",
    "zh": "对她们来说，忠诚的纽带只延伸到恋爱关系开始的那条线。",
    "spk": ""
   },
   {
    "s": 1057.78,
-   "e": 1066.78,
+   "e": 1066.92,
    "en": "This is most apt to be the case in late adolescence, when dating and relationships with boys take sharp precedence over sisterhood.",
    "zh": "在青春期后期尤其如此，那时约会和与男孩的关系明显优先于姐妹情谊。",
    "spk": ""
   },
   {
    "s": 1067.7,
-   "e": 1072.8,
+   "e": 1073.06,
    "en": "Actually, dating dilutes the intensity of same -sex friendships for men also.",
    "zh": "实际上，约会也会稀释男性同性友谊的强度。",
    "spk": ""
   },
   {
    "s": 1073.77,
-   "e": 1080.41,
+   "e": 1080.6,
    "en": "For the majority of us the moment we begin to date seriously, there's a competition between romance and friendship.",
    "zh": "对我们大多数人来说，一旦开始认真约会，恋爱和友谊之间就会出现竞争。",
    "spk": ""
   },
   {
    "s": 1081.52,
-   "e": 1086.14,
+   "e": 1086.28,
    "en": "Questions 16 to 18 are based on the recording you have just heard.",
    "zh": "第 16 至第 18 题基于你刚才听到的录音。",
    "spk": ""
   },
   {
    "s": 1086.14,
-   "e": 1091.69,
+   "e": 1091.87,
    "en": "Question 16. What does the speaker say about most pre -teen children?",
    "zh": "第 16 题。说话人如何评价大多数青春期前的孩子？",
    "spk": ""
   },
   {
    "s": 1105.41,
-   "e": 1111.14,
+   "e": 1111.82,
    "en": "Question 17. What do most males devote much of their energy to during adolescence?",
    "zh": "第 17 题。大多数男性在青春期把大量精力投入到什么上？",
    "spk": ""
   },
   {
    "s": 1125.59,
-   "e": 1130.13,
+   "e": 1130.72,
    "en": "Question 18. What do children do when they reach late adolescence?",
    "zh": "第 18 题。孩子们到了青春期后期会怎么做？",
    "spk": ""
   },
   {
    "s": 1144.23,
-   "e": 1145.01,
+   "e": 1145.16,
    "en": "Recording 2.",
    "zh": "录音二。",
    "spk": ""
   },
   {
    "s": 1146.18,
-   "e": 1146.82,
+   "e": 1147.22,
    "en": "Good afternoon.",
    "zh": "下午好。",
    "spk": ""
   },
   {
    "s": 1147.8,
-   "e": 1154.62,
+   "e": 1154.82,
    "en": "In today's lecture, we'll be talking about how How and when to disclose a disability when applying for a job?",
    "zh": "在今天的讲座中，我们将讨论求职时如何以及何时披露残疾状况。",
    "spk": ""
   },
   {
    "s": 1155.91,
-   "e": 1160.43,
+   "e": 1160.85,
    "en": "On average, about 20 % of the population has some form of disability.",
    "zh": "平均而言，约 20% 的人口有某种形式的残疾。",
    "spk": ""
   },
   {
    "s": 1161.82,
-   "e": 1167.04,
+   "e": 1167.29,
    "en": "Most countries these days have equal opportunity and non -discrimination laws.",
    "zh": "如今大多数国家都有机会均等和反歧视法律。",
    "spk": ""
   },
   {
    "s": 1167.92,
-   "e": 1178.36,
+   "e": 1178.46,
    "en": "Yet, disabled people often find it hard to decide when, how, and if at all, to raise their disability problem with a potential employer.",
    "zh": "然而，残疾人常常发现很难决定何时、如何，甚至是否向潜在雇主提出自己的残疾问题。",
    "spk": ""
   },
   {
    "s": 1178.36,
-   "e": 1183.1,
+   "e": 1183.48,
    "en": "There is uncertainty about how a recruiter will perceive their disability.",
    "zh": "他们不确定招聘人员会如何看待他们的残疾。",
    "spk": ""
   },
   {
    "s": 1184.2,
-   "e": 1192.04,
+   "e": 1192.16,
    "en": "As such, many candidates fear they wouldn't be considered for a position as a result of disclosing this personal information.",
    "zh": "因此，许多候选人担心一旦披露这一个人信息，自己就不会被考虑录用。",
    "spk": ""
   },
   {
    "s": 1193.03,
-   "e": 1198.33,
+   "e": 1198.76,
    "en": "And research has validated this as a genuine concern for many job applicants.",
    "zh": "而研究已证实，这对许多求职者来说确实是一个真实的顾虑。",
    "spk": ""
   },
   {
    "s": 1199.47,
-   "e": 1203.61,
+   "e": 1203.73,
    "en": "It's a natural reaction, but it shouldn't be a reason to stay quiet.",
    "zh": "这是自然的反应，但不应成为保持沉默的理由。",
    "spk": ""
   },
   {
    "s": 1203.61,
-   "e": 1212.04,
+   "e": 1212.07,
    "en": "People need to remember that they are applying for a position they have the skills and experience to excel in.",
    "zh": "人们需要记住，他们申请的是一个自己有能力、有经验胜任的职位。",
    "spk": ""
   },
   {
    "s": 1212.89,
-   "e": 1220.33,
+   "e": 1220.39,
    "en": "Discussing a disability with a potential employer may help them make reasonable workplace adjustments in their favor.",
    "zh": "与潜在雇主讨论残疾状况，可能有助于雇主作出对他们有利的合理工作场所调整。",
    "spk": ""
   },
   {
    "s": 1221.23,
-   "e": 1226.37,
+   "e": 1226.66,
    "en": "It's most appropriate to discuss a disability when they reply to confirm an interview.",
    "zh": "最合适的时机是在对方回复确认面试时讨论残疾状况。",
    "spk": ""
   },
   {
    "s": 1227.42,
-   "e": 1235.84,
+   "e": 1235.98,
    "en": "This information needed to be put up front in their cover letter or resume because it's probably not relevant to the position itself.",
    "zh": "这些信息需要放在求职信或简历的显眼位置，因为它很可能与职位本身无关。",
    "spk": ""
   },
   {
    "s": 1237.13,
-   "e": 1246.29,
+   "e": 1246.68,
    "en": "Candidates with disabilities should feel they have the power to make their own decisions around sharing this information free from prejudice.",
    "zh": "有残疾的候选人应该感到自己有权在不受偏见影响的情况下，就分享这一信息作出自己的决定。",
    "spk": ""
   },
   {
    "s": 1247.52,
-   "e": 1255.42,
+   "e": 1255.71,
    "en": "If they find an organization that doesn't celebrate diversity and inclusion, It could say a lot about the company's culture.",
    "zh": "如果他们发现某家机构不推崇多元化和包容性，这很能说明该公司的文化。",
    "spk": ""
   },
   {
    "s": 1256.62,
-   "e": 1259.54,
+   "e": 1259.63,
    "en": "Perhaps the organization isn't the right fit.",
    "zh": "也许这家机构并不合适。",
    "spk": ""
   },
   {
    "s": 1260.48,
-   "e": 1270.82,
+   "e": 1271.17,
    "en": "It's important for them to remember that they are seeking a manager and employer that's going to be supportive and continue to give them a great employment experience.",
    "zh": "对他们来说，重要的是要记住自己在寻找一位会给予支持、并持续给他们良好就业体验的经理和雇主。",
    "spk": ""
   },
   {
    "s": 1271.99,
-   "e": 1278.29,
+   "e": 1278.44,
    "en": "Companies sometimes offer candidates the chance to disclose disabilities on their application form.",
    "zh": "公司有时会在申请表上给候选人提供披露残疾的机会。",
    "spk": ""
   },
   {
    "s": 1279.28,
-   "e": 1283.0,
+   "e": 1283.27,
    "en": "But people shouldn't feel restricted by this method or timing.",
    "zh": "但人们不应觉得自己受限于这种方式或时机。",
    "spk": ""
   },
   {
    "s": 1284.12,
-   "e": 1287.44,
+   "e": 1287.84,
    "en": "People should avoid sharing the name of their disability or condition.",
    "zh": "人们应避免说出自己残疾或病症的名称。",
    "spk": ""
   },
   {
    "s": 1288.6,
-   "e": 1295.02,
+   "e": 1295.25,
    "en": "There is always the risk that the recruiter will research information that is inaccurate or irrelevant.",
    "zh": "因为招聘人员总有可能去查找到不准确或无关的信息。",
    "spk": ""
   },
   {
    "s": 1296.26,
-   "e": 1309.76,
+   "e": 1309.86,
    "en": "If people don't think their disability will impact their ability to perform in the advertised position, then it's entirely their entitlement to choose when and whether to share this information.",
    "zh": "如果人们认为自己的残疾不会影响自己履行所招聘职位的能力，那么何时以及是否分享这一信息完全由他们自己决定。",
    "spk": ""
   },
   {
    "s": 1309.76,
-   "e": 1315.42,
+   "e": 1315.63,
    "en": "Question 19 to 21 are based on the recording you have just heard.",
    "zh": "第 19 至第 21 题基于你刚才听到的录音。",
    "spk": ""
   },
   {
    "s": 1316.74,
-   "e": 1323.95,
+   "e": 1324.68,
    "en": "Question 19. Why do disabled job applicants feel reluctant to disclose their disability information?",
    "zh": "第 19 题。为什么残疾求职者不愿披露自己的残疾信息？",
    "spk": ""
   },
   {
    "s": 1338.47,
-   "e": 1344.0,
+   "e": 1344.65,
    "en": "Question 20. When does the speaker suggest applicants reveal their disability information?",
    "zh": "第 20 题。说话人建议求职者在什么时候披露残疾信息？",
    "spk": ""
   },
   {
    "s": 1358.56,
-   "e": 1364.64,
+   "e": 1364.7,
    "en": "Question 21. What are people advised to do when filling out their job application form?",
    "zh": "第 21 题。建议人们在填写求职申请表时怎么做？",
    "spk": ""
   },
   {
    "s": 1378.49,
-   "e": 1387.92,
+   "e": 1388.17,
    "en": "recording three, smartphones distract attention and reduce learning because of their potential to offer activities more inviting than study.",
    "zh": "录音三。智能手机会分散注意力并降低学习效果，因为它们可能提供比学习更有吸引力的活动。",
    "spk": ""
   },
   {
    "s": 1389.09,
-   "e": 1391.19,
+   "e": 1391.45,
    "en": "But what about background sound alone?",
    "zh": "但单纯的背景声音又如何呢？",
    "spk": ""
@@ -1325,182 +1325,182 @@
   },
   {
    "s": 1404.22,
-   "e": 1409.7,
+   "e": 1409.99,
    "en": "General noise is neutral, such as that from the sound of an air conditioner or fan.",
    "zh": "一般噪音是中性的，比如空调或风扇发出的声音。",
    "spk": ""
   },
   {
    "s": 1411.22,
-   "e": 1415.14,
+   "e": 1415.48,
    "en": "Student scores were most depressed in the presence of background speech.",
    "zh": "学生在有背景说话声时成绩下降得最多。",
    "spk": ""
   },
   {
    "s": 1416.42,
-   "e": 1420.4,
+   "e": 1420.77,
    "en": "Comprehension was slightly better with the presence of music than with speech.",
    "zh": "有音乐时的理解略好于有说话声时。",
    "spk": ""
   },
   {
    "s": 1421.45,
-   "e": 1429.11,
+   "e": 1429.34,
    "en": "However, when they were asked to identify melodies rather than understand text, background music interfered more.",
    "zh": "然而，当要求他们辨认旋律而不是理解文本时，背景音乐的干扰更大。",
    "spk": ""
   },
   {
    "s": 1433.74,
-   "e": 1437.2,
+   "e": 1437.86,
    "en": "When the was little if any hindrance of reading comprehension.",
    "zh": "那时阅读理解几乎没有任何障碍。",
    "spk": ""
   },
   {
    "s": 1438.97,
-   "e": 1450.21,
+   "e": 1450.37,
    "en": "British researchers compared the effects of background speech, vocal music, instrumental music, general background noise, and silence on short -term memory.",
    "zh": "英国研究人员比较了背景说话声、有声乐、器乐、一般背景噪音和安静对短期记忆的影响。",
    "spk": ""
   },
   {
    "s": 1451.27,
-   "e": 1453.89,
+   "e": 1453.92,
    "en": "Background speech had the biggest negative effect.",
    "zh": "背景说话声的负面影响最大。",
    "spk": ""
   },
   {
    "s": 1454.99,
-   "e": 1458.35,
+   "e": 1458.94,
    "en": "Vocal music was slightly more disruptive than instrumental.",
    "zh": "有声乐比器乐略具干扰性。",
    "spk": ""
   },
   {
    "s": 1460.0,
-   "e": 1463.14,
+   "e": 1463.72,
    "en": "In general, background noise and silence were least disruptive.",
    "zh": "总体而言，背景噪音和安静干扰最小。",
    "spk": ""
   },
   {
    "s": 1464.74,
-   "e": 1474.98,
+   "e": 1475.14,
    "en": "It seems the degree of interference from background noise depends on the overlap between the processing required on the task and the processing required to screen out the background noise.",
    "zh": "看来背景噪音的干扰程度，取决于任务所需的处理过程与屏蔽背景噪音所需的处理过程之间的重叠程度。",
    "spk": ""
   },
   {
    "s": 1476.03,
-   "e": 1484.03,
+   "e": 1484.21,
    "en": "The studies suggest that when people read and when they try to remember any verbal material, background speech will inhibit their ability.",
    "zh": "研究表明，当人们阅读、以及试图记住任何文字材料时，背景说话声会抑制他们的能力。",
    "spk": ""
   },
   {
    "s": 1485.3,
-   "e": 1488.44,
+   "e": 1488.51,
    "en": "Instrumental music will have, at worst, a slight effect.",
    "zh": "器乐至多只有轻微影响。",
    "spk": ""
   },
   {
    "s": 1489.44,
-   "e": 1491.2,
+   "e": 1491.46,
    "en": "When students write essays, however.",
    "zh": "然而，当学生写作文时。",
    "spk": ""
   },
   {
    "s": 1492.06,
-   "e": 1497.14,
+   "e": 1497.41,
    "en": "Other research has found it is best to reduce all background noise as much as possible.",
    "zh": "其他研究发现，最好尽可能减少所有背景噪音。",
    "spk": ""
   },
   {
    "s": 1498.2,
-   "e": 1501.14,
+   "e": 1501.52,
    "en": "Not everyone reacts in the same way to distractions.",
    "zh": "并非每个人对干扰的反应都相同。",
    "spk": ""
   },
   {
    "s": 1502.18,
-   "e": 1506.06,
+   "e": 1506.26,
    "en": "Other studies suggest some aspects of personality may make a difference.",
    "zh": "其他研究表明，性格的某些方面可能会产生差异。",
    "spk": ""
   },
   {
    "s": 1507.14,
-   "e": 1519.56,
+   "e": 1519.78,
    "en": "The researchers subjected shy quiet people and confident outgoing ones to high arousal or low arousal background music, general noise or silence while asking them to remember words.",
    "zh": "研究人员让害羞安静的人和自信外向的人分别在高度唤起或低度唤起的背景音乐、一般噪音或安静的环境中记忆单词。",
    "spk": ""
   },
   {
    "s": 1520.7,
-   "e": 1523.38,
+   "e": 1523.75,
    "en": "Everyone performed best in the silent condition.",
    "zh": "每个人在安静条件下表现最好。",
    "spk": ""
   },
   {
    "s": 1524.63,
-   "e": 1529.69,
+   "e": 1530.05,
    "en": "That less sociable people were more negatively affected by each of the distractions.",
    "zh": "而不太善于交际的人受每一种干扰的负面影响都更大。",
    "spk": ""
   },
   {
    "s": 1530.93,
-   "e": 1542.95,
+   "e": 1543.07,
    "en": "So, when children are reading and trying to incorporate new material, parents could consider allowing some background music, particularly if it is instrumental, and their child is the outgoing type.",
    "zh": "因此，当孩子在阅读并试图吸收新材料时，父母可以考虑允许放一些背景音乐，尤其是器乐，而且孩子属于外向型时。",
    "spk": ""
   },
   {
    "s": 1542.95,
-   "e": 1549.35,
+   "e": 1549.49,
    "en": "Question 22 -25 are based on the recording you have just heard.",
    "zh": "第 22 至第 25 题基于你刚才听到的录音。",
    "spk": ""
   },
   {
    "s": 1550.82,
-   "e": 1559.32,
+   "e": 1559.69,
    "en": "Question 22 What did some American researchers find about students reading comprehension in the presence of background noise?",
    "zh": "第 22 题，一些美国研究人员对学生在有背景噪音时的阅读理解有什么发现？",
    "spk": ""
   },
   {
    "s": 1573.5,
-   "e": 1580.96,
+   "e": 1581.24,
    "en": "Question 23 What do we learn from the British researchers about the degree of interference from background noise?",
    "zh": "第 23 题，从英国研究人员那里，我们对背景噪音的干扰程度了解到什么？",
    "spk": ""
   },
   {
    "s": 1580.96,
-   "e": 1602.35,
+   "e": 1602.75,
    "en": "Question. What is best for students to do when writing essays according to some research?",
    "zh": "第 24 题，根据一些研究，学生写作文时最好怎么做？",
    "spk": ""
   },
   {
    "s": 1616.59,
-   "e": 1624.38,
+   "e": 1624.6,
    "en": "Question 25. How do people of different personalities react to distractions according to other studies?",
    "zh": "第 25 题。根据其他研究，不同性格的人对干扰有何反应？",
    "spk": ""
   },
   {
    "s": 1638.12,
-   "e": 1640.18,
+   "e": 1640.79,
    "en": "That's the end of listening comprehension.",
    "zh": "听力理解部分到此结束。",
    "spk": ""

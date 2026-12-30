@@ -20,7 +20,7 @@ from PIL import Image, ImageDraw, ImageFont
 HERE = pathlib.Path(__file__).resolve().parent
 ROOT = HERE.parent
 APP_NAME = "CET6精听台.app"
-VERSION = "1.0.4"
+VERSION = "1.0.5"
 
 # files copied into Contents/Resources/www
 ASSETS = ["index.html", "data", "audio", "papers"]

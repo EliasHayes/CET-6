@@ -9,763 +9,763 @@
  "segments": [
   {
    "s": 0.82,
-   "e": 37.69,
+   "e": 37.83,
    "en": "College English Test, Band 6, Part 2, Listening Comprehension Section A, Directions In this section, you will hear two long conversations. At the end of each conversation, you will hear four questions. Both the conversation and the questions will be spoken only once. After you hear a question, you must choose the best answer from the four choices marked marked A, B, C, and Then mark the corresponding letter on answer sheet one with a single line through the centre.",
    "zh": "大学英语六级考试 第二部分 听力理解 Section A 指令：在本部分中，你将听到两段长对话。每段对话结束后，你将听到四个问题。对话和问题都只读一遍。听完问题后，你必须从标有 A、B、C、D 的四个选项中选出最佳答案，然后在答题卡 1 上用单条横线划掉相应字母的中心。",
    "spk": ""
   },
   {
    "s": 39.02,
-   "e": 40.18,
+   "e": 40.35,
    "en": "Conversation one.",
    "zh": "对话一。",
    "spk": ""
   },
   {
    "s": 41.09,
-   "e": 41.71,
+   "e": 41.95,
    "en": "Good morning.",
    "zh": "早上好。",
    "spk": ""
   },
   {
    "s": 42.27,
-   "e": 43.59,
+   "e": 43.7,
    "en": "My name is Bob Fetteman.",
    "zh": "我叫鲍勃·费特曼。",
    "spk": ""
   },
   {
    "s": 43.93,
-   "e": 44.95,
+   "e": 45.29,
    "en": "I'm the computer technician.",
    "zh": "我是电脑维修技师。",
    "spk": ""
   },
   {
    "s": 45.75,
-   "e": 47.57,
+   "e": 47.76,
    "en": "Didn't I call for you last week?",
    "zh": "我上周不是给你们打过电话吗？",
    "spk": ""
   },
   {
    "s": 48.11,
-   "e": 48.43,
+   "e": 48.7,
    "en": "Maybe.",
    "zh": "可能吧。",
    "spk": ""
   },
   {
    "s": 49.07,
-   "e": 50.11,
+   "e": 50.6,
    "en": "I work for Alpha Maintenance.",
    "zh": "我在阿尔法维护公司工作。",
    "spk": ""
   },
   {
    "s": 51.09,
-   "e": 56.13,
+   "e": 56.35,
    "en": "I imagine someone from your office called our central office and I'm the engineer designated to your case.",
    "zh": "我想是你们办公室有人给我们总部打了电话，我就是被指派来处理你们这个案子的工程师。",
    "spk": ""
   },
   {
    "s": 56.13,
-   "e": 61.09,
+   "e": 61.3,
    "en": "Yeah, I spoke to a lady there last Tuesday, which is now ten days ago.",
    "zh": "是啊，我上周二跟那边一位女士通过话，到现在已经十天了。",
    "spk": ""
   },
   {
    "s": 61.67,
-   "e": 66.61,
+   "e": 66.82,
    "en": "I made it clear it was an urgent matter, and please, send someone as soon as possible.",
    "zh": "我当时明确说了这是急事，请尽快派人过来。",
    "spk": ""
   },
   {
    "s": 67.27,
-   "e": 69.59,
+   "e": 69.79,
    "en": "Couldn't you or someone else have come sooner?",
    "zh": "你就不能或者让别人早点来吗？",
    "spk": ""
   },
   {
    "s": 70.21,
-   "e": 73.31,
+   "e": 73.74,
    "en": "I'm sorry, but I'm not in charge of scheduling all logistics.",
    "zh": "很抱歉，我并不负责安排所有的后勤调度。",
    "spk": ""
   },
   {
    "s": 73.97,
-   "e": 74.91,
+   "e": 74.99,
    "en": "I simply do not know.",
    "zh": "我确实不知道。",
    "spk": ""
   },
   {
    "s": 75.35,
-   "e": 79.25,
+   "e": 79.31,
    "en": "All I can tell you is I got the call this week and came as soon as I could.",
    "zh": "我只能说，我是这周接到电话后就尽快赶来了。",
    "spk": ""
   },
   {
    "s": 79.69,
-   "e": 80.21,
+   "e": 80.45,
    "en": "I see.",
    "zh": "我明白了。",
    "spk": ""
   },
   {
    "s": 80.91,
-   "e": 85.81,
+   "e": 85.96,
    "en": "Well, I'll have you know, my manager is rather indignant that it's taken you this long to come.",
    "zh": "不过我得告诉你，我的经理对你们拖了这么久才来相当不满。",
    "spk": ""
   },
   {
    "s": 86.23,
-   "e": 92.19,
+   "e": 92.39,
    "en": "I understand it might not be your fault, but nevertheless you should know what the feeling is around here.",
    "zh": "我理解这可能不是你的错，但你还是该知道我们这边的感受。",
    "spk": ""
   },
   {
    "s": 92.71,
-   "e": 94.97,
+   "e": 95.51,
    "en": "I understand, and I'm sorry for any inconvenience.",
    "zh": "我理解，也很抱歉给你们带来不便。",
    "spk": ""
   },
   {
    "s": 95.81,
-   "e": 99.77,
+   "e": 99.9,
    "en": "I will try to resolve your computer problem as swiftly and optimally as I can.",
    "zh": "我会尽快、尽可能妥善地解决你的电脑问题。",
    "spk": ""
   },
   {
    "s": 100.27,
-   "e": 101.71,
+   "e": 101.87,
    "en": "What and where is the issue?",
    "zh": "问题是什么、在哪里？",
    "spk": ""
   },
   {
    "s": 102.23,
-   "e": 103.61,
+   "e": 103.75,
    "en": "It's this machine right here.",
    "zh": "就是这台机器。",
    "spk": ""
   },
   {
    "s": 103.95,
-   "e": 108.13,
+   "e": 108.29,
    "en": "It was running slow for a while, I guess, and gradually got worse and worse.",
    "zh": "我想它之前运行变慢有一阵子了，后来越来越糟。",
    "spk": ""
   },
   {
    "s": 108.85,
-   "e": 111.31,
+   "e": 111.72,
    "en": "Last Tuesday it just stopped working altogether.",
    "zh": "上周二它干脆彻底罢工了。",
    "spk": ""
   },
   {
    "s": 112.01,
-   "e": 114.19,
+   "e": 114.38,
    "en": "If you switch it on, you will see what I mean.",
    "zh": "你开机看看就明白了。",
    "spk": ""
   },
   {
    "s": 114.19,
-   "e": 115.15,
+   "e": 115.52,
    "en": "Okay.",
    "zh": "好的。",
    "spk": ""
   },
   {
    "s": 115.73,
-   "e": 117.35,
+   "e": 117.41,
    "en": "Do you know if it's backed up?",
    "zh": "你知道它有没有备份吗？",
    "spk": ""
   },
   {
    "s": 117.81,
-   "e": 118.51,
+   "e": 118.56,
    "en": "Backed up?",
    "zh": "备份？",
    "spk": ""
   },
   {
    "s": 118.89,
-   "e": 122.67,
+   "e": 122.84,
    "en": "I mean, do you know if its contents have been copied and saved somewhere else?",
    "zh": "我是说，你知道里面的内容有没有被复制并存到别的地方吗？",
    "spk": ""
   },
   {
    "s": 123.09,
-   "e": 123.97,
+   "e": 124.19,
    "en": "I don't know.",
    "zh": "我不知道。",
    "spk": ""
   },
   {
    "s": 124.51,
-   "e": 138.69,
+   "e": 138.83,
    "en": "Well, depending on the ensuing operative scenario, if I need to wipe the system directories clean in order to reconfigure default protocols, then my first intervention should be to intricately retrieve all inventories that I can.",
    "zh": "嗯，这要看接下来的处理情况。如果我为了重新配置默认协议而需要把系统目录清空，那我首先要做的是尽可能细致地恢复所有能恢复的数据。",
    "spk": ""
   },
   {
    "s": 139.23,
-   "e": 143.51,
+   "e": 143.67,
    "en": "Otherwise, all data that was stored on its hard drive will be forever lost.",
    "zh": "否则，它硬盘上存储的所有数据都将永远丢失。",
    "spk": ""
   },
   {
    "s": 144.21,
-   "e": 146.51,
+   "e": 146.6,
    "en": "My manager would know, let me go get him.",
    "zh": "我的经理应该知道，我去叫他过来。",
    "spk": ""
   },
   {
    "s": 147.95,
-   "e": 151.63,
+   "e": 151.7,
    "en": "Questions one to four are based on the conversation you have just heard.",
    "zh": "第 1 至 4 题基于你刚刚听到的对话。",
    "spk": ""
   },
   {
    "s": 152.76,
-   "e": 156.41,
+   "e": 156.67,
    "en": "Question one, what did the woman do last Tuesday?",
    "zh": "第 1 题。女士上周二做了什么？",
    "spk": ""
   },
   {
    "s": 170.21,
-   "e": 174.25,
+   "e": 174.37,
    "en": "Question two, what does the man say he did when he got the call?",
    "zh": "第 2 题。男士说他接到电话后做了什么？",
    "spk": ""
   },
   {
    "s": 187.84,
-   "e": 192.42,
+   "e": 192.93,
    "en": "Question three, what is the feeling about the problem around the woman's workplace?",
    "zh": "第 3 题。女士的同事对这个问题是什么态度？",
    "spk": ""
   },
   {
    "s": 206.3,
-   "e": 210.04,
+   "e": 210.17,
    "en": "Question four, what does the woman say her manager would know?",
    "zh": "第 4 题。女士说她的经理会知道什么？",
    "spk": ""
   },
   {
    "s": 210.04,
-   "e": 224.68,
+   "e": 224.89,
    "en": "conversation too.",
    "zh": "对话二。",
    "spk": ""
   },
   {
    "s": 225.85,
-   "e": 227.81,
+   "e": 228.01,
    "en": "Have you given more thought to studying law?",
    "zh": "关于学法律，你考虑得更多了吗？",
    "spk": ""
   },
   {
    "s": 228.39,
-   "e": 230.55,
+   "e": 230.78,
    "en": "I've been thinking about it a lot, yes.",
    "zh": "是的，我一直在认真考虑。",
    "spk": ""
   },
   {
    "s": 231.27,
-   "e": 233.65,
+   "e": 233.76,
    "en": "In fact, this is why I wished to speak to you.",
    "zh": "其实这正是我想找你聊的原因。",
    "spk": ""
   },
   {
    "s": 234.03,
-   "e": 236.07,
+   "e": 236.14,
    "en": "I wanted to hear more about what it's like.",
    "zh": "我想多了解一些那是怎样的。",
    "spk": ""
   },
   {
    "s": 236.77,
-   "e": 239.49,
+   "e": 239.66,
    "en": "A career in law is a beautiful thing in my opinion.",
    "zh": "在我看来，法律职业是一件很美好的事。",
    "spk": ""
   },
   {
    "s": 240.15,
-   "e": 243.15,
+   "e": 243.48,
    "en": "Many people will say it's a boring field but I disagree.",
    "zh": "很多人会说这是个枯燥的领域，但我不同意。",
    "spk": ""
   },
   {
    "s": 243.75,
-   "e": 247.99,
+   "e": 248.28,
    "en": "The thing is, there are many different branches of law and many different jobs.",
    "zh": "问题在于，法律有很多不同的分支，也有很多不同的工作。",
    "spk": ""
   },
   {
    "s": 252.95,
-   "e": 255.79,
+   "e": 255.99,
    "en": "You are I'm a solicitor specializing in real estate.",
    "zh": "我是专门做房地产的律师。",
    "spk": ""
   },
   {
    "s": 256.35,
-   "e": 258.73,
+   "e": 259.18,
    "en": "Most of my work involves mediating land disputes.",
    "zh": "我的大部分工作是调解土地纠纷。",
    "spk": ""
   },
   {
    "s": 259.47,
-   "e": 261.05,
+   "e": 261.35,
    "en": "Do you mind giving me an example?",
    "zh": "能给我举个例子吗？",
    "spk": ""
   },
   {
    "s": 261.61,
-   "e": 261.95,
+   "e": 262.05,
    "en": "Sure.",
    "zh": "当然。",
    "spk": ""
   },
   {
    "s": 262.68,
-   "e": 267.66,
+   "e": 268.02,
    "en": "So, in many cases, I am employed to arbitrate between two clashing parties.",
    "zh": "很多情况下，我是受雇在两方冲突的当事人之间进行仲裁。",
    "spk": ""
   },
   {
    "s": 268.34,
-   "e": 275.84,
+   "e": 276.11,
    "en": "Let's say, for example, there are two land owners who are in a thorny disagreement about something, like the borders of their adjacent plots.",
    "zh": "比方说，有两位土地所有者因为某事陷入棘手的争执，比如相邻地块的边界问题。",
    "spk": ""
   },
   {
    "s": 276.42,
-   "e": 280.32,
+   "e": 280.37,
    "en": "Someone may employ me to break the deadlock and resolve of the dispute.",
    "zh": "有人可能会雇我来打破僵局、解决纠纷。",
    "spk": ""
   },
   {
    "s": 280.84,
-   "e": 284.6,
+   "e": 284.73,
    "en": "Often, my work involves negotiating agreements, plain and simple.",
    "zh": "我的工作常常就是谈判达成协议，就这么简单。",
    "spk": ""
   },
   {
    "s": 285.14,
-   "e": 289.64,
+   "e": 289.84,
    "en": "So you are saying that a lot of what you do is fix people's legal issues.",
    "zh": "所以你是说，你做的很多事就是解决人们的法律问题。",
    "spk": ""
   },
   {
    "s": 290.26,
-   "e": 295.62,
+   "e": 295.99,
    "en": "Like, you try to find a solution that benefits everyone and that prevents a problem from escalating.",
    "zh": "比如，设法找到一个对各方都有利、又能防止问题升级的方案。",
    "spk": ""
   },
   {
    "s": 296.24,
-   "e": 296.8,
+   "e": 297.02,
    "en": "Exactly.",
    "zh": "没错。",
    "spk": ""
   },
   {
    "s": 297.56,
-   "e": 297.78,
+   "e": 297.98,
    "en": "Well put.",
    "zh": "说得好。",
    "spk": ""
   },
   {
    "s": 298.56,
-   "e": 304.72,
+   "e": 304.99,
    "en": "You need to remember that courts, like all bureaucracies really, can be very messy, frustrating and expensive.",
    "zh": "你要记住，法院和所有官僚机构一样，可能非常混乱、令人沮丧，而且费用高昂。",
    "spk": ""
   },
   {
    "s": 305.42,
-   "e": 310.28,
+   "e": 310.5,
    "en": "For this reason, it's usually better to resolve problems outside of court whenever possible.",
    "zh": "因此，只要有可能，在法庭之外解决问题通常更好。",
    "spk": ""
   },
   {
    "s": 310.7,
-   "e": 311.28,
+   "e": 311.53,
    "en": "I see.",
    "zh": "我明白了。",
    "spk": ""
   },
   {
    "s": 311.82,
-   "e": 316.16,
+   "e": 316.32,
    "en": "So besides knowing the law inside out, you need good people skills, right?",
    "zh": "所以除了对法律了如指掌，你还需要很好的人际交往能力，对吧？",
    "spk": ""
   },
   {
    "s": 316.5,
-   "e": 316.88,
+   "e": 317.2,
    "en": "Of course.",
    "zh": "当然。",
    "spk": ""
   },
   {
    "s": 317.5,
-   "e": 325.98,
+   "e": 326.25,
    "en": "Any job that involves people requires good interpersonal skills, and any law professional needs to be very eloquent at articulating their argument.",
    "zh": "任何涉及人的工作都需要良好的人际交往能力，而任何法律专业人士都需要能言善辩、清晰有力地表达自己的论点。",
    "spk": ""
   },
   {
    "s": 326.46,
-   "e": 326.88,
+   "e": 327.01,
    "en": "Right.",
    "zh": "对。",
    "spk": ""
   },
   {
    "s": 327.32,
-   "e": 330.08,
+   "e": 330.21,
    "en": "So I've been thinking about studying criminal law.",
    "zh": "所以我一直在考虑学刑法。",
    "spk": ""
   },
   {
    "s": 330.36,
-   "e": 332.02,
+   "e": 332.22,
    "en": "I think it sounds very interesting.",
    "zh": "我觉得听起来很有意思。",
    "spk": ""
   },
   {
    "s": 332.92,
-   "e": 338.48,
+   "e": 338.53,
    "en": "I'd say there's more money in property law, but the stakes are higher in criminal law.",
    "zh": "我得说房地产法赚钱更多，但刑法的风险更高。",
    "spk": ""
   },
   {
    "s": 338.92,
-   "e": 340.72,
+   "e": 340.99,
    "en": "I can see how you would find it more interesting.",
    "zh": "我能理解你为什么觉得它更有意思。",
    "spk": ""
   },
   {
    "s": 341.8,
-   "e": 345.7,
+   "e": 345.9,
    "en": "Questions 5 to 8 are based on the conversation you have just heard.",
    "zh": "第 5 至 8 题基于你刚刚听到的对话。",
    "spk": ""
   },
   {
    "s": 346.78,
-   "e": 350.86,
+   "e": 351.06,
    "en": "Question 5. What will many people say about a career in law?",
    "zh": "第 5 题。很多人会怎样评价法律职业？",
    "spk": ""
   },
   {
    "s": 364.27,
-   "e": 368.56,
+   "e": 368.99,
    "en": "Question 6. What does the man say most of his work involves?",
    "zh": "第 6 题。男士说他的大部分工作涉及什么？",
    "spk": ""
   },
   {
    "s": 382.69,
-   "e": 389.17,
+   "e": 389.47,
    "en": "Questions 7. Why does the man say it's usually better to resolve problems outside of court whenever possible?",
    "zh": "第 7 题。男士为什么说只要有可能，通常最好在法庭之外解决问题？",
    "spk": ""
   },
   {
    "s": 404.02,
-   "e": 407.1,
+   "e": 407.52,
    "en": "What does the man think is required of any law professional?",
    "zh": "第 8 题。男士认为任何法律专业人士都需要具备什么？",
    "spk": ""
   },
   {
    "s": 420.52,
-   "e": 448.52,
+   "e": 448.67,
    "en": "Section Directions. In this section you will hear two passages. At the end of each passage you will hear three or four questions. Both the passage and the questions will be broken only once. After you hear a question, you must choose the best answer from the four choices marked A, B, C and Then mark the corresponding letter on answer sheet one with a single line through the center.",
    "zh": "Section B 指令：在本部分中，你将听到两篇短文。每篇短文结束后，你将听到三到四个问题。短文和问题都只读一遍。听完问题后，你必须从标有 A、B、C、D 的四个选项中选出最佳答案，然后在答题卡 1 上用单条横线划掉相应字母的中心。",
    "spk": ""
   },
   {
    "s": 449.93,
-   "e": 450.67,
+   "e": 450.86,
    "en": "Passage 1.",
    "zh": "短文一。",
    "spk": ""
   },
   {
    "s": 451.98,
-   "e": 459.02,
+   "e": 459.58,
    "en": "When a person tries to access a memory, their brains quickly examine everything stored in it to find the relevant information.",
    "zh": "当人试图调取一段记忆时，大脑会迅速检查其中存储的所有内容以找到相关信息。",
    "spk": ""
   },
   {
    "s": 460.29,
-   "e": 464.01,
+   "e": 464.4,
    "en": "But as we age, many of us have difficulty difficulty retrieving memories.",
    "zh": "但随着年龄增长，我们中许多人会出现记忆提取困难。",
    "spk": ""
   },
   {
    "s": 465.18,
-   "e": 475.06,
+   "e": 475.28,
    "en": "In a review published in the journal Trends in Cognitive Sciences on February 11th, researchers propose an explanation for why this might be happening.",
    "zh": "在 2 月 11 日发表于《认知科学趋势》期刊的一篇综述中，研究者提出了一个解释，说明这种情况为何会发生。",
    "spk": ""
   },
   {
    "s": 476.18,
-   "e": 484.92,
+   "e": 485.3,
    "en": "The brains of older adults allocate more space to accumulated knowledge and have more material to navigate when attempting to access memories.",
    "zh": "老年人的大脑为积累的知识分配了更多空间，在试图调取记忆时有更多材料需要检索。",
    "spk": ""
   },
   {
    "s": 485.82,
-   "e": 492.6,
+   "e": 492.79,
    "en": "While this wealth of prior knowledge can make memory retrieval challenging, the researchers say it has its upsides.",
    "zh": "研究者表示，尽管丰富的先验知识会让记忆提取变得困难，但它也有好处。",
    "spk": ""
   },
   {
    "s": 493.32,
-   "e": 497.18,
+   "e": 497.46,
    "en": "This life experience can aid with creativity and decision -making.",
    "zh": "这些人生经验有助于创造力和决策。",
    "spk": ""
   },
   {
    "s": 498.29,
-   "e": 512.97,
+   "e": 513.19,
    "en": "Researchers Tarek Ammer, Dredana Nguyen and Lynn Hasher looked at several behavioral and brain imaging studies, which show that older adults have difficulty suppressing information that is no longer relevant.",
    "zh": "研究者塔里克·阿默、德雷德娜·阮和林恩·哈舍尔考察了多项行为学和脑成像研究，这些研究表明老年人难以抑制不再相关的信息。",
    "spk": ""
   },
   {
    "s": 513.83,
-   "e": 516.29,
+   "e": 516.51,
    "en": "And that when searching searching for a specific memory.",
    "zh": "而且，在搜索特定记忆时。",
    "spk": ""
   },
   {
    "s": 516.95,
-   "e": 520.49,
+   "e": 520.59,
    "en": "They often retrieve other, irrelevant memories along with it.",
    "zh": "他们常常会同时提取出其他不相关的记忆。",
    "spk": ""
   },
   {
    "s": 521.67,
-   "e": 529.79,
+   "e": 529.99,
    "en": "The studies also showed that when given a cognitive task, older adults rely more heavily on previous knowledge than younger adults do.",
    "zh": "研究还显示，在做认知任务时，老年人比年轻人更依赖已有知识。",
    "spk": ""
   },
   {
    "s": 531.11,
-   "e": 543.67,
+   "e": 543.93,
    "en": "While the researchers focus primarily on the difficulties that these disorderly crowded memories may pose, they also highlight a few situations in which these same memory patterns may be useful.",
    "zh": "尽管研究者主要关注这些杂乱拥挤的记忆可能带来的困难，他们也强调了几种同样记忆模式可能有用的情形。",
    "spk": ""
   },
   {
    "s": 545.1,
-   "e": 554.8,
+   "e": 554.91,
    "en": "Evidence suggests that older adults show preserved and at times enhanced creativity as a function of enriched memories the researchers write.",
    "zh": "研究者写道，证据表明，由于记忆更加丰富，老年人的创造力得以保持，有时还会增强。",
    "spk": ""
   },
   {
    "s": 555.87,
-   "e": 565.85,
+   "e": 566.04,
    "en": "They further hypothesize that older adults may be well served by their prior knowledge when it comes to decision -making where they can pull on their accumulated wisdom.",
    "zh": "他们进一步假设，在做决策时，老年人可以借助积累的智慧，先验知识或许能很好地为他们服务。",
    "spk": ""
   },
   {
    "s": 567.51,
-   "e": 571.21,
+   "e": 571.31,
    "en": "Questions 9 to 11 are based on the passage you have just heard.",
    "zh": "第 9 至 11 题基于你刚刚听到的短文。",
    "spk": ""
   },
   {
    "s": 572.12,
-   "e": 578.79,
+   "e": 579.2,
    "en": "Question 9. What did the researchers do in their review in the journal trends in cognitive sciences?",
    "zh": "第 9 题。研究者在《认知科学趋势》期刊的这篇综述中做了什么？",
    "spk": ""
   },
   {
    "s": 592.5,
-   "e": 597.2,
+   "e": 597.39,
    "en": "Question 10. What do several behavioral and brain imaging studies show?",
    "zh": "第 10 题。多项行为学和脑成像研究显示了什么？",
    "spk": ""
   },
   {
    "s": 610.75,
-   "e": 615.27,
+   "e": 615.49,
    "en": "Question 11. What does evidence suggest regarding older adults?",
    "zh": "第 11 题。关于老年人，证据表明了什么？",
    "spk": ""
   },
   {
    "s": 628.56,
-   "e": 629.3,
+   "e": 629.42,
    "en": "Passage 2.",
    "zh": "短文二。",
    "spk": ""
   },
   {
    "s": 630.77,
-   "e": 634.43,
+   "e": 634.61,
    "en": "There are at least four major problems with work in America today.",
    "zh": "当今美国的工作至少存在四大问题。",
    "spk": ""
   },
   {
    "s": 634.43,
-   "e": 637.99,
+   "e": 638.16,
    "en": "First, work can be alienating.",
    "zh": "第一，工作可能让人疏离。",
    "spk": ""
   },
   {
    "s": 638.94,
-   "e": 648.92,
+   "e": 649.02,
    "en": "Workers are often not in control of how they work, when they work, what is done with the goods and services they produce, and what is done with the profits made from their work.",
    "zh": "劳动者往往无法掌控自己如何工作、何时工作、自己生产的商品和服务被如何处理，以及自己工作创造的利润被如何使用。",
    "spk": ""
   },
   {
    "s": 650.04,
-   "e": 653.94,
+   "e": 654.04,
    "en": "Second, workers are not paid the full value of their labour.",
    "zh": "第二，劳动者没有得到其劳动的全部价值。",
    "spk": ""
   },
   {
    "s": 654.74,
-   "e": 661.92,
+   "e": 662.09,
    "en": "Real wages have not kept pace with productivity, driving economic inequality and under decline in labour's share of income.",
    "zh": "实际工资没有跟上生产率的增长，导致经济不平等加剧、劳动收入份额下降。",
    "spk": ""
   },
   {
    "s": 663.09,
-   "e": 665.43,
+   "e": 665.62,
    "en": "Third, people are time poor.",
    "zh": "第三，人们时间匮乏。",
    "spk": ""
   },
   {
    "s": 666.21,
-   "e": 674.57,
+   "e": 674.87,
    "en": "In the US, full -time employees work an average of 8 .72 hours per day despite productivity increases.",
    "zh": "在美国，尽管生产率提高，全职员工平均每天仍工作 8.72 小时。",
    "spk": ""
   },
   {
    "s": 675.47,
-   "e": 683.05,
+   "e": 683.24,
    "en": "Long working hours contribute to the feeling of time poverty, which has an adverse effect on psychological well -being.",
    "zh": "长时间工作加剧了\"时间贫困\"感，对心理健康产生不利影响。",
    "spk": ""
   },
   {
    "s": 684.9,
-   "e": 688.78,
+   "e": 688.85,
    "en": "Fourth, automation puts jobs and wages at risk.",
    "zh": "第四，自动化使工作和工资面临风险。",
    "spk": ""
   },
   {
    "s": 689.5,
-   "e": 703.5,
+   "e": 704.03,
    "en": "Technological innovation could, in theory, liberate people from the 40 -hour workweek, but unless changes are made to the structure of work, automation will simply exert downward pressure on wages and further diminish work opportunities.",
    "zh": "从理论上讲，技术创新可以把人们从每周 40 小时工作制中解放出来，但除非改变工作结构，否则自动化只会对工资施加下行压力，并进一步减少工作机会。",
    "spk": ""
   },
   {
    "s": 704.98,
-   "e": 708.22,
+   "e": 708.51,
    "en": "So what can be done to alleviate these problems?",
    "zh": "那么，能做些什么来缓解这些问题呢？",
    "spk": ""
   },
   {
    "s": 709.24,
-   "e": 712.68,
+   "e": 712.93,
    "en": "There are competing visions of the best way to arrive at a solution.",
    "zh": "对于怎样才算最好的解决办法，存在相互竞争的不同设想。",
    "spk": ""
   },
   {
    "s": 714.08,
-   "e": 717.1,
+   "e": 717.3,
    "en": "One vision is what's known as the post -work position.",
    "zh": "其中一种设想就是所谓的\"后工作\"立场。",
    "spk": ""
   },
   {
    "s": 717.63,
-   "e": 725.53,
+   "e": 725.59,
    "en": "The post -work theorists believe that work should not hold a central position in our lives or take up so much of our time.",
    "zh": "后工作理论家认为，工作不应在我们生活中占据核心位置，也不应占用我们太多时间。",
    "spk": ""
   },
   {
    "s": 726.21,
-   "e": 737.31,
+   "e": 737.7,
    "en": "They assert that, although doing some work might be necessary, meaning, purpose, and social value reside in the communities and relationships built and sustained outside of the workplace.",
    "zh": "他们主张，虽然做一些工作可能是必要的，但意义、目标和社交价值存在于工作场所之外建立和维系的社区与关系之中。",
    "spk": ""
@@ -779,35 +779,35 @@
   },
   {
    "s": 742.64,
-   "e": 747.06,
+   "e": 747.23,
    "en": "question 12 to 15 are based on the passage you have just heard.",
    "zh": "第 12 至 15 题基于你刚刚听到的短文。",
    "spk": ""
   },
   {
    "s": 748.16,
-   "e": 752.56,
+   "e": 752.67,
    "en": "question 12, what do we learn about American workers from the passage?",
    "zh": "第 12 题。从短文中我们了解到美国劳动者的什么情况？",
    "spk": ""
   },
   {
    "s": 766.26,
-   "e": 771.52,
+   "e": 771.66,
    "en": "question 13, what does the passage say long working hours contribute to?",
    "zh": "第 13 题。短文说长时间工作会导致什么？",
    "spk": ""
   },
   {
    "s": 785.08,
-   "e": 789.04,
+   "e": 789.33,
    "en": "question 14, what does automation do according to the passage?",
    "zh": "第 14 题。根据短文，自动化做了什么？",
    "spk": ""
   },
   {
    "s": 802.7,
-   "e": 806.44,
+   "e": 806.8,
    "en": "question 15, what do post -work theorists advocate?",
    "zh": "第 15 题。后工作理论家主张什么？",
    "spk": ""
@@ -821,217 +821,217 @@
   },
   {
    "s": 819.62,
-   "e": 829.3,
+   "e": 829.54,
    "en": "this section you will hear three recordings of lectures or talks followed by three or four questions.",
    "zh": "本部分中，你将听到三段讲座或讲话录音，每段后面有三到四个问题。",
    "spk": ""
   },
   {
    "s": 830.1,
-   "e": 831.92,
+   "e": 832.13,
    "en": "The recordings will be played only once.",
    "zh": "录音只播放一遍。",
    "spk": ""
   },
   {
    "s": 832.82,
-   "e": 838.88,
+   "e": 839.22,
    "en": "After you hear a question you must choose the best answer from the four choices marked A, B, C and",
    "zh": "听完问题后，你必须从标有 A、B、C、D 的四个选项中选出最佳答案，",
    "spk": ""
   },
   {
    "s": 840.04,
-   "e": 845.02,
+   "e": 845.16,
    "en": "Then mark the corresponding letter on answer sheet one with a single line through the centre.",
    "zh": "然后在答题卡 1 上用单条横线划掉相应字母的中心。",
    "spk": "D"
   },
   {
    "s": 845.54,
-   "e": 847.12,
+   "e": 847.23,
    "en": "Recording 1.",
    "zh": "录音一。",
    "spk": ""
   },
   {
    "s": 847.91,
-   "e": 854.81,
+   "e": 855.17,
    "en": "Recent studies show that self -control and persistence increase academic outcomes independent of IQ.",
    "zh": "近期研究表明，自控力和坚持能提高学业成绩，且与智商无关。",
    "spk": ""
   },
   {
    "s": 856.11,
-   "e": 859.63,
+   "e": 859.87,
    "en": "Even our personal beliefs about efforts can affect academic outcomes.",
    "zh": "甚至我们个人对努力的看法也会影响学业成绩。",
    "spk": ""
   },
   {
    "s": 860.38,
-   "e": 866.58,
+   "e": 866.81,
    "en": "Children who think effort leads to achievement outperform those who believe ability is a fixed trait.",
    "zh": "认为努力能带来成就的孩子，表现优于那些认为能力是固定特质的同龄人。",
    "spk": ""
   },
   {
    "s": 867.59,
-   "e": 881.87,
+   "e": 882.08,
    "en": "Given the link between persistence and academic success, decisions about efforts effort are particularly important in childhood, yet relatively little research has explored how young children learn what's worth the effort.",
    "zh": "鉴于坚持与学业成功之间的联系，关于努力的判断在童年时期尤为重要，但相对较少有研究探讨幼儿如何学会判断什么值得努力。",
    "spk": ""
   },
   {
    "s": 882.96,
-   "e": 891.44,
+   "e": 891.92,
    "en": "We all know that infants are keen observers of the social world, but they're not just idly watching, they are tiny learning machines.",
    "zh": "我们都知道婴儿是社交世界的敏锐观察者，但他们并不只是被动地看——他们是小小的学习机器。",
    "spk": ""
   },
   {
    "s": 892.36,
-   "e": 899.48,
+   "e": 899.91,
    "en": "They can generalise such abstract concepts as causal relationships and social social roles from just a few examples.",
    "zh": "他们能从寥寥几个例子中概括出因果关系、社会角色这类抽象概念。",
    "spk": ""
   },
   {
    "s": 900.7,
-   "e": 905.86,
+   "e": 906.12,
    "en": "Even a 15 -month -old infant can outperform a high -level computer in such tasks.",
    "zh": "在这些任务上，甚至 15 个月大的婴儿也能胜过高级计算机。",
    "spk": ""
   },
   {
    "s": 907.14,
-   "e": 912.9,
+   "e": 913.06,
    "en": "Could infants also make broad, generalizable inferences from a few examples when it comes to effort?",
    "zh": "那么，婴儿是否也能在\"努力\"这件事上，从少数例子中做出广泛、可推广的推断呢？",
    "spk": ""
   },
   {
    "s": 913.48,
-   "e": 917.6,
+   "e": 917.79,
    "en": "If so, there may be persistence isn't simply a character trait.",
    "zh": "如果是这样，那么坚持或许并不只是一种性格特质。",
    "spk": ""
   },
   {
    "s": 918.74,
-   "e": 923.08,
+   "e": 923.4,
    "en": "Maybe it's flexible and adaptable, based on social context.",
    "zh": "它可能是灵活的、可调整的，取决于社会情境。",
    "spk": ""
   },
   {
    "s": 924.14,
-   "e": 938.0,
+   "e": 938.13,
    "en": "To explore Before this question, we showed 15 -month -old babies one of two things, an experimenter working hard to achieve two different goals, or an experimenter who effortlessly reached each goal.",
    "zh": "为了探究这个问题，我们向 15 个月大的婴儿展示两种情况之一：一位实验者努力实现两个不同的目标，或者一位实验者毫不费力地达成每个目标。",
    "spk": ""
   },
   {
    "s": 939.04,
-   "e": 946.98,
+   "e": 947.07,
    "en": "Then, we introduced the baby to a novel music toy that seemed as if it could be activated by pushing a big button on top.",
    "zh": "接着，我们把一个新颖的音乐玩具介绍给婴儿，这个玩具看起来按一下顶部的大按钮就能启动。",
    "spk": ""
   },
   {
    "s": 947.84,
-   "e": 952.18,
+   "e": 952.26,
    "en": "The button could be pressed down but didn't actually activate anything.",
    "zh": "那个按钮能被按下去，但实际上并不会启动任何东西。",
    "spk": ""
   },
   {
    "s": 953.19,
-   "e": 960.01,
+   "e": 960.09,
    "en": "Out of sight of the babies, we turned on the music toy with a hidden button so that they heard the toy making music.",
    "zh": "在婴儿看不见的地方，我们用隐藏的按钮打开了音乐玩具，让他们听到玩具发出音乐。",
    "spk": ""
   },
   {
    "s": 960.9,
-   "e": 963.84,
+   "e": 963.97,
    "en": "We gave the babies the music toy and left the room.",
    "zh": "我们把音乐玩具交给婴儿，然后离开了房间。",
    "spk": ""
   },
   {
    "s": 964.64,
-   "e": 976.5,
+   "e": 976.71,
    "en": "Then analysts, who didn't know which condition each baby was in, watched videotapes of the experiment and counted how many times babies tried to activate activate the toy by pressing the button.",
    "zh": "随后，不知道每个婴儿属于哪种情况的评分员观看实验录像，统计婴儿按按钮试图启动玩具的次数。",
    "spk": ""
   },
   {
    "s": 978.14,
-   "e": 990.92,
+   "e": 991.09,
    "en": "Across one study and a pre -registered duplication, babies who had seen an adult persist and succeed push the button about twice as many times as those who saw an adult effortlessly succeed.",
    "zh": "在一项研究和一项预注册的重复实验中，看过成年人坚持并成功按按钮的婴儿，其按按钮次数约是看过成年人轻松成功者的两倍。",
    "spk": ""
   },
   {
    "s": 991.74,
-   "e": 1000.24,
+   "e": 1000.52,
    "en": "In other words, babies learned that effort was valuable after watching just two examples of an adult working hard and succeeding.",
    "zh": "换句话说，仅仅看过两个成年人努力并成功的例子，婴儿就学会了努力是有价值的。",
    "spk": ""
   },
   {
    "s": 1001.81,
-   "e": 1007.35,
+   "e": 1007.66,
    "en": "Part of what's exciting about this finding is that the babies didn't just imitate the adult's actions.",
    "zh": "这一发现令人兴奋的一点在于，婴儿并不只是模仿成年人的动作。",
    "spk": ""
   },
   {
    "s": 1008.19,
-   "e": 1011.97,
+   "e": 1012.12,
    "en": "Instead, they generalised the value of effort to a novel task.",
    "zh": "相反，他们把努力的价值推广到了一项全新的任务上。",
    "spk": ""
   },
   {
    "s": 1012.83,
-   "e": 1017.19,
+   "e": 1017.33,
    "en": "The experimenter never demonstrated pushing a button or trying to make music.",
    "zh": "实验者从未示范过按按钮或设法让音乐响起。",
    "spk": ""
   },
   {
    "s": 1017.87,
-   "e": 1025.73,
+   "e": 1026.23,
    "en": "Instead, the babies learned from different examples of effortful actions that the new toy probably also required persistence.",
    "zh": "相反，婴儿从不同的\"努力行为\"例子中推断出，这个新玩具可能也需要坚持。",
    "spk": ""
   },
   {
    "s": 1025.73,
-   "e": 1031.52,
+   "e": 1031.75,
    "en": "Questions 16 -18 are based on the recording you have just heard.",
    "zh": "第 16 至 18 题基于你刚刚听到的录音。",
    "spk": ""
   },
   {
    "s": 1033.5,
-   "e": 1039.34,
+   "e": 1039.59,
    "en": "Question 16, what does the speaker say even our personal beliefs about effort can do?",
    "zh": "第 16 题。说话人说，甚至我们对努力的个人信念也能起什么作用？",
    "spk": ""
   },
   {
    "s": 1052.87,
-   "e": 1057.75,
+   "e": 1058.21,
    "en": "Question 17, how did the researchers turn on the music toy in their experiment?",
    "zh": "第 17 题。研究者在实验中是如何打开音乐玩具的？",
    "spk": ""
   },
   {
    "s": 1071.42,
-   "e": 1076.48,
+   "e": 1076.68,
    "en": "Question 18, what could the infants do in the experiment according to the speaker?",
    "zh": "第 18 题。根据说话人的说法，婴儿在实验中能做什么？",
    "spk": ""
@@ -1045,119 +1045,119 @@
   },
   {
    "s": 1092.3,
-   "e": 1105.38,
+   "e": 1105.62,
    "en": "If chronic lateness has taken over your life and turned into a defining trait of who you are, it's likely that you're losing out on job offers, recreational opportunities, friendships, and more.",
    "zh": "如果习惯性迟到已经主宰了你的生活，变成你为人的标志性特征，那你很可能正在错失工作机会、休闲娱乐、友谊等等。",
    "spk": ""
   },
   {
    "s": 1106.42,
-   "e": 1114.32,
+   "e": 1114.66,
    "en": "If you're showing up late to your own life, get organized, prioritize punctuality, and address any underlying causes.",
    "zh": "如果你连自己的生活都总是迟到，那就把生活理顺，把守时放在优先位置，并解决任何根本原因。",
    "spk": ""
   },
   {
    "s": 1115.38,
-   "e": 1120.82,
+   "e": 1120.96,
    "en": "When you have to be somewhere, try to arrive 15 to 30 minutes before you need to.",
    "zh": "当你必须到某个地方时，尽量提前 15 到 30 分钟到。",
    "spk": ""
   },
   {
    "s": 1121.62,
-   "e": 1126.98,
+   "e": 1127.21,
    "en": "If you always run late, that means you must be failing to account for something you always do.",
    "zh": "如果你总是迟到，那说明你一定没有把你总会做某事的时间算进去。",
    "spk": ""
   },
   {
    "s": 1128.01,
-   "e": 1131.43,
+   "e": 1131.72,
    "en": "Anticipate that by giving yourself extra time to arrive.",
    "zh": "预料到这一点，就给自己多留出到达的时间。",
    "spk": ""
   },
   {
    "s": 1132.58,
-   "e": 1135.88,
+   "e": 1136.11,
    "en": "Keep track of whether or not you actually do arrive early.",
    "zh": "记录一下你是否真的提前到了。",
    "spk": ""
   },
   {
    "s": 1136.66,
-   "e": 1141.46,
+   "e": 1141.58,
    "en": "You might find that leaving early gets you to places exactly on time.",
    "zh": "你可能会发现，提前出门反而让你分秒不差地准时到达。",
    "spk": ""
   },
   {
    "s": 1142.63,
-   "e": 1143.63,
+   "e": 1143.95,
    "en": "Set two alarms.",
    "zh": "设两个闹钟。",
    "spk": ""
   },
   {
    "s": 1144.53,
-   "e": 1151.85,
+   "e": 1152.01,
    "en": "Set one alarm that lets you know it's time to drop what you're doing, and a second alarm that means you need to walk out the door.",
    "zh": "第一个闹钟提醒你该放下手头的事，第二个闹钟表示你必须出门了。",
    "spk": ""
   },
   {
    "s": 1152.84,
-   "e": 1153.82,
+   "e": 1154.2,
    "en": "Obey the alarms.",
    "zh": "要服从闹钟。",
    "spk": ""
   },
   {
    "s": 1154.66,
-   "e": 1158.0,
+   "e": 1158.2,
    "en": "As soon as the first alarm goes off, stop what you're doing.",
    "zh": "第一个闹钟一响，就停下手里的事。",
    "spk": ""
   },
   {
    "s": 1158.7,
-   "e": 1164.88,
+   "e": 1164.99,
    "en": "If it's something you'll be coming back to, like a project for work, make a note to remind yourself where you left off.",
    "zh": "如果这是你还要回来接着做的事，比如工作任务，就留个便条提醒自己做到哪儿了。",
    "spk": ""
   },
   {
    "s": 1165.75,
-   "e": 1169.87,
+   "e": 1170.08,
    "en": "Grab everything you need and make sure you know how to get where you're going.",
    "zh": "拿齐需要的东西，并确保知道怎么去目的地。",
    "spk": ""
   },
   {
    "s": 1171.02,
-   "e": 1175.14,
+   "e": 1175.43,
    "en": "Aim to be out the door and on your way, before the second alarm rings.",
    "zh": "争取在第二个闹钟响之前就出门上路。",
    "spk": ""
   },
   {
    "s": 1175.98,
-   "e": 1182.86,
+   "e": 1182.99,
    "en": "This will only work if you take the alarms seriously, so make sure you react as soon as you hear them.",
    "zh": "只有你认真对待闹钟，这才会奏效，所以务必一听到就立刻行动。",
    "spk": ""
   },
   {
    "s": 1184.23,
-   "e": 1185.51,
+   "e": 1185.71,
    "en": "Prepare for the day ahead.",
    "zh": "为第二天做好准备。",
    "spk": ""
   },
   {
    "s": 1186.31,
-   "e": 1195.59,
+   "e": 1195.77,
    "en": "Have all of your notes and materials organized well in advance of each event, so that all you have to do is grab them and go when it's the actual day.",
    "zh": "在每项活动之前提前整理好所有笔记和材料，这样到了当天你只需拿起来就走。",
    "spk": ""
@@ -1171,140 +1171,140 @@
   },
   {
    "s": 1203.35,
-   "e": 1207.45,
+   "e": 1207.61,
    "en": "you go to bed, lay out your clothes and pack your bag for the next day.",
    "zh": "睡觉前，把第二天要穿的衣服摆好、把包收拾好。",
    "spk": ""
   },
   {
    "s": 1208.79,
-   "e": 1211.75,
+   "e": 1212.08,
    "en": "Learn to leave time in between tasks and meetings.",
    "zh": "学会在任务和会议之间留出时间。",
    "spk": ""
   },
   {
    "s": 1212.73,
-   "e": 1218.53,
+   "e": 1218.87,
    "en": "It soon becomes unbearable to shift between one meeting and another without space in between.",
    "zh": "会议一个接一个、中间没有空档，很快就会让人难以承受。",
    "spk": ""
   },
   {
    "s": 1219.86,
-   "e": 1224.5,
+   "e": 1224.58,
    "en": "If you over schedule yourself, however, you'll arrive late as soon as you hit a bump.",
    "zh": "而如果你把日程排得太满，一旦遇到一点意外就会迟到。",
    "spk": ""
   },
   {
    "s": 1225.69,
-   "e": 1237.97,
+   "e": 1238.15,
    "en": "As well as giving you space, this time also acts as a buffer between events, which can be borrowed from, should you be held up in a prior meeting, allowing you to still get to the next one on time.",
    "zh": "这段时间除了给你留出余量，还能在活动之间充当缓冲：如果前一个会议耽搁了，可以从这里借时间，让你仍能准时赶到下一个。",
    "spk": ""
   },
   {
    "s": 1239.49,
-   "e": 1245.87,
+   "e": 1246.22,
    "en": "Calculate transit time between activities and then add 10 to 30 minutes for unexpected delays.",
    "zh": "计算活动之间的通行时间，然后再加 10 到 30 分钟以应对意外延误。",
    "spk": ""
   },
   {
    "s": 1247.56,
-   "e": 1252.26,
+   "e": 1252.38,
    "en": "Questions 19 to 21 are based on the recording you have just heard.",
    "zh": "第 19 至 21 题基于你刚刚听到的录音。",
    "spk": ""
   },
   {
    "s": 1253.24,
-   "e": 1257.66,
+   "e": 1257.84,
    "en": "Question 19. What is the speaker's purpose of giving this talk?",
    "zh": "第 19 题。说话人做这次讲话的目的是什么？",
    "spk": ""
   },
   {
    "s": 1271.29,
-   "e": 1289.72,
+   "e": 1290.05,
    "en": "Question 20. What should What should you do if mornings are a struggle for you?\" Question 21.",
    "zh": "第 20 题。如果早晨对你来说很艰难，你应该怎么做？第 21 题。",
    "spk": ""
   },
   {
    "s": 1290.48,
-   "e": 1295.3,
+   "e": 1295.65,
    "en": "According to the speaker, what can we do to combat unexpected delays?",
    "zh": "根据说话人的说法，我们可以怎样应对意外延误？",
    "spk": ""
   },
   {
    "s": 1309.02,
-   "e": 1309.8,
+   "e": 1310.0,
    "en": "Recording 3.",
    "zh": "录音三。",
    "spk": ""
   },
   {
    "s": 1311.19,
-   "e": 1313.71,
+   "e": 1313.92,
    "en": "Do you think Bostonians put out the welcome mat?",
    "zh": "你觉得波士顿人热情好客吗？",
    "spk": ""
   },
   {
    "s": 1314.45,
-   "e": 1316.99,
+   "e": 1317.28,
    "en": "Do you find other cities to be more or less polite?",
    "zh": "你觉得其他城市是更礼貌还是更不礼貌？",
    "spk": ""
   },
   {
    "s": 1317.97,
-   "e": 1320.69,
+   "e": 1321.05,
    "en": "Different cities have different fields for visitors.",
    "zh": "不同的城市对游客有不同的风格。",
    "spk": ""
   },
   {
    "s": 1321.73,
-   "e": 1322.89,
+   "e": 1323.14,
    "en": "Some are friendly and open.",
    "zh": "有些城市友好而开放。",
    "spk": ""
   },
   {
    "s": 1323.69,
-   "e": 1325.43,
+   "e": 1325.76,
    "en": "Some are formal and distant.",
    "zh": "有些则拘谨而疏离。",
    "spk": ""
   },
   {
    "s": 1326.22,
-   "e": 1330.16,
+   "e": 1330.31,
    "en": "Boston tends to seem hurried, and sometimes a little rude.",
    "zh": "波士顿往往显得行色匆匆，有时还有点粗鲁。",
    "spk": ""
   },
   {
    "s": 1330.86,
-   "e": 1332.34,
+   "e": 1332.4,
    "en": "That's what some tourists have said.",
    "zh": "这是一些游客的说法。",
    "spk": ""
   },
   {
    "s": 1333.58,
-   "e": 1341.36,
+   "e": 1341.63,
    "en": "One study found that people here are less willing to volunteer to help strangers than those residents of other US cities.",
    "zh": "一项研究发现，这里的人比美国其他城市的居民更不愿意主动帮助陌生人。",
    "spk": ""
   },
   {
    "s": 1342.36,
-   "e": 1347.52,
+   "e": 1347.64,
    "en": "Take a close look next time you're in Boston, and here are some of the things you'll probably see.",
    "zh": "下次去波士顿时仔细看看，你可能会看到这样一些情景：",
    "spk": ""
@@ -1318,175 +1318,175 @@
   },
   {
    "s": 1353.98,
-   "e": 1359.14,
+   "e": 1359.41,
    "en": "pedestrians walking when the crosswalk lights say not to do so, ignoring the cars.",
    "zh": "人行横道信号灯显示禁止通行时，行人仍无视车辆穿行。",
    "spk": ""
   },
   {
    "s": 1360.14,
-   "e": 1365.94,
+   "e": 1365.99,
    "en": "Car drivers speeding, making a loud noise with the horn, and occasionally cursing at each other.",
    "zh": "汽车司机超速行驶，大声按喇叭，偶尔还互相骂骂咧咧。",
    "spk": ""
   },
   {
    "s": 1366.92,
-   "e": 1374.0,
+   "e": 1374.17,
    "en": "Drivers who can't be bothered to find a place to park, but instead simply turn on their blinker and stop in the middle of the street.",
    "zh": "司机懒得找停车位，而是直接打转向灯停在马路中间。",
    "spk": ""
   },
   {
    "s": 1375.96,
-   "e": 1379.14,
+   "e": 1379.45,
    "en": "Sometimes Bostonians seem like they're just too busy to be polite.",
    "zh": "有时波士顿人看起来就是忙得没空讲礼貌。",
    "spk": ""
   },
   {
    "s": 1379.96,
-   "e": 1381.42,
+   "e": 1381.44,
    "en": "Why is their city like that?",
    "zh": "他们的城市为什么是这样？",
    "spk": ""
   },
   {
    "s": 1381.64,
-   "e": 1391.98,
+   "e": 1392.27,
    "en": "Former US representative Chester Atkins says it's because the Puritan founding fathers were themselves impatient and bad -tempered and had little time for courtesy.",
    "zh": "美国前众议员切斯特·阿特金斯说，这是因为清教徒先祖本身就缺乏耐心、脾气不好，没多少时间讲礼貌。",
    "spk": ""
   },
   {
    "s": 1393.18,
-   "e": 1396.0,
+   "e": 1396.16,
    "en": "That culture has carried down to the present day he believes.",
    "zh": "他认为，这种文化一直延续至今。",
    "spk": ""
   },
   {
    "s": 1397.04,
-   "e": 1408.34,
+   "e": 1408.68,
    "en": "Boston College Professor Thomas O 'Connor thinks a contributing factor is Boston's history as a city where each new group of immigrants was treated with suspicion suspicion, and exclusion.",
    "zh": "波士顿学院教授托马斯·奥康纳认为，一个促成因素是波士顿的历史：在这座城市，每一批新移民都遭到怀疑和排斥。",
    "spk": ""
   },
   {
    "s": 1409.68,
-   "e": 1413.72,
+   "e": 1413.95,
    "en": "That's given Boston a sense of clannishness and reserve, he thinks.",
    "zh": "他认为，这给了波士顿一种宗派意识和矜持。",
    "spk": ""
   },
   {
    "s": 1414.48,
-   "e": 1420.06,
+   "e": 1420.21,
    "en": "The idea of a stranger greeting another stranger is simply not part of the local culture, he says.",
    "zh": "他说，陌生人之间互相打招呼的想法，根本就不属于当地文化。",
    "spk": ""
   },
   {
    "s": 1420.9,
-   "e": 1424.78,
+   "e": 1425.06,
    "en": "People will begin a conversation with someone they know, but not with a stranger.",
    "zh": "人们会主动和认识的人攀谈，但不会和陌生人说话。",
    "spk": ""
   },
   {
    "s": 1426.15,
-   "e": 1436.45,
+   "e": 1436.92,
    "en": "Ralph Whitehead, a professor of journalism at the University of Massachusetts at Amherst, thinks it's because Boston's upper class used manners to make class distinctions.",
    "zh": "马萨诸塞大学阿默斯特分校的新闻学教授拉尔夫·怀特黑德认为，这是因为波士顿的上层阶级用礼仪来划分阶级。",
    "spk": ""
   },
   {
    "s": 1437.65,
-   "e": 1443.97,
+   "e": 1444.1,
    "en": "By being snobbish about manners, proper Bostonians made other people scornful of courtesy, he says.",
    "zh": "他说，正统的波士顿人在礼仪上摆出高人一等的架子，反而让其他人对礼貌嗤之以鼻。",
    "spk": ""
   },
   {
    "s": 1444.95,
-   "e": 1449.21,
+   "e": 1449.54,
    "en": "Some say that's just the way Boston is, and that the city will never change.",
    "zh": "有人说波士顿就是这样，这座城市永远不会改变。",
    "spk": ""
   },
   {
    "s": 1450.03,
-   "e": 1455.33,
+   "e": 1455.62,
    "en": "Still, other cities with reputations for worse rudeness are trying hard to change their images.",
    "zh": "不过，其他一些以更粗鲁著称的城市正在努力改变形象。",
    "spk": ""
   },
   {
    "s": 1456.21,
-   "e": 1459.53,
+   "e": 1459.78,
    "en": "Paris Paris is one example where people are trying to be friendly.",
    "zh": "巴黎就是一个例子，那里的人们正努力变得友好。",
    "spk": ""
   },
   {
    "s": 1460.29,
-   "e": 1461.79,
+   "e": 1461.94,
    "en": "New York City is another.",
    "zh": "纽约市是另一个。",
    "spk": ""
   },
   {
    "s": 1462.47,
-   "e": 1467.01,
+   "e": 1467.03,
    "en": "There, the city is trying to persuade subway riders to be more considerate.",
    "zh": "在那里，市政府正劝说地铁乘客多为他人着想。",
    "spk": ""
   },
   {
    "s": 1467.65,
-   "e": 1471.17,
+   "e": 1471.27,
    "en": "If those cities can make the effort, maybe Boston should as well.",
    "zh": "如果那些城市都能努力，也许波士顿也该这么做。",
    "spk": ""
   },
   {
    "s": 1472.32,
-   "e": 1477.08,
+   "e": 1477.27,
    "en": "Questions 22 -25 are based on the recording you have just heard.",
    "zh": "第 22 至 25 题基于你刚刚听到的录音。",
    "spk": ""
   },
   {
    "s": 1478.56,
-   "e": 1482.84,
+   "e": 1483.08,
    "en": "Question 22. What do visitors find about the cities they've been to?",
    "zh": "第 22 题。游客对自己去过的城市有什么发现？",
    "spk": ""
   },
   {
    "s": 1482.84,
-   "e": 1503.43,
+   "e": 1503.77,
    "en": "question. What did one city find about Bostonians compared with residents of other US cities?",
    "zh": "第 23 题。 一项研究对比美国其他城市的居民，发现了关于波士顿人的什么？",
    "spk": ""
   },
   {
    "s": 1517.31,
-   "e": 1523.37,
+   "e": 1523.6,
    "en": "Question 24. What does Thomas O 'Connor say about the idea of strangers greeting one another?",
    "zh": "第 24 题。托马斯·奥康纳对陌生人互相打招呼的想法说了什么？",
    "spk": ""
   },
   {
    "s": 1537.1,
-   "e": 1541.16,
+   "e": 1541.37,
    "en": "Question 25. What does the speaker think Boston should do?",
    "zh": "第 25 题。说话人认为波士顿应该怎么做？",
    "spk": ""
   },
   {
    "s": 1554.43,
-   "e": 1556.55,
+   "e": 1556.99,
    "en": "That's the end of listening comprehension.",
    "zh": "听力理解到此结束。",
    "spk": ""

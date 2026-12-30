@@ -9,588 +9,588 @@
  "segments": [
   {
    "s": 0.78,
-   "e": 8.42,
+   "e": 8.99,
    "en": "College English Test, Band 6, Part 2, Listening Comprehension, Section A, Directions.",
    "zh": "大学英语六级考试，第二部分，听力理解，Section A，指令。",
    "spk": ""
   },
   {
    "s": 9.52,
-   "e": 34.22,
+   "e": 34.42,
    "en": "In this section, you will hear two long conversations. At the end of each conversation, you will hear four questions. Both the conversation and the questions will be spoken only once. After you hear a question, you must choose the best answer from the four choices, marked A, B, C, and Then mark the corresponding letter on answer sheet one with a single line through the center.",
    "zh": "在本部分中，你将听到两段长对话。每段对话结束后，你将听到四个问题。对话和问题都只读一遍。听完每个问题后，你必须从标有 A、B、C、D 的四个选项中选出最佳答案，然后在答题卡 1 上用一条横线划过相应字母。",
    "spk": ""
   },
   {
    "s": 35.16,
-   "e": 36.28,
+   "e": 36.42,
    "en": "Conversation one.",
    "zh": "对话一。",
    "spk": ""
   },
   {
    "s": 37.24,
-   "e": 40.28,
+   "e": 40.35,
    "en": "You are a professor of physics at the University of Oxford.",
    "zh": "您是牛津大学的物理学教授。",
    "spk": ""
   },
   {
    "s": 40.84,
-   "e": 45.0,
+   "e": 45.28,
    "en": "You're a senior advisor at the European Organization for Nuclear Research.",
    "zh": "您是欧洲核子研究组织的高级顾问。",
    "spk": ""
   },
   {
    "s": 45.68,
-   "e": 49.26,
+   "e": 49.59,
    "en": "You also seem to tour the globe tirelessly, giving talks.",
    "zh": "您似乎还在不知疲倦地周游世界，做各种演讲。",
    "spk": ""
   },
   {
    "s": 50.28,
-   "e": 53.92,
+   "e": 54.28,
    "en": "And in addition, you have your own weekly TV show on science.",
    "zh": "此外，您还有自己每周一期的科学电视节目。",
    "spk": ""
   },
   {
    "s": 54.96,
-   "e": 56.48,
+   "e": 56.72,
    "en": "Where do you get the energy?",
    "zh": "您的精力是从哪儿来的？",
    "spk": ""
   },
   {
    "s": 56.48,
-   "e": 59.64,
+   "e": 59.79,
    "en": "Oh, well, I just love what I do.",
    "zh": "哦，嗯，我只是热爱我所做的事。",
    "spk": ""
   },
   {
    "s": 60.2,
-   "e": 64.36,
+   "e": 64.48,
    "en": "I'm extremely fortunate to have this life, doing what I love doing.",
    "zh": "能拥有这样的生活、做着我热爱的事情，我极其幸运。",
    "spk": ""
   },
   {
    "s": 64.92,
-   "e": 67.66,
+   "e": 68.0,
    "en": "Professor, what exactly is your goal?",
    "zh": "教授，您的目标究竟是什么？",
    "spk": ""
   },
   {
    "s": 68.24,
-   "e": 70.06,
+   "e": 70.22,
    "en": "Why do you do all of this?",
    "zh": "您为什么要做这一切？",
    "spk": ""
   },
   {
    "s": 70.58,
-   "e": 81.84,
+   "e": 82.15,
    "en": "Well, as you said, I do have different things going on, but these I think can be divided into two groups, the education of science, and the further understanding of science.",
    "zh": "嗯，正如您所说，我确实同时在做不同的事情，但我认为这些可以分成两类：科学教育，以及对科学的进一步理解。",
    "spk": ""
   },
   {
    "s": 82.56,
-   "e": 85.54,
+   "e": 85.64,
    "en": "Don't these two things get in the way of each other?",
    "zh": "这两件事不会互相妨碍吗？",
    "spk": ""
   },
   {
    "s": 86.12,
-   "e": 90.54,
+   "e": 90.64,
    "en": "What I mean is, doesn't giving lectures take time away from the lab?",
    "zh": "我的意思是，做讲座不会占用实验室的时间吗？",
    "spk": ""
   },
   {
    "s": 91.12,
-   "e": 97.66,
+   "e": 97.84,
    "en": "Not really, no. I love teaching, and I don't mind spending more time doing that now than in the past.",
    "zh": "不会，真的不会。我热爱教学，而且我不介意现在比过去花更多时间在这上面。",
    "spk": ""
   },
   {
    "s": 98.34,
-   "e": 103.7,
+   "e": 103.99,
    "en": "Also, what I will say is, that teaching a subject helps me comprehend it better myself.",
    "zh": "另外，我想说的是，教一门学科能帮助我自己更好地理解它。",
    "spk": ""
   },
   {
    "s": 104.56,
-   "e": 109.14,
+   "e": 109.26,
    "en": "I find that it furthers my own knowledge when I have to explain something clearly.",
    "zh": "我发现，当我必须把某件事解释清楚时，当我必须帮助别人理解它时，以及当我必须回答关于它的问题时，我自己的知识就会得到深化。",
    "spk": ""
   },
   {
    "s": 109.84,
-   "e": 123.5,
+   "e": 123.53,
    "en": "when I have to aid others in understanding it, and when I have to answer questions about it, teaching at a high level can be very stimulating for anyone, no matter how much expertise they may already have in the field they are instructing.",
    "zh": "高层次的教学对任何人来说都很有启发性，无论他们在所授领域已经拥有多少专业知识。",
    "spk": ""
   },
   {
    "s": 124.0,
-   "e": 128.3,
+   "e": 128.48,
    "en": "Are there any scientific breakthroughs that you see on the near horizon?",
    "zh": "您认为近期会有什么科学突破吗？",
    "spk": ""
   },
   {
    "s": 129.0,
-   "e": 132.38,
+   "e": 132.52,
    "en": "A significant discovery on invention we can expect soon.",
    "zh": "一项我们可以很快期待的重大发现或发明。",
    "spk": ""
   },
   {
    "s": 133.08,
-   "e": 138.3,
+   "e": 138.5,
    "en": "The world is always conducting science, and there are constantly new things being discovered.",
    "zh": "全世界都在开展科学研究，不断有新的东西被发现。",
    "spk": ""
   },
   {
    "s": 138.3,
-   "e": 142.9,
+   "e": 143.33,
    "en": "In fact, right now we have too much data sitting in computers.",
    "zh": "事实上，现在我们的电脑里堆着太多数据。",
    "spk": ""
   },
   {
    "s": 144.06,
-   "e": 149.9,
+   "e": 150.09,
    "en": "For example, we have thousands of photos of planet Mars taken by telescopes that nobody has ever seen.",
    "zh": "例如，我们有数千张望远镜拍摄的火星照片，从来没有人看过。",
    "spk": ""
   },
   {
    "s": 150.5,
-   "e": 157.1,
+   "e": 157.21,
    "en": "We have them, yet nobody has had time to look at them with their own eyes, let alone analyze them.",
    "zh": "我们拥有这些照片，却没人有时间亲眼去看一看，更不用说分析了。",
    "spk": ""
   },
   {
    "s": 158.64,
-   "e": 162.68,
+   "e": 162.84,
    "en": "Questions one to four are based on the conversation you have just heard.",
    "zh": "第 1 至第 4 题基于你刚才听到的对话。",
    "spk": ""
   },
   {
    "s": 163.71,
-   "e": 167.65,
+   "e": 167.86,
    "en": "Question one. Why does the woman say she can be so energetic?",
    "zh": "第 1 题。女士说她为什么能如此精力充沛？",
    "spk": ""
   },
   {
    "s": 167.65,
-   "e": 185.04,
+   "e": 185.32,
    "en": "Question. What has the woman been engaged in?",
    "zh": "第 2 题。女士一直在从事什么工作？",
    "spk": ""
   },
   {
    "s": 198.22,
-   "e": 203.91,
+   "e": 204.02,
    "en": "Question 3. What does the woman say about the benefit teaching brings to her?",
    "zh": "第 3 题。女士认为教学给她带来什么好处？",
    "spk": ""
   },
   {
    "s": 217.26,
-   "e": 223.18,
+   "e": 223.47,
    "en": "Question 4. How does the woman say new scientific breakthroughs can be made possible?",
    "zh": "第 4 题。女士认为新的科学突破如何才能实现？",
    "spk": ""
   },
   {
    "s": 236.52,
-   "e": 237.8,
+   "e": 237.83,
    "en": "Conversation 2.",
    "zh": "对话二。",
    "spk": ""
   },
   {
    "s": 238.28,
-   "e": 240.76,
+   "e": 241.14,
    "en": "Do you think dreams have special meanings?",
    "zh": "你认为梦有特殊含义吗？",
    "spk": ""
   },
   {
    "s": 241.4,
-   "e": 243.08,
+   "e": 243.23,
    "en": "No, I don't think they do.",
    "zh": "不，我不这么认为。",
    "spk": ""
   },
   {
    "s": 243.66,
-   "e": 244.4,
+   "e": 244.69,
    "en": "I don't either.",
    "zh": "我也不这么认为。",
    "spk": ""
   },
   {
    "s": 245.18,
-   "e": 246.1,
+   "e": 246.27,
    "en": "But some people do.",
    "zh": "但有些人确实这么认为。",
    "spk": ""
   },
   {
    "s": 246.1,
-   "e": 252.22,
+   "e": 252.56,
    "en": "I would say people who believe that dreams have special meanings of superstitious, especially nowadays.",
    "zh": "我会说，相信梦有特殊含义的人是迷信的，尤其在今天。",
    "spk": ""
   },
   {
    "s": 253.04,
-   "e": 260.8,
+   "e": 261.02,
    "en": "In the past, during the times of ancient Egypt, Greece, or China, people used to believe that dreams could foresee the future.",
    "zh": "过去，在古埃及、古希腊或古中国，人们曾相信梦能预见未来。",
    "spk": ""
   },
   {
    "s": 261.52,
-   "e": 268.7,
+   "e": 268.98,
    "en": "But today, with all the scientific knowledge that we have, I think it's much harder to believe in these sorts of things.",
    "zh": "但今天，凭借我们拥有的全部科学知识，我认为相信这类事情要难得多。",
    "spk": ""
   },
   {
    "s": 269.26,
-   "e": 273.9,
+   "e": 274.12,
    "en": "My grandmother is superstitious, and she thinks dreams can predict the future.",
    "zh": "我奶奶很迷信，她认为梦能预测未来。",
    "spk": ""
   },
   {
    "s": 274.5,
-   "e": 278.68,
+   "e": 279.15,
    "en": "Once she dreamed that the flight she was due to take the following day crashed.",
    "zh": "有一次她梦见自己第二天要搭的那趟航班坠毁了。",
    "spk": ""
   },
   {
    "s": 279.6,
-   "e": 280.62,
+   "e": 280.75,
    "en": "Can you guess what she did?",
    "zh": "你猜她怎么做的？",
    "spk": ""
   },
   {
    "s": 281.24,
-   "e": 282.4,
+   "e": 282.63,
    "en": "She didn't take that flight.",
    "zh": "她没有搭那趟航班。",
    "spk": ""
   },
   {
    "s": 283.2,
-   "e": 285.84,
+   "e": 285.98,
    "en": "She didn't even bother to go to the airport the following day.",
    "zh": "第二天她甚至懒得去机场。",
    "spk": ""
   },
   {
    "s": 286.58,
-   "e": 289.32,
+   "e": 289.42,
    "en": "Instead, she took the same flight but a week later.",
    "zh": "相反，她在一周后搭了同一趟航班。",
    "spk": ""
   },
   {
    "s": 290.06,
-   "e": 291.56,
+   "e": 291.85,
    "en": "And everything was fine, of course.",
    "zh": "当然，一切都很顺利。",
    "spk": ""
   },
   {
    "s": 292.22,
-   "e": 293.3,
+   "e": 293.73,
    "en": "No plane ever crashed.",
    "zh": "根本没有任何飞机坠毁。",
    "spk": ""
   },
   {
    "s": 294.06,
-   "e": 294.78,
+   "e": 295.03,
    "en": "How funny.",
    "zh": "真好笑。",
    "spk": ""
   },
   {
    "s": 295.46,
-   "e": 299.58,
+   "e": 299.94,
    "en": "Did you know that flying is actually safer than any other mode of transport?",
    "zh": "你知道吗，飞行实际上比任何其他交通方式都更安全？",
    "spk": ""
   },
   {
    "s": 299.58,
-   "e": 301.88,
+   "e": 302.2,
    "en": "sport, it's been statistically proven.",
    "zh": "这是经过统计证明的。",
    "spk": ""
   },
   {
    "s": 302.5,
-   "e": 304.58,
+   "e": 304.85,
    "en": "People can be so irrational sometimes.",
    "zh": "人有时真是很不理性。",
    "spk": ""
   },
   {
    "s": 305.12,
-   "e": 306.34,
+   "e": 306.77,
    "en": "Yes, absolutely.",
    "zh": "是的，绝对如此。",
    "spk": ""
   },
   {
    "s": 307.08,
-   "e": 312.02,
+   "e": 312.27,
    "en": "But even if we think they're ridiculous, emotions can be just as powerful as rational thinking.",
    "zh": "但即使我们觉得这些情绪很荒谬，它们也可能和理性思维一样强大。",
    "spk": ""
   },
   {
    "s": 312.6,
-   "e": 312.94,
+   "e": 313.48,
    "en": "Exactly.",
    "zh": "没错。",
    "spk": ""
   },
   {
    "s": 313.74,
-   "e": 317.44,
+   "e": 317.76,
    "en": "People do all sorts of crazy things because of their irrational feelings.",
    "zh": "人们会因为自己不理性的感受而做出各种疯狂的事。",
    "spk": ""
   },
   {
    "s": 318.06,
-   "e": 324.62,
+   "e": 324.75,
    "en": "But in fact, some psychologists believe that our dreams are the result of our emotions and memories from that day.",
    "zh": "但事实上，一些心理学家认为，我们的梦是当天情绪和记忆的产物。",
    "spk": ""
   },
   {
    "s": 325.34,
-   "e": 333.96,
+   "e": 334.07,
    "en": "I think it was Sigmund Freud who said that children's dreams were were usually simple representations of their wishes, things they wished would happen.",
    "zh": "我记得是西格蒙德·弗洛伊德说过，儿童的梦通常是他们愿望的简单呈现，是他们希望发生的事情。",
    "spk": ""
   },
   {
    "s": 334.76,
-   "e": 340.74,
+   "e": 341.11,
    "en": "But in adults, dreams are much more complicated reflections of their more sophisticated sentiments.",
    "zh": "但在成年人身上，梦是他们更复杂情感的更复杂反映。",
    "spk": ""
   },
   {
    "s": 341.6,
-   "e": 348.44,
+   "e": 348.78,
    "en": "Isn't it interesting how psychologists try to understand, using the scientific method, something as bizarre as dreams?",
    "zh": "心理学家试图用科学方法来理解梦这种怪异的东西，这难道不有趣吗？",
    "spk": ""
   },
   {
    "s": 349.26,
-   "e": 352.92,
+   "e": 353.27,
    "en": "Psychology is like the rational study of irrational feelings.",
    "zh": "心理学就像是对非理性情感的理性研究。",
    "spk": ""
   },
   {
    "s": 352.92,
-   "e": 358.29,
+   "e": 358.48,
    "en": "Questions 5 -8 are based on the conversation you have just heard.",
    "zh": "第 5 至第 8 题基于你刚才听到的对话。",
    "spk": ""
   },
   {
    "s": 359.62,
-   "e": 363.42,
+   "e": 363.82,
    "en": "Question 5. What do both speakers think of dreams?",
    "zh": "第 5 题。两位说话人对梦有什么看法？",
    "spk": ""
   },
   {
    "s": 377.05,
-   "e": 381.88,
+   "e": 382.04,
    "en": "Question 6. Why didn't the woman's grandmother take her scheduled flight?",
    "zh": "第 6 题。女士的祖母为什么没有搭乘原定的航班？",
    "spk": ""
   },
   {
    "s": 395.41,
-   "e": 399.37,
+   "e": 399.89,
    "en": "Question 7. What does the woman say about people's emotions?",
    "zh": "第 7 题。女士如何评价人们的情感？",
    "spk": ""
   },
   {
    "s": 413.23,
-   "e": 418.9,
+   "e": 419.3,
    "en": "Question 8. What did psychologist Sigmund Freud say about adults' dreams?",
    "zh": "第 8 题。心理学家西格蒙德·弗洛伊德如何论述成年人的梦？",
    "spk": ""
   },
   {
    "s": 434.21,
-   "e": 459.97,
+   "e": 460.37,
    "en": "In this section, you will hear two passages. At the end of each passage, you will hear three or four questions. Both the passage and the questions will be spoken only once. After you hear a question, you must choose the best answer from the four choices marked A, B, C, and Then mark the corresponding letter on answer sheet one with a single line through the center.",
    "zh": "在本部分中，你将听到两篇短文。每篇短文结束后，你将听到三到四个问题。短文和问题都只读一遍。听完每个问题后，你必须从标有 A、B、C、D 的四个选项中选出最佳答案，然后在答题卡 1 上用一条横线划过相应字母。",
    "spk": ""
   },
   {
    "s": 462.46,
-   "e": 472.44,
+   "e": 472.53,
    "en": "While some scientists explore the surface of Antarctica, others are learning more about a giant body of water four kilometers beneath the ice pack.",
    "zh": "当一些科学家在探索南极洲表面时，另一些科学家正在更多地了解冰盖下方四公里处的一个巨大水体。",
    "spk": ""
   },
   {
    "s": 473.14,
-   "e": 480.24,
+   "e": 480.47,
    "en": "Scientists first discovered Lake Vostog in the 1970s by using radio waves that penetrate the ice.",
    "zh": "科学家在 20 世纪 70 年代首次利用能穿透冰层的无线电波发现了沃斯托克湖。",
    "spk": ""
   },
   {
    "s": 480.96,
-   "e": 486.98,
+   "e": 487.11,
    "en": "Since then, they have used sound waves and even satellites to map this massive body of water.",
    "zh": "此后，他们又利用声波甚至卫星来绘制这片巨大水体的地图。",
    "spk": ""
   },
   {
    "s": 486.98,
-   "e": 492.17,
+   "e": 492.32,
    "en": "How does the water in Lake Vostog remain liquid beneath an ice sheet?",
    "zh": "沃斯托克湖的水是如何在冰盖下保持液态的？",
    "spk": ""
   },
   {
    "s": 492.95,
-   "e": 502.31,
+   "e": 502.63,
    "en": "The thick glacier above acts like an insulating blanket and keeps the water from freezing, says Martin Seagurt, a glaciologist from the University of Wales.",
    "zh": "威尔士大学的冰川学家马丁·西格特说，上方厚厚的冰川像一条隔热毯，使湖水不致冻结。",
    "spk": ""
   },
   {
    "s": 503.23,
-   "e": 508.35,
+   "e": 508.38,
    "en": "In addition, geothermal heat from deep within the earth may warm the hidden lake.",
    "zh": "此外，来自地球深处的地热也可能温暖着这个隐藏的湖泊。",
    "spk": ""
   },
   {
    "s": 509.17,
-   "e": 518.27,
+   "e": 518.55,
    "en": "The scientists suspect that microorganisms may be living in Lake Vostog, back, closed off from the outside world for more than two million years.",
    "zh": "科学家怀疑沃斯托克湖中可能生活着微生物，它与外界隔绝已超过两百万年。",
    "spk": ""
   },
   {
    "s": 519.05,
-   "e": 524.23,
+   "e": 524.31,
    "en": "Anything found there will be totally alien to what's on the surface of the Earth, says Sia Gert.",
    "zh": "西格特说，在那里发现的任何东西，对地球表面的一切来说都将完全陌生。",
    "spk": ""
   },
   {
    "s": 525.0,
-   "e": 531.34,
+   "e": 531.82,
    "en": "Scientists are trying to find a way to drill into the ice and draw water samples without causing contamination.",
    "zh": "科学家正在设法找到一种钻入冰层、抽取水样而不造成污染的方法。",
    "spk": ""
   },
   {
    "s": 532.48,
-   "e": 535.14,
+   "e": 535.3,
    "en": "Again, robots might be the solution.",
    "zh": "机器人或许仍然是解决方案。",
    "spk": ""
   },
   {
    "s": 535.94,
-   "e": 541.4,
+   "e": 541.66,
    "en": "If all goes as planned, a drill shaped robot will melt through the surface ice.",
    "zh": "如果一切按计划进行，一个钻头形状的机器人将融穿表面冰层。",
    "spk": ""
   },
   {
    "s": 541.4,
-   "e": 549.78,
+   "e": 549.89,
    "en": "When it reaches the lake, it will release another robot that can swim in the lake, take pictures and look for signs of life.",
    "zh": "当它到达湖中时，会释放出另一个能在湖中游动、拍照并寻找生命迹象的机器人。",
    "spk": ""
   },
   {
    "s": 550.64,
-   "e": 559.08,
+   "e": 559.12,
    "en": "The scientists hope their discoveries will shed light and life in outer space, which might exist in similar dark and airless conditions.",
    "zh": "科学家希望他们的发现能为外太空生命提供线索，因为那里可能存在类似的黑暗无氧环境。",
    "spk": ""
   },
   {
    "s": 559.78,
-   "e": 566.86,
+   "e": 567.09,
    "en": "Recently, close -up pictures of Jupiter's moon, Europa, showed signs of water beneath its icy surface.",
    "zh": "最近，木星的卫星木卫二的近距离照片显示，其冰冻表面下有水的迹象。",
    "spk": ""
   },
   {
    "s": 566.86,
-   "e": 573.28,
+   "e": 573.45,
    "en": "Once tested in Antarctica, robots could be sent to Europa to search for life there, too.",
    "zh": "一旦在南极洲测试成功，机器人也可以被送往木卫二去那里寻找生命。",
    "spk": ""
   },
   {
    "s": 573.98,
-   "e": 578.0,
+   "e": 578.2,
    "en": "Questions 9 -11 are based on the passage you have just heard.",
    "zh": "第 9 至第 11 题基于你刚才听到的短文。",
    "spk": ""
   },
   {
    "s": 579.28,
-   "e": 586.08,
+   "e": 586.1,
    "en": "Question 9. What did scientists first use to discover Lake Vostok in the 1970s?",
    "zh": "第 9 题。科学家在 20 世纪 70 年代最先用什么发现了沃斯托克湖？",
    "spk": ""
   },
   {
    "s": 599.7,
-   "e": 603.32,
+   "e": 603.4,
    "en": "Question 10. What do scientists think about Lake Vostok?",
    "zh": "第 10 题。科学家如何看待沃斯托克湖？",
    "spk": ""
   },
   {
    "s": 616.94,
-   "e": 621.26,
+   "e": 621.55,
    "en": "Question 11. What do the scientists hope their discoveries will do?",
    "zh": "第 11 题。科学家希望他们的发现能起到什么作用？",
    "spk": ""
@@ -604,231 +604,231 @@
   },
   {
    "s": 649.5,
-   "e": 654.18,
+   "e": 654.64,
    "en": "He contacted a tribe member through a social worker who worked with the tribesmen in Mexico.",
    "zh": "他通过一位在墨西哥与部落成员共事的社会工作者，联系到了一位部落成员。",
    "spk": ""
   },
   {
    "s": 655.48,
-   "e": 660.04,
+   "e": 660.42,
    "en": "At first, the tribe member, named Gonzales, was very reluctant to cooperate.",
    "zh": "起初，这位名叫冈萨雷斯的部落成员非常不愿合作。",
    "spk": ""
   },
   {
    "s": 660.84,
-   "e": 673.58,
+   "e": 673.66,
    "en": "He told Copeland that that no amount of money could buy his language, but after Copeland explained to him what he intended to do with his research and how it would benefit the Tarahumaris, Gonzalez agreed to help.",
    "zh": "他告诉科普兰，再多的钱也买不走他的语言，但在科普兰向他解释了自己的研究意图以及这将如何惠及塔拉乌马里人之后，冈萨雷斯同意提供帮助。",
    "spk": ""
   },
   {
    "s": 674.62,
-   "e": 677.42,
+   "e": 678.07,
    "en": "He took Copeland to his village and served as an intermediary.",
    "zh": "他把科普兰带到自己的村庄，并担任中间人。",
    "spk": ""
   },
   {
    "s": 678.89,
-   "e": 685.49,
+   "e": 685.71,
    "en": "Copeland says, thanks to him, the Tarahumaris understood what our mission was and started trusting us.",
    "zh": "科普兰说，多亏了他，塔拉乌马里人才理解我们的使命是什么，并开始信任我们。",
    "spk": ""
   },
   {
    "s": 686.59,
-   "e": 691.41,
+   "e": 691.56,
    "en": "Entering During the world of the Tarahumaris has been a laborious project for Copeland.",
    "zh": "进入塔拉乌马里人的世界，对科普兰来说一直是个费力的工程。",
    "spk": ""
   },
   {
    "s": 692.19,
-   "e": 696.77,
+   "e": 697.1,
    "en": "To reach their homeland he must drive two and a half days from Houston, Texas.",
    "zh": "为了到达他们的家园，他必须从得克萨斯州休斯敦开车两天半。",
    "spk": ""
   },
   {
    "s": 697.73,
-   "e": 704.47,
+   "e": 704.71,
    "en": "He loads up his vehicle with goods that the tribesmen can't easily get, and gives the goods to them as a gesture of friendship.",
    "zh": "他把车装满部落成员不容易买到的东西，并把这些物品送给他们，作为友好的表示。",
    "spk": ""
   },
   {
    "s": 705.53,
-   "e": 711.41,
+   "e": 711.74,
    "en": "The Tarahumaris, who don't believe in accumulating wealth, take the food and share it among themselves.",
    "zh": "塔拉乌马里人不相信积累财富，他们收下食物并彼此分享。",
    "spk": ""
   },
   {
    "s": 712.26,
-   "e": 719.82,
+   "e": 720.08,
    "en": "For Copeland, the experience has not only been academically satisfying, but also has enriched his life in several ways.",
    "zh": "对科普兰来说，这段经历不仅在学术上令人满意，也在多个方面丰富了他的人生。",
    "spk": ""
   },
   {
    "s": 721.24,
-   "e": 731.48,
+   "e": 731.71,
    "en": "I see people rejecting technology and living a very hard, traditional life, which offers me another notion about the meaning of progress in the Western tradition, he says.",
    "zh": "他说，我看到人们拒绝技术、过着非常艰苦的传统生活，这让我对西方传统中\"进步\"的含义有了另一种理解。",
    "spk": ""
   },
   {
    "s": 732.38,
-   "e": 737.74,
+   "e": 737.81,
    "en": "I experience the simplicity of living in nature that I would otherwise only be able to read about.",
    "zh": "我体验到了在自然中生活的质朴，否则我只能在书本中读到。",
    "spk": ""
   },
   {
    "s": 737.74,
-   "e": 742.4,
+   "e": 742.54,
    "en": "I see a lot of beauty in their sense of sharing and concern for each other.",
    "zh": "我在他们分享意识和彼此关心中看到了许多美好。",
    "spk": ""
   },
   {
    "s": 743.77,
-   "e": 747.99,
+   "e": 748.22,
    "en": "Questions 12 -15 are based on the passage you have just heard.",
    "zh": "第 12 至第 15 题基于你刚才听到的短文。",
    "spk": ""
   },
   {
    "s": 749.54,
-   "e": 755.98,
+   "e": 756.3,
    "en": "Question 12. Why do James Copeland want to study the American Indian tribe Tara Humaris?",
    "zh": "第 12 题。詹姆斯·科普兰为什么想研究美洲印第安部落塔拉乌马里人？",
    "spk": ""
   },
   {
    "s": 769.54,
-   "e": 774.41,
+   "e": 774.66,
    "en": "Question 13. How did Gonzalez help James Copeland?",
    "zh": "第 13 题。冈萨雷斯如何帮助詹姆斯·科普兰？",
    "spk": ""
   },
   {
    "s": 787.7,
-   "e": 794.24,
+   "e": 794.59,
    "en": "Question 14. What does the speaker say about James Copeland's trip to Vatarahumara's village?",
    "zh": "第 14 题。说话人如何评价詹姆斯·科普兰前往塔拉乌马里村庄的旅程？",
    "spk": ""
   },
   {
    "s": 807.77,
-   "e": 813.83,
+   "e": 814.18,
    "en": "Question 15. What impresses James Copeland about the Tatarahumara's tribe?",
    "zh": "第 15 题。塔拉乌马里部落给詹姆斯·科普兰留下深刻印象的是什么？",
    "spk": ""
   },
   {
    "s": 827.33,
-   "e": 853.11,
+   "e": 853.3,
    "en": "Section Directions In this section, you will hear three recordings of lectures or talks, followed by three or four questions. The recordings will be played only once. After you hear a question, you must us choose the best answer from the four choices marked A, B, C, and Then mark the corresponding letter on answer sheet one with a single line through the center.",
    "zh": "Section C 指令。在本部分中，你将听到三段讲座或谈话的录音，每段后面有三到四个问题。录音只播放一遍。听完每个问题后，你必须从标有 A、B、C、D 的四个选项中选出最佳答案，然后在答题卡 1 上用一条横线划过相应字母。",
    "spk": "C"
   },
   {
    "s": 854.22,
-   "e": 855.14,
+   "e": 855.3,
    "en": "Recording one.",
    "zh": "录音一。",
    "spk": ""
   },
   {
    "s": 855.98,
-   "e": 856.92,
+   "e": 857.26,
    "en": "What is a radical?",
    "zh": "什么是激进分子？",
    "spk": ""
   },
   {
    "s": 857.76,
-   "e": 863.86,
+   "e": 863.98,
    "en": "It seems today that people are terrified of the term, particularly of having the label attached to them.",
    "zh": "如今人们似乎对这个词感到恐惧，尤其害怕被贴上这个标签。",
    "spk": ""
   },
   {
    "s": 864.66,
-   "e": 883.62,
+   "e": 883.68,
    "en": "Accusing individuals or groups of being radical often serves to silence them into submission, thereby maintaining the existing state of affairs and, more important, preserving the power of a select minority who are mostly wealthy white males in western society.",
    "zh": "指责个人或群体是激进分子，往往是为了让他们闭嘴、迫使其顺从，从而维持现状，更重要的是，维护少数人的权力——在西方社会中，这些人大多是富有的白人男性。",
    "spk": ""
   },
   {
    "s": 884.36,
-   "e": 887.28,
+   "e": 887.61,
    "en": "Feminism is a perfect example of this phenomenon.",
    "zh": "女权主义就是这一现象的绝佳例子。",
    "spk": ""
   },
   {
    "s": 888.02,
-   "e": 896.88,
+   "e": 896.98,
    "en": "The women's movement has been plagued by stereotypes, misrepresentations by the media and accusations of man -hating and radicalism.",
    "zh": "妇女运动一直饱受刻板印象、媒体的歪曲报道，以及\"仇男\"和\"激进\"的指责。",
    "spk": ""
   },
   {
    "s": 897.46,
-   "e": 904.44,
+   "e": 904.56,
    "en": "When the basic foundation of feminism is simply that women deserve equal rights in all facets of life.",
    "zh": "而女权主义的基本诉求仅仅是：女性在生活的各个方面都应享有平等权利。",
    "spk": ""
   },
   {
    "s": 905.3,
-   "e": 915.02,
+   "e": 915.36,
    "en": "When faced with the threat of being labelled radical, women back down from their worthy cause and consequently participate in their own oppression.",
    "zh": "当面临被贴上激进标签的威胁时，女性会从自己崇高的事业中退却，结果就是参与了自身所受的压迫。",
    "spk": ""
   },
   {
    "s": 915.86,
-   "e": 923.34,
+   "e": 923.53,
    "en": "It has gotten to the point that many women are afraid to call themselves self -feminists, because of the stigma attached to the word.",
    "zh": "事情已经到了这样的地步：许多女性因为这个词所附带的污名，而不敢自称是女权主义者。",
    "spk": ""
   },
   {
    "s": 924.1,
-   "e": 930.6,
+   "e": 930.71,
    "en": "If people refuse to be controlled and intimidated by stigmas, the stigmas lose all their power.",
    "zh": "如果人们拒绝被污名控制和恐吓，污名就会失去全部力量。",
    "spk": ""
   },
   {
    "s": 931.18,
-   "e": 935.42,
+   "e": 935.55,
    "en": "Without fear on which to feed, such stigmas can only die.",
    "zh": "没有了赖以生存的恐惧，这些污名只能消亡。",
    "spk": ""
   },
   {
    "s": 936.22,
-   "e": 944.06,
+   "e": 944.29,
    "en": "To me, a radical is simply someone who rebels against the norm or advocates a change in the existing state of affairs.",
    "zh": "在我看来，激进分子只是反抗常规或主张改变现状的人。",
    "spk": ""
   },
   {
    "s": 944.9,
-   "e": 953.2,
+   "e": 953.39,
    "en": "On closer inspection, it and clear that the norm is constantly evolving, and therefore is not a constant entity.",
    "zh": "仔细审视就会清楚，常规在不断演变，因此并不是一个恒定不变的实体。",
    "spk": ""
   },
   {
    "s": 953.9,
-   "e": 964.0,
+   "e": 964.41,
    "en": "So why then is deviation from the present situation such a threat when the state of affairs itself is unstable and subject to relentless transformation?",
    "zh": "那么，既然现状本身就不稳定、不断经历着无情的变迁，偏离现状为什么会构成如此大的威胁呢？",
    "spk": ""
@@ -842,63 +842,63 @@
   },
   {
    "s": 972.35,
-   "e": 984.65,
+   "e": 984.72,
    "en": "In fact, when we look at radical in a historical context, nearly every figure we now hold up as a hero was considered a radical in his or her time.",
    "zh": "事实上，当我们从历史语境来看待激进分子时，几乎每一个我们如今奉为英雄的人物，在他或她的时代都被视为激进分子。",
    "spk": ""
   },
   {
    "s": 985.35,
-   "e": 987.61,
+   "e": 988.03,
    "en": "Radicals are people who affect change.",
    "zh": "激进分子是带来改变的人。",
    "spk": ""
   },
   {
    "s": 988.53,
-   "e": 991.03,
+   "e": 991.24,
    "en": "They are the people about whom history is written.",
    "zh": "历史正是为他们而书写的。",
    "spk": ""
   },
   {
    "s": 992.28,
-   "e": 993.56,
+   "e": 993.99,
    "en": "Abolitionists were radicals.",
    "zh": "废奴主义者是激进分子。",
    "spk": ""
   },
   {
    "s": 994.44,
-   "e": 996.5,
+   "e": 996.93,
    "en": "Civil rights activists were radicals.",
    "zh": "民权活动家是激进分子。",
    "spk": ""
   },
   {
    "s": 997.46,
-   "e": 1002.4,
+   "e": 1002.78,
    "en": "Even the founders of our country in their fight to win independence from England were radicals.",
    "zh": "甚至我们国家的缔造者，在为摆脱英国赢得独立而战时，也是激进分子。",
    "spk": ""
   },
   {
    "s": 1003.32,
-   "e": 1012.38,
+   "e": 1012.71,
    "en": "Their presence in history has changed the way our society functions, mainly by shifting the balance of power that previously existed.",
    "zh": "他们在历史中的存在改变了我们社会的运作方式，主要是通过打破此前存在的权力平衡。",
    "spk": ""
   },
   {
    "s": 1013.18,
-   "e": 1023.18,
+   "e": 1023.35,
    "en": "Of course, there are some radicals who've made a negative impact on humanity, but undeniably there would simply be no progress without radicals.",
    "zh": "当然也有一些激进分子给人类带来了负面影响，但不可否认的是，没有激进分子就根本不会有进步。",
    "spk": ""
   },
   {
    "s": 1024.08,
-   "e": 1030.3,
+   "e": 1030.65,
    "en": "That being said, next time someone calls me a radical, I will accept that label with pride.",
    "zh": "话虽如此，下次有人称我为激进分子时，我会自豪地接受这个标签。",
    "spk": ""
@@ -919,28 +919,28 @@
   },
   {
    "s": 1075.65,
-   "e": 1078.13,
+   "e": 1078.27,
    "en": "of most radicals in the American history?",
    "zh": "美国历史上的大多数激进分子？",
    "spk": ""
   },
   {
    "s": 1091.35,
-   "e": 1097.24,
+   "e": 1097.35,
    "en": "Recording Two We are very susceptible to the influence of the people around us.",
    "zh": "录音二。我们极易受到周围人的影响。",
    "spk": ""
   },
   {
    "s": 1097.98,
-   "e": 1105.5,
+   "e": 1105.94,
    "en": "For instance, you may have known somebody who has gone overseas for a year or so, and has returned with an accent perhaps.",
    "zh": "例如，你可能认识某个人出国了一年左右，回来时可能带上了一口音。",
    "spk": ""
   },
   {
    "s": 1106.46,
-   "e": 1108.82,
+   "e": 1108.97,
    "en": "We become part of our immediate environment.",
    "zh": "我们会成为自己直接环境的一部分。",
    "spk": ""
@@ -954,112 +954,112 @@
   },
   {
    "s": 1118.7,
-   "e": 1122.27,
+   "e": 1122.57,
    "en": "Fred goes off to his new job at a factory.",
    "zh": "弗雷德去了一家工厂上他的新班。",
    "spk": ""
   },
   {
    "s": 1123.13,
-   "e": 1127.91,
+   "e": 1128.02,
    "en": "Fred takes his 10 -minute coffee break, but the other workers take a half an hour.",
    "zh": "弗雷德休息 10 分钟喝咖啡，但其他工人休息半小时。",
    "spk": ""
   },
   {
    "s": 1128.51,
-   "e": 1130.79,
+   "e": 1131.05,
    "en": "Fred says, what's the matter with you guys?",
    "zh": "弗雷德说，你们这些人怎么了？",
    "spk": ""
   },
   {
    "s": 1131.93,
-   "e": 1134.87,
+   "e": 1135.21,
    "en": "Two weeks later, Fred is taking 20 -minute breaks.",
    "zh": "两周后，弗雷德开始休息 20 分钟。",
    "spk": ""
   },
   {
    "s": 1136.07,
-   "e": 1138.65,
+   "e": 1138.78,
    "en": "A month later, Fred takes his half hour.",
    "zh": "一个月后，弗雷德休息半小时。",
    "spk": ""
   },
   {
    "s": 1139.29,
-   "e": 1142.35,
+   "e": 1142.49,
    "en": "Fred is saying, if you can't beat them, join them.",
    "zh": "弗雷德说，打不过就加入。",
    "spk": ""
   },
   {
    "s": 1143.03,
-   "e": 1145.45,
+   "e": 1145.59,
    "en": "Why should I work any harder than the next guy.",
    "zh": "我凭什么比旁边那家伙更努力地工作。",
    "spk": ""
   },
   {
    "s": 1146.46,
-   "e": 1153.24,
+   "e": 1153.66,
    "en": "The fascinating thing about being human is that generally we are unaware that there are changes taking place in our mentality.",
    "zh": "身为人类，有趣的一点是，我们通常意识不到自己的心态正在发生变化。",
    "spk": ""
   },
   {
    "s": 1154.45,
-   "e": 1158.45,
+   "e": 1158.6,
    "en": "It is like returning to the city smog after some weeks in the fresh air.",
    "zh": "这就像在新鲜空气中待了几周后又回到城市雾霾里。",
    "spk": ""
   },
   {
    "s": 1159.15,
-   "e": 1163.67,
+   "e": 1163.99,
    "en": "Only then do we realize that we have become accustomed to the nasty smells.",
    "zh": "只有那时我们才意识到自己已经习惯了那些难闻的气味。",
    "spk": ""
   },
   {
    "s": 1164.71,
-   "e": 1167.85,
+   "e": 1168.32,
    "en": "Mix with critical people and we learn to criticize.",
    "zh": "和挑剔的人混在一起，我们就学会挑剔。",
    "spk": ""
   },
   {
    "s": 1168.79,
-   "e": 1171.53,
+   "e": 1171.92,
    "en": "Mix with happy people and we learn about happiness.",
    "zh": "和快乐的人混在一起，我们就学会快乐。",
    "spk": ""
   },
   {
    "s": 1172.47,
-   "e": 1178.53,
+   "e": 1178.91,
    "en": "What this means is that we need to decide what we want from life and then choose our company accordingly.",
    "zh": "这意味着我们需要决定自己想从生活中得到什么，然后相应地选择同伴。",
    "spk": ""
   },
   {
    "s": 1179.68,
-   "e": 1182.48,
+   "e": 1182.66,
    "en": "You may well say, that is going to take some effort.",
    "zh": "你很可能会说，那需要付出一些努力。",
    "spk": ""
   },
   {
    "s": 1183.12,
-   "e": 1184.08,
+   "e": 1184.43,
    "en": "It may not be comfortable.",
    "zh": "这可能并不舒服。",
    "spk": ""
   },
   {
    "s": 1184.82,
-   "e": 1186.8,
+   "e": 1186.99,
    "en": "I may offend some of my present company.",
    "zh": "我可能会冒犯现在的一些同伴。",
    "spk": ""
@@ -1073,210 +1073,210 @@
   },
   {
    "s": 1190.39,
-   "e": 1196.99,
+   "e": 1197.28,
    "en": "Fred may say, I'm always broke, frequently depressed, I'm going nowhere and I never do anything exciting.",
    "zh": "弗雷德可能会说，我总是没钱，经常情绪低落，一事无成，从不做任何令人兴奋的事。",
    "spk": ""
   },
   {
    "s": 1197.91,
-   "e": 1206.19,
+   "e": 1206.48,
    "en": "Then we discover that Fred's best friends are always broke, frequently depressed, going nowhere, and wishing that life was more exciting.",
    "zh": "然后我们发现，弗雷德最好的朋友也总是没钱、经常情绪低落、一事无成，并希望生活更刺激一些。",
    "spk": ""
   },
   {
    "s": 1207.13,
-   "e": 1212.23,
+   "e": 1212.45,
    "en": "This is not coincidence, nor is it our business to stand in judgment of Fred.",
    "zh": "这不是巧合，我们也无权对弗雷德评头论足。",
    "spk": ""
   },
   {
    "s": 1213.05,
-   "e": 1221.69,
+   "e": 1222.41,
    "en": "However, if Fred ever wants to improve his quality of life, the first thing he'll need to do is recognize what has been going on all these years.",
    "zh": "然而，如果弗雷德想改善自己的生活质量，他首先需要做的就是认识到这些年一直发生了什么。",
    "spk": ""
   },
   {
    "s": 1222.46,
-   "e": 1229.6,
+   "e": 1229.69,
    "en": "It's no No surprise that doctors, as a profession, suffer a lot of ill health because they spend their lives around sick people.",
    "zh": "医生这个职业健康状况普遍不佳，这并不奇怪，因为他们一辈子都在病人身边。",
    "spk": ""
   },
   {
    "s": 1230.56,
-   "e": 1235.5,
+   "e": 1235.7,
    "en": "Psychiatrists have a higher incidence of suicide in their profession, for related reasons.",
    "zh": "出于相关原因，精神科医生的自杀率在他们的职业中也更高。",
    "spk": ""
   },
   {
    "s": 1236.59,
-   "e": 1240.79,
+   "e": 1241.22,
    "en": "Traditionally, nine out of ten children whose parents smoke, smoke themselves.",
    "zh": "传统上，父母吸烟的孩子，十个中有九个自己也吸烟。",
    "spk": ""
   },
   {
    "s": 1241.89,
-   "e": 1245.23,
+   "e": 1245.24,
    "en": "Obesity is in part an environmental problem.",
    "zh": "肥胖在一定程度上是个环境问题。",
    "spk": ""
   },
   {
    "s": 1245.85,
-   "e": 1250.51,
+   "e": 1250.67,
    "en": "Successful people have successful friends, and so the story goes on.",
    "zh": "成功的人有成功的朋友，故事就这样延续下去。",
    "spk": ""
   },
   {
    "s": 1250.51,
-   "e": 1256.22,
+   "e": 1256.44,
    "en": "Question 19 to 21 are based on the recording you have just heard.",
    "zh": "第 19 至第 21 题基于你刚才听到的录音。",
    "spk": ""
   },
   {
    "s": 1257.5,
-   "e": 1262.76,
+   "e": 1263.21,
    "en": "Question 19. What does the speaker say about us as human beings?",
    "zh": "第 19 题。说话人如何评价我们人类？",
    "spk": ""
   },
   {
    "s": 1276.51,
-   "e": 1283.16,
+   "e": 1283.26,
    "en": "Question 20. What does the speaker say Fred should do first to improve his quality of life?",
    "zh": "第 20 题。说话人认为弗雷德要改善生活质量首先该做什么？",
    "spk": ""
   },
   {
    "s": 1296.78,
-   "e": 1300.86,
+   "e": 1301.23,
    "en": "Question 21. What does the speaker say about psychiatrists?",
    "zh": "第 21 题。说话人如何评价精神科医生？",
    "spk": ""
   },
   {
    "s": 1315.93,
-   "e": 1320.29,
+   "e": 1320.71,
    "en": "Virtually every American can recognize a dollar bill at a mere glance.",
    "zh": "几乎每个美国人都能一眼认出一张美元钞票。",
    "spk": ""
   },
   {
    "s": 1321.17,
-   "e": 1332.13,
+   "e": 1332.3,
    "en": "Many can identify it by its sound or texture, but few people indeed can accurately describe the world's most powerful important currency.",
    "zh": "许多人能通过声音或质地辨认它，但很少有人能准确描述这种世界上最重要的货币。",
    "spk": ""
   },
   {
    "s": 1333.15,
-   "e": 1338.73,
+   "e": 1338.86,
    "en": "The American dollar bill is colored with black ink on one one side and green on the other.",
    "zh": "美元钞票一面用黑色油墨印刷，另一面是绿色。",
    "spk": ""
   },
   {
    "s": 1339.57,
-   "e": 1345.21,
+   "e": 1345.48,
    "en": "The exact composition of the paper and ink is a closely guarded government secret.",
    "zh": "纸张和油墨的确切成分是政府严格保守的秘密。",
    "spk": ""
   },
   {
    "s": 1345.99,
-   "e": 1351.11,
+   "e": 1351.21,
    "en": "Despite its weighty importance, the dollar bill actually weighs little.",
    "zh": "尽管地位重要，美元钞票实际上很轻。",
    "spk": ""
   },
   {
    "s": 1351.83,
-   "e": 1356.55,
+   "e": 1356.77,
    "en": "It requires nearly 500 bills to tip the scales at a pound.",
    "zh": "大约需要 500 张钞票才能凑够一磅。",
    "spk": ""
   },
   {
    "s": 1357.33,
-   "e": 1363.05,
+   "e": 1363.36,
    "en": "Not only is the dollar dollar bill lightweight, but it also has a brief lifespan.",
    "zh": "美元钞票不仅很轻，而且寿命也很短。",
    "spk": ""
   },
   {
    "s": 1364.0,
-   "e": 1367.86,
+   "e": 1368.21,
    "en": "Few dollar bills survive longer than 18 months.",
    "zh": "很少有美元钞票能存活超过 18 个月。",
    "spk": ""
   },
   {
    "s": 1369.25,
-   "e": 1376.29,
+   "e": 1376.44,
    "en": "The word dollar is taken from the German word tahla, the name for the world's most important currency in the 16th century.",
    "zh": "dollar 这个词取自德语词 tahla，那是 16 世纪世界上最重要货币的名称。",
    "spk": ""
   },
   {
    "s": 1377.11,
-   "e": 1384.43,
+   "e": 1384.59,
    "en": "The tahla was a silver coin first minted in 1518 under the reign of Charles V, Emperor of Germany.",
    "zh": "tahla 是一种银币，最早于 1518 年在德国皇帝查理五世统治时期铸造。",
    "spk": ""
   },
   {
    "s": 1385.05,
-   "e": 1390.91,
+   "e": 1391.33,
    "en": "The concept of paper money is a relatively recent innovation in the history of American currency.",
    "zh": "纸币的概念在美国货币史上是相对较新的创新。",
    "spk": ""
   },
   {
    "s": 1391.89,
-   "e": 1399.85,
+   "e": 1399.97,
    "en": "When the Constitution was signed, people had little regard for paper money because of its steadily decreasing value during the colonial era.",
    "zh": "制宪会议签署宪法时，人们对纸币并不看重，因为在殖民地时期纸币价值持续下跌。",
    "spk": ""
   },
   {
    "s": 1400.59,
-   "e": 1405.87,
+   "e": 1406.0,
    "en": "Because of this lack of faith, the new American government minted only coins for common currency.",
    "zh": "由于缺乏这种信任，新成立的美国政府只铸造硬币作为通用货币。",
    "spk": ""
   },
   {
    "s": 1406.39,
-   "e": 1419.61,
+   "e": 1419.83,
    "en": "Interest bearing bank notes were issued at the same time, but their purpose was limited committed to providing money for urgent government crises, such as American involvement in the War of 1812.",
    "zh": "同时还发行了计息银行券，但其用途仅限于为紧急政府危机提供资金，比如美国卷入 1812 年战争。",
    "spk": ""
   },
   {
    "s": 1420.59,
-   "e": 1428.43,
+   "e": 1428.51,
    "en": "The first non -interest bearing paper currency was authorized by Congress in 1862 at the height of the Civil War.",
    "zh": "第一种不计息纸币于 1862 年南北战争最激烈时由国会授权发行。",
    "spk": ""
   },
   {
    "s": 1429.07,
-   "e": 1435.79,
+   "e": 1435.98,
    "en": "At this point, citizens' old fears of devalued paper currency had calmed, and the dollar bill was born.",
    "zh": "到此时，公民对纸币贬值的老恐惧已经平息，美元钞票就此诞生。",
    "spk": ""
   },
   {
    "s": 1436.51,
-   "e": 1440.89,
+   "e": 1440.95,
    "en": "The new green -colored paper money quickly earned the nickname Greenback.",
    "zh": "这种新的绿色纸币很快赢得了\"绿背\"的绰号。",
    "spk": ""
@@ -1290,70 +1290,70 @@
   },
   {
    "s": 1451.48,
-   "e": 1458.28,
+   "e": 1458.38,
    "en": "The government keeps a steady supply of approximately 2 billion bills in circulation at all times.",
    "zh": "政府始终保持约 20 亿张钞票的稳定流通量。",
    "spk": ""
   },
   {
    "s": 1459.28,
-   "e": 1463.3,
+   "e": 1463.39,
    "en": "Controversy continues to surround the true value of the dollar bill.",
    "zh": "围绕美元钞票的真实价值，争议仍在继续。",
    "spk": ""
   },
   {
    "s": 1463.8,
-   "e": 1470.92,
+   "e": 1471.29,
    "en": "American history has seen generations of politicians argue in favor of a gold standard for American currency.",
    "zh": "美国历史上，几代政治家都在为美国货币实行金本位而辩论。",
    "spk": ""
   },
   {
    "s": 1471.78,
-   "e": 1478.2,
+   "e": 1478.3,
    "en": "However, for the present, the American dollar bill holds the value that is printed on it and little more.",
    "zh": "然而就目前而言，美元钞票只具有印在它上面的价值，仅此而已。",
    "spk": ""
   },
   {
    "s": 1478.86,
-   "e": 1485.88,
+   "e": 1486.42,
    "en": "The only other guarantee on the bill is a Federal Reserve pledge as a confirmation in the form of government securities.",
    "zh": "钞票上唯一的其他保证，是联邦储备以政府证券形式作出的承诺。",
    "spk": ""
   },
   {
    "s": 1487.48,
-   "e": 1492.26,
+   "e": 1492.46,
    "en": "Questions 22 to 25 are based on the recording you have just heard.",
    "zh": "第 22 至第 25 题基于你刚才听到的录音。",
    "spk": ""
   },
   {
    "s": 1492.26,
-   "e": 1498.24,
+   "e": 1498.43,
    "en": "Question 22. What does the speaker say about the American dollar bill?",
    "zh": "第 22 题。说话人如何评价美元钞票？",
    "spk": ""
   },
   {
    "s": 1511.69,
-   "e": 1518.13,
+   "e": 1518.3,
    "en": "Question 23. What does the speaker say about the exact composition of the American dollar bill?",
    "zh": "第 23 题。说话人如何评价美元钞票的确切成分？",
    "spk": ""
   },
   {
    "s": 1531.51,
-   "e": 1537.73,
+   "e": 1538.21,
    "en": "Question 24. Why did the new American government mint only coins for common currency?",
    "zh": "第 24 题。新成立的美国政府为什么只铸造硬币作为通用货币？",
    "spk": ""
   },
   {
    "s": 1551.56,
-   "e": 1557.2,
+   "e": 1557.4,
    "en": "Question 25. What have generations of American politicians argue for?",
    "zh": "第 25 题。几代美国政治家一直在主张什么？",
    "spk": ""
@@ -1367,7 +1367,7 @@
   },
   {
    "s": 1570.8,
-   "e": 1572.72,
+   "e": 1573.1,
    "en": "is the end of listening comprehension.",
    "zh": "听力理解部分到此结束。",
    "spk": ""
