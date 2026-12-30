@@ -1,0 +1,182 @@
+[
+  {
+    "no": 26,
+    "t": "词义辨析",
+    "ev": "The ___26___ crisis of 2008 was no different, with the asset bubble focused on US real estate.",
+    "a": "空处前有定冠词The、后接名词crisis，需形容词。句意说2008年那场___危机也不例外，资产泡沫集中在美国房地产市场；结合首句\"金融危机多有共性\"与常识，2008年危机是\"全球性\"的，故填global（D）。fragile（脆弱的）不能修饰一场危机的范围；overlapping是现在分词；behavioural（行为的）语义不搭；underlying已在27空使用。"
+  },
+  {
+    "no": 27,
+    "t": "逻辑关系",
+    "ev": "But my research suggests this crisis had another ___27___ cause—that some people in the banking sector were playing or \"gaming\" the system for their own financial gain.",
+    "a": "空前有another、后接名词cause，需形容词。but提示转折：上文说2008年危机与别场危机表面特征相同，本句揭示深层根源——银行界有人为私利\"钻体系空子\"，故填underlying（根本的、潜在的，O）。global已用于26空；fragile（脆弱的）无法表达\"深层原因\"；overlapping为分词，形式不符。"
+  },
+  {
+    "no": 28,
+    "t": "词义辨析",
+    "ev": "Then there are the ___28___ biases that permeate decision-making at all levels of the banking industry.",
+    "a": "空处在the与名词biases之间，需形容词修饰。下文解释银行业吸引overconfident、take excessive risks的人，可见这是渗透银行各级决策的\"行为\"偏差，填behavioural（A）。global修饰biases语义不通；fragile（脆弱的）与\"偏差\"不搭配；overlapping是现在分词，不能直接作此定语。"
+  },
+  {
+    "no": 29,
+    "t": "固定搭配",
+    "ev": "Banking often attracts people with certain personality ___29___, including those who are overconfident and take excessive risks.",
+    "a": "空前是certain和名词personality，需名词构成personality ___的搭配；including后的overconfident、take excessive risks都属性格特征，故填traits（特征，N）。prototypes（原型、雏形）不能与personality搭配指性格；implications（影响）语义不符；eliminate是动词原形。"
+  },
+  {
+    "no": 30,
+    "t": "词义辨析",
+    "ev": "but they often do not fully understand the ___30___ of that complexity for the stability of the financial system as a whole.",
+    "a": "空前有the、空后接of，需名词。句意：这类人喜欢复杂性本身，却并不完全理解这种复杂性对整个金融体系稳定性的\"影响\"，填implications（可能的影响，E）。prototypes（原型）与\"对稳定性的…\"不搭；traits指人的性格特征，不接of that complexity for...；reassure为动词。"
+  },
+  {
+    "no": 31,
+    "t": "固定搭配",
+    "ev": "they are primarily interested in gaming the system to ___31___ their bonuses.",
+    "a": "to后需动词原形，宾语为their bonuses；上文说他们钻空子是为\"for their own financial gain\"，即把奖金拿到最多，故填maximise（使最大化，F）。eliminate（消除）与语义相反；presume（假定）不能接bonuses作宾语；reassure（使安心）语义不通。"
+  },
+  {
+    "no": 32,
+    "t": "固定搭配",
+    "ev": "There are parts of the banking sector that will always be ___32___ to risk, but many bankers have come to feel immune to its potential impact",
+    "a": "be与介词to之间需形容词，be prone to为固定搭配\"易于遭受、容易产生（不好的事）\"，故填prone（J）。fragile（脆弱的）不能构成be...to risk表达\"易受风险影响\"；behavioural、underlying均无法与be...to risk搭配；此处与后文feel immune（不受影响）形成对照，更印证prone。"
+  },
+  {
+    "no": 33,
+    "t": "词义辨析",
+    "ev": "because they ___33___ that, however recklessly banks behave, governments will always be there to bail them out.",
+    "a": "主语they后接that宾语从句，需谓语动词原形。句意：许多银行家自认不受风险影响，因为他们\"想当然地认为\"无论银行多鲁莽，政府总会出手相救，填presume（设定、假定，I）。reassure须以人为宾语（使某人安心）；eliminate（消除）不能接that从句表达此意；maximise与从句语义不通。"
+  },
+  {
+    "no": 34,
+    "t": "词义辨析",
+    "ev": "Gaming in the banking sector seems virtually impossible to ___34___.",
+    "a": "空格处在seem+形容词+to do的结构中，需动词原形。下文说\"唯一有效的措施\"是让银行家个人担责，可见这种钻空子行为几乎不可能被\"消除\"，填eliminate（B）。presume（假定）、reassure（使安心）语义不通；maximise（最大化）与impossible相矛盾。"
+  },
+  {
+    "no": 35,
+    "t": "逻辑关系",
+    "ev": "The only effective measure to end it would be to make bankers ___35___ liable for losses, but no government has ever passed such a law",
+    "a": "make sb.+形容词的结构成分已完整，需副词修饰liable。上文说政府兜底助长了钻空子，故根治办法是让银行家以\"个人\"身份为损失负责，填personally（本人、就个人而言，H）。skeptically（怀疑地）与\"承担责任\"不搭；behavioural、fragile为形容词，不能修饰liable。"
+  },
+  {
+    "no": 36,
+    "t": "同义转述",
+    "ev": "the company's drive fits into the Bonn Challenge, a global effort to restore 150 million hectares of the world's deforested and degraded land by 2020.",
+    "a": "F段说该公司自2015年已在全球重植约600公顷、今年还计划1100公顷，其the company's drive fits into the Bonn Challenge——一项到2020年恢复全球1.5亿公顷被砍伐和退化土地的global effort。题干efforts、global goal、millions of hectares分别对应drive、a global effort、150 million hectares。G段讲区域性的20x20倡议，D段讲全球运动与专家表态，都不是\"公司努力契合全球目标\"。"
+  },
+  {
+    "no": 37,
+    "t": "同义转述",
+    "ev": "harvestable trees or shrubs are grown among or around crops or on pasture land, as a means of preserving or enhancing the productivity of the land",
+    "a": "J段说agroforestry指在作物之间、周围或牧场上种植可收获的树木或灌木，以保持或提高土地生产力，并为small-holder farmers提供sustain their livelihoods的机会，同时给农田增加森林覆盖。题干\"树木灌木与作物同种\"\"提高产量\"\"小农户谋生\"逐项对应。K段讲咖啡园里的树种研究，E段讲不同生态系统的需求，都不涉及小农户生计。"
+  },
+  {
+    "no": 38,
+    "t": "细节辨认",
+    "ev": "Unlike Land Life Company, this region-wide project makes the economic and business case for reforestation, even though they are after biodiversity conservation.",
+    "a": "G段第2句明确说：与Land Life Company不同，这个区域性项目（20x20 Initiative）为重新造林makes the economic and business case，尽管其目标是生物多样性保护；第3句Vergara补充\"that capital needs to see a return on their investment\"。题干\"以经济效益和投资回报为论证依据\"即此。F段讲波恩挑战的面积目标，I段讲影响力投资者的具体案例，均非\"论证依据\"。"
+  },
+  {
+    "no": 39,
+    "t": "同义转述",
+    "ev": "But in the right location, perhaps all you need is time.",
+    "a": "M段第1句说\"在合适的地点，也许你所需要的只是时间\"，第3句说朋友劝他不要干预、let nature have its way；随后Baru的旧牧场成了150多公顷无人干预的次生林，吼猴、金刚鹦鹉乃至美洲狮回归。题干location is appropriate、nature may return to its original state、without human intervention正对应这三处。C段讲自然自愈需数十年甚至数百年，L段讲避开高风险国家，都不含\"无需干预即可复原\"这层。"
+  },
+  {
+    "no": 40,
+    "t": "细节辨认",
+    "ev": "It requires the right incentives, the right stakeholders, the right analysis and sufficient capital, but it can happen.",
+    "a": "D段引世界资源研究所（WRI）森林与气候专家Walter Vergara的话：恢复森林覆盖\"不是理论命题\"，只要具备the right incentives, the right stakeholders, the right analysis and sufficient capital，\"it can happen\"。题干a forest and climate expert、revival of forest cover、under the necessary conditions分别对应Walter Vergara、it（指revive forest cover）、requires the right...。B段讲公司在自然无法自愈处作业，E段讲不同生态系统的差异，均无\"专家+必要条件\"。"
+  },
+  {
+    "no": 41,
+    "t": "同义转述",
+    "ev": "Vergara's partners look for safe investments, and even Land Life Company only runs major projects in what they consider \"low-risk\" countries.",
+    "a": "L段第2句说Vergara的合作伙伴只找safe investments，连Land Life Company也只在自己认为\"low-risk\"的国家run major projects；第3句Ruys说会避免在中东或非洲某些permanence无法保障的地区大规模作业。题干runs its major operations exclusively in countries where risks are not high即此意。M段讲哥斯达黎加的自然恢复，B段讲在恶劣条件下作业，都未涉及风险与国别。"
+  },
+  {
+    "no": 42,
+    "t": "同义转述",
+    "ev": "\"Probably, but it can take decades or hundreds of years, so we are speeding things up.\"",
+    "a": "C段中Land Life Company首席技术官Asjes回答\"自然是否会自行恢复\"时说：Probably, but it can take decades or hundreds of years, so we are speeding things up。题干take scores of years or even centuries对应decades or hundreds of years，repair itself对应return by itself。M段虽也说无需干预，但强调的是\"地点合适+时间\"；B段讲人工种植，均非\"自然自愈耗时漫长\"。"
+  },
+  {
+    "no": 43,
+    "t": "细节辨认",
+    "ev": "Money can come from timber sales in sustainably managed forests or from harvesting 'non-wood products' like nuts, oils and fruits from the trees.",
+    "a": "H段第1句说资金可来自可持续经营林地的timber sales，或来自采收\"non-wood products\"（坚果、油料、水果）；第2句接着说可记录森林固碳量，把carbon credits卖给想抵消排放的企业。题干Economic returns can be derived from对应Money can come from，三类来源一一对应。I段讲影响力投资者，J段讲农林复合，都不涉及这三类收入。"
+  },
+  {
+    "no": 44,
+    "t": "同义转述",
+    "ev": "A global project called Breedcafs is studying how trees behave in coffee farms, hoping to find crop varieties that manage to grow under the shade of trees.",
+    "a": "K段第1句说一个名为Breedcafs的global project正在研究咖啡园里树木的生长表现，希望找到能在树荫下生长的crop varieties；后文Bertrand还在分析数十种咖啡品种，并把方法推广到可可、香草、果树。题干A study...across the world对应A global project，look for crops that can grow among trees对应find crop varieties that manage to grow under the shade of trees。J段讲农用林业的既有做法，F段讲造林面积目标，均非\"研究项目\"。"
+  },
+  {
+    "no": 45,
+    "t": "细节辨认",
+    "ev": "\"We typically operate where nature does not come back by itself,\" says Jurrian Ruys, its CEO.",
+    "a": "B段第1句说该地区干燥气候与贫瘠土壤对一般造林项目是\"灾难配方\"，对Land Life Company却是理想之地；第2句CEO Ruys说\"We typically operate where nature does not come back by itself\"。题干Land Life Company's operations、where reforestation is impossible without human intervention分别对应We typically operate和nature does not come back by itself。L段讲低风险国家，C段讲加速自然恢复，都不是\"在自然无法自愈处作业\"。"
+  },
+  {
+    "no": 46,
+    "t": "细节辨认",
+    "ev": "Your answer matters, as it determines how much self-discipline you experience.",
+    "a": "第3段首句说\"你的答案很重要，因为它决定你将经历多少自律\"，而\"your answer\"回指第2段的提问——你如何看待自己自律的本质（是否靠内部能量运转、是否越用越强），即对自律的认知，故C。A项把\"自律\"偷换成\"动力本质\"；B项\"用内部能量坚持\"只是对自律的一种猜想，不是决定因素；D项\"抵制诱惑的能力\"是自律的表现，属因果倒置。"
+  },
+  {
+    "no": 47,
+    "t": "同义转述",
+    "ev": "For years, research in psychology pointed to self-control as a resource that is depleted with use and needs to be restored through breaks, rest, or sleep.",
+    "a": "原文说多年来心理学研究把self-control视为一种\"随使用而消耗、需靠休息放松或睡眠恢复\"的资源，A项\"可消耗的资源\"即depleted with use的同义转述（depletable↔depleted）。B项\"越用越强\"是近期研究的mindset观点，不属\"多年研究\"；C项颠倒了因果，原文说意志力随使用消退；D项\"令人筋疲力尽\"是对needs to be restored的过度推断。"
+  },
+  {
+    "no": 48,
+    "t": "推理判断",
+    "ev": "That's the kind of experience we're talking about with this particular belief about self-discipline, and you've already had such an experience",
+    "a": "第4段先问\"如果你还不认为自律是自我滋养的力量，该怎么办\"，再让我们回想曾克服初始困难、最终达成目标的经历，并指出\"你已经有过这样的经历，所以你已证明it's possible\"——即把自律视为fuel itself的力量是可行的，故B。A项\"摒弃过时观念的紧迫性\"无中生有；C项\"职场毅力\"偏离；D项与原文目的不符，作者是要改变读者心态。"
+  },
+  {
+    "no": 49,
+    "t": "推理判断",
+    "ev": "your experience might be different if you focus on gathering more energy at this point rather than focusing on how difficult it is to continue",
+    "a": "第5段说能afford to take breaks就没问题；\"If not\"，就提醒自己并非人人都把自律视为可消耗资源，并专注于gathering more energy而非纠结\"继续有多难或需要休息\"；第6段接着说可想象自律榜样在此处境中persisting in the task。可见无法休息时只能硬撑继续，C项\"全力以赴继续工作\"正确。A项\"查明问题所在\"背离主旨；B项与原文相反；D项把\"榜样\"混同\"周围的人\"。"
+  },
+  {
+    "no": 50,
+    "t": "同义转述",
+    "ev": "each time you resist temptation or persist in a task despite a lack of motivation, you strengthen that muscle",
+    "a": "末句说自律like a muscle：每当你抵制诱惑或在缺乏动力时坚持，你就在strengthen that muscle，从而在将来类似情境中所需努力和阻力更少，即\"锻炼越多越强\"，故D。A项\"用得越多阻力越大\"与less effort and resistance相反；B项把reinforce yourself的手段当成比喻目的；C项重心偏移，原文强调被强化的是自律本身。"
+  },
+  {
+    "no": 51,
+    "t": "细节辨认",
+    "ev": "A new study shows that about half of parents of teens are worried about their teens being exposed to explicit content online.",
+    "a": "第2段第1句说新研究显示约一半青少年家长担心孩子在网上be exposed to explicit content，C项是同义转述（viewing↔be exposed to，indecent↔explicit）。A项\"设置手机过滤\"和B项\"减少露骨内容传播\"都是作者随后提出的建议办法（changing the settings / monitoring with apps），不是研究中家长的实际做法；D项\"防止屏幕时间过长\"是本文另一议题，非该研究内容。"
+  },
+  {
+    "no": 52,
+    "t": "细节辨认",
+    "ev": "Ample research shows too much smartphone use produces significant anxiety, depression, and feelings of isolation in teens.",
+    "a": "第5段第1句说Ample research表明过度使用智能手机会让青少年产生明显的anxiety、depression和feelings of isolation，B项\"更孤独、情绪低落\"正对应isolation与depression。A项\"减少有意义活动的时间\"出自第4段对excessive screen time的泛论；C项\"减少社交互动时间\"是对talking to friends and family的引申；D项与原文相反，原文说会增加网络霸凌的发生率，而非让人更警觉。"
+  },
+  {
+    "no": 53,
+    "t": "观点态度",
+    "ev": "The convenience of communication— when they need a ride home from school after practice, for instance—often feels like it isn't worth the battle",
+    "a": "第6段作者既说\"恨不得把孩子的手机扔进最近的湖里\"，又承认通信便利（如训练后要搭车回家）让限制屏幕时间的\"战斗\"显得不值，还说自己理解这种addiction、作为成年人也struggle with overuse。既见便利又忧其害，态度是复杂矛盾的，故D。A项\"根深蒂固\"、B项\"出于本能\"、C项\"独特\"均非作者态度的准确概括。"
+  },
+  {
+    "no": 54,
+    "t": "同义转述",
+    "ev": "\"I do definitely feel that the world of social media is frightening to parents because we don't really know what's there,\" she said.",
+    "a": "Kate Winslet说社交媒体世界is frightening to parents，因为\"we don't really know what's there\"，也不知孩子如何使用、会产生什么影响，B项为同义转述（scares↔frightening，don't really know为原文复现）。A项\"给保障网络安全的家长带来更多挑战\"原文未提；C项把电影情节（母女共同navigating social media use）当成她的评价；D项加入\"青少年也感到恐惧\"，原文只谈家长的无知。"
+  },
+  {
+    "no": 55,
+    "t": "主旨大意",
+    "ev": "parents don't just have to worry about real-world dangers, but all the ones sneaking online and the effects they have on teenagers and their mental health.",
+    "a": "末段最后一句说，如今家长不仅要担心real-world dangers，还要担心所有悄悄潜入网络的危险及其对青少年心理健康的影响，A项为同义转述。B项与原文相反，作者明确说\"I don't think the U.S. government should regulate social media\"；C项\"提供指导\"只对应\"家长应理解并认真对待\"一句，非末段主旨；D项把\"影响青少年心理健康\"偷换成\"两类问题同样严重\"。"
+  }
+]

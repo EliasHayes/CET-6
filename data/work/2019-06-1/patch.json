@@ -1,0 +1,524 @@
+{
+ "listening": {
+  "questions": [
+   {
+    "no": 1,
+    "section": "A",
+    "options": [
+     "Preparations for the party.",
+     "A six-month-long negotiation.",
+     "Gift wrapping for the colleagues.",
+     "A project with a troublesome client."
+    ],
+    "answer": "D"
+   },
+   {
+    "no": 2,
+    "section": "A",
+    "options": [
+     "Start a small business.",
+     "Take wedding photos.",
+     "Advertise her company.",
+     "Throw a celebration party."
+    ],
+    "answer": "B"
+   },
+   {
+    "no": 3,
+    "section": "A",
+    "options": [
+     "Surprised.",
+     "Flattered.",
+     "Nervous.",
+     "Hesitant."
+    ],
+    "answer": "C"
+   },
+   {
+    "no": 4,
+    "section": "A",
+    "options": [
+     "Start her own bakery.",
+     "Improve her baking skill.",
+     "Prepare food for the wedding.",
+     "Share her cooking experience."
+    ],
+    "answer": "A"
+   },
+   {
+    "no": 5,
+    "section": "A",
+    "options": [
+     "They have to spend more time studying.",
+     "They have to participate in club activities.",
+     "They have to choose a specific academic discipline.",
+     "They have to be more responsible for what they do."
+    ],
+    "answer": "D"
+   },
+   {
+    "no": 6,
+    "section": "A",
+    "options": [
+     "Behave like adults.",
+     "Set a long-term goal.",
+     "Make a lot of friends.",
+     "Get ready for a career."
+    ],
+    "answer": "A"
+   },
+   {
+    "no": 7,
+    "section": "A",
+    "options": [
+     "Those who share her academic interests.",
+     "Those who go to the same clubs as she does.",
+     "Those who can help her when she is in need.",
+     "Those who respect her student commitments."
+    ],
+    "answer": "D"
+   },
+   {
+    "no": 8,
+    "section": "A",
+    "options": [
+     "Those helpful for cultivating individual interests.",
+     "Those conducive to improving their social skills.",
+     "Those conducive to their academic studies.",
+     "Those helpful for tapping their potential."
+    ],
+    "answer": "C"
+   },
+   {
+    "no": 9,
+    "section": "B",
+    "options": [
+     "They are prepared to work harder than anyone else.",
+     "They break away from traditional ways of thinking.",
+     "They bring their potential into full play.",
+     "They are good at refining old formulas."
+    ],
+    "answer": "B"
+   },
+   {
+    "no": 10,
+    "section": "B",
+    "options": [
+     "They made explosive news in the sports world.",
+     "They promoted the scientific use of sking poles.",
+     "They resulted in a brandnew style of skiing technique.",
+     "They contributed to the popularity of skiing worldwide."
+    ],
+    "answer": "C"
+   },
+   {
+    "no": 11,
+    "section": "B",
+    "options": [
+     "He won three gold medals in one Winter Olympics.",
+     "He broke three world sking records in three years.",
+     "He competed in all major skiing events in the world.",
+     "He was recognized as a genius in the world of sports."
+    ],
+    "answer": "A"
+   },
+   {
+    "no": 12,
+    "section": "B",
+    "options": [
+     "They appear restless.",
+     "They die almost instantly.",
+     "They become upset.",
+     "They lose consciousness."
+    ],
+    "answer": "B"
+   },
+   {
+    "no": 13,
+    "section": "B",
+    "options": [
+     "It contributes to the shaping of your mind.",
+     "It leaves you with a long-lasting impression.",
+     "It keeps returning to you every now and then.",
+     "It has an instant effect on your body chemistry."
+    ],
+    "answer": "D"
+   },
+   {
+    "no": 14,
+    "section": "B",
+    "options": [
+     "To enjoy good health while in dark moods.",
+     "To be free from frustration and failure.",
+     "To feel happy without good health.",
+     "To succeed while feeling irritated."
+    ],
+    "answer": "A"
+   },
+   {
+    "no": 15,
+    "section": "B",
+    "options": [
+     "They function in a similar way.",
+     "They are closely connected.",
+     "They are too complex to understand.",
+     "They reinforce each other constantly."
+    ],
+    "answer": "B"
+   },
+   {
+    "no": 16,
+    "section": "C",
+    "options": [
+     "They differ in their appreciation of music.",
+     "They finger the piano keys in different ways.",
+     "They choose different pieces of music to play",
+     "They focus their attention on different things."
+    ],
+    "answer": "D"
+   },
+   {
+    "no": 17,
+    "section": "C",
+    "options": [
+     "They manage to cooperate well with their teammates.",
+     "They use effective tactics to defeat their competitors.",
+     "They attach great importance to high performance.",
+     "They try hard to meet the spectators' expectations."
+    ],
+    "answer": "C"
+   },
+   {
+    "no": 18,
+    "section": "C",
+    "options": [
+     "It gives rise to controversy among experts.",
+     "It supports a piece of conventional wisdom.",
+     "It adopts a conventional approach to research.",
+     "It marks a breakthrough in behavioral science."
+    ],
+    "answer": "B"
+   },
+   {
+    "no": 19,
+    "section": "C",
+    "options": [
+     "The great variety of slimming products.",
+     "The increasing range of fancy products.",
+     "People's craze for good health.",
+     "People's envy of slim models."
+    ],
+    "answer": "A"
+   },
+   {
+    "no": 20,
+    "section": "C",
+    "options": [
+     "They look charming.",
+     "They look unhealthy.",
+     "They appear vigorous.",
+     "They appear strange."
+    ],
+    "answer": "D"
+   },
+   {
+    "no": 21,
+    "section": "C",
+    "options": [
+     "Peer pressure.",
+     "Media influence.",
+     "Culture and upbringing.",
+     "Wealth and social status."
+    ],
+    "answer": "C"
+   },
+   {
+    "no": 22,
+    "section": "C",
+    "options": [
+     "The growing interest in skin studies.",
+     "The relation between hair and skin.",
+     "The need of skin protection.",
+     "The color of human skin."
+    ],
+    "answer": "D"
+   },
+   {
+    "no": 23,
+    "section": "C",
+    "options": [
+     "The necessity to save energy.",
+     "The need to breathe with ease.",
+     "Adaptation to the hot environment.",
+     "Dramatic climate changes on earth."
+    ],
+    "answer": "C"
+   },
+   {
+    "no": 24,
+    "section": "C",
+    "options": [
+     "Leaves and grass.",
+     "Their skin coloring.",
+     "Man-made shelter.",
+     "Hair on their skin."
+    ],
+    "answer": "B"
+   },
+   {
+    "no": 25,
+    "section": "C",
+    "options": [
+     "Their genetic makeup began to change.",
+     "Their pace of evolution began to quicken.",
+     "Their communities began to grow steadily.",
+     "Their children began to mix with each other. Part III"
+    ],
+    "answer": "A"
+   }
+  ]
+ },
+ "reading": {
+  "paragraph_matching": {
+   "paragraphs": [
+    {
+     "label": "A",
+     "text": "Satellites used to be the exclusive playthings of rich governments and wealthy corpo- rations.But increasingly ,as space becomes more democratized, they are coming within reach of ordinary people.Just like drones(无人机) before them,miniature satellites are beginning to fundamentally transform our conceptions of who gets to do what up above our heads."
+    },
+    {
+     "label": "B",
+     "text": "As a recent report from the National Academy of Sciences highlights, these satellites hold tremendous potential for making satellite-based science more accessible than ever before. However, as the cost of getting your own satellite in orbit drops sharply , the risks of irrespon- sible use grow.The question here is no longer \"Can we?\" but \" Should we?\" What are the potential downsides of having a slice of space densely populated by equipment built by people not traditionally labeled as\" professionals\"? And what would the responsible and beneficial development and use of this technology actually look like? Some of the answers may come from a nonprofit organization that has been building and launching amateur satellites for nearly50years."
+    },
+    {
+     "label": "C",
+     "text": "Having your personal satellite launched into orbit might sound like an idea straight out of science fiction.But over the past few decades a unique class of satellites has been crea- ted that fits the bill: CubeSats. The \"Cube\" here simply refers to the satellite's shape. The most common CubeSat is a 10cm cube, so small that a single CubeSat could easily be mistak- en for a paperweight on your desk.These mini-satellites can fit in a launch vehicle's formerly \"wasted space.\" Multiples can be deployed in combination for more complex missions than could be achieved by one CubeSat alone."
+    },
+    {
+     "label": "D",
+     "text": "Within their compact bodies these minute satellites are able to house sensors and communications receivers/transmitters that enable operators to study Earth from space, as easily accessible region of space from around 200 to 800 miles above Earth, where human- tended missions like the Hubble Space Telescope and the International Space Station (Iss) hang out.But they can attain more distant orbits,NASA plans for most of its future Earth-es- caping payloads( to the moon and Mars especially) to carry CubeSats."
+    },
+    {
+     "label": "E",
+     "text": "Because they're so small and light,it costs much less to get a Cube Sat into Earth's orbit than a traditional communications or GPS satellite.For instance,a research group here at Arizona State University recently claimed their developmental small CubeSats could cost as little as $ 3, 000 to put in orbit.This decrease in cost allows researchers, hobbyists and even elementary school groups to put simple instruments into LEO or even having them deployed from the ISS."
+    },
+    {
+     "label": "F",
+     "text": "The first Cube Sat was created in the early 2000s, as a way of enabling Stanford grad- uate students to design, build, test and operate a spacecraft with similar capabilities to the USSR's Sputnik（前苏联的人造卫星）.Since then，NASA，theNationalReconnaissanceOffice and even Boeing have all launched and operated CubeSats. There are more than 130 currently in operation. The NASA Educational Launch of Nano Satellite program, which offers free launches for educational groups and science missions,is now open to U.S. nonprofit corpora- tions as well.Clearly, satellites are not just for rocket scientists anymore."
+    },
+    {
+     "label": "G",
+     "text": "The National Academy of Sciences report emphasizes CubeSats' importance in scien- tific discovery and the training of future space scientists and engineers. Yet it also acknowled- ges that widespread deployment of LEO CubeSats isn't risk-free.The greatest concern the au- thors raise is space debris-pieces of \" junk\" that orbit the earth, with the potential to cause serious damage if they collide with operational units, including the Iss."
+    },
+    {
+     "label": "H",
+     "text": "Currently ,there aren't many Cube Sats and they're tracked closely.Yet as LEO opens up to more amateur satellites,they may pose an increasing threat.As the report authors point out,even near-misses might lead to the \" creation of a burdensome regulatory framework and affect the future disposition of science Cube Sats.\""
+    },
+    {
+     "label": "I",
+     "text": "CubeSat researchers suggest that now's the time to ponder unexpected and unintended space.In an era when you can simply buy a CubeSat kit off the shelf,how can we trust the satellites over our heads were developed with good intentions by people who knew what they were doing? Some \"\"expert amateurs\" in the satellite game could provide some inspiration for how to proceed responsibly."
+    },
+    {
+     "label": "J",
+     "text": "In 1969, the Radio Amateur Satellite Corporation ( AMSAT) was created in order to fosterham radio enthusiasts'（业余无线电爱好者）participation in space research and com- munication.It continued the efforts, begun in 1961, by Project OSCARa U.S.-based group that built and launched the very first nongovernmental satellite just four years after Sputnik. As an organization of volunteers, AMSAT was putting \" amateur\" satellites in orbit decades before the current Cube Sat craze. And over time, its members have learned a thing or two about responsibility.Here, open-source development has been a central principle. Within the organization, AMSAT has a philosophy of open sourcing everything making technical data on all aspects of their satellites fully available to everyone in the organization, and when possible,the public.According to a member of the team responsible for FOX 1-A,AMSAT's first Cube Sat, this means that there's no way to sneak something like explosives or an energy emitter into an amateur satellite when everyone has access to the designs and implementation."
+    },
+    {
+     "label": "K",
+     "text": "However,they're more cautious about sharing information with nonmembers,as the organization guards against others developing the ability to hijack and take control of their satellites.This form of \" self-governance\" is possible within long-standing amateur organiza- tions that,over time, are able to build a sense of responsibility to community members, as well as society in general.But what happens when new players emerge, who don't have deep roots within the existing culture?"
+    },
+    {
+     "label": "L",
+     "text": "Hobbyists and students are gaining access to technologies without being part of a long-standing amateur establishment. They're still constrained by funders, launch providers and a series of regulations-all of which rein in what CubeSat developers can and cannot do. But there s a danger they're ill-equipped to think through potential unintended consequences. What these unintended consequences might be is admittedly far from clear. Yet we know in- novators can be remarkably creative with taking technologies in unexpected directions. Think of something as seemingly benign as the cellphone--we have microfinance and text-based so- cial networking at one end of the spectrum,and improvised（临时制作的）explosive devices at the other."
+    },
+    {
+     "label": "M",
+     "text": "This is where a culture of social responsibility around CubeSats becomes important-not community in anticipating and managing less obvious consequences of the technology.This is not an easy task.Yet the evidence from AMSAT and other areas of technology development suggests that responsible amateur communities can and do emerge around novel technologies. The challenge here,of course,is ensuring that what an amateur community considers to be re- sponsible,actually is.Here's where there needs to be a much wider public conversation that ex- tends beyond government agencies and scientific communities to include students, hobbyists, and anyone who may potentially stand to be affected by the use of CubeSat technology."
+    }
+   ],
+   "questions": [
+    {
+     "no": 36,
+     "statement": "Given the easier accessibility to space.It is time to think about how to prevent misuse of satellites.",
+     "answer": "I"
+    },
+    {
+     "no": 37,
+     "statement": "A group of mini-satellites can work together to accomplish more complex tasks.",
+     "answer": "C"
+    },
+    {
+     "no": 38,
+     "statement": "The greater accessibility of mini-satellites increases the risks of their irresponsible use.",
+     "answer": "B"
+    },
+    {
+     "no": 39,
+     "statement": "Even school pupils can have their CubeSats put in orbit owing to the lowered launching cost.",
+     "answer": "E"
+    },
+    {
+     "no": 40,
+     "statement": "AMSAT is careful about sharing information with outsiders to prevent hijacking of their satellites.",
+     "answer": "K"
+    },
+    {
+     "no": 41,
+     "statement": "NASA offers to launch CubeSats free of charge for educational and research purposes.",
+     "answer": "F"
+    },
+    {
+     "no": 42,
+     "statement": "Even with constraints ,it is possible for some creative developers to take the CubeSat tech- nology in directions that result in harmful outcomes..",
+     "answer": "L"
+    },
+    {
+     "no": 43,
+     "statement": "While making significant contributions to space science, CubeSats may pose hazards to other space vehicles..",
+     "answer": "G"
+    },
+    {
+     "no": 44,
+     "statement": "Mini-satellites enable operators to study Earth from LEO and space around it.",
+     "answer": "D"
+    },
+    {
+     "no": 45,
+     "statement": "AMSAT operates on the principle of having all its technical data accessible to its mem- bers,preventing the abuse of amateur satellites.",
+     "answer": "J"
+    }
+   ]
+  },
+  "careful_reading": {
+   "passages": [
+    {
+     "id": 1,
+     "text": "When I re-entered the full-time workforce a few years ago after a decade of solitary self- employment,there was one thing I was looking forward to the most : the opportunity to have work friends once again.It wasn't until I entered the corporate world that I realized ,for me at least,being friends with colleagues didn't emerge as a priority at all.This is surprising when you consider the prevailing emphasis by scholars and trainers and managers on the importance of cultivating close interpersonal relationships at work.So much research has explored the way in which collegial(同事的)ties can help overcome a range of workplace issues affecting pro- ductivity and the quality of work output such as team-based conflict,jealousy, undermining, anger,and more. Perhaps my expectations of lunches , water-cooler gossip and caring ,deep-and-meaningful conversations were a legacy of the last time I was in that kind of office environment. Whereas now,as I near the end of my fourth decade,I realize work can be fully functional and entirely fulfilling without needing to be best mates with the people sitting next to you. In an academic analysis just published in the profoundly-respected Journal of Manage- ment,researchers have looked at the concept of \"indifferent relationships\".It's a simple term that encapsulates(括)the fact that relationships at work can reasonably be non-intimate,in- consequential,unimportant and even,dare I say it, disposable or substitutable. Indifferent relationships are neither positive nor negative.The limited research conducted thus far indicates they're especially dominant among those who value independence over co- operation,and harmony over confrontation. Indifference is also the preferred option among those who are socially lazy.Maintaining relationships over the long term takes effort.For some of us,too much effort. As noted above,indifferent relationships may not always be the most helpful approach in resolving some of the issues that pop up at work.But there are nonetheless several empirically proven benefits.One of those is efficiency.Less time chatting and socializing means more time working and churning(产出). The other is self-esteem.As human beings, we're primed to compare ourselves to each other in what is an anxiety-inducing phenomenon.Apparently, we look down on acquaintances more so than friends.Since the former is most common among those inclined towards indiffer- ent relationships,their predominance can bolster individuals' sense of self-worth. Ego aside,a third advantage is that the emotional neutrality of indifferent relationships has been found to enhance critical evaluation,to strengthen one's focus on task resolution,and to gain greater access to valuable information.None of that might be as fun as after-work so- cializing but,hey,I'll take it anyway.",
+     "questions": [
+      {
+       "no": 46,
+       "stem": "What did the author realize when he re-entered the corporate world?",
+       "options": [
+        "Making new friends with his workmates was not as easy as he had anticipated.",
+        "Cultivating positive interpersonal relationships helped him expel solitary feelings.",
+        "Working in the corporate world requires more interpersonal skills than self-employ- ment.",
+        "Building close relationships with his colleagues was not as important as he had expec- ted."
+       ],
+       "answer": "D"
+      },
+      {
+       "no": 47,
+       "stem": "What do we learn from many studies about collegial relationships?",
+       "options": [
+        "Inharmonious relationships have an adverse effect on productivity.",
+        "Harmonious relationships are what many companies aim to cultivate.",
+        "Close collegial relationships contribute very little to product quality.",
+        "Conflicting relationships in the workplace exist almost everywhere."
+       ],
+       "answer": "A"
+      },
+      {
+       "no": 48,
+       "stem": "What can be inferred about relationships at work from an academic analysis?",
+       "options": [
+        "They should be cultivated.",
+        "They are virtually irrelevant.",
+        "They are vital to corporate culture.",
+        "They should be reasonably intimate."
+       ],
+       "answer": "B"
+      },
+      {
+       "no": 49,
+       "stem": "What does the author say about people who are socially lazy?",
+       "options": [
+        "They feel uncomfortable when engaging in social interactions.",
+        "They often find themselves in confrontation with their colleagues.",
+        "They are unwilling to make efforts to maintain workplace relationships.",
+        "They lack basic communication skills in dealing with interpersonal issues."
+       ],
+       "answer": "C"
+      },
+      {
+       "no": 50,
+       "stem": "What is one of the benefits of indifferent relationships?",
+       "options": [
+        "They provide fun at work.",
+        "They help control emotions.",
+        "They help resolve differences.",
+        "They improve work efficiency."
+       ],
+       "answer": "D"
+      }
+     ]
+    },
+    {
+     "id": 2,
+     "text": "In a few decades , artificial intelligence(AI) will surpass many of the abilities that we be- lieve make us special.This is a grand challenge for our age and it may require an \"irrational\" response. One of the most significant pieces of news from the US in early 2017 was the efforts of Google to make autonomous driving a reality. According to a report, Google's self-driving cars clocked 1, 023, 330 km, and required human intervention 124 times.That is one interven- tion about every 8, 047 km of autonomous driving.But even more impressive is the progress in just a single year: human interventions fell from 0.8 times per thousand miles to 0.2, a 400% improvement. With such progress, Google's cars will easily surpass my own driving ability later this year.. Driving once seemed to be a very human skill.But we said that about chess,too.Then a computer beat the human world champion, repeatedly.The board game Go(围棋) took over from chess as a new test for human thinking in 2016, when a computer beat one of the world's leading professional Go players. With computers conquering what used to be deeply human tasks, what will it mean in the future to be human? I worry about my six-year-old son. What will his place be in a world where machines beat us in one area after another? He'll never calculate faster,never drive better, or even fly more safely.Actually ,it all comes down to a fairly simple question : What's so special about us? It can't be skills like arithmetic, which machines already excel in.So far,machines have a pretty hard time emulating creativity ,arbi- trary enough not to be predicted by a computer,and yet more than simple randomness. Perhaps,if we continue to improve information-processing machines, we'll soon have helpful rational assistants. So we must aim to complement the rationality of the machine, rather than to compete with it.If I'm right, we should foster a creative spirit because a dose of illogical creativity will complement the rationality of the machine.Unfortunately,however, our education system has not caught up to the approaching reality.Indeed, our schools and univer- sities are structured to mould pupils to be mostly obedient servants of rationality,and to de- velop outdated skills in interacting with outdated machines. We need to help our children learn how to best work with smart computers to improve human decision-making.But most of all we need to keep the long-term perspective in mind that even if computers will outsmart us, we can still be the most creative.Because if we aren't, we won't be providing much value in future ecosystems , and that may put in question the foundation for our existence.",
+     "questions": [
+      {
+       "no": 51,
+       "stem": "What is the author's greatest concern about the use of AI?",
+       "options": [
+        "Computers are performing lots of creative tasks.",
+        "Many abilities will cease to be unique to human beings.",
+        "Computers may become more rational than humans.",
+        "Many human skills are fast becoming outdated."
+       ],
+       "answer": "B"
+      },
+      {
+       "no": 52,
+       "stem": "What impresses the author most in the field of AI?",
+       "options": [
+        "Google's experimental driverless cars require little human intervention.",
+        "Google's cars have surpassed his driving ability in just a single year.",
+        "Google has made huge progress in autonomous driving in a short time.",
+        "Google has become a world leader in the field of autonomous driving."
+       ],
+       "answer": "C"
+      },
+      {
+       "no": 53,
+       "stem": "What do we learn from the passage about creativity?",
+       "options": [
+        "It is rational.",
+        "It is predictable.",
+        "It is human specific.",
+        "It is yet to be emulated by AI."
+       ],
+       "answer": "D"
+      },
+      {
+       "no": 54,
+       "stem": "What should schools help children do in the era of AI?",
+       "options": [
+        "Cultivate original thinking.",
+        "Learn to work independently.",
+        "Compete with smart machines",
+        "Understand how AI works."
+       ],
+       "answer": "A"
+      },
+      {
+       "no": 55,
+       "stem": "How can we humans justify our future existence?",
+       "options": [
+        "By constantly outsmarting computers.",
+        "By adopting a long-term perspective.",
+        "By rationally compromising with AI.",
+        "By providing value with our creativity."
+       ],
+       "answer": "D"
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "keys": {
+  "1": "D",
+  "40": "K",
+  "42": "L",
+  "43": "G",
+  "48": "B"
+ }
+}

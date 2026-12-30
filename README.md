@@ -1,85 +1,195 @@
-# 六级精听台 · CET-6 离线逐句精听
+# 六级学习 · CET-6 全题型
 
-把 30 套六级听力真题（2019–2026）做成一个离线精听应用：**5844 句逐句时间轴 + 逐句中英对照**，
-配听力题目与答案。点句子从该句播放、单句循环、句末自动暂停、遮罩原文练听写、变速、断点续听。
-全部文件都在本机，不联网、不上传。
+[![Version](https://img.shields.io/badge/version-v2.0.0-3d5af1)](https://github.com/EliasHayes/CET-6/releases/tag/v2.0.0)
+[![Release](https://img.shields.io/github/v/release/EliasHayes/CET-6)](https://github.com/EliasHayes/CET-6/releases/latest)
+[![Platforms](https://img.shields.io/badge/platforms-Windows%20%7C%20Android%20%7C%20macOS%20%7C%20iOS%20%7C%20PWA-1f9d63)](#平台与产物)
 
-## 下载
+**v2.0.0 是把原来的「六级精听」升级为覆盖听力、精听、阅读、翻译、写作和整卷模拟的完整六级学习应用。** 手机、平板和桌面共用 `app/` 里的同一份离线题库与交互代码；Windows、Android 已提供现成安装包，macOS / iOS 可使用 PWA，或从源码在 Mac 上构建原生应用。
 
-[Releases](https://github.com/EliasHayes/CET-6/releases/latest)（最新版本）
+<p align="center">
+  <img src="docs/screenshots/desktop-home.png" width="720" alt="Windows 桌面版首页">
+  <img src="docs/screenshots/mobile-home.png" width="220" alt="手机端首页">
+</p>
 
-| 文件 | 平台 | 用法 |
+## v2.0.0 与旧版的关系
+
+- 本仓库 **v1.0.5 及以前** 是“六级精听台”：只有逐句精听、听力题目和 PDF 资料。
+- **v2.0.0 是同一题库上的完整版重写**：保留 30 套听力音频、5844 句时间轴与听力题，同时加入 52 套真题的阅读、翻译、写作、整卷模拟、解析、错题本和生词本。
+- 仓库的 `main` 分支已切换为 v2 的目录结构；旧版仍可通过 [v1.0.5 标签](https://github.com/EliasHayes/CET-6/releases/tag/v1.0.5) 或 Git 历史查看和下载。旧版根目录下的 `index.html`、`audio/`、`papers/`、`macos/`、`logs/` 不再保留在 `main`。
+
+## 平台与产物
+
+| 平台 | 下载 / 使用方式 | 当前状态 |
 |---|---|---|
-| `CET6-Listening-Windows.zip` | Windows 10/11 桌面软件 | 解压后双击 `CET6-Listening.exe`，独立窗口、自带图标，不需要浏览器 |
-| `CET6-Listening-Mac.zip` | macOS 10.15+ | 解压得到 `CET6精听台.app`，首次右键 →「打开」；自动用 Chrome / Edge 的无地址栏窗口运行 |
-| `CET6-Listening.apk` | Android 5.0+ | 安装即用，独立 App |
-| `CET6-Listening.zip` | 任意系统 / 纯网页 | 解压后双击 `index.html`，用浏览器打开 |
+| Windows 10/11 x64 | [Releases](https://github.com/EliasHayes/CET-6/releases/tag/v2.0.0) 中的 `CET6-Study-2.0.0-windows-x64-setup.exe`（NSIS，约 229 MB） | ✅ 已构建；安装、启动、离线音频、卸载均已验证 |
+| Android 7.0+ | Releases 中的 `CET6-Study-2.0.0-android.apk`（Release，已签名，约 142 MB） | ✅ 已构建；Releases 同时提供上架用 `CET6-Study-2.0.0-android.aab` |
+| PWA / 网页 | Releases 中的 `CET6-Web-PWA.zip`（约 115 MB） | ✅ 已构建；可安装到 Windows、macOS、Android、iPhone/iPad |
+| macOS 13+ 原生 | 源码中提供 Electron 配置；`npm run build:mac` 产出 Intel x64 / Apple Silicon arm64 的 `.dmg` 与 `.zip` | ⚠️ 本仓库尚未发布原生 DMG（在 Windows 上无法打包）；Mac 上可用 PWA 或本地构建 |
+| iPhone / iPad 原生 | 源码保留 Capacitor iOS 工程与 Actions 构建模板；需在 Mac + Xcode 用 Apple ID 签名 | ⚠️ 当前不发布 iOS 原生安装包；可直接把 PWA 添加到主屏幕 |
 
-- Windows 桌面版使用系统自带的 Edge WebView2 Runtime（Windows 11 自带；Windows 10 装过新版 Edge 一般也有）。
-- Android 上点「试卷 PDF / 答案与解析」会把文件复制到缓存并交给系统里的 PDF 阅读器打开，需要先装一个 PDF 应用。
-- macOS 版是免安装的 `.app`，未做 Apple 开发者签名：首次打开请在访达里**右键 →「打开」**，或执行 `xattr -dr com.apple.quarantine CET6精听台.app`。它优先用 Chrome / Edge 的 `--app` 模式开独立窗口，两者都没装则退回默认浏览器。
+> **为什么没有现成的 macOS / iOS 原生包？** Electron 的 DMG 和 Xcode 工具链只能在 macOS 上运行，Windows 构建机无法可靠产出。仓库保留了完整源码、构建脚本和一份可选的 Actions 模板，后续可在 Mac 或 GitHub Actions 的 macOS runner 上产出原生包。当前不想安装原生应用时，PWA 已经覆盖 Mac、iPhone、Windows 与 Android。
 
-## 内容
+## v2.0.0 功能
 
-| 项目 | 数量 |
-|---|---|
-| 真题套数 | 30 套（2019–2026） |
-| 逐句时间轴 + 英文原文 | 5844 句 |
-| 中文译文（逐句审校，非机翻） | 5844 句（100%） |
-| 听力题目 | 750 题（25 题 × 30 套） |
-| 答案 | 471 题（其余以解析 PDF 为准） |
-| 试卷 PDF / 答案解析 PDF | 各 30 份，原件照搬 |
-| 音频 | 30 套 mp3 |
+- **52 套真题**（2019–2026）：30 套听力音频、46 套阅读、翻译与写作、710 分制整卷模拟
+- **听力精听**：5844 句时间轴、逐句中英对照、单句循环、句末暂停、遮罩原文、倍速、断点续听
+- **完整题型**：听力、选词填空、段落匹配、仔细阅读、翻译、写作、整卷模拟
+- **学习闭环**：自动判分、错题本、生词本、成绩曲线、逐题解析、原文定位
+- **阅读标注**：直线 / 波浪线 / 虚线、荧光笔、生词标记；桌面、触屏均可使用
+- **手机端布局**：顶部品牌栏、固定底部标签栏、“更多”抽屉、安全区适配、44px 级别触控区域
+- **离线**：所有安装包内置题库和 30 套音频；PWA 首次打开缓存应用壳与题库，音频首次播放后整文件缓存并支持离线拖动
+- **零账号、零联网**：Electron 关闭 Node 集成并启用沙箱；应用运行时不请求任何后端
 
-年份分布：2019 ×4 · 2020 ×3 · 2021 ×4 · 2022 ×4 · 2023 ×5 · 2024 ×4 · 2025 ×4 · 2026 ×2
+## 下载与使用
 
-## 功能
+最新版本下载页：[Releases v2.0.0](https://github.com/EliasHayes/CET-6/releases/tag/v2.0.0)
 
-- **悬浮控制条**：播放器滚出屏幕后吸顶常驻，紧贴顶栏。含上一句 / 播放 / 下一句 / 语速、
-  可拖动进度条，以及单句循环、句末暂停、遮罩原文、中文、**◎ 当前句**（一键回到正在朗读的句子）、
-  重播本句、从头开始、回到顶部。手机端自动隐藏 ±5s 与朗读文本，按钮分行不再被裁切。
-- **章节篇目导航**：原文上方按 Section A / B / C 分组列出 7 篇（对话 1–2、短文 1–2、讲座 1–3），点击某篇直接跳到该篇开头并定位播放位置；导航条吸顶常驻（手机端单行可横向滑动），听哪篇点哪篇，不用一句句找。
-- **逐句精听**：点任意句子从该句开头播放；朗读推进时自动跟随滚动，手动滚动后约 2.5 秒恢复跟随。
-- **单句循环**（`L`）：一句反复播。**句末暂停**（`A`）：每句播完自动停，按空格继续。
-- **遮罩原文**（`M`）：原文模糊、中文隐藏，点击逐句揭示，练听写。
-- **中文对照**（`Z`）：逐句中文，一键开关。
-- **变速** 0.6×–1.5×、**断点续听**（记住每套的播放位置与偏好）、**明暗主题**。
-- **听力题目 / 答案**：列表区切到「听力题目」看 25 题选项，`显示答案` 高亮正确项；
-  页面标题下可直接打开试卷 PDF 与答案解析 PDF。
-- **Directions / Question 合并**：Section 长指令整段一张卡，`Question 1. …?` 题号与题干一张卡。
-- **年份目录**：左侧套题按年份分组、默认收起；当前套题所在年份有圆点标记。
+### Windows
 
-| 快捷键 | 作用 | 快捷键 | 作用 |
-|---|---|---|---|
-| `空格` | 播放 / 暂停 | `←` / `→` | 上一句 / 下一句 |
-| `J` / `K` | 后退 / 前进 5 秒 | `R` | 重播当前句 |
-| `L` | 单句循环 | `A` | 句末暂停 |
-| `M` | 遮罩原文 | `Z` | 中文对照 |
-| `↑` / `↓` | 语速 ±0.05 | `0` / `Home` | 从头开始 |
-| `T` | 切换主题 | `H` | 开关套题列表（窄屏） |
+下载并双击 `CET6-Study-2.0.0-windows-x64-setup.exe`。可以选择安装目录并创建桌面 / 开始菜单快捷方式。安装包未使用商业代码签名证书，SmartScreen 首次提示“未知发布者”时选择“更多信息 → 仍要运行”。
 
-## 目录
+### Android
 
-```
-CET6-Listening/
-├─ index.html        播放器（单文件，数据从 data/bundle.js 读取）
-├─ data/             30 套题的逐句 JSON、题目与答案、bundle.js
-├─ audio/            30 套真题音频
-├─ papers/           试卷 PDF 与答案解析 PDF
-├─ android/          Android WebView 壳与打包脚本
-├─ desktop/          Windows 窗口壳（pywebview + WebView2）
-├─ macos/            macOS 应用包（.app 启动脚本、Info.plist、打 zip 脚本）
-└─ tools/            转写、对齐、OCR、译文回填、打包脚本
+下载 `CET6-Study-2.0.0-android.apk`，发送到手机安装；首次需允许文件管理器 / 浏览器“安装未知应用”。
+
+- APK 使用本项目 Release 密钥签名，未上传到 Google Play。
+- 需要上架时可使用 Releases 中的 `CET6-Study-2.0.0-android.aab`。
+- 后续升级包必须使用同一把签名密钥，否则无法覆盖安装。
+
+### macOS
+
+**方式一（无需构建）：PWA**
+
+把 `CET6-Web-PWA.zip` 解压后部署到任意 HTTPS 静态站点，用 Mac 的 Chrome / Edge 打开，点击地址栏右侧的“安装应用”即可得到独立窗口。
+
+**方式二：在 Mac 上构建原生包**
+
+```bash
+npm ci
+npm run build:mac
 ```
 
-## 已知限制
+生成 `dist/desktop/CET6-Study-2.0.0-macos-{x64,arm64}.dmg` 和 `.zip`。当前配置为 ad-hoc 签名，首次打开需右键 App →“打开”，或：
 
-- 答案来自解析册扫描页 OCR，目前覆盖 471 / 750 题；未识别的题页面显示「答案未识别（见解析 PDF）」。
-- 2019–2023 的试卷多为扫描件，题目由 OCR 解析，约 2% 的题选项可能残缺，同样以试卷 PDF 原件为准。
-- 英文原文由本地 Whisper 转写（`base.en`），个别同音词或标点可能有误；不影响时间轴与对照。
-- 中文译文已逐句审校，但仍可能有措辞可再润色的句子。
-- 纯 `file://` 打开时个别浏览器会禁用 `localStorage`，仅影响「记住进度 / 偏好」，其余功能不受影响。
+```bash
+xattr -dr com.apple.quarantine "/Applications/六级学习.app"
+```
 
-## 开发与重建
+正式对外分发时请改成 Developer ID 证书并公证，步骤见 [跨平台构建与发布](docs/跨平台构建与发布.md#4-macos)。
 
-批量转写、原文对齐、OCR 抽题、译文回填、APK 与桌面版打包等构建流程，见 [docs/DEVELOPING.md](docs/DEVELOPING.md)。
+### iPhone / iPad
+
+- **PWA**：把 PWA 包部署到 HTTPS 后，用 Safari 打开 → 分享 →“添加到主屏幕”。
+- **原生工程**：源码保留 `ios/`（Capacitor 8 + Swift Package Manager）。在 Mac 上用 Xcode 打开 `ios/App/App.xcodeproj`，选择自己的 Team 后连接 iPhone 运行即可；免费 Apple ID 的个人签名 7 天需重签一次。当前版本不提供预签名的 iOS 包。
+
+### PWA / 网页版
+
+解压 `CET6-Web-PWA.zip`，把全部文件上传到任意 HTTPS 静态站点（Cloudflare Pages、Netlify、Vercel、对象存储静态站点等），**不要只上传 `index.html`**。`assets/`、`data/`、`audio/`、`icons/`、`sw.js`、`manifest.webmanifest` 必须保持原有相对路径。
+
+本地调试：
+
+```bash
+npm run web
+# http://127.0.0.1:8080
+```
+
+> 直接双击 `index.html`（`file://`）不能安装 PWA；PWA 首次联网打开后会缓存题库，音频在首次播放后才会缓存。发布新版时请更新 `app/sw.js` 的 `VERSION`（当前为 `cet6-pwa-v2`）。
+
+## 学习记录
+
+当前没有账号和云端同步：每个设备 / 浏览器站点使用各自的 `localStorage`，Windows、Android、Mac 之间不会自动互通。卸载应用或清除站点数据会丢失该设备的记录。需要跨设备同步时需要增加后端账号或云盘同步，当前版本保持零联网设计。
+
+## 开发与构建
+
+环境要求：**Node.js 22.12+**（推荐 22 LTS）、npm 10+。桌面端使用 Electron 45，手机端使用 Capacitor 8。
+
+```bash
+npm install                  # 安装依赖
+npm run web                  # 本地网页调试：http://127.0.0.1:8080
+npm start                    # 直接运行 Electron 桌面版
+npm run smoke                # Node DOM 冒烟测试（原有功能回归）
+npm run test:ui              # 真实 Chrome + Electron 的布局、触屏、PWA、离线测试
+npm run icons                # 重新生成 build/、app/icons/、assets/ 图标与启动图
+npm run build:win            # Windows NSIS 安装包 → dist/desktop/
+npm run build:web            # PWA 压缩包 → dist/web/CET6-Web-PWA.zip
+npm run build:android        # 同步资源 + 已签名 Release APK（Windows 一键脚本）
+npm run build:android:debug  # Debug APK
+npm run verify:packaged      # 验证 dist/desktop/win-unpacked 中的打包程序
+```
+
+Android 构建需要 JDK 21、Android SDK Platform 36、Build-Tools 36.0.0。Windows 上的一键脚本会优先使用 `%USERPROFILE%\.cet6-toolchain\{jdk-21,android-sdk,gradle-home}`，也可以用 `JAVA_HOME`、`ANDROID_HOME` 指定。本机签名材料放在 `signing/` 并已被 `.gitignore` 排除；没有签名文件时会降级产出未签名 APK。
+
+iOS 需额外执行：
+
+```bash
+npm ci
+npx cap sync ios
+# 用 Xcode 打开 ios/App/App.xcodeproj，或在 macOS 上运行
+xcodebuild -project ios/App/App.xcodeproj -scheme App \
+  -configuration Debug -sdk iphonesimulator \
+  -destination 'generic/platform=iOS Simulator' CODE_SIGNING_ALLOWED=NO build
+```
+
+### 持续集成（可选）
+
+当前 `main` **没有启用** `.github/workflows`，因此推送标签或提交不会自动触发云端构建。仓库在 [`docs/github-actions-build.yml`](docs/github-actions-build.yml) 提供了一份四端构建模板；如果以后希望用 GitHub Actions 的 macOS runner 打包，把它复制为 `.github/workflows/build.yml` 并提交即可（需要令牌具备 `workflow` 权限）。模板包含：
+
+- Windows：NSIS 安装包
+- macOS：Intel x64 / Apple Silicon arm64 的 DMG 与 ZIP（ad-hoc 签名）
+- Android：Debug APK
+- iOS：模拟器 App 与未签名 IPA（真机使用需要重签名或 Xcode 个人 Team）
+
+## 目录结构
+
+```text
+app/                     共享 Web 应用（原生 JS，无构建步骤）
+  index.html             SPA 入口、PWA 资源引用、手机顶栏 / 底部栏 / 更多面板
+  assets/                app.js、style.css
+  data/                  papers.js、jingting.js、analysis.js（由工具脚本生成）
+  audio/                 30 套听力 mp3（约 136 MB）
+  icons/                 PWA 图标
+  manifest.webmanifest   PWA 清单
+  sw.js                  PWA Service Worker（离线 + 音频 Range 缓存）
+  server.js              本地调试 / 自托管静态服务器
+desktop/main.js          Electron 主进程（Windows / macOS / Linux 共用）
+electron-builder.yml     Windows NSIS、macOS DMG/ZIP 等打包配置
+capacitor.config.json    Android / iOS 外壳配置
+android/                 Capacitor Android 工程（Gradle wrapper、原生资源）
+ios/                     Capacitor iOS 工程（Xcode 工程 + Swift Package Manager）
+assets/                  Capacitor 图标 / 启动图源文件
+build/                   Electron 图标（ico / icns / png）与源 SVG
+scripts/                 图标生成、PWA 打包、Android 构建、UI / 打包验证脚本
+tools/                   原有数据抽取、合并、校验与冒烟测试脚本
+data/                    原始试卷文本、答案、听力时间轴、结构化题库和音频副本
+demo/                    最初 2 套题目的 Demo 与本地服务
+docs/                    构建文档、数据规范、界面截图、Actions 模板与发布说明
+signing/                 Android 发布签名说明（密钥文件不入库）
+```
+
+构建产物（`dist/`）、`node_modules/`、Android / iOS 中由 Capacitor 同步生成的网页副本，以及 Android 签名密钥均被 `.gitignore` 排除。
+
+## 测试
+
+- `npm run smoke`：Node DOM 桩回归，覆盖首页、阅读三题型、划线 / 荧光笔 / 生词本、听力、精听、翻译、写作、整卷模拟、记录、主题、解析、年份筛选等。
+- `npm run test:ui`：真实 Chrome（桌面 1440、手机 390 / 320、触屏选词标注、PWA 离线与音频 Range）、Electron 源码运行和本地 MP3 元数据读取。
+- `npm run verify:packaged`：启动打包后的 Electron 程序，检查 asar 内页面、题库、本地音频与精听数据。
+
+## 数据与版权
+
+`data/` 与题库音频来自公开收集的六级真题资料，版权归原权利人所有，仅用于个人学习与交流；如权利人提出异议，请通过 Issue 联系删除。仓库代码目前未附加单独的开源许可证，默认保留所有权利。
+
+## 版本记录
+
+更完整的发布说明见 [v2.0.0 发布说明](docs/release-v2.0.0.md)。
+
+### v2.0.0（当前）
+
+- 从单一听力精听升级为 52 套全题型学习应用：听力、精听、阅读、翻译、写作、整卷模拟、记录、错题、生词、解析。
+- 新增 Electron 45 Windows 安装包与 macOS 构建配置；新增 Capacitor 8 Android 工程、Release APK / AAB 和 iOS 工程。
+- 新增 PWA：Manifest、192 / 512 / maskable 图标、Service Worker 离线缓存与音频 Range 响应。
+- 新增手机端底部导航 / 更多抽屉 / 安全区适配 / 触屏标注，并补齐四端自动化测试与构建脚本。
+- 仓库从 v1.0.5 的听力专项结构切换为 v2 结构；旧版保留在 Git 历史与 Release 中。
+
+### v1.0.5（历史版本）
+
+- 30 套真题离线精听、逐句时间轴与中英对照、听力题、PDF 资料；仍可在 Releases 中下载。

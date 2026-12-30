@@ -1,0 +1,152 @@
+[
+  {
+    "no": 1,
+    "t": "细节辨认",
+    "ev": "I have indeed, and I wish to sign the agreement, pending one small change to be made to the contract.",
+    "a": "女士答已同意，并表示愿签协议，只是合同还要做一处小改动。B项\"做一处小改动后签署协议\"正是同义转述。A项\"短期内回复最后方案\"原文未提；C项是男士的追问；D项\"给好消息\"只是女士开场的请求。"
+  },
+  {
+    "no": 2,
+    "t": "推理判断",
+    "ev": "I ask this because frankly, some people at my end are running out of patience.",
+    "a": "男士说他这边有些人已running out of patience（耐心快耗尽）。A项\"越来越不耐烦\"是其同义概括。B项\"担心时间不够\"曲解原意，原文说的是人的耐心；C项\"习惯反复修改\"、D项\"在意细节\"是女士一方的说法。"
+  },
+  {
+    "no": 3,
+    "t": "因果关系",
+    "ev": "Therefore, in order to avoid any conflict, we would need to ensure that both marketing campaigns do not overlap geographically.",
+    "a": "女士说客户另有中东公司的营销合约，因此为避免冲突（in order to avoid any conflict），两份营销活动不能地域重叠，故须排除中东。C项\"避免利益冲突\"对应此意。A项\"防止地域歧视\"、D项\"减少不公平竞争\"、B项\"开拓餐饮市场\"均未提。"
+  },
+  {
+    "no": 4,
+    "t": "细节辨认",
+    "ev": "The Middle East is a negligible market for us, but I still need to check this with a couple of departments.",
+    "a": "男士最后说中东对他们公司是negligible market（微不足道的市场），但仍需与几个部门核实。C项与原文一致。A、B两项把它说成有潜力、有吸引力的市场，与negligible相反；D项\"与其他市场很不同\"无依据。"
+  },
+  {
+    "no": 5,
+    "t": "细节辨认",
+    "ev": "Yes, all the astronomers on site here are very excited.",
+    "a": "女记者在丹佛天文台现场报道，这里的天文学家都非常兴奋，因为当晚可观测到距地球百年来最近的彗星。A项\"为罕见天文现象而兴奋\"正是excited加罕见天象的概括。C项\"热衷大科学新闻\"过于笼统；B、D两项与原文不符。"
+  },
+  {
+    "no": 6,
+    "t": "细节辨认",
+    "ev": "It is the closest This is our planet has been to such a phenomenon in over 100 years.",
+    "a": "报道说这是地球一百多年来与该彗星最近的一次。B项\"一百多年里离地球最近\"与原文一致。A项把formidable（可观的）曲解为\"最可怕\"；C项\"超越史上同类事件\"、D项\"从丹佛山顶看得最清楚\"原文均无依据。"
+  },
+  {
+    "no": 7,
+    "t": "细节辨认",
+    "ev": "People will only see a blur without one.",
+    "a": "女记者说彗星还在数百万英里外，没有望远镜（without one）的人只能看到一团模糊（a blur）。A项正确。B项\"星星\"、C项\"银河边缘\"是彗星所处位置，不是人眼所见；D项\"普通飞行物\"是对flying object的误用。"
+  },
+  {
+    "no": 8,
+    "t": "细节辨认",
+    "ev": "However, finding the comet is indeed very tricky, and scientists here have told me there are plenty of phone apps that will facilitate this.",
+    "a": "女记者说找到彗星很难，天文台科学家称有许多手机应用（phone apps）能帮上忙。D项正确。A项\"用专业设备\"被原文one needs professional equipment一句否定；B项\"爬到高处\"只是描述观星人群；C项\"正对北方\"说的是彗星方位。"
+  },
+  {
+    "no": 9,
+    "t": "细节辨认",
+    "ev": "one question has recently stirred debate. Should consumers be warned to avoid ultra -processed foods?",
+    "a": "短文说膳食指南大多有强烈的科学共识，但最近有一个问题引发争论：是否应提醒消费者避免超加工食品。A项即此问题。B项\"指南是否有充分共识\"与strong scientific consensus相反；C、D两项都不是文中的争论焦点。"
+  },
+  {
+    "no": 10,
+    "t": "细节辨认",
+    "ev": "The debate centers around a system developed by Monteero and colleagues that classifies foods by their degree of industrial processing, ranging from unprocessed to ultra -processed.",
+    "a": "短文说辩论围绕蒙特罗团队开发的分类系统展开，该系统按食物的工业加工程度（degree of industrial processing）分类。B项正确。A项\"劳动力成本\"、C项\"化学改变程度\"、D项\"分类惯例\"都不是该系统的分类标准。"
+  },
+  {
+    "no": 11,
+    "t": "细节辨认",
+    "ev": "Studies have linked consumption of ultra -processed foods which are often high in salt, sugar, and fat, with weight gain, and an increased risk of chronic diseases",
+    "a": "短文指出，研究把超加工食品的摄入与体重增加、慢性病风险升高（an increased risk of chronic diseases）联系起来。B项正确。A项\"消费者开支增加\"、C项\"对营养的误解\"、D项\"儿童不喜欢未加工食品\"原文均未提及。"
+  },
+  {
+    "no": 12,
+    "t": "细节辨认",
+    "ev": "According to psychologists, When you have less to work with, you actually begin to see the world differently.",
+    "a": "文章说心理学家认为，当你可用的资源更少时，你反而会开始以不同的方式看世界（begin to see the world differently）。D项正确。A项\"想到限制的好处\"是笼统引申；B项\"向有创意的人求助\"、C项\"把脑力用尽\"原文均未提及。"
+  },
+  {
+    "no": 13,
+    "t": "词义理解",
+    "ev": "Innovation is a creative person's response to limitation.",
+    "a": "文章给出定义句：创新是富有创造力的人对限制的回应（a creative person's response to limitation）。C项与之对应。A项\"所有有创造力的人都有\"属过度推广；B项\"推动社会前进所必需\"、D项\"社会经济发展动力\"原文均未提及。"
+  },
+  {
+    "no": 14,
+    "t": "细节辨认",
+    "ev": "found that people simply have no incentive to use what's available to them in novel ways.",
+    "a": "2015年的研究考察稀缺或充裕如何影响人们创造性地使用资源，结论是人们根本没有动力以新颖方式利用手头资源。C项正确。A项\"资源多少对创造力几乎无影响\"与研究发现相反；B、D两项原文未提及。"
+  },
+  {
+    "no": 15,
+    "t": "主旨大意",
+    "ev": "Creativity thrives best when constrained.",
+    "a": "梅耶尔写道，限制能界定并聚焦问题、提供明确挑战，结论句是\"创造力在受约束时最兴旺\"（Creativity thrives best when constrained），即全篇主张。D项与末句一致。B项\"界定并聚焦问题\"只是她观点的一部分；A、C两项属夸大。"
+  },
+  {
+    "no": 16,
+    "t": "因果关系",
+    "ev": "But, we do have a personal strategy, and because it is learned, we can always change it by learning new and more effective ways of managing conflicts.",
+    "a": "讲者说人们各有处理冲突的策略，这些策略是童年学来的；正因为是学来的（because it is learned），才能通过学习更有效的新方式去改变。A项正确。B项\"自然而然\"与learned相反，原文只是说感觉上像天生；C、D两项都不是可改变的原因。"
+  },
+  {
+    "no": 17,
+    "t": "细节辨认",
+    "ev": "How important your personal goals are and how important the relationship is to you affect how you act in a conflict.",
+    "a": "讲者指出，你的个人目标有多重要、这段关系对你有多重要，会影响你在冲突中的做法。C项\"目标与关系的重要性\"正确。A项\"双方的差异与相似程度\"、B项\"对对方具体期望的了解\"原文未提；D项\"采用的冲突管理方式\"是受影响的结果。"
+  },
+  {
+    "no": 18,
+    "t": "细节辨认",
+    "ev": "Owls view conflicts as problems to be solved.",
+    "a": "在五种风格中，猫头鹰把冲突看作有待解决的问题（problems to be solved），力求找到双方都满意的方案。B项正确。A项狐狸是各让一步、求双方都有所得；C项鲨鱼是强行压倒对手；D项乌龟是退缩回避，都不符合。"
+  },
+  {
+    "no": 19,
+    "t": "细节辨认",
+    "ev": "will be mapped to help save species from extinction and boost human health",
+    "a": "录音说绘制动植物基因图谱是为帮助拯救濒危物种、促进人类健康（boost human health），如寻找传染病新疗法、改良作物。A项正确。B项\"了解物种过去如何灭绝\"、C项\"向研究者公开信息\"是附带结果；D项把英国66,000个物种说成灭绝原因。"
+  },
+  {
+    "no": 20,
+    "t": "细节辨认",
+    "ev": "Many scientists believe that Earth has now entered the sixth mass extinction, with humans creating a toxic mix of habitat loss, pollution and climate change",
+    "a": "录音说许多科学家认为地球已进入第六次物种大灭绝（entered the sixth mass extinction），原因是人类造成的栖息地丧失、污染和气候变化。B项正确。A项\"曾被恐龙主宰\"与文中\"自恐龙灭绝以来最大物种损失\"不同；C、D两项属混淆。"
+  },
+  {
+    "no": 21,
+    "t": "观点态度",
+    "ev": "try as I might, I can't think of a more exciting, more relevant, more timely, or more internationally inspirational project.",
+    "a": "史密斯说，无论怎么想，他都想不出比这个项目更令人振奋、更切题、更及时、更具国际感召力的项目。D项与其评价一致。A项\"使其他保护生物多样性的努力相形见绌\"、B项\"启动成本高、需数千科学家\"原文未说；C项\"能让大量已灭绝物种回归\"明显夸大。"
+  },
+  {
+    "no": 22,
+    "t": "细节辨认",
+    "ev": "a British academic has claimed that human individuality duality is indeed just an illusion",
+    "a": "录音说一位英国学者称，人的个体性（human individuality）其实只是一种错觉，因为社会在心理、物质和文化层面远比人们意识到的更相互关联。D项正确。A项\"文化认同\"、B项\"社会进化\"是文中别的议题；C项\"哥白尼革命\"只是类比。"
+  },
+  {
+    "no": 23,
+    "t": "观点态度",
+    "ev": "we have one more big myth to dispose of, that we exist as independent selves at the center of a subjective universe.",
+    "a": "奥利弗说，人类已接受地球不是宇宙中心，但还有一个大迷思（myth）需要消除，即\"我们作为独立的自我存在于主观宇宙中心\"。A项\"需被摒弃的谬见\"对应myth to dispose of。B、D两项原文未说；C项把迷思归因于多恩的诗，原文只是引用。"
+  },
+  {
+    "no": 24,
+    "t": "细节辨认",
+    "ev": "Professor Oliver argues there are around 37 trillion cells in the body, but most have a lifespan of just a few days or weeks, so the material, us, is constantly changing.",
+    "a": "奥利弗指出人体约有37万亿个细胞，但大多数只有几天或几周的寿命，所以构成我们的物质不断更新。D项正确。A项\"信奉哥白尼学说\"是对类比句的误解；B项\"在雷丁大学获得充分科学证据\"原文未提；C项不是他作此论断的依据。"
+  },
+  {
+    "no": 25,
+    "t": "细节辨认",
+    "ev": "only by realizing we are part of a bigger entity can we solve pressing environmental and societal problems.",
+    "a": "奥利弗认为个人主义对社会有害，只有意识到我们是更大整体（a bigger entity）的一部分，才能解决紧迫的环境和社会问题。C项正确。A项\"看清问题多严重\"、B项\"各尽一份力\"、D项\"坚定持久地共同努力\"都不是原文提出的办法。"
+  }
+]

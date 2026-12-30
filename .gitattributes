@@ -1,4 +1,28 @@
+# Keep shell / Python / Markdown / Xcode files LF even when checked out on Windows.
 *.sh text eol=lf
 *.py text eol=lf
 *.plist text eol=lf
 *.md text eol=lf
+*.xcscheme text eol=lf
+*.swift text eol=lf
+*.pbxproj text eol=lf
+*.yml text eol=lf
+*.yaml text eol=lf
+gradlew text eol=lf
+gradle-wrapper.properties text eol=lf
+*.bat text eol=crlf
+*.cmd text eol=crlf
+*.ps1 text eol=crlf
+
+# Binary assets.
+*.mp3 binary
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.ico binary
+*.icns binary
+*.jar binary
+*.keystore binary
+*.aab binary
+*.apk binary
+*.exe binary

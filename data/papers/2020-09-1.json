@@ -1,292 +1,680 @@
 {
- "id": "2020-09-1",
- "pdf": "papers/2020-09-1.pdf",
- "questions": [
-  {
-   "n": 1,
-   "section": "A",
-   "stem": "",
-   "options": {
-    "A": "She can devote all her life to pursuing her passion.",
-    "B": "Her accumulated expertise helps her to achieve her goals.",
-    "C": "She can spread her academic ideas on a weekly TV show.",
-    "D": "Her research findings are widely acclaimed in the world."
+ "paper_id": "2020-09-1",
+ "year": 2020,
+ "month": 9,
+ "set": 1,
+ "title": "2020年9月 第1套",
+ "has_audio": true,
+ "listening": {
+  "has_audio": true,
+  "audio": "",
+  "questions": [
+   {
+    "no": 1,
+    "section": "A",
+    "options": [
+     "She can devote all her life to pursuing her passion.",
+     "Her accumulated expertise helps her to achieve her goals.",
+     "She can spread her academic ideas on a weekly TV show.",
+     "Her research findings are widely acclaimed in the world."
+    ],
+    "answer": "A"
+   },
+   {
+    "no": 2,
+    "section": "A",
+    "options": [
+     "Provision of guidance for nuclear labs in Europe.",
+     "Touring the globe to attend science TV shows.",
+     "Overseeing two research groups at Oxford.",
+     "Science education and scientific research."
+    ],
+    "answer": "D"
+   },
+   {
+    "no": 3,
+    "section": "A",
+    "options": [
+     "A better understanding of a subject.",
+     "A stronger will to meet challenges.",
+     "A broader knowledge of related fields.",
+     "A closer relationship with young people."
+    ],
+    "answer": "A"
+   },
+   {
+    "no": 4,
+    "section": "A",
+    "options": [
+     "By applying the latest research methods.",
+     "By making full use of the existing data.",
+     "By building upon previous discoveries.",
+     "By utilizing more powerful computers."
+    ],
+    "answer": "B"
+   },
+   {
+    "no": 5,
+    "section": "A",
+    "options": [
+     "They can predict future events.",
+     "They have no special meanings.",
+     "They have cultural connotations.",
+     "They cannot be easily explained."
+    ],
+    "answer": "B"
+   },
+   {
+    "no": 6,
+    "section": "A",
+    "options": [
+     "It was canceled due to bad weather.",
+     "She overslept and missed the flight.",
+     "She dreamed of a plane crash.",
+     "It was postponed to the following day."
+    ],
+    "answer": "C"
+   },
+   {
+    "no": 7,
+    "section": "A",
+    "options": [
+     "They can be affected by people's childhood experiences.",
+     "They may sometimes seem ridiculous to a rational mind.",
+     "They usually result from people's unpleasant memories.",
+     "They can have an impact as great as rational thinking."
+    ],
+    "answer": "D"
+   },
+   {
+    "no": 8,
+    "section": "A",
+    "options": [
+     "They call for scientific methods to interpret.",
+     "They mirror their long-cherished wishes.",
+     "They reflect their complicated emotions.",
+     "They are often related to irrational feelings."
+    ],
+    "answer": "C"
+   },
+   {
+    "no": 9,
+    "section": "B",
+    "options": [
+     "Radio waves.",
+     "Sound waves.",
+     "Robots.",
+     "Satellites."
+    ],
+    "answer": "A"
+   },
+   {
+    "no": 10,
+    "section": "B",
+    "options": [
+     "It may be freezing fast beneath the glacier.",
+     "It may have micro-organisms living in it.",
+     "It may have certain rare minerals in it.",
+     "It may be as deep as four kilometers."
+    ],
+    "answer": "B"
+   },
+   {
+    "no": 11,
+    "section": "B",
+    "options": [
+     "Help understand life in freezing conditions.",
+     "Help find new sources of fresh water.",
+     "Provide information about other planets.",
+     "Shed light on possible life in outer space."
+    ],
+    "answer": "D"
+   },
+   {
+    "no": 12,
+    "section": "B",
+    "options": [
+     "He found there had been little research on their language.",
+     "He was trying to preserve the languages of the Indian tribes.",
+     "His contact with a social worker had greatly aroused his interest in the tribe.",
+     "His meeting with Gonzalez had made him eager to learn more about the tribe."
+    ],
+    "answer": "A"
+   },
+   {
+    "no": 13,
+    "section": "B",
+    "options": [
+     "He taught Copeland to speak the Tarahumaras language.",
+     "He persuaded the Tarahumaras to accept Copeland's gifts.",
+     "He recommended one of his best friends as an interpreter.",
+     "He acted as an intermediary between Copeland and the villagers."
+    ],
+    "answer": "D"
+   },
+   {
+    "no": 14,
+    "section": "B",
+    "options": [
+     "Unpredictable.",
+     "Unjustifiable.",
+     "Laborious.",
+     "Tedious."
+    ],
+    "answer": "C"
+   },
+   {
+    "no": 15,
+    "section": "B",
+    "options": [
+     "Their appreciation of help from the outsiders.",
+     "Their sense of sharing and caring.",
+     "Their readiness to adapt to technology.",
+     "Their belief in creating wealth for themselves."
+    ],
+    "answer": "B"
+   },
+   {
+    "no": 16,
+    "section": "C",
+    "options": [
+     "They tend to be silenced into submission.",
+     "They find it hard to defend themselves.",
+     "They will feel proud of being pioneers.",
+     "They will feel somewhat encouraged."
+    ],
+    "answer": "A"
+   },
+   {
+    "no": 17,
+    "section": "C",
+    "options": [
+     "One who advocates violence in effecting change.",
+     "One who craves for relentless transformations.",
+     "One who acts in the interests of the oppressed.",
+     "One who rebels against the existing social order."
+    ],
+    "answer": "D"
+   },
+   {
+    "no": 18,
+    "section": "C",
+    "options": [
+     "They tried to effect social change by force.",
+     "They disrupted the nation's social stability.",
+     "They served as a driving force for progress.",
+     "They did more harm than good to humanity."
+    ],
+    "answer": "C"
+   },
+   {
+    "no": 19,
+    "section": "C",
+    "options": [
+     "Few of us can ignore changes in our immediate environment.",
+     "It is impossible for us to be immune from outside influence.",
+     "Few of us can remain unaware of what happens around us.",
+     "It is important for us to keep in touch with our own world."
+    ],
+    "answer": "B"
+   },
+   {
+    "no": 20,
+    "section": "C",
+    "options": [
+     "Make up his mind to start all over again.",
+     "Stop making unfair judgements of others.",
+     "Try to find a more exciting job somewhere else.",
+     "Recognise the negative impact of his coworkers."
+    ],
+    "answer": "D"
+   },
+   {
+    "no": 21,
+    "section": "C",
+    "options": [
+     "They are quite susceptible to suicide.",
+     "They improve people's quality of life.",
+     "They suffer a great deal from ill health.",
+     "They help people solve mental problems."
+    ],
+    "answer": "A"
+   },
+   {
+    "no": 22,
+    "section": "C",
+    "options": [
+     "Few people can identify its texture.",
+     "Few people can describe it precisely.",
+     "Its real value is open to interpretation.",
+     "Its importance is often over-estimated."
+    ],
+    "answer": "B"
+   },
+   {
+    "no": 23,
+    "section": "C",
+    "options": [
+     "It has never seen any change.",
+     "It has much to do with color.",
+     "It is a well-protected government secret.",
+     "It is a subject of study by many forgers."
+    ],
+    "answer": "C"
+   },
+   {
+    "no": 24,
+    "section": "C",
+    "options": [
+     "People had little faith in paper money.",
+     "They could last longer in circulation.",
+     "It predicted their value would increase.",
+     "They were more difficult to counterfeit."
+    ],
+    "answer": "A"
+   },
+   {
+    "no": 25,
+    "section": "C",
+    "options": [
+     "The stabilization of the dollar value.",
+     "The issuing of government securities.",
+     "A gold standard for American currency.",
+     "A steady appreciation of the U.S. dollar."
+    ],
+    "answer": "C"
    }
-  },
-  {
-   "n": 2,
-   "section": "A",
-   "stem": "",
-   "options": {
-    "A": "Provision of guidance for nuclear labs in Europe.",
-    "B": "Touring the globe to attend science TV shows.",
-    "C": "Overseeing two research groups at Oxford.",
-    "D": "Science education and scientific research."
-   }
-  },
-  {
-   "n": 3,
-   "section": "A",
-   "stem": "",
-   "options": {
-    "A": "A better understanding of a subject.",
-    "B": "A stronger will to meet challenges.",
-    "C": "A broader knowledge of related fields.",
-    "D": ""
-   }
-  },
-  {
-   "n": 4,
-   "section": "A",
-   "stem": "",
-   "options": {
-    "A": "By applying the latest research methods.",
-    "B": "By making full use of the existing data.",
-    "C": "By building upon previous discoveries.",
-    "D": "A closer relationship with young people."
-   }
-  },
-  {
-   "n": 5,
-   "section": "A",
-   "stem": "",
-   "options": {
-    "A": "They can predict future events.",
-    "B": "They have no special meanings.",
-    "C": "They have cultural connotations.",
-    "D": "They cannot be easily explained."
-   }
-  },
-  {
-   "n": 6,
-   "section": "A",
-   "stem": "",
-   "options": {
-    "A": "It was canceled due to bad weather.",
-    "B": "She overslept and missed the flight.",
-    "C": "She dreamed of a plane crash.",
-    "D": "It was postponed to the following day."
-   }
-  },
-  {
-   "n": 7,
-   "section": "A",
-   "stem": "",
-   "options": {
-    "A": "They can be affected by people's childhood experiences.",
-    "B": "They may sometimes seem ridiculous to a rational mind.",
-    "C": "They usually result from people's unpleasant memories.",
-    "D": "They can have an impact as great as rational thinking."
-   }
-  },
-  {
-   "n": 8,
-   "section": "A",
-   "stem": "",
-   "options": {
-    "A": "They call for scientific methods to interpret.",
-    "B": "They mirror their long-cherished wishes.",
-    "C": "They reflect their complicated emotions.",
-    "D": "They are often related to irrational feelings. 第1页，共8页 微信公众号：AMYOU"
-   }
-  },
-  {
-   "n": 9,
-   "section": "B",
-   "stem": "",
-   "options": {
-    "A": "Radio waves.",
-    "B": "Sound waves.",
-    "C": "Robots.",
-    "D": "Satellites."
-   }
-  },
-  {
-   "n": 10,
-   "section": "B",
-   "stem": "",
-   "options": {
-    "A": "It may be freezing fast beneath the glacier.",
-    "B": "It may have micro-organisms living in it.",
-    "C": "It may have certain rare minerals in it.",
-    "D": "It may be as deep as four kilometers."
-   }
-  },
-  {
-   "n": 11,
-   "section": "B",
-   "stem": "",
-   "options": {
-    "A": "Help understand life in freezing conditions.",
-    "B": "Help find new sources of fresh water.",
-    "C": "Provide information about other planets.",
-    "D": "Shed light on possible life in outer space."
-   }
-  },
-  {
-   "n": 12,
-   "section": "B",
-   "stem": "",
-   "options": {
-    "A": "He found there had been little research on their language.",
-    "B": "He was trying to preserve the languages of the Indian tribes.",
-    "C": "His contact with a social worker had greatly aroused his interest in the tribe.",
-    "D": "His meeting with Gonzalez had made him eager to learn more about the tribe."
-   }
-  },
-  {
-   "n": 13,
-   "section": "B",
-   "stem": "",
-   "options": {
-    "A": "He taught Copeland to speak the Tarahumaras language.",
-    "B": "He persuaded the Tarahumaras to accept Copeland's gifts.",
-    "C": "He recommended one of his best friends as an interpreter.",
-    "D": "He acted as an intermediary between Copeland and the villagers."
-   }
-  },
-  {
-   "n": 14,
-   "section": "B",
-   "stem": "",
-   "options": {
-    "A": "Unpredictable.",
-    "B": "Unjustifiable.",
-    "C": "Laborious.",
-    "D": "Tedious."
-   }
-  },
-  {
-   "n": 15,
-   "section": "B",
-   "stem": "",
-   "options": {
-    "A": "Their appreciation of help from the outsiders.",
-    "B": "Their sense of sharing and caring.",
-    "C": "Their readiness to adapt to technology.",
-    "D": "Their belief in creating wealth for themselves."
-   }
-  },
-  {
-   "n": 16,
-   "section": "C",
-   "stem": "",
-   "options": {
-    "A": "They tend to be silenced into submission.",
-    "B": "They find it hard to defend themselves.",
-    "C": "They will feel proud of being pioneers.",
-    "D": "They will feel somewhat encouraged."
-   }
-  },
-  {
-   "n": 17,
-   "section": "C",
-   "stem": "",
-   "options": {
-    "A": "One who advocates violence in effecting change.",
-    "B": "One who craves for relentless transformations.",
-    "C": "One who acts in the interests of the oppressed.",
-    "D": "One who rebels against the existing social order."
-   }
-  },
-  {
-   "n": 18,
-   "section": "C",
-   "stem": "",
-   "options": {
-    "A": "They tried to effect social change by force.",
-    "B": "They disrupted the nation's social stability.",
-    "C": "They served as a driving force for progress.",
-    "D": "They did more harm than good to humanity."
-   }
-  },
-  {
-   "n": 19,
-   "section": "C",
-   "stem": "",
-   "options": {
-    "A": "Few of us can ignore changes in our immediate environment.",
-    "B": "It is impossible for us to be immune from outside influence.",
-    "C": "Few of us can remain unaware of what happens around us.",
-    "D": "It is important for us to keep in touch with our own world. 第2页，共8页 微信公众号：AMYOU"
-   }
-  },
-  {
-   "n": 20,
-   "section": "C",
-   "stem": "",
-   "options": {
-    "A": "Make up his mind to start all over again.",
-    "B": "Stop making unfair judgements of others.",
-    "C": "Try to find a more exciting job somewhere else.",
-    "D": "Recognise the negative impact of his coworkers."
-   }
-  },
-  {
-   "n": 21,
-   "section": "C",
-   "stem": "",
-   "options": {
-    "A": "They are quite susceptible to suicide.",
-    "B": "They improve people's quality of life.",
-    "C": "They suffer a great deal from ill health.",
-    "D": "They help people solve mental problems."
-   }
-  },
-  {
-   "n": 22,
-   "section": "C",
-   "stem": "",
-   "options": {
-    "A": "Few people can identify its texture.",
-    "B": "Few people can describe it precisely.",
-    "C": "",
-    "D": ""
-   }
-  },
-  {
-   "n": 23,
-   "section": "C",
-   "stem": "",
-   "options": {
-    "A": "It has never seen any change.",
-    "B": "It has much to do with color.",
-    "C": "",
-    "D": ""
-   }
-  },
-  {
-   "n": 24,
-   "section": "C",
-   "stem": "",
-   "options": {
-    "A": "People had little faith in paper money.",
-    "B": "They could last longer in circulation.",
-    "C": "",
-    "D": ""
-   }
-  },
-  {
-   "n": 25,
-   "section": "C",
-   "stem": "",
-   "options": {
-    "A": "The stabilization of the dollar value.",
-    "B": "The issuing of government securities. Part ][",
-    "C": "",
-    "D": ""
-   }
-  }
- ],
- "bad": [
-  3,
-  22,
-  23,
-  24,
-  25
- ],
- "answers": {
-  "25": "C"
+  ]
  },
- "answersFrom": "ocr-ans-pdf"
+ "reading": {
+  "banked_cloze": {
+   "passage": "Reading Comprehension C) Its real value is open to interpretation. D) Its importance is often over-estimated. C) It is a well-protected government secret. D) It is a subject of study by many forgers. C) It predicted their value would increase. D) They were more difficult to counterfeit. C) A gold standard for American currency. D) A steady appreciation of the U.S. dollar. (40 minutes) Overall, men are more likely than women to make excuses. Several studies suggest that men feel the need to appear competent in all ___26___, while women worry only about the skills in which they've invested ___27___. Ask a man and a woman to go diving for the first time, and the woman is likely to jump in, while the man is likely to say he's not feeling too well. Ironically, it is often success that leads people to flirt with failure. Praise won for ___28___a skill suddenly puts one in the position of having everything to lose. Rather than putting their reputation on the line again, many successful people develop a handicap-drinking, ___29___, depression—that allows them to keep their status no matter what the future brings. An advertising executive ___30___for depression shortly after winning an award put it this way: \"Without my depression, I'd be a failure now; with it, I'm a success'on hold.'\" In fact, the people most likely to become chronic excuse makers are those ___31___with success. Such people are so afraid of being ___32___a failure at anything that they constantly develop one handicap or another in order to explain away failure. Though self-handicapping can be an effective way of coping with performance anxiety now and then, in the end, researchers say, it will lead to ___33___. In the long run, excuse makers fail to live up to their true ___34___and lose the status they care so much about. And despite their protests to the ___35___they have only themselves to blame.",
+   "word_bank": [
+    {
+     "key": "A",
+     "word": "contrary"
+    },
+    {
+     "key": "B",
+     "word": "fatigue"
+    },
+    {
+     "key": "C",
+     "word": "heavily"
+    },
+    {
+     "key": "D",
+     "word": "heaving"
+    },
+    {
+     "key": "E",
+     "word": "hospitalized"
+    },
+    {
+     "key": "F",
+     "word": "labeled"
+    },
+    {
+     "key": "G",
+     "word": "legacies"
+    },
+    {
+     "key": "H",
+     "word": "mastering"
+    },
+    {
+     "key": "I",
+     "word": "momentum"
+    },
+    {
+     "key": "J",
+     "word": "obsessed"
+    },
+    {
+     "key": "K",
+     "word": "potential"
+    },
+    {
+     "key": "L",
+     "word": "realms"
+    },
+    {
+     "key": "M",
+     "word": "reciprocal"
+    },
+    {
+     "key": "N",
+     "word": "ruin"
+    },
+    {
+     "key": "O",
+     "word": "viciously"
+    }
+   ],
+   "answers": {
+    "26": "L",
+    "27": "C",
+    "28": "H",
+    "29": "B",
+    "30": "E",
+    "31": "J",
+    "32": "F",
+    "33": "N",
+    "34": "K",
+    "35": "A"
+   }
+  },
+  "paragraph_matching": {
+   "paragraphs": [
+    {
+     "label": "A",
+     "text": "Brains, brains, brains. People are fascinated by brain research. And yet it can be hard to point to places where our education system is really making use of the latest neuroscience (神经科学）findings. But there is one happy link where research is meeting practice: bilingual (双语的）education. \"In the last 20 years or so, there's been a virtual explosion of research on bilingualism,\" says Judith Kroll, a professor at the University of California, Riverside."
+    },
+    {
+     "label": "B",
+     "text": "Again and again, researchers have found, \"bilingualism is an experience that shapes our brain for life,\" in the words of Gigi Luk, an associate professor at Harvard's Graduate School of Education. At the same time, one of the hottest trends in public schooling is what's often called dual-language or two­ way immersion programs."
+    },
+    {
+     "label": "C",
+     "text": "Traditional programs for English-language learners, or ELLs, focus on assimilating students into English as quickly as possible. Dual-language classrooms, by contrast, provide instruction across subjects to both English natives and English learners, in both English and a target language. The goal is functional bilingualism and biliteracy for all students by middle school. New York City, North Carolina, Delaware, Utah, Oregon and Washington state are among the places expanding dual­ language classrooms."
+    },
+    {
+     "label": "D",
+     "text": "The trend flies in the face of some of the culture wars of two decades ago, when advocates insisted on \"English first\" education. Most famously, California passed Proposition 227 in 1998. It was intended to sharply reduce the amount of time that English-language learners spent in bilingual settings. Proposition 58, passed by California voters on November 8, largely reversed that decision, paving the way for a huge expansion of bilingual education in the state that has the largest population of English­ language learners."
+    },
+    {
+     "label": "E",
+     "text": "Some of the insistence on English-first was founded on research produced decades ago, in which bilingual students underperformed monolingual (单语的）English speakers and had lower IQ scores. Today's scholars, like Ellen Bialystok at York University in Toronto, say that research was \"deeply flawed.\" \"Earlier research looked at socially disadvantaged groups,\" agrees Antonella Sorace at the University of Edinburgh in Scotland. \"This has been completely contradicted by recent research\" that compares groups more similar to each other."
+    },
+    {
+     "label": "F",
+     "text": "So what does recent research say about the potential benefits of bilingual education? It turns out that, in many ways, the real trick to speaking two languages consists in managing not to speak one of those languages at a given moment—which is fundamentally a feat of paying attention. Saying \"Goodbye\" to mom and then \"Gu ten tag\" to your teacher, or managing to ask for a crayola roja instead of a red crayon (蜡笔），requires skills called \"inhibition\" and \"task switching.\" These skills are subsets of an ability called executive function."
+    },
+    {
+     "label": "G",
+     "text": "People who speak two languages often outperform monolinguals on general measures of executive function. \"Bilinguals can pay focused attention without being distracted and also improve in the ability to switch from one task to another,\" says Sorace."
+    },
+    {
+     "label": "H",
+     "text": "Do these same advantages benefit a child who begins learning a second language in kindergarten instead of as a baby? We don't yet know. Patterns of language learning and language use are complex. But Gigi Luk at Harvard cites at least one brain-imaging study on adolescents that shows similar changes in brain structure when compared with those who are bilingual from birth, even when they didn't begin practicing a second language in earnest before late childhood."
+    },
+    {
+     "label": "I",
+     "text": "Young children being raised bilingual have to follow social cues to figure out which language to use with which person and in what setting. As a result, says Sorace, bilingual children as young as age 3 have demonstrated a head start on tests of perspective-taking and theory of mind—both of which are fundamental social and emotional skills."
+    },
+    {
+     "label": "J",
+     "text": "About 10 percent of students in the Portland, Oregon public schools are assigned by lottery to dual­ language classrooms that offer instruction in Spanish, Japanese or Mandarin, alongside English. Jennifer Steele at American University conducted a four-year, randomized trial and found that these dual-language students outperformed their peers in English-reading skills by a full school-year's worth of learning by the end of middle school. Because the effects are found in reading, not in math or science where there were few differences, Steele suggests that learning two languages makes students more aware of how language works in general."
+    },
+    {
+     "label": "K",
+     "text": "The research of Gigi Luk at Harvard offers a slightly different explanation. She has recently done a small study looking at a group of 100 fourth-graders in Massachusetts who had similar reading scores on a standard test, but very different language experiences. Some were foreign-language dominant and others were English natives. Here's what's interesting. The students who were dominant in a foreign language weren't yet comfortably bilingual; they were just starting to learn English. Therefore, by definition, they had a much weaker English vocabulary than the native speakers. Yet they were just as good at interpreting a text. \"This is very surprising,\" Luk says. \"You would expect the reading comprehension performance to mirror the vocabulary—it's a cornerstone of comprehension.\""
+    },
+    {
+     "label": "L",
+     "text": "How did the foreign-language dominant speakers manage this feat? Well, Luk found, they also scored higher on tests of executive functioning. So, even though they didn't have huge mental dictionaries to draw on, they may have been great puzzle-solvers, taking into account higher-level concepts such as whether a single sentence made sense within an overall story line. They got to the same results as the monolinguals, by a different path."
+    },
+    {
+     "label": "M",
+     "text": "American public school classrooms as a whole are becoming more segregated by race and class. Dual­ language programs can be an exception. Because they are composed of native English speakers deliberately placed together with recent immigrants, they tend to be more ethnically and economically balanced. And there is some evidence that this helps kids of all backgrounds gain comfort with diversity and different cultures."
+    },
+    {
+     "label": "N",
+     "text": "Several of the researchers also pointed out that, in bilingual education, non-English-dominant students and their families tend to feel that their home language is heard and valued, compared with a classroom where the home language is left at the door in favor of English. This can improve students' sense of belonging and increase parents' involvement in their children's education, including behaviors like reading to children. \"Many parents fear their language is an obstacle, a problem, and if they abandon it their child will integrate better,\" says Antonella Sorace of the University of Edinburgh. \"We tell them they're not doing their child a favor by giving up their language.\""
+    },
+    {
+     "label": "O",
+     "text": "One theme that was striking in speaking to all these researchers was just how strongly they advocated for dual-language classrooms. Thomas and Collier have advised many school systems on how to expand their dual-language programs, and Sorace runs \"Bilingualism Matters,\" an international network of researchers who promote bilingual education projects. This type of advocacy among scientists is unusual; even more so because the \"bilingual advantage hypothesis\" is being challenged once again."
+    },
+    {
+     "label": "P",
+     "text": "A review of studies published last year found that cognitive advantages failed to appear in 83 percent of published studies, though in a separate analysis, the sum of effects was still significantly positive. One potential explanation offered by the researchers is that advantages that are measurable in the very young and very old tend to fade when testing young adults at the peak of their cognitive powers. And, they countered that no negative effects of bilingual education have been found. So, even if the advantages are small, they are still worth it. Not to mention one obvious, outstanding fact: \"Bilingual children can speak two languages! \""
+    }
+   ],
+   "questions": [
+    {
+     "no": 36,
+     "statement": "A study found that there are similar changes in brain structure between those who are bilingual from birth and those who start learning a second language later.",
+     "answer": "H"
+    },
+    {
+     "no": 37,
+     "statement": "Unlike traditional monolingual programs, bilingual classrooms aim at developing students' ability to use two languages by middle school.",
+     "answer": "C"
+    },
+    {
+     "no": 38,
+     "statement": "A study showed that dual-language students did significantly better than their peers in reading English texts.",
+     "answer": "J"
+    },
+    {
+     "no": 39,
+     "statement": "About twenty years ago, bilingual practice was strongly discouraged, especially in California.",
+     "answer": "D"
+    },
+    {
+     "no": 40,
+     "statement": "Ethnically and economically balanced bilingual classrooms are found to be helpful for kids to get used to social and cultural diversity.",
+     "answer": "M"
+    },
+    {
+     "no": 41,
+     "statement": "Researchers now claim that earlier research on bilingual education was seriously flawed.",
+     "answer": "E"
+    },
+    {
+     "no": 42,
+     "statement": "According to a researcher, dual-language experiences exert a lifelong influence on one's brain.",
+     "answer": "B"
+    },
+    {
+     "no": 43,
+     "statement": "Advocates of bilingual education argued that it produces positive effects though they may be limited.",
+     "answer": "P"
+    },
+    {
+     "no": 44,
+     "statement": "Bilingual speakers often do better than monolinguals in completing certain tasks because they can concentrate better on what they are doing.",
+     "answer": "G"
+    },
+    {
+     "no": 45,
+     "statement": "When their native language is used, parents can become more involved in their children's education.",
+     "answer": "N"
+    }
+   ]
+  },
+  "careful_reading": {
+   "passages": [
+    {
+     "id": 1,
+     "text": "It is not controversial to say that an unhealthy diet causes bad health. Nor are the basic elements of healthy eating disputed. Obesity raises susceptibility to cancer, and Britain is the sixth most obese country on Earth. That is a public health emergency. But naming the problem is the easy part. No one disputes the costs in quality of life and depleted health budgets of an obese population, but the quest for solutions gets diverted by ideological arguments around responsibility and choice. And the water is muddied by lobbying from the industries that profit from consumption of obesity-inducing products. Historical precedent suggests that science and politics can overcome resistance from businesses that pollute and poison but it takes time, and success often starts small. So it is heartening to note that a programme in Leeds has achieved a reduction in childhood obesity, becoming the first UK city to reverse a fattening trend. The best results were among younger children and in more deprived areas. When 28% of English children aged two to 15 are obese, a national shift on the scale achieved by Leeds would lengthen hundreds of thousands of lives. A significant factor in the Leeds experience appears to be a scheme called HENRY, which helps parents reward behaviours that prevent obesity in children. Many members of parliament are uncomfortable even with their own government's anti-obesity strategy, since it involves a \"sugar tax\" and a ban on the sale of energy drinks to under-16s. Bans and taxes can be blunt instruments, but their harshest critics can rarely suggest better methods. These critics just oppose regulation itself. The relationship between poor health and inequality is too pronounced for governments to be passive about large-scale intervention. People living in the most deprived areas are four times more prone to die from avoidable causes than counterparts in more affluent places. As the structural nature of public health problems becomes harder to ignore, the complaint about overprotective government loses potency. In fact, the polarised debate over public health interventions should have been abandoned long ago. Government action works when individuals are motivated to respond. Individuals need governments that expand access to good choices. The HENRY programme was delivered in part through children's centres. Closing such centres and cutting council budgets doesn't magically increase reserves of individual self­ reliance. The function of a well-designed state intervention is not to deprive people of liberty but to build social capacity and infrastructure that helps people take responsibility for their wellbeing. The obesity crisis will not have a solution devised by left or right ideology—but experience indicates that the private sector needs the incentive of regulation before it starts taking public health emergencies seriously.",
+     "questions": [
+      {
+       "no": 46,
+       "stem": "Why is the obesity problem in Britain so difficult to solve?",
+       "options": [
+        "Government health budgets are depleted.",
+        "People disagree as to who should do what.",
+        "Individuals are not ready to take their responsibilities.",
+        "Industry lobbying makes it hard to get healthy foods."
+       ],
+       "answer": "B"
+      },
+      {
+       "no": 47,
+       "stem": "What can we learn from the past experience in tackling public health emergencies?",
+       "options": [
+        "Governments have a role to play.",
+        "Public health is a scientific issue.",
+        "Priority should be given to deprived regions.",
+        "Businesses' responsibility should be stressed."
+       ],
+       "answer": "A"
+      },
+      {
+       "no": 48,
+       "stem": "What does the author imply about some critics of bans and taxes concerning unhealthy drinks?",
+       "options": [
+        "They are not aware of the consequences of obesity.",
+        "They have not come up with anything more constructive.",
+        "They are uncomfortable with parliament's anti-obesity debate.",
+        "They have their own motives in opposing government regulation."
+       ],
+       "answer": "B"
+      },
+      {
+       "no": 49,
+       "stem": "Why does the author stress the relationship between poor health and inequality?",
+       "options": [
+        "To demonstrate the dilemma of people living in deprived areas.",
+        "To bring to light the root cause of widespread obesity in Britain.",
+        "To highlight the area deserving the most attention from the public.",
+        "To justify government intervention in solving the obesity problem."
+       ],
+       "answer": "D"
+      },
+      {
+       "no": 50,
+       "stem": "When will government action be effective?",
+       "options": [
+        "When the polarised debate is abandoned.",
+        "When ideological differences are resolved.",
+        "When individuals have the incentive to act accordingly.",
+        "When the private sector realises the severity of the crisis."
+       ],
+       "answer": "C"
+      }
+     ]
+    },
+    {
+     "id": 2,
+     "text": "Home to virgin reefs, rare sharks and vast numbers of exotic fish, the Coral Sea is a unique haven of biodiversity off the northeastern coast of Australia. If a proposal by the Australian government goes ahead, the region will also become the world's largest marine protected area, with restrictions or bans on fishing, mining and marine farming. The Coral Sea reserve would cover almost 990, 000 square kilometres and stretch as far as 1,100 kilometres from the coast. Unveiled recently by environment minister Tony Burke, the proposal would be the last in a series of proposed marine reserves around Australia's coast. But the scheme is attracting criticism from scientists and conservation groups, who argue that the government hasn't gone far enough in protecting the Coral Sea, or in other marine reserves in the coastal network. Hugh Possingham, director of the Centre of Excellence for Environmental Decisions at the University of Queensland, points out that little more than half of the Coral Sea reserve is proposed as'no take'area, in which all fishing would be banned. The world's largest existing marine reserve, established last year by the British government in the Indian Ocean, spans 554,000 km2 and is a no-take zone throughout. An alliance of campaigning conversation groups argues that more of the Coral Sea should receive this level of protection. \"I would like to have seen more protection for coral reefs,\" says Terry Hughes, director of the Centre of Excellence for Coral Reef Studies at James Cook University in Queensland. \"More than 20 of them would be outside the no-take area and vulnerable to catch-and-release fishing\". As Nature went to press, the Australian government had not responded to specific criticisms of the plan. But Robin Beaman, a marine geologist at James Cook University, says that the reserve does \"broadly protect the range of habitats\" in the sea. \"I can testify to the huge effort that government agencies and other organisations have put into trying to understand the ecological values of this vast area,\" he says. Reserves proposed earlier this year for Australia's southwestern and northwestern coastal regions have also been criticised for failing to give habitats adequate protection. In August, 173 marine scientists signed an open letter to the government saying they were \"greatly concerned\" that the proposals for the southwestern region had not been based on the \"core science principles\" of reserves—the protected regions were not, for instance, representative of all the habitats in the region, they said. Critics say that the southwestern reserve offers the greatest protection to the offshore areas where commercial opportunities are fewest and where there is little threat to the environment, a contention also levelled at the Coral Sea plan.",
+     "questions": [
+      {
+       "no": 51,
+       "stem": "What do we learn from the passage about the Coral Sea?",
+       "options": [
+        "It is exceptionally rich in marine life.",
+        "It is the biggest marine protected area.",
+        "It remains largely undisturbed by humans.",
+        "It is a unique haven of endangered species."
+       ],
+       "answer": "A"
+      },
+      {
+       "no": 52,
+       "stem": "What does the Australian government plan to do according to Tony Burke?",
+       "options": [
+        "Make a new proposal to protect the Coral Sea.",
+        "Revise its conservation plan owing to criticisms.",
+        "Upgrade the established reserves to protect marine life.",
+        "Complete the series of marine reserves around its coast."
+       ],
+       "answer": "D"
+      },
+      {
+       "no": 53,
+       "stem": "What is scientists' argument about the Coral Sea proposal?",
+       "options": [
+        "The government has not done enough for marine protection.",
+        "It will not improve the marine reserves along Australia's coast.",
+        "The government has not consulted them in drawing up the proposal.",
+        "It is not based on sufficient investigations into the ecological system."
+       ],
+       "answer": "A"
+      },
+      {
+       "no": 54,
+       "stem": "What does marine geologist Robin Beaman say about the Coral Sea plan?",
+       "options": [
+        "It can compare with the British government's effort in the Indian Ocean.",
+        "It will result in the establishment of the world's largest marine reserve.",
+        "It will ensure the sustainability of the fishing industry around the coast.",
+        "It is a tremendous joint effort to protect the range of marine habitats."
+       ],
+       "answer": "D"
+      },
+      {
+       "no": 55,
+       "stem": "What do critics think of the Coral Sea plan?",
+       "options": [
+        "It will do more harm than good to the environment.",
+        "It will adversely affect Australia's fishing industry.",
+        "It will protect regions that actually require little protection.",
+        "It will win little support from environmental organisations."
+       ],
+       "answer": "C"
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "translation": {
+  "source_zh": "《西游记》(Journey to the West)也许是中国文学四大经典小说中最具影响力的一部，当然也是在国外最广为人知的一部小说。这部小说描绘了著名僧侣玄奖在三个随从的陪同下穿越中国西部地区前往印度取竺(Buddhist scripture)的艰难历程。虽然故事的主题基于佛教，但这部小说采用了大量中国民间故事和神话的素材，创造了各种栩栩如生的人物和动物形象。其中最著名的是孙悟空，他与各种各样妖魔作斗争的故事几乎为每个中国孩子所熟知。"
+ },
+ "writing": {
+  "prompt": "(30 minutes) Directions: For this part , you are allowed 30 minutes to write an essay on the saying What is worth doing is worth doing well. You should write at least 150 words but no more than 200 words. Part II",
+  "opening_sentence": "",
+  "min_words": 150,
+  "max_words": 200
+ },
+ "keys": {
+  "1": "A",
+  "2": "D",
+  "3": "A",
+  "4": "B",
+  "5": "B",
+  "6": "C",
+  "7": "D",
+  "8": "C",
+  "9": "A",
+  "10": "B",
+  "11": "D",
+  "12": "A",
+  "13": "D",
+  "17": "D",
+  "18": "C",
+  "19": "B",
+  "20": "D",
+  "21": "A",
+  "22": "B",
+  "23": "C",
+  "24": "A",
+  "25": "C",
+  "27": "C",
+  "32": "F",
+  "36": "H",
+  "37": "C",
+  "38": "J",
+  "39": "D",
+  "40": "M",
+  "42": "B",
+  "44": "G",
+  "45": "N",
+  "46": "B",
+  "47": "A",
+  "49": "D",
+  "50": "C",
+  "51": "A",
+  "53": "A",
+  "14": "C",
+  "15": "B",
+  "16": "A",
+  "26": "L",
+  "28": "H",
+  "29": "B",
+  "30": "E",
+  "31": "J",
+  "33": "N",
+  "34": "K",
+  "35": "A",
+  "41": "E",
+  "43": "P",
+  "48": "B",
+  "52": "D",
+  "54": "D",
+  "55": "C"
+ }
 }

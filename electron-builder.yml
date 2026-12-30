@@ -1,0 +1,74 @@
+appId: com.cet6.study
+productName: 六级学习
+copyright: Copyright © 2026 CET-6 Study
+
+directories:
+  output: dist/desktop
+  buildResources: build
+
+files:
+  - desktop/**/*
+  - app/index.html
+  - app/assets/**/*
+  - app/data/**/*
+  - app/audio/**/*
+  - app/icons/**/*
+  - app/manifest.webmanifest
+  - app/sw.js
+
+asar: true
+compression: normal
+npmRebuild: false
+
+win:
+  icon: build/icon.ico
+  executableName: CET6 Study
+  target:
+    - target: nsis
+      arch:
+        - x64
+  artifactName: CET6-Study-${version}-windows-${arch}.${ext}
+
+nsis:
+  oneClick: false
+  perMachine: false
+  allowToChangeInstallationDirectory: true
+  createDesktopShortcut: true
+  createStartMenuShortcut: true
+  shortcutName: 六级学习
+  uninstallDisplayName: 六级学习
+  deleteAppDataOnUninstall: false
+  artifactName: CET6-Study-${version}-windows-${arch}-setup.${ext}
+
+mac:
+  icon: build/icon.icns
+  category: public.app-category.education
+  darkModeSupport: true
+  # 本地/CI 无证书时做 ad-hoc 签名，避免 Apple Silicon 提示应用已损坏。
+  # 正式分发时可改用 Developer ID Application 证书并开启公证。
+  identity: "-"
+  hardenedRuntime: false
+  notarize: false
+  gatekeeperAssess: false
+  target:
+    - target: dmg
+      arch:
+        - x64
+        - arm64
+    - target: zip
+      arch:
+        - x64
+        - arm64
+  artifactName: CET6-Study-${version}-macos-${arch}.${ext}
+
+dmg:
+  title: 六级学习
+
+linux:
+  icon: build/icon.png
+  category: Education
+  target:
+    - target: AppImage
+      arch:
+        - x64
+  artifactName: CET6-Study-${version}-linux-${arch}.${ext}

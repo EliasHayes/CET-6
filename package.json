@@ -1,0 +1,41 @@
+{
+  "name": "cet6-study",
+  "version": "2.0.0",
+  "private": true,
+  "description": "六级学习 · CET-6 全题型：Windows、macOS、Android、iOS 与 PWA 共用一套离线题库",
+  "author": "CET-6 Study",
+  "license": "UNLICENSED",
+  "main": "desktop/main.js",
+  "engines": {
+    "node": ">=22.12.0"
+  },
+  "scripts": {
+    "start": "electron .",
+    "web": "node app/server.js",
+    "smoke": "node tools/smoke_app.js",
+    "test:ui": "node scripts/smoke-ui.mjs",
+    "verify:packaged": "node scripts/verify-packaged.mjs",
+    "icons": "node scripts/generate-icons.mjs",
+    "build:web": "node scripts/package-web.mjs",
+    "build:win": "electron-builder --win nsis --x64",
+    "build:mac": "electron-builder --mac dmg zip --x64 --arm64",
+    "build:android": "powershell -NoProfile -ExecutionPolicy Bypass -File scripts/build-android.ps1",
+    "build:android:debug": "powershell -NoProfile -ExecutionPolicy Bypass -File scripts/build-android.ps1 -DebugBuild",
+    "cap:sync": "cap sync",
+    "android:sync": "cap sync android",
+    "ios:sync": "cap sync ios"
+  },
+  "devDependencies": {
+    "@capacitor/android": "8.7.2",
+    "@capacitor/assets": "4.0.0",
+    "@capacitor/cli": "8.7.2",
+    "@capacitor/core": "8.7.2",
+    "@capacitor/ios": "8.7.2",
+    "archiver": "7.0.1",
+    "electron": "45.8.3",
+    "electron-builder": "26.18.0",
+    "playwright-core": "1.66.1",
+    "png2icons": "2.0.1",
+    "sharp": "0.35.6"
+  }
+}

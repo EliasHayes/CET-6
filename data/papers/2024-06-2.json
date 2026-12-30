@@ -1,288 +1,614 @@
 {
- "id": "2024-06-2",
- "pdf": "papers/2024-06-2.pdf",
- "questions": [
-  {
-   "n": 1,
-   "section": "A",
-   "stem": "",
-   "options": {
-    "A": "Read numerous comments users put online.",
-    "B": "Blended all his food without using a machine.",
-    "C": "Searched for the state-of-the-art models of blenders",
-    "D": "Did thorough research on the price of kitchen appliances"
+ "paper_id": "2024-06-2",
+ "year": 2024,
+ "month": 6,
+ "set": 2,
+ "title": "2024年6月 第2套",
+ "has_audio": true,
+ "listening": {
+  "has_audio": true,
+  "audio": "",
+  "questions": [
+   {
+    "no": 1,
+    "section": "A",
+    "options": [
+     "Read numerous comments users put online.",
+     "Blended all his food without using a machine.",
+     "Searched for the state-of-the-art models of blenders",
+     "Did thorough research on the price of kitchen appliances"
+    ],
+    "answer": "A"
+   },
+   {
+    "no": 2,
+    "section": "A",
+    "options": [
+     "Eating any blended food.",
+     "Buying a blender herself.",
+     "Using machines to do her cooking.",
+     "Making soups and juices for herself."
+    ],
+    "answer": "B"
+   },
+   {
+    "no": 3,
+    "section": "A",
+    "options": [
+     "Cooking every meal creatively in the kitchen",
+     "Paying due attention to his personal hygiene.",
+     "Eating breakfast punctually every morning.",
+     "Making his own fresh fruit juice regularly"
+    ],
+    "answer": "D"
+   },
+   {
+    "no": 4,
+    "section": "A",
+    "options": [
+     "One-tenth of it is sugar",
+     "It looks healthy and attractive.",
+     "One's fancy may be tickled by it.",
+     "It contains an assortment of nutrients."
+    ],
+    "answer": "A"
+   },
+   {
+    "no": 5,
+    "section": "A",
+    "options": [
+     "How he has made himself popular as the mayor of Berkton",
+     "How the residents will turn Berkton into a tourist attraction.",
+     "How charming he himself considers the village of Berkton to be.",
+     "How he has led people of Berkton to change the village radically."
+    ],
+    "answer": "D"
+   },
+   {
+    "no": 6,
+    "section": "A",
+    "options": [
+     "It was developed only to a limited extent",
+     "It was totally isolated as a sleepy village.",
+     "It was relatively unknown to the outside",
+     "It was endowed with rare natural resources."
+    ],
+    "answer": "C"
+   },
+   {
+    "no": 7,
+    "section": "A",
+    "options": [
+     "The people in Berkton were in a harmonious atmosphere",
+     "The majority of residents lived in harmony with their neighbors",
+     "The majority of residents enjoyed cosy housing conditions",
+     "AII the houses in Berkton looked aesthetically similar."
+    ],
+    "answer": "D"
+   },
+   {
+    "no": 8,
+    "section": "A",
+    "options": [
+     "They have helped boost the local economy.",
+     "They have made the residents unusually proud.",
+     "They have contributed considerably to its popularity.",
+     "They have brought happiness to everyone in the village."
+    ],
+    "answer": "A"
+   },
+   {
+    "no": 9,
+    "section": "B",
+    "options": [
+     "They have created the smallest remote-controlled walking robot in the world.",
+     "They are going to publish their research findings in the journal Science Robotics.",
+     "They are the first to build a robot that can bend, crawl, walk, turn and even jump.",
+     "They are engaged in research on a remote-controlled robot which uses special power."
+    ],
+    "answer": "A"
+   },
+   {
+    "no": 10,
+    "section": "B",
+    "options": [
+     "It changes its shape by complex hardware",
+     "It is operated by a special type of tiny motor",
+     "It moves from one place to another by memory",
+     "It is powered by the elastic property of its body."
+    ],
+    "answer": "D"
+   },
+   {
+    "no": 11,
+    "section": "B",
+    "options": [
+     "Replace humans in exploratory tasks",
+     "Perform tasks in tightly confined spaces.",
+     "Explore the structure of clogged arteries.",
+     "Assist surgeons in highly complex surgery"
+    ],
+    "answer": "B"
+   },
+   {
+    "no": 12,
+    "section": "B",
+    "options": [
+     "She threw up in the bathroom.",
+     "She slept during the entire ride.",
+     "She dozed off for a few minutes.",
+     "She boasted of her marathon race."
+    ],
+    "answer": "B"
+   },
+   {
+    "no": 13,
+    "section": "B",
+    "options": [
+     "They are mostly immune to cognitive impairment.",
+     "They can sleep soundly during a rough ride at sea.",
+     "They are genetically determined to need less sleep",
+     "They constitute about 13 percent of the population."
+    ],
+    "answer": "C"
+   },
+   {
+    "no": 14,
+    "section": "B",
+    "options": [
+     "Whether there is a way to reach elite status.",
+     "Whether it is possible to modify one's genes.",
+     "Whether having a baby impacts one's passion.",
+     "Whether one can train themselves to sleep less."
+    ],
+    "answer": "D"
+   },
+   {
+    "no": 15,
+    "section": "B",
+    "options": [
+     "It is in fact quite possible to nurture a passion for sleep.",
+     "Babies can severely disrupt their parents' sleep patterns",
+     "Being forced to rise early differs from being an early bird.",
+     "New parents are forced to jump out of bed at the crack of dawn"
+    ],
+    "answer": "C"
+   },
+   {
+    "no": 16,
+    "section": "C",
+    "options": [
+     "We have poor awareness of how many controversial issues are being debated.",
+     "No one knows better than yourself what you are thinking about at the moment.",
+     "No one can change your opinions more than those who speak in a convincing tone.",
+     "We are likely to underestimate how much we can be swayed by a convincing article."
+    ],
+    "answer": "D"
+   },
+   {
+    "no": 17,
+    "section": "C",
+    "options": [
+     "Their belief about physical punishment changed",
+     "Their memory pushed them toward a current belief.",
+     "The memory of their initial belief came back to them.",
+     "Their experiences of physical punishment haunted them"
+    ],
+    "answer": "A"
+   },
+   {
+    "no": 18,
+    "section": "C",
+    "options": [
+     "They apparently have little to do with moderate beliefs",
+     "They don't reflect the changes of view on physical punishment",
+     "They may not apply to changes to extreme or deeply held beliefs.",
+     "They are unlikely to alter people's position without more evidence"
+    ],
+    "answer": "C"
+   },
+   {
+    "no": 19,
+    "section": "C",
+    "options": [
+     "American moms have been increasingly inclined to live alone.",
+     "The American population has been on the rise in the past 25 years",
+     "American motherhood has actually been on the decline.",
+     "The fertility rates in America have in fact been falling sharply."
+    ],
+    "answer": "C"
+   },
+   {
+    "no": 20,
+    "section": "C",
+    "options": [
+     "More new mothers tend to take greater care of their children",
+     "More new mothers are economically able to raise children.",
+     "A larger proportion of women take pride in their children.",
+     "A larger proportion of women really enjoy motherhood."
+    ],
+    "answer": "B"
+   },
+   {
+    "no": 21,
+    "section": "C",
+    "options": [
+     "The meaning of motherhood has changed considerably.",
+     "More and more mothers go shopping to treat themselves.",
+     "More mothers have adult children celebrating the holiday.",
+     "The number of American mothers has been growing steadily"
+    ],
+    "answer": "C"
+   },
+   {
+    "no": 22,
+    "section": "C",
+    "options": [
+     "Add to indoor toxic pollutants.",
+     "Absorb poisonous chemicals.",
+     "Beautify the home environment.",
+     "Soak up surrounding moisture."
+    ],
+    "answer": "B"
+   },
+   {
+    "no": 23,
+    "section": "C",
+    "options": [
+     "NASA did experiments in sealed containers resembling the super-insulated offices of 1970s.",
+     "It was based on experiments under conditions unlike those in most homes or offices.",
+     "NASA conducted tests in outer space whose environment is different from ours",
+     "It drew its conclusion without any contrastive data from other experiments."
+    ],
+    "answer": "B"
+   },
+   {
+    "no": 24,
+    "section": "C",
+    "options": [
+     "Natural ventilation proves much more efficient for cleaning the air than house plants",
+     "Houseplants disperse chemical compounds more quickly with people moving around.",
+     "Natural ventilation turns out to be most effective with doors and windows wide open",
+     "Houseplants in a normal environment rarely have any adverse impact on the air."
+    ],
+    "answer": "A"
+   },
+   {
+    "no": 25,
+    "section": "C",
+    "options": [
+     "The root cause for misinterpretations of scientific findings",
+     "The difficulty in understanding what's actually happening.",
+     "The steps to be taken in arriving at any conclusion with certainty.",
+     "The necessity of continually re-examining and challenging findings. Part III"
+    ],
+    "answer": "D"
+   }
+  ]
+ },
+ "reading": {
+  "banked_cloze": {
+   "passage": "The Sun Is Also a Star is a truly lovely story of love, romance, fate, and destiny. Natasha is a Jamaican-born immigrant living _____26___ in America, not by choice exactly. Her parents brought her over and created the situation she _____27___ to be out of. Daniel is an American born of Korean immigrants. He believes in true love, fate, and all that other nonsense that Natasha _____28___ through scientific reasoning. Daniel and Natasha meet by _____29___ on the streets of New York on the day that she is to be _____30___ . She doesn't tell him that but does allow him to keep her company while he tries to get her to fall in love with him over the course of the day. Natasha is me. I found her so similar to myself. She's scientifically-minded, practical, somewhat cynical, and always _____31___.Her obsession with the universe through a scientific lens is infectious and I _____32___ Daniel seeing that too Daniel is charming and passionate and has a way with words that even _____33___ Natasha's tough outer shell. By the end of the book I fell in love with both of them. I used to find romance stories to always be cheap or laughable. I think now I can see the value in escaping into a story of pure optimism. I got _____34___ in The Sun Is Also a Star and finished it cover to cover in a weekend. I couldn't wait to get to what I hoped would be a happy ending. It's nice every once in a while to give in to magic. It doesn't have to be a hard fantasy novel with actual spells, it can be the magic found between two people who just have that special something. That _____35___ that causes them to react and spark when they're near each other",
+   "word_bank": [
+    {
+     "key": "A",
+     "word": "adore"
+    },
+    {
+     "key": "B",
+     "word": "appraise"
+    },
+    {
+     "key": "C",
+     "word": "assaults"
+    },
+    {
+     "key": "D",
+     "word": "chemistry"
+    },
+    {
+     "key": "E",
+     "word": "coincidence"
+    },
+    {
+     "key": "F",
+     "word": "cracks"
+    },
+    {
+     "key": "G",
+     "word": "deported"
+    },
+    {
+     "key": "H",
+     "word": "dismisses"
+    },
+    {
+     "key": "I",
+     "word": "illegally"
+    },
+    {
+     "key": "J",
+     "word": "lost"
+    },
+    {
+     "key": "K",
+     "word": "perpetually"
+    },
+    {
+     "key": "L",
+     "word": "prescribed"
+    },
+    {
+     "key": "M",
+     "word": "shrewd"
+    },
+    {
+     "key": "N",
+     "word": "skeptical"
+    },
+    {
+     "key": "O",
+     "word": "strives"
+    }
+   ],
+   "answers": {
+    "26": "I",
+    "27": "O",
+    "28": "H",
+    "29": "E",
+    "30": "G",
+    "31": "N",
+    "32": "A",
+    "33": "F",
+    "34": "J",
+    "35": "D"
    }
   },
-  {
-   "n": 2,
-   "section": "A",
-   "stem": "",
-   "options": {
-    "A": "Eating any blended food.",
-    "B": "Buying a blender herself.",
-    "C": "Using machines to do her cooking.",
-    "D": "Making soups and juices for herself."
-   }
+  "paragraph_matching": {
+   "paragraphs": [
+    {
+     "label": "A",
+     "text": "According to recent research, behavioral change involves physical changes in the brain. In the past decade, researchers have shown that when it comes to the duration of making a new behavior a deep-rooted habit there is not a simple answer. Even for the most productive and disciplined among us, undoing something that has become an automatic part of who we are takes more than an overnight effort. Once we've successfully made that change, we then have to make other adjustments to our lives to ensure that we continue to maintain it, which is often a whole other challenge in itself."
+    },
+    {
+     "label": "B",
+     "text": "At its core, success in changing and maintaining a behavior rarely occurs without the introduction of some sort of system. When there isn't the right framework in place, we face a greater likelihood of derailing our hard-earned progress. To ensure success in changing and maintaining a behavior, we should stay away from some detrimental habits"
+    },
+    {
+     "label": "C",
+     "text": "The first one to avoid is relying on willpower. Think about the last time you vowed to resist a temptation. Perhaps you didn't want to check your phone every 15 minutes, or you were determined not to reach for a chocolate bar at 3 p.m. Think about how difficult it must have been not to glance at your phone when it was within reach, or not to walk to the vending machine when your afternoon slump hit."
+    },
+    {
+     "label": "D",
+     "text": "The research on whether we have finite or infinite willpower is inconclusive, but experts do generally agree that you can't change and sustain a habit if you rely on your willpower alone. The old military saying \"You never rise to the occasion, you only sink to the level of training\" also applies to behavior change. The idea is simple—you repeat something so many times that it becomes automatic."
+    },
+    {
+     "label": "E",
+     "text": "Think about what else you can change about your surrounding that makes it easier for you to perform this change on a daily basis. This is called your \"cue\". Basically, it's a trigger to perform that particular habit. If you don't want to reach for a sugary treat at 3 p.m., have a box of herbal tea ready at your desk. When 3 p.m. comes around, that's your cue to pour yourself a cup of hot water and drink that tea, instead of walking to the vending machine."
+    },
+    {
+     "label": "F",
+     "text": "The second one to avoid is focusing on negative goals. Sometimes, it's not your process that lets you down, but the habit that you want to change in the first place. For starters, not eating chocolate to beat your afternoon slump is a harder goal than swapping chocolate for herbal tea when you reach the designated time. Your brain wants to find routines that have succeeded in the past and allow you to repeat those actions again in the future without having to think about them explicitly. However, this habit-learning system isn't so effective when it comes to learning not to do something. That's why rather than giving up something, think about introducing something in its place. Focus on actions you are going to take that will ultimately conflict with the behaviors you want to stop. When your attention is on doing something new, you give your habit system a chance to operate."
+    },
+    {
+     "label": "G",
+     "text": "The third one to avoid is using the same strategies in different circumstances. Because we are creatures of habit, it's natural to assume that when we do manage to adopt and sustain a desirable behavior, that same strategy will work when we want to make another behavior change. But that's not always the case. Sometimes, the system that got you to change one behavior might not work for another."
+    },
+    {
+     "label": "H",
+     "text": "Sometimes we become accustomed to relying on our guts when it comes to decision-making. This serves us well in certain situations, but can hinder us in others especially when we need to consider metrics and data, rather than letting our instinct override everything. For example, if you want to stop checking your email first thing in the morning, you might decide to substitute another activity in its place. But if you want to stop indulging in video games, simply deciding you will go for a run might not be as effective. You might need to introduce another reinforcement, such as meeting a friend and booking an exercise class together"
+    },
+    {
+     "label": "I",
+     "text": "The fourth one to avoid is not forgiving ourselves for slipping up. Of course, even the best-laid plans fail sometimes. You might have stuck to your screen-free nighttime routine for five days, and then a big project landed on your desk and you found yourself in bed with your laptop before you went to sleep. Or you prepared meals on Sunday and stuck to eating healthy dinners at home, but by Friday you found yourself so exhausted and opted to order greasy takeout. Life happens and even if your behavior change is small, every single day can prove pretty inflexible, and at some point your luck may run out, even if just for a day. The perfectionist in you might be screaming to abandon your goals altogether, but try to see it in the bigger picture. Just because you might have temporarily strayed off course doesn't mean you can't start afresh the next day."
+    },
+    {
+     "label": "J",
+     "text": "The final one to avoid is discounting small progress. There's a habit that many perfectionists tend to fall into when they try to establish a behavior change. They focus too much on the big goal and don't take the time to celebrate the small progress they make in the process. Your brain responds to rewards. The basal ganglia, the brain region linked to our performance of habits, is most active at the beginning of a behavior, when the habit is cued, and at the end, when it's rewarded. Say your goal is to run five miles three times a week, and this week you ran one mile on Monday, Wednesday, and Friday. Rather than focusing on how far you've gone toward your goal, think about how you can reward yourself for the progress you've made. It doesn't have to be big or expensive; it can be something as simple as making your favorite fruit juice after your run. Whatever your reward, it has to be more than just the activity itself to get you going."
+    },
+    {
+     "label": "K",
+     "text": "Initiating a new behavior usually seems like the hardest part of the process of change. However, people often fail to adequately prepare for maintaining it. One of the reasons for this is because we mistakenly believe the strategies we used to initiate the change will be equally effective in helping us continue the change. But they won't. Where changing a strongly deep-rooted habit requires changing our belief about that habit that penetrates deeply into our lives, continually manifesting that wisdom requires that we maintain a positive outlook. If our mood is low, the wisdom to behave differently seems to disappear and we go back to eating more and exercising less. The key, then, to maintaining new behaviors is to be happy! Which is why it's so hard to maintain new behaviors."
+    },
+    {
+     "label": "L",
+     "text": "Remember, overcoming the behavioral inertia that prevents us from implementing new changes, like eating a healthy diet or exercising, can benefit us in the long run and can improve our physical and mental health. No one was born with habits. They were all learned, and can all, therefore, be unlearned. The question is: how badly do you really want to change?"
+    }
+   ],
+   "questions": [
+    {
+     "no": 36,
+     "statement": "There is general consensus among experts that willpower alone cannot guarantee one's success in changing and maintaining a habit.",
+     "answer": "D"
+    },
+    {
+     "no": 37,
+     "statement": "One need not abandon their goals completely just because they missed their target temporarily; they can start anew.",
+     "answer": "I"
+    },
+    {
+     "no": 38,
+     "statement": "Research shows it is quite another challenge to maintain a behavioral change after you have initiated it.",
+     "answer": "A"
+    },
+    {
+     "no": 39,
+     "statement": "It is wrong to assume the strategies we use to start a change of behavior will work equally well in helping maintain it.",
+     "answer": "K"
+    },
+    {
+     "no": 40,
+     "statement": "Sometimes, it may not be successful to simply substitute one activity with another to effect a change of habit; you may need extra reinforcement",
+     "answer": "H"
+    },
+    {
+     "no": 41,
+     "statement": "One should introduce something new to replace an old habit instead of simply kicking it",
+     "answer": "F"
+    },
+    {
+     "no": 42,
+     "statement": "Perfectionists focus too much on their big target and neglect celebrating the small gains they make in the process.",
+     "answer": "J"
+    },
+    {
+     "no": 43,
+     "statement": "It is of great benefit to us in the long term to conquer the inertia that stops us from making behavioral changes.",
+     "answer": "L"
+    },
+    {
+     "no": 44,
+     "statement": "The strategy that successfully changed one of your behaviors may not work for some other behavior of yours.",
+     "answer": "G"
+    },
+    {
+     "no": 45,
+     "statement": "Without a happy mood, it seems that our wisdom to adopt a different behavior vanishes",
+     "answer": "K"
+    }
+   ]
   },
-  {
-   "n": 3,
-   "section": "A",
-   "stem": "",
-   "options": {
-    "A": "Cooking every meal creatively in the kitchen",
-    "B": "Paying due attention to his personal hygiene.",
-    "C": "Eating breakfast punctually every morning.",
-    "D": "Making his own fresh fruit juice regularly"
-   }
-  },
-  {
-   "n": 4,
-   "section": "A",
-   "stem": "",
-   "options": {
-    "A": "One-tenth of it is sugar",
-    "B": "It looks healthy and attractive.",
-    "C": "One's fancy may be tickled by it.",
-    "D": "It contains an assortment of nutrients."
-   }
-  },
-  {
-   "n": 5,
-   "section": "A",
-   "stem": "",
-   "options": {
-    "A": "How he has made himself popular as the mayor of Berkton",
-    "B": "How the residents will turn Berkton into a tourist attraction.",
-    "C": "How charming he himself considers the village of Berkton to be.",
-    "D": "How he has led people of Berkton to change the village radically."
-   }
-  },
-  {
-   "n": 6,
-   "section": "A",
-   "stem": "",
-   "options": {
-    "A": "It was developed only to a limited extent",
-    "B": "It was totally isolated as a sleepy village.",
-    "C": "It was relatively unknown to the outside",
-    "D": "It was endowed with rare natural resources."
-   }
-  },
-  {
-   "n": 7,
-   "section": "A",
-   "stem": "",
-   "options": {
-    "A": "The people in Berkton were in a harmonious atmosphere",
-    "B": "The majority of residents lived in harmony with their neighbors",
-    "C": "The majority of residents enjoyed cosy housing conditions",
-    "D": "AII the houses in Berkton looked aesthetically similar."
-   }
-  },
-  {
-   "n": 8,
-   "section": "A",
-   "stem": "",
-   "options": {
-    "A": "They have helped boost the local economy.",
-    "B": "They have made the residents unusually proud.",
-    "C": "They have contributed considerably to its popularity.",
-    "D": "They have brought happiness to everyone in the village."
-   }
-  },
-  {
-   "n": 9,
-   "section": "B",
-   "stem": "",
-   "options": {
-    "A": "They have created the smallest remote-controlled walking robot in the world.",
-    "B": "They are going to publish their research findings in the journal Science Robotics.",
-    "C": "They are the first to build a robot that can bend, crawl, walk, turn and even jump.",
-    "D": "They are engaged in research on a remote-controlled robot which uses special power."
-   }
-  },
-  {
-   "n": 10,
-   "section": "B",
-   "stem": "",
-   "options": {
-    "A": "It changes its shape by complex hardware",
-    "B": "It is operated by a special type of tiny motor",
-    "C": "It moves from one place to another by memory",
-    "D": "It is powered by the elastic property of its body."
-   }
-  },
-  {
-   "n": 11,
-   "section": "B",
-   "stem": "",
-   "options": {
-    "A": "Replace humans in exploratory tasks",
-    "B": "Perform tasks in tightly confined spaces.",
-    "C": "Explore the structure of clogged arteries.",
-    "D": "Assist surgeons in highly complex surgery"
-   }
-  },
-  {
-   "n": 12,
-   "section": "B",
-   "stem": "",
-   "options": {
-    "A": "She threw up in the bathroom.",
-    "B": "She slept during the entire ride.",
-    "C": "She dozed off for a few minutes.",
-    "D": "She boasted of her marathon race."
-   }
-  },
-  {
-   "n": 13,
-   "section": "B",
-   "stem": "",
-   "options": {
-    "A": "They are mostly immune to cognitive impairment.",
-    "B": "They can sleep soundly during a rough ride at sea.",
-    "C": "They are genetically determined to need less sleep",
-    "D": "They constitute about 13 percent of the population."
-   }
-  },
-  {
-   "n": 14,
-   "section": "B",
-   "stem": "",
-   "options": {
-    "A": "Whether there is a way to reach elite status.",
-    "B": "Whether it is possible to modify one's genes.",
-    "C": "Whether having a baby impacts one's passion.",
-    "D": "Whether one can train themselves to sleep less."
-   }
-  },
-  {
-   "n": 15,
-   "section": "B",
-   "stem": "",
-   "options": {
-    "A": "It is in fact quite possible to nurture a passion for sleep.",
-    "B": "Babies can severely disrupt their parents' sleep patterns",
-    "C": "Being forced to rise early differs from being an early bird.",
-    "D": "New parents are forced to jump out of bed at the crack of dawn"
-   }
-  },
-  {
-   "n": 16,
-   "section": "C",
-   "stem": "",
-   "options": {
-    "A": "We have poor awareness of how many controversial issues are being debated.",
-    "B": "No one knows better than yourself what you are thinking about at the moment.",
-    "C": "No one can change your opinions more than those who speak in a convincing tone.",
-    "D": "We are likely to underestimate how much we can be swayed by a convincing article."
-   }
-  },
-  {
-   "n": 17,
-   "section": "C",
-   "stem": "",
-   "options": {
-    "A": "Their belief about physical punishment changed",
-    "B": "Their memory pushed them toward a current belief.",
-    "C": "The memory of their initial belief came back to them.",
-    "D": "Their experiences of physical punishment haunted them"
-   }
-  },
-  {
-   "n": 18,
-   "section": "C",
-   "stem": "",
-   "options": {
-    "A": "They apparently have little to do with moderate beliefs",
-    "B": "They don't reflect the changes of view on physical punishment",
-    "C": "They may not apply to changes to extreme or deeply held beliefs.",
-    "D": "They are unlikely to alter people's position without more evidence"
-   }
-  },
-  {
-   "n": 19,
-   "section": "C",
-   "stem": "",
-   "options": {
-    "A": "American moms have been increasingly inclined to live alone.",
-    "B": "The American population has been on the rise in the past 25 years",
-    "C": "American motherhood has actually been on the decline.",
-    "D": "The fertility rates in America have in fact been falling sharply."
-   }
-  },
-  {
-   "n": 20,
-   "section": "C",
-   "stem": "",
-   "options": {
-    "A": "More new mothers tend to take greater care of their children",
-    "B": "More new mothers are economically able to raise children.",
-    "C": "A larger proportion of women take pride in their children.",
-    "D": "A larger proportion of women really enjoy motherhood."
-   }
-  },
-  {
-   "n": 21,
-   "section": "C",
-   "stem": "",
-   "options": {
-    "A": "The meaning of motherhood has changed considerably.",
-    "B": "More and more mothers go shopping to treat themselves.",
-    "C": "More mothers have adult children celebrating the holiday.",
-    "D": "The number of American mothers has been growing steadily"
-   }
-  },
-  {
-   "n": 22,
-   "section": "C",
-   "stem": "",
-   "options": {
-    "A": "Add to indoor toxic pollutants.",
-    "B": "Absorb poisonous chemicals.",
-    "C": "Beautify the home environment.",
-    "D": "Soak up surrounding moisture."
-   }
-  },
-  {
-   "n": 23,
-   "section": "C",
-   "stem": "",
-   "options": {
-    "A": "NASA did experiments in sealed containers resembling the super-insulated offices of 1970s.",
-    "B": "It was based on experiments under conditions unlike those in most homes or offices.",
-    "C": "NASA conducted tests in outer space whose environment is different from ours",
-    "D": "It drew its conclusion without any contrastive data from other experiments."
-   }
-  },
-  {
-   "n": 24,
-   "section": "C",
-   "stem": "",
-   "options": {
-    "A": "Natural ventilation proves much more efficient for cleaning the air than house plants",
-    "B": "Houseplants disperse chemical compounds more quickly with people moving around.",
-    "C": "Natural ventilation turns out to be most effective with doors and windows wide open",
-    "D": "Houseplants in a normal environment rarely have any adverse impact on the air."
-   }
-  },
-  {
-   "n": 25,
-   "section": "C",
-   "stem": "",
-   "options": {
-    "A": "The root cause for misinterpretations of scientific findings",
-    "B": "The difficulty in understanding what's actually happening.",
-    "C": "The steps to be taken in arriving at any conclusion with certainty.",
-    "D": "The necessity of continually re-examining and challenging findings."
-   }
+  "careful_reading": {
+   "passages": [
+    {
+     "id": 1,
+     "text": "The \"American Dream\" promises that in the Land of Opportunity, any individual can climb the economic ladder and prosper through hard work and ambition alone. And yet. young Americans today are struggling to earn more than their parents did at the same age, and upward mobility in the US actually compares unfavourably to that of other industrialised nations. So why does the idea of the American Dream persist? A new study in the American Journal of Political Science identifies one factor that has been overlooked: the influence of reality TV. Reality shows have come to dominate US television over the past 20 years, notes Eunji Kim from Vanderbilt University. And the overwhelming majority of these have a \"rags-to-riches\" storyline: they feature ordinary Americans who work hard to achieve great economic success. And while these programmes are regularly among the most-watched shows, news broadcasts—which paint a more realistic view of the economic hardship faced by millions of Americans—get a much smaller proportion of the viewership Rags-to-riches stories are ubiquitous (无处不在的) on TV—but does watching these programmes actually convince people that economic mobility is easily attainable? To find out, Kim's team had participants watch a 5-minute clip from a reality show with a rags-to-riches storyline. Control participants watched a clip from a reality show that didn't have a rags- to-riches story. After watching the shows, participants rated how much they agreed with four statements relating to the American Dream The results showed that those who'd watched a rags-to-riches clip did indeed have a significantly greater belief in the American Dream. Interestingly, when participants were separated by party affiliation, this effect was significant among Republicans but not Democrats, suggesting that the kind of messages implicit in these TV shows may play into people's existing socioeconomic beliefs. Kim also conducted a survey of 3,000 US residents. They also rated the extent to which they believed success in life is related to various internal factors (such as ambition) and external factors (such as family wealth). Finally, they read a list of TV programmes and indicated which they regularly watched. Participants who were heavy viewers of rags-to-riches programmes or frequent viewers had a stronger belief in the American Dream than those who never watched such shows. Kim concludes that \"rags-to-riches entertainment media are an important cultural force that promotes and perpetuates beliefs in upward mobility\". And here's the problem: if people mistakenly believe that hard work is all that is needed for individuals to make a better life for themselves, they may be less supportive of policies that could actually combat inequality. \"In this era of choice, entertainment media are what captures hearts and minds,\" Kim writes. \"Its political consequences are anything but trivial\".",
+     "questions": [
+      {
+       "no": 46,
+       "stem": "What do we learn from the passage about young Americans of today?",
+       "options": [
+        "They have greater ambitions than their parents.",
+        "They find it difficult to achieve upward mobility.",
+        "They have overtaken their parents in terms of earnings",
+        "They envy the opportunities in other industrialised nations"
+       ],
+       "answer": "B"
+      },
+      {
+       "no": 47,
+       "stem": "What does Kim's team find about reality TV shows in America?",
+       "options": [
+        "They reinterpret the essence of the popular rags-to-riches culture.",
+        "They urge people to achieve economic success through hard work.",
+        "They help strengthen people's conviction in the American Dream.",
+        "They feature ordinary Americans striving for social recognition"
+       ],
+       "answer": "C"
+      },
+      {
+       "no": 48,
+       "stem": "What does the author say about news broadcasts in America?",
+       "options": [
+        "They attract far fewer viewers than reality TV.",
+        "They are bent on reporting the dark side of life.",
+        "They stand in striking contrast with reality TV.",
+        "They focus on Americans' economic hardships."
+       ],
+       "answer": "A"
+      },
+      {
+       "no": 49,
+       "stem": "What can we infer from the passage about Republicans in general?",
+       "options": [
+        "They believe strongly in the American Dream.",
+        "They strive to climb the socio-economic ladder",
+        "They have a very strong affiliation with their party.",
+        "They tend to watch more rags-to-riches TV shows."
+       ],
+       "answer": "A"
+      },
+      {
+       "no": 50,
+       "stem": "What is stated about people who believe in upward mobility?",
+       "options": [
+        "They are likely to blame the government for their plight.",
+        "They regard political consequences as anything but trivial.",
+        "They respect individuals striving to climb the social ladder",
+        "They are less likely to approve of policies to fight inequality."
+       ],
+       "answer": "D"
+      }
+     ]
+    },
+    {
+     "id": 2,
+     "text": "When someone asks us 'what do you do?' we nearly always reply with our occupation. Work, for many of us, is much more than a job. It is the defining aspect of our identity. For many of us it is through our job that we can define ourselves. \"Without my job I don't know who I am,\" is a sentence that has been uttered on more than a handful of occasions from my office chair. Indeed, it can be one of the most challenging aspects I work on with clients who have lost or been forced into changing their jobs. This loss provokes an identity crisis much greater than the loss of the job itself. One of the things I have come to understand, however, is that our identity is much more complex than we recognise at first glance. If we take the time to reflect we might recognise that as well as our work we can also identify as a friend, a spouse, a son or daughter, a parent, a member of a sports team or religious community. We may recognise that we feel and act differently in these roles and relationships than we do at work. The passive daughter becomes an assertive leader at work. Furthermore, our identities at work are not static. They change over time. I myself have been a shop assistant, a waitress, a student, a graduate, and a clinical psychologist. At each stage my ability to adapt to and develop my career identity has been crucial to my wellbeing. Whilst we like to eliminate uncertainty in our lives at some level we have to manage uncertainty, especially in today's volatile and ever-shifting job market. How we see ourselves is central to the issue of our identity. When we tell ourselves \"I'm good at starting projects but not so great at seeing them through.\" it can become part of our belief system. But if you have the unfortunate experience of an enforced job change you will need to examine those beliefs to see how grounded in reality they are. You will be required to ask yourself how helpful these beliefs are and consider personal change We can change our beliefs, behaviours and emotional experience at any time through experimentation, practice and conscious self-discipline. In an age where career progression may lead us into new sectors it is ever more important to challenge our sense of self and explore whether you can create a new experience of your identity by changing the beliefs you hold about yourself in order to expand your career options. Ultimately it is you who define who you are. You are only your job if you let it be so.",
+     "questions": [
+      {
+       "no": 51,
+       "stem": "What do we learn from the passage about one's loss of a job?",
+       "options": [
+        "It compels them to visit a clinical psychologist.",
+        "It offers them a chance to play different roles.",
+        "It renders them puzzled about who they are.",
+        "It forces them to redefine their life's goals."
+       ],
+       "answer": "C"
+      },
+      {
+       "no": 52,
+       "stem": "What has the author come to understand about our identity?",
+       "options": [
+        "It is crucial to our emotional wellbeing.",
+        "It plays a big role in many facets of life",
+        "It reflects our changing status in society.",
+        "It is more complicated than it appears"
+       ],
+       "answer": "D"
+      },
+      {
+       "no": 53,
+       "stem": "What does the passage say about our identities at work?",
+       "options": [
+        "They are essential to our self-esteem",
+        "They evolve with the passage of time.",
+        "They overrule all other self-perceptions.",
+        "They are key to understanding ourselves."
+       ],
+       "answer": "B"
+      },
+      {
+       "no": 54,
+       "stem": "What do we have to do in today's ever-changing job market?",
+       "options": [
+        "Strive to develop our social identity.",
+        "Prepare for different career paths.",
+        "Try to be assertive at all times.",
+        "Learn to manage uncertainty."
+       ],
+       "answer": "D"
+      },
+      {
+       "no": 55,
+       "stem": "What should we do to expand our career options?",
+       "options": [
+        "Alter our perceptions of ourselves.",
+        "Compare various job opportunities.",
+        "Look into newly emerging sectors",
+        "Exercise self-discipline consciously. Part IV"
+       ],
+       "answer": "A"
+      }
+     ]
+    }
+   ]
   }
- ],
- "bad": [],
- "answers": {
+ },
+ "translation": {
+  "source_zh": "中国盛产竹子，是最早开发利用竹资源的国家。竹子在中国分布广泛，品种丰富。竹子实用性强，用于生产和生活的许多方面，如筷子、桌椅的制作和桥梁、房屋的建造。中国人爱竹，自古以来就有无数文人以竹为主题，创作了绚丽多彩的文学和绘画作品。竹子主干(stem)笔直，象征正直的品格。竹子具有强大的生命力和适应能力，无论环境多么恶劣，都能够顽强生存，因而寓意坚韧不拔的精神。几千年来，竹子一直被视为中华民族品格的象征。"
+ },
+ "writing": {
+  "prompt": "(30 minutes) Directions: For this part, you are allowed 30 minutes to write an essay that begins with the sentence \"Nowadays more and more college students have come to realize social practice and academic learning are equally important.\" You can make comments, cite examples or use your personal experiences to develop your essay. You should write at least 150 words but no more than 200 words. You should copy the sentence given in quotes at the beginning of your essay. Part II",
+  "opening_sentence": "Nowadays more and more college students have come to realize social practice and academic learning are equally important.",
+  "min_words": 150,
+  "max_words": 200
+ },
+ "keys": {
   "1": "A",
   "2": "B",
-  "3": "A",
+  "3": "D",
+  "4": "A",
   "5": "D",
   "6": "C",
   "7": "D",
@@ -290,9 +616,11 @@
   "9": "A",
   "10": "D",
   "11": "B",
+  "12": "B",
   "13": "C",
   "14": "D",
   "15": "C",
+  "16": "D",
   "17": "A",
   "18": "C",
   "19": "C",
@@ -301,7 +629,36 @@
   "22": "B",
   "23": "B",
   "24": "A",
-  "25": "D"
- },
- "answersFrom": "ocr-ans-pdf"
+  "25": "D",
+  "26": "I",
+  "27": "O",
+  "28": "H",
+  "29": "E",
+  "30": "G",
+  "31": "N",
+  "32": "A",
+  "33": "F",
+  "34": "J",
+  "35": "D",
+  "36": "D",
+  "37": "I",
+  "38": "A",
+  "39": "K",
+  "40": "H",
+  "41": "F",
+  "42": "J",
+  "43": "L",
+  "44": "G",
+  "45": "K",
+  "46": "B",
+  "47": "C",
+  "48": "A",
+  "49": "A",
+  "50": "D",
+  "51": "C",
+  "52": "D",
+  "53": "B",
+  "54": "D",
+  "55": "A"
+ }
 }

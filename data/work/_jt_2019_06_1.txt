@@ -1,0 +1,398 @@
+--- 0 {'s': 1.84, 'e': 11.22, 'spk': ''}
+EN: College English Test, Ban 6, Part 2, Listening Comprehension, Section A, Directions.
+--- 1 {'s': 12.04, 'e': 38.88, 'spk': ''}
+EN: In this section, you will hear two long conversations. At the end of each conversation, you will hear four questions. Both the conversation and the questions will be spoken only once. After you hear a question, you must choose the best answer from the four choices marked marked A, B, C, and Then marked the corresponding letter on answer sheet one with a single line through the center.
+--- 2 {'s': 40.29, 'e': 41.42, 'spk': ''}
+EN: Conversation one.
+--- 3 {'s': 42.11, 'e': 42.7, 'spk': ''}
+EN: Hi.
+--- 4 {'s': 42.85, 'e': 43.92, 'spk': ''}
+EN: My name's Kathy.
+--- 5 {'s': 44.15, 'e': 45.11, 'spk': ''}
+EN: Nice to meet you.
+--- 6 {'s': 45.45, 'e': 47.15, 'spk': ''}
+EN: Nice to meet you too, Kathy.
+--- 7 {'s': 47.59, 'e': 48.42, 'spk': ''}
+EN: My name's John.
+--- 8 {'s': 49.03, 'e': 51.15, 'spk': ''}
+EN: I'm a university friend of the bride.
+--- 9 {'s': 51.79, 'e': 52.62, 'spk': ''}
+EN: What about you?
+--- 10 {'s': 53.11, 'e': 54.47, 'spk': ''}
+EN: Who do you know at this party?
+--- 11 {'s': 54.93, 'e': 56.41, 'spk': ''}
+EN: I'm a colleague of Brenda.
+--- 12 {'s': 56.81, 'e': 59.83, 'spk': ''}
+EN: I was a little surprised to be invited, to be honest.
+--- 13 {'s': 60.07, 'e': 65.46, 'spk': ''}
+EN: We've only been working together the last six months, but we quickly became good friends.
+--- 14 {'s': 65.83, 'e': 69.49, 'spk': ''}
+EN: We just wrapped up a project with a difficult client last week.
+--- 15 {'s': 70.13, 'e': 75.03, 'spk': ''}
+EN: I bet Brenda is glad it's done with, and she can focus on wedding preparations.
+--- 16 {'s': 75.35, 'e': 78.7, 'spk': ''}
+EN: Oh yes, so you're Cathy from the office.
+--- 17 {'s': 79.03, 'e': 82.16, 'spk': ''}
+EN: Actually, I've heard a lot about you and that project.
+--- 18 {'s': 82.69, 'e': 85.11, 'spk': ''}
+EN: The client sounded like a real nightmare.
+--- 19 {'s': 85.11, 'e': 86.47, 'spk': ''}
+EN: Oh, he was.
+--- 20 {'s': 87.01, 'e': 90.76, 'spk': ''}
+EN: I mean, we deal with all kinds of people on a regular basis.
+--- 21 {'s': 91.03, 'e': 92.14, 'spk': ''}
+EN: It's part of the job.
+--- 22 {'s': 92.53, 'e': 94.61, 'spk': ''}
+EN: But he was especially particular.
+--- 23 {'s': 95.13, 'e': 96.03, 'spk': ''}
+EN: Enough about that.
+--- 24 {'s': 96.27, 'e': 97.86, 'spk': ''}
+EN: What line of work are you in?
+--- 25 {'s': 98.13, 'e': 101.85, 'spk': ''}
+EN: Well, right out of college, I worked in advertising for a while.
+--- 26 {'s': 102.51, 'e': 106.85, 'spk': ''}
+EN: Recently, though, I turned my photography hobby into a small business.
+--- 27 {'s': 107.31, 'e': 111.33, 'spk': ''}
+EN: I'll actually be taking photos during the big event as a wedding gift.
+--- 28 {'s': 111.33, 'e': 114.78, 'spk': ''}
+EN: That sounds wonderful and very thoughtful of you.
+--- 29 {'s': 115.15, 'e': 120.36, 'spk': ''}
+EN: I bake, just as a hobby, but Brenda has asked me to do the cake for the wedding.
+--- 30 {'s': 120.81, 'e': 125.09, 'spk': ''}
+EN: I was a bit nervous saying yes, because I'm far from a professional.
+--- 31 {'s': 125.39, 'e': 128.03, 'spk': ''}
+EN: Did you bake the cookies here at the party tonight?
+--- 32 {'s': 128.25, 'e': 130.79, 'spk': ''}
+EN: Yes, I got the idea from a magazine.
+--- 33 {'s': 130.95, 'e': 132.22, 'spk': ''}
+EN: They're delicious!
+--- 34 {'s': 132.49, 'e': 134.16, 'spk': ''}
+EN: You've got nothing to worry about.
+--- 35 {'s': 134.43, 'e': 135.38, 'spk': ''}
+EN: You're a natural.
+--- 36 {'s': 135.63, 'e': 136.71, 'spk': ''}
+EN: You really think so?
+--- 37 {'s': 136.61, 'e': 141.33, 'spk': ''}
+EN: If you hadn't told me that, I would have guessed they were baked by the restaurant.
+--- 38 {'s': 141.87, 'e': 146.79, 'spk': ''}
+EN: You know, with your event planning experience, you could very well open your own shop.
+--- 39 {'s': 147.85, 'e': 149.59, 'spk': ''}
+EN: One step at a time.
+--- 40 {'s': 149.83, 'e': 152.79, 'spk': ''}
+EN: First, I'll see how baking the wedding cake goes.
+--- 41 {'s': 153.25, 'e': 156.82, 'spk': ''}
+EN: If it's not a disaster, maybe I'll give it some more thought.
+--- 42 {'s': 157.85, 'e': 162.38, 'spk': ''}
+EN: Questions one to four are based on the conversation you have just heard.
+--- 43 {'s': 163.57, 'e': 168.37, 'spk': ''}
+EN: Question one. What did Kathy and Brenda finish doing last week?
+--- 44 {'s': 181.52, 'e': 185.48, 'spk': ''}
+EN: Question 2. What is John going to do for Brenda?
+--- 45 {'s': 198.56, 'e': 203.43, 'spk': ''}
+EN: Question 3. How did Kathy feel when asked to bake the cake?
+--- 46 {'s': 216.48, 'e': 220.62, 'spk': ''}
+EN: Question 4. What does the man suggest the woman do?
+--- 47 {'s': 233.72, 'e': 235.07, 'spk': ''}
+EN: Conversation 2.
+--- 48 {'s': 236.16, 'e': 241.15, 'spk': ''}
+EN: You're heading for a completely different world now that you're about to graduate from high school.
+--- 49 {'s': 241.1, 'e': 252.18, 'spk': ''}
+EN: I know it's the end of high school, but many of my classmates are going on to the same university and we are still required to study hard, so what's the difference?
+--- 50 {'s': 252.5, 'e': 255.72, 'spk': ''}
+EN: Many aspects are different here at university.
+--- 51 {'s': 256.68, 'e': 262.95, 'spk': ''}
+EN: The most important one is that you have to take more individual responsibility for your actions.
+--- 52 {'s': 263.56, 'e': 268.16, 'spk': ''}
+EN: It's up to your own self -discipline, how much effort you put into study.
+--- 53 {'s': 268.34, 'e': 275.48, 'spk': ''}
+EN: Living in college dormitories, there are no parents to tell you to study harder or stop wasting time.
+--- 54 {'s': 276.23, 'e': 283.96, 'spk': ''}
+EN: Lecturers have hundreds of students, and they're not going to follow you up or question you if you miss their lectures.
+--- 55 {'s': 284.19, 'e': 286.02, 'spk': ''}
+EN: Nobody cares, you mean?
+--- 56 {'s': 286.57, 'e': 289.05, 'spk': ''}
+EN: It's not that nobody is concerned about you.
+--- 57 {'s': 289.51, 'e': 294.59, 'spk': ''}
+EN: It's just that suddenly, at university, you are expected to behave like an adult.
+--- 58 {'s': 294.37, 'e': 302.37, 'spk': ''}
+EN: that means concentrating on the direction of your life in general and your own academic performance specifically.
+--- 59 {'s': 302.69, 'e': 311.54, 'spk': ''}
+EN: For example, well, like you need to manage your daily, weekly and monthly schedules so that you'll study regularly.
+--- 60 {'s': 312.48, 'e': 319.33, 'spk': ''}
+EN: Be sure to attend all classes and leave enough time to finish assignments and prepare prepare well for examinations.
+--- 61 {'s': 319.58, 'e': 322.51, 'spk': ''}
+EN: Okay, and what else is different?
+--- 62 {'s': 322.76, 'e': 328.8, 'spk': ''}
+EN: Well, in college, there are lots of distractions and you need to control yourself.
+--- 63 {'s': 329.43, 'e': 336.34, 'spk': ''}
+EN: You will make interesting friends, but you need only keep the friends who respect your student commitments.
+--- 64 {'s': 336.84, 'e': 347.25, 'spk': ''}
+EN: Also, there are a lot of wonderful clubs, but you shouldn't allocate too much time to club activities unless they're directly related stated to your study.
+--- 65 {'s': 348.36, 'e': 356.98, 'spk': ''}
+EN: It's also your choice if you want to go out at night, but you would be foolish to let that affect your class performance during the day.
+--- 66 {'s': 357.5, 'e': 363.99, 'spk': ''}
+EN: Well, I'm determined to do well at university, and I guess I'm going to have to grow up fast.
+--- 67 {'s': 364.84, 'e': 369.59, 'spk': ''}
+EN: Questions five to eight are based on the conversation you have just heard.
+--- 68 {'s': 370.66, 'e': 377.23, 'spk': ''}
+EN: Question five. What does the man say about college students as compared with high schoolers?
+--- 69 {'s': 377.15, 'e': 395.98, 'spk': ''}
+EN: Question. What are college students expected to do according to the man?
+--- 70 {'s': 409.16, 'e': 415.33, 'spk': ''}
+EN: Question 7. What kind of friends does the man suggest the woman make as a college student?
+--- 71 {'s': 428.55, 'e': 435.77, 'spk': ''}
+EN: Question 8. What kind of club activities should college students engage in according to the man?
+--- 72 {'s': 449.0, 'e': 478.36, 'spk': ''}
+EN: Section Directions. In this section you will hear are two passages. At the end of each passage, you will hear three or four questions. Both the passage and the questions will be spoken only once. After you hear a question, you must choose the best answer from the four choices marked A, B, C, and Then mark the corresponding letter on answer sheet one with a single line through the center.
+--- 73 {'s': 478.95, 'e': 480.65, 'spk': ''}
+EN: passage one.
+--- 74 {'s': 482.14, 'e': 489.19, 'spk': ''}
+EN: Most successful people are unorthodox persons whose minds wonder outside traditional ways of thinking.
+--- 75 {'s': 490.37, 'e': 495.11, 'spk': ''}
+EN: Instead of trying to refine old formulas, they invent new ones.
+--- 76 {'s': 496.33, 'e': 507.22, 'spk': ''}
+EN: When John Claude Killie made the French National Ski Team in the early 1960s, he was prepared to work harder than anyone else to be the the best.
+--- 77 {'s': 508.37, 'e': 515.67, 'spk': ''}
+EN: At the crack of dawn, he would run up the slopes with his skis on, an unbelievably backbreaking activity.
+--- 78 {'s': 516.92, 'e': 519.92, 'spk': ''}
+EN: In the evening he would do weightlifting and running.
+--- 79 {'s': 520.96, 'e': 525.43, 'spk': ''}
+EN: But the other team members were working as hard and long as he was.
+--- 80 {'s': 526.35, 'e': 531.83, 'spk': ''}
+EN: He realized instinctively that simply training harder would never be enough.
+--- 81 {'s': 533.05, 'e': 537.42, 'spk': ''}
+EN: Kelly then began and challenging the basic theories of racing technique.
+--- 82 {'s': 539.11, 'e': 545.49, 'spk': ''}
+EN: Each week he would try something different to see if he could find a better, faster way down the mountain.
+--- 83 {'s': 546.72, 'e': 554.33, 'spk': ''}
+EN: His experiments resulted in a new style that was almost exactly opposite the accepted technique of the time.
+--- 84 {'s': 555.6, 'e': 563.18, 'spk': ''}
+EN: It involved skiing with his legs apart for better balance, and sitting back on the skis when he came to a turn.
+--- 85 {'s': 563.0, 'e': 570.32, 'spk': ''}
+EN: he also used ski poles in an unorthodox way to propel himself as he skied.
+--- 86 {'s': 571.46, 'e': 576.02, 'spk': ''}
+EN: The explosive new style helped cut Kelly's racing time dramatically.
+--- 87 {'s': 577.09, 'e': 583.79, 'spk': ''}
+EN: In 1966 and 1967 he captured virtually every major skiing trophy.
+--- 88 {'s': 584.96, 'e': 592.82, 'spk': ''}
+EN: The next year he won three gold medals in the Winter Olympics a record in ski racing that has never been topped.
+--- 89 {'s': 594.39, 'e': 598.58, 'spk': ''}
+EN: Killy learned an important secret shared by many creative people.
+--- 90 {'s': 599.54, 'e': 602.25, 'spk': ''}
+EN: Innovations don't require genius.
+--- 91 {'s': 602.82, 'e': 606.89, 'spk': ''}
+EN: Just a willingness to question the way things have always been done.
+--- 92 {'s': 608.18, 'e': 612.66, 'spk': ''}
+EN: Questions 9 -11 are based on the passage you have just heard.
+--- 93 {'s': 613.68, 'e': 618.88, 'spk': ''}
+EN: Question 9. What does the speaker say about most successful people?
+--- 94 {'s': 632.0, 'e': 636.89, 'spk': ''}
+EN: Question 10. What does the speaker say about Kylie's experiments?
+--- 95 {'s': 649.85, 'e': 655.55, 'spk': ''}
+EN: Question 11. What is said to be Kylie's biggest honour in his skiing career?
+--- 96 {'s': 668.74, 'e': 669.62, 'spk': ''}
+EN: Passage 2.
+--- 97 {'s': 670.28, 'e': 677.81, 'spk': ''}
+EN: Scientific experiments have demonstrated incredible ways to kill a guinea pig, a small furry animal.
+--- 98 {'s': 678.65, 'e': 683.82, 'spk': ''}
+EN: Emotional upsets generate powerful and deadly toxic substances.
+--- 99 {'s': 684.45, 'e': 694.62, 'spk': ''}
+EN: Blood samples taken from persons experiencing intense fear -eye anger when injected into guinea pigs have killed them in less than two minutes.
+--- 100 {'s': 695.48, 'e': 699.56, 'spk': ''}
+EN: Imagine what these poisonous substances can do to your own body.
+--- 101 {'s': 700.54, 'e': 706.3, 'spk': ''}
+EN: Every thought that you have affects your body chemistry within a split second.
+--- 102 {'s': 706.76, 'e': 714.74, 'spk': ''}
+EN: Remember how you feel when you are speeding leading down the highway, and a big truck suddenly breaks twenty metres in front of you.
+--- 103 {'s': 715.4, 'e': 718.25, 'spk': ''}
+EN: A shockwave shoots through your whole system.
+--- 104 {'s': 718.7, 'e': 721.97, 'spk': ''}
+EN: Your mind produces instant reactions in your body.
+--- 105 {'s': 723.08, 'e': 734.09, 'spk': ''}
+EN: The toxic substances that fear, anger, frustration, and stress produce not only kill guinea pigs, but kill us off in a similar manner.
+--- 106 {'s': 734.76, 'e': 741.59, 'spk': ''}
+EN: It is impossible to be fearful, careful, anxious, irritated and healthy at the same time.
+--- 107 {'s': 742.26, 'e': 744.99, 'spk': ''}
+EN: It is not just difficult, it is impossible.
+--- 108 {'s': 745.52, 'e': 750.24, 'spk': ''}
+EN: Simply put, your body's health is a reflection of your mental health.
+--- 109 {'s': 750.94, 'e': 758.58, 'spk': ''}
+EN: Sickness will often then be a result of unresolved inner conflicts, which in time show up in the body.
+--- 110 {'s': 759.69, 'e': 764.71, 'spk': ''}
+EN: It is also fascinating how our subconscious mind shapes our health.
+--- 111 {'s': 765.51, 'e': 770.14, 'spk': ''}
+EN: Do you recall falling sick on a day when you didn't want to go to school.
+--- 112 {'s': 770.92, 'e': 772.92, 'spk': ''}
+EN: Headaches brought on by fear.
+--- 113 {'s': 773.76, 'e': 783.84, 'spk': ''}
+EN: The mind -body connection is such that if, for example, we want to avoid something, very often our subconscious mind will arrange it.
+--- 114 {'s': 784.78, 'e': 790.72, 'spk': ''}
+EN: Once we recognize that these things happen to us, we are half way to doing something about them.
+--- 115 {'s': 792.65, 'e': 796.57, 'spk': ''}
+EN: Questions 12 to 15 are based on the passage you have just heard.
+--- 116 {'s': 797.93, 'e': 804.34, 'spk': ''}
+EN: Question 12. What happens to guinea pigs when blood samples of angry people are injected into them?
+--- 117 {'s': 817.63, 'e': 822.28, 'spk': ''}
+EN: Question 13. What does the speaker say about every thought you have?
+--- 118 {'s': 835.56, 'e': 839.65, 'spk': ''}
+EN: Question 14. What does the speaker say is impossible?
+--- 119 {'s': 852.91, 'e': 857.49, 'spk': ''}
+EN: Question 15. What does the passage say about our mind and body?
+--- 120 {'s': 870.78, 'e': 899.39, 'spk': ''}
+EN: section C, directions. In this section, you will hear three recordings of lectures or talks, followed by three or four questions. The recordings will be played only once. After you hear a question, you must choose the best answer from the four choices marked A, B, C, and Then, mark the corresponding letter on answer sheet 1 with a single line through the center.
+--- 121 {'s': 900.68, 'e': 916.88, 'spk': ''}
+EN: Recording One Teachers and students alike have experienced the curious paradox that beginners, as a rule, tend to think too little about what they are doing because they think too much about what they are doing.
+--- 122 {'s': 917.91, 'e': 922.56, 'spk': ''}
+EN: Take for example, people who are learning to play basketball or the piano.
+--- 123 {'s': 923.29, 'e': 939.92, 'spk': ''}
+EN: They have to give so much thought and attention to the low -level mechanics of handling the wall, or fingering the keys or reading the music, that they are unable to give any thought to the thing that matters—the game, or the music, respectively.
+--- 124 {'s': 940.55, 'e': 943.23, 'spk': ''}
+EN: With experts, it's just the other way around.
+--- 125 {'s': 943.83, 'e': 955.52, 'spk': ''}
+EN: They're open to the tactical possibilities and the musical challenges precisely because they're freed through skill, from the need to pay attention to the low -level details of how to play.
+--- 126 {'s': 956.38, 'e': 963.32, 'spk': ''}
+EN: Indeed, when the expert pays attention to the mechanics, this is liable to disrupt performance.
+--- 127 {'s': 964.48, 'e': 971.31, 'spk': ''}
+EN: This has led some to say that the expert operates in a zone beyond thought, in a state of flow.
+--- 128 {'s': 972.66, 'e': 973.94, 'spk': ''}
+EN: But this is misleading.
+--- 129 {'s': 974.85, 'e': 977.5, 'spk': ''}
+EN: Expert performance is not beyond thought.
+--- 130 {'s': 978.43, 'e': 988.06, 'spk': ''}
+EN: Smart basketball players or skilled musicians need to pay close attention to the demands hands of high performance, to the challenges to be overcome.
+--- 131 {'s': 989.54, 'e': 998.68, 'spk': ''}
+EN: What they don't need to do, what would be a distraction, is to have to think about where their fingers are or how to control the ball while running.
+--- 132 {'s': 999.92, 'e': 1005.29, 'spk': ''}
+EN: It's not mechanics, but the play itself that absorbs the expert's intelligence.
+--- 133 {'s': 1006.36, 'e': 1013.23, 'spk': ''}
+EN: A nice video, published online last month, sheds light on expertise in the conscious mind.
+--- 134 {'s': 1014.46, 'e': 1018.74, 'spk': ''}
+EN: The video reports a new study using an eye -tracking device.
+--- 135 {'s': 1019.44, 'e': 1034.56, 'spk': ''}
+EN: It turns out that the less skilled pianist spends more time looking at her fingers than does the expert who, in contrast, is more likely to be looking at the sheet music or looking ahead at keys he's not yet playing.
+--- 136 {'s': 1035.71, 'e': 1040.06, 'spk': ''}
+EN: In general, the expert's gaze was calmer and more stable.
+--- 137 {'s': 1041.14, 'e': 1042.98, 'spk': ''}
+EN: This is not a surprising finding.
+--- 138 {'s': 1043.76, 'e': 1052.03, 'spk': ''}
+EN: It supports what we might almost think of as conventional wisdom, but it's remarkable for all that, nonetheless.
+--- 139 {'s': 1052.84, 'e': 1059.54, 'spk': ''}
+EN: The eye -tracker gives expert and learning performers a glimpse into what they do without thinking about it.
+--- 140 {'s': 1060.43, 'e': 1070.9, 'spk': ''}
+EN: The topic of the nature of skill and the differences between beginners and experts experts, has been one of considerable discussion in cognitive science and philosophy.
+--- 141 {'s': 1072.12, 'e': 1076.95, 'spk': ''}
+EN: Questions 16 -18 are based on the recording you have just heard.
+--- 142 {'s': 1078.1, 'e': 1084.7, 'spk': ''}
+EN: Questions 16. What does the speaker say about beginners and expert pianists?
+--- 143 {'s': 1097.79, 'e': 1104.18, 'spk': ''}
+EN: Question 17. What do smart basketball players do, according to the speaker?
+--- 144 {'s': 1103.87, 'e': 1123.42, 'spk': ''}
+EN: Question. What do we learn about the new study published in an online video?
+--- 145 {'s': 1136.51, 'e': 1137.58, 'spk': ''}
+EN: Recording 2.
+--- 146 {'s': 1138.76, 'e': 1147.81, 'spk': ''}
+EN: Every summer, when I top up my selection of summer outfits from the department stores, my eyes would nearly pop out of my head.
+--- 147 {'s': 1148.48, 'e': 1153.5, 'spk': ''}
+EN: I'm overwhelmed with a wide range of different slimming products each year.
+--- 148 {'s': 1154.25, 'e': 1160.23, 'spk': ''}
+EN: And more shockingly, Interestingly, these products are often advocated by very slim models.
+--- 149 {'s': 1160.81, 'e': 1167.78, 'spk': ''}
+EN: Having lived in Asia for almost ten years now, I've seen various dieting tips come and go.
+--- 150 {'s': 1168.17, 'e': 1177.56, 'spk': ''}
+EN: I remember in Japan people heading directly to the fruit section in the supermarket when the banana diet was at its peak.
+--- 151 {'s': 1178.16, 'e': 1187.53, 'spk': ''}
+EN: Then there was the black tea and oolong tea diet, followed by the soybean diet, and the tomato juice diet.
+--- 152 {'s': 1187.88, 'e': 1190.25, 'spk': ''}
+EN: The list goes on and on.
+--- 153 {'s': 1190.96, 'e': 1196.72, 'spk': ''}
+EN: Apart from what people eat, I've also seen many interesting slimming products.
+--- 154 {'s': 1197.12, 'e': 1209.02, 'spk': ''}
+EN: In Hong Kong, I've seen girls wrapping their whole body or both legs up with a special type of slimming tape, which is supposed to help make them thinner.
+--- 155 {'s': 1209.54, 'e': 1215.9, 'spk': ''}
+EN: But it just reminded me of the roasted ham my mother usually puts on the dinner table at Christmas.
+--- 156 {'s': 1216.92, 'e': 1225.8, 'spk': ''}
+EN: Then there were the face -slimming rollers that were said to improve your blood circulation and make your face smaller.
+--- 157 {'s': 1226.8, 'e': 1238.85, 'spk': ''}
+EN: Personally, I do not believe in any of these slimming gadgets, and I think I have a very different perspective when it comes to the definition of what is beautiful.
+--- 158 {'s': 1239.85, 'e': 1253.16, 'spk': ''}
+EN: Asian women prefer to avoid the sun, because being pale or white is considered beautiful, whereas a tanned complexion is considered much more beautiful and sexy in the West.
+--- 159 {'s': 1253.59, 'e': 1260.63, 'spk': ''}
+EN: It is most certainly shaped by a person's culture, as well as how they were raised in their childhood.
+--- 160 {'s': 1261.38, 'e': 1265.8, 'spk': ''}
+EN: As each summer season approaches, there is no escape from from it.
+--- 161 {'s': 1266.56, 'e': 1270.82, 'spk': ''}
+EN: But it's not only women who are affected by this pressure to look good.
+--- 162 {'s': 1271.48, 'e': 1281.96, 'spk': ''}
+EN: Men aspire to be able to show off their six packs, or their V -shaped bags, and there's a growing market of slimming pills aimed at men too.
+--- 163 {'s': 1282.84, 'e': 1294.47, 'spk': ''}
+EN: I think no matter what diets we follow or what slimming products we obsess ourselves with, at the end of the day there's no magic trick to shape up for the summer.
+--- 164 {'s': 1295.12, 'e': 1300.68, 'spk': ''}
+EN: Eat in a balanced way and incorporate the right level of physical activity.
+--- 165 {'s': 1301.28, 'e': 1304.85, 'spk': ''}
+EN: For me, this still seems to be the best plan.
+--- 166 {'s': 1306.04, 'e': 1311.02, 'spk': ''}
+EN: Questions 19 -21 are based on the recording you have just heard.
+--- 167 {'s': 1312.22, 'e': 1318.31, 'spk': ''}
+EN: Question 19. What overwhelms the speaker when she buys her summer outfits each year?
+--- 168 {'s': 1318.23, 'e': 1337.51, 'spk': ''}
+EN: Question. What does the speaker think of girls wrapping their legs up with slimming tape?
+--- 169 {'s': 1351.05, 'e': 1357.03, 'spk': ''}
+EN: Question 21. What does the speaker think affects people's interpretation of beauty?
+--- 170 {'s': 1370.24, 'e': 1371.11, 'spk': ''}
+EN: Recording 3.
+--- 171 {'s': 1372.95, 'e': 1379.67, 'spk': ''}
+EN: Skin may seem like a superficial human attribute, but it's the first thing we notice about anyone we meet.
+--- 172 {'s': 1380.73, 'e': 1393.58, 'spk': ''}
+EN: As a zoologist focusing on the studies of apes and monkeys, I've been studying why humans humans evolved to become the naked ape, and why skin comes in so many different shades around the world.
+--- 173 {'s': 1395.21, 'e': 1408.03, 'spk': ''}
+EN: We can make a very good estimate from the fossil record that humans probably evolved naked skin around a million and a half years ago, and meanwhile they mostly lost their coat of fur.
+--- 174 {'s': 1409.56, 'e': 1418.6, 'spk': ''}
+EN: Today we have a few patches of hair remaining on various parts of our bodies, but compared Compared with apes and monkeys, we have very little.
+--- 175 {'s': 1419.94, 'e': 1427.11, 'spk': ''}
+EN: Basically, we turned our skin darker to serve as a natural sun protector in the place of the hair we lost.
+--- 176 {'s': 1428.12, 'e': 1435.87, 'spk': ''}
+EN: We think we lost this hair because of the need to keep ourselves cool when we were moving around vigorously in a hot environment.
+--- 177 {'s': 1436.49, 'e': 1441.09, 'spk': ''}
+EN: We can't really lose heat by breathing quickly and loudly like dogs.
+--- 178 {'s': 1441.37, 'e': 1443.25, 'spk': ''}
+EN: We have to do it by sweating.
+--- 179 {'s': 1443.79, 'e': 1448.85, 'spk': ''}
+EN: so we evolved the ability to sweat plantifully and lost most of our fur.
+--- 180 {'s': 1450.31, 'e': 1453.71, 'spk': ''}
+EN: Most animals protect themselves from the sun with fur.
+--- 181 {'s': 1454.5, 'e': 1461.1, 'spk': ''}
+EN: What we did in our ancestry was to produce more permanent natural coloring in our skin cells.
+--- 182 {'s': 1461.89, 'e': 1470.85, 'spk': ''}
+EN: This was really an important revolution in human history, because it allowed us to continue to evolve in equatorial environments.
+--- 183 {'s': 1471.72, 'e': 1477.75, 'spk': ''}
+EN: It really made it possible for us to continue along the path toward modern humans in Africa.
+--- 184 {'s': 1479.25, 'e': 1482.91, 'spk': ''}
+EN: For most of human history, we all had dark skin.
+--- 185 {'s': 1483.6, 'e': 1496.5, 'spk': ''}
+EN: What we see today is the product of evolutionary events resulting from the dispersal of a few human populations out of Africa around 60 ,000 to 70 ,000 years ago.
+--- 186 {'s': 1497.82, 'e': 1513.79, 'spk': ''}
+EN: Our species originated around 200 ,000 years ago, and underwent tremendous diversification, culturally, technologically, linguistically, artistically, for 130 ,000 years.
+--- 187 {'s': 1514.74, 'e': 1521.11, 'spk': ''}
+EN: After that, a few small populations left Africa to populate the rest of the world.
+--- 188 {'s': 1522.2, 'e': 1532.66, 'spk': ''}
+EN: These early ancestors of modern Eurasians dispersed into parts of world that have more seasonal sunshine and much lower levels of sun radiation.
+--- 189 {'s': 1534.04, 'e': 1540.61, 'spk': ''}
+EN: It's in these populations that we begin to see real changes in the genetic makeup of natural coloring.
+--- 190 {'s': 1541.68, 'e': 1550.83, 'spk': ''}
+EN: Today, skin color is evolving via new mixtures of people coming together and having children with new mixtures of skin color genes.
+--- 191 {'s': 1551.5, 'e': 1555.46, 'spk': ''}
+EN: We can see this in almost every large city worldwide.
+--- 192 {'s': 1556.4, 'e': 1561.49, 'spk': ''}
+EN: Not only the colouring jeans, but lots of other jeans are getting mixed up too.
+--- 193 {'s': 1562.93, 'e': 1568.19, 'spk': ''}
+EN: Questions 22 -25 are based on the recording you have just heard.
+--- 194 {'s': 1569.45, 'e': 1573.86, 'spk': ''}
+EN: Question 22. What does the speaker mainly talk about?
+--- 195 {'s': 1587.01, 'e': 1595.86, 'spk': ''}
+EN: Question 23. What had probably caused humans to lose most of their hair one and a half million years ago.
+--- 196 {'s': 1609.27, 'e': 1615.81, 'spk': ''}
+EN: Question 24. What does the speaker say protected early humans from the sun?
+--- 197 {'s': 1628.94, 'e': 1636.89, 'spk': ''}
+EN: Question 25. What happened after humans migrated from Africa to other parts of the world?
+--- 198 {'s': 1649.77, 'e': 1652.61, 'spk': ''}
+EN: This is the end of listening comprehension.

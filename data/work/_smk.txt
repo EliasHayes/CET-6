@@ -1,0 +1,24 @@
+﻿1|var FIRST_READING = (RPAPERS.length ? RPAPERS[0] : PAPERS[0]).paper_id;
+2|var UI_YEAR = {};
+3|function pickList(list, key) {
+4|var y = UI_YEAR[key];
+5|return y ? list.filter(function (p) { return String(p.year) === y; }) : list;
+6|}
+7|function yearBarHtml(key, list) {
+8|var ys = [];
+9|list.forEach(function (p) { var y = String(p.year); if (ys.indexOf(y) < 0) ys.push(y); });
+10|ys.sort().reverse();
+11|var cur = UI_YEAR[key] || '';
+12|var btns = ['<button type="button" class="year-btn' + (cur === '' ? ' active' : '') + '" data-year="' + key + '|">鍏ㄩ儴</button>'];
+13|ys.forEach(function (y) {
+14|btns.push('<button type="button" class="year-btn' + (cur === y ? ' active' : '') + '" data-year="' + key + '|' + y + '">' + y + '</button>');
+15|});
+16|return '<div class="year-bar">' + btns.join('') + '</div>';
+17|}
+18|function setYear(v) {
+19|var a = String(v).split('|');
+20|UI_YEAR[a[0]] = a[1] || '';
+21|}
+22|
+23|var NAV = [
+24|{ id: 'home', label: '棣栭〉', icon: '馃彔' },

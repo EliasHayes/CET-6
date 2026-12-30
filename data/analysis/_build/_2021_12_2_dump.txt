@@ -1,0 +1,131 @@
+1 [A] ans=A
+   A. It has given rise to much controversy.
+   B. It has been very favorably received.
+   C. It was primarily written for vegetarians.
+   D. It offends many environmentalists.
+2 [A] ans=B
+   A. She neglects people's efforts in animal protection.
+   B. She tries to force people to accept her radical ideas.
+   C. She ignores the various benefits of public transport.
+   D. She insists vegetarians are harming the environment.
+3 [A] ans=D
+   A. They are significant.
+   B. They are revolutionary.
+   C. They are rational.
+   D. They are modest.
+4 [A] ans=A
+   A. It would help to protect the environment.
+   B. It would generate money for public health.
+   C. It would need support from the general public.
+   D. It would force poor people to change their diet.
+5 [A] ans=D
+   A. Where successful people's strengths come from.
+   B. Why many people fight so hard for success.
+   C. How she achieved her life's goal.
+   D. What makes people successful.
+6 [A] ans=A
+   A. Having someone who has confidence in them.
+   B. Having someone who is ready to help them.
+   C. Having a firm belief in their own ability.
+   D. Having a realistic attitude towards life.
+7 [A] ans=C
+   A. They adjust their goals accordingly.
+   B. They try hard to appear optimistic.
+   C. They stay positive.
+   D. They remain calm.
+8 [A] ans=B
+   A. An understanding leadership.
+   B. A nurturing environment.
+   C. Mutual respect among colleagues.
+   D. Highly cooperative teammates.
+9 [B] ans=C
+   A. They use their sense of hearing to capture their prey.
+   B. Their food mainly consists of small animals and fish.
+   C. They have big eyes and distinctive visual centers.
+   D. Their ancestor is different from that of micro bats.
+10 [B] ans=B
+   A. With the help of moonlight.
+   B. By means of echo location.
+   C. With the aid of daylight vision.
+   D. By means of vision and smell.
+11 [B] ans=B
+   A. To make up for their natural absence of vision.
+   B. To adapt themselves to a particular lifestyle.
+   C. To facilitate their travel over long distances.
+   D. To survive in the ever-changing weather.
+12 [B] ans=C
+   A. They acquire knowledge not found in books.
+   B. They learn how to interact with their peers.
+   C. They become more emotionally aggressive.
+   D. They get much better prepared for school.
+13 [B] ans=D
+   A. They are far from emotionally prepared.
+   B. They tend to be more attracted by images.
+   C. They can't follow the conflicts in the show.
+   D. They lack the cognitive and memory skills.
+14 [B] ans=B
+   A. Choose appropriate programs for their children.
+   B. Help their children understand the program's plot.
+   C. Outline the program's plot for their children first.
+   D. Monitor their children's watching of TV programs.
+15 [B] ans=A
+   A. Explain its message to their children.
+   B. Check if their children have enjoyed it.
+   C. Encourage their children to retell the story.
+   D. Ask their children to describe its characters.
+16 [C] ans=C
+   A. They are afraidof injuring their feet.
+   B. They have never developed the habit.
+   C. They believe a little dirt harms no one.
+   D. They find it rather troublesome to do so.
+17 [C] ans=D
+   A. Different types of bacteria existed on public-toilet floors.
+   B. There were more bacteria on sidewalks than in the home.
+   C. Office carpets collected more bacteria than elsewhere.
+   D. A large number of bacteria collected on a single shoe.
+18 [C] ans=A
+   A. The chemicals on shoes can deteriorate air quality.
+   B. Shoes can upset family members with their noise.
+   C. The marks left by shoes are hard to erase.
+   D. Shoes can leave scratches on the floor.
+19 [C] ans=D
+   A. It is sinful and immoral.
+   B. It is deemed uncivilized.
+   C. It is an uncontrollable behavior.
+   D. It is a violationof faith and trust.
+20 [C] ans=C
+   A. Assess their consequences.
+   B. Guard against their harm.
+   C. Accept them as normal.
+   D. Find out their causes.
+21 [C] ans=A
+   A. Try to understand what messages they convey.
+   B. Pay attention to their possible consequences.
+   C. Consider them from different perspectives.
+   D. Make sure they are brought under control.
+22 [C] ans=A
+   A. Cultivation of new varieties of crops.
+   B. Measures to cope with climate change.
+   C. Development of more effective pesticides.
+   D. Application of more nitrogen-richfertilizers.
+23 [C] ans=D
+   A. The expansion of farmland in developing countries.
+   B. The research on crop rotation in developing countries.
+   C. The cooperation of the world's agricultural scientists.
+   D. The improvement of agricultural infrastructure.
+24 [C] ans=C
+   A. For encouraging farmers to embrace new farming techniques.
+   B. For aligning their research with advances in farming technology.
+   C. For turning their focus to the needs of farmers in poorer countries.
+   D. For cooperating closely with policymakers in developing countries.
+25 [C] ans=B
+   A. Rapid transition to become a food exporter.
+   B. Substantial funding in agricultural research.
+   C. Quick rise to become a leading grain producer.
+   D. Assumption of humanitarian responsibilities.
+
+===== BANKED CLOZE =====
+[{"key": "A", "word": "accessories"}, {"key": "B", "word": "align"}, {"key": "C", "word": "concurrently"}, {"key": "D", "word": "current"}, {"key": "E", "word": "engaging"}, {"key": "F", "word": "fond"}, {"key": "G", "word": "frame"}, {"key": "H", "word": "locations"}, {"key": "I", "word": "perceive"}, {"key": "J", "word": "positively"}, {"key": "K", "word": "profile"}, {"key": "L", "word": "prospering"}, {"key": "M", "word": "reluctant"}, {"key": "N", "word": "showcase"}, {"key": "O", "word": "wardrobe"}]
+According to psychologist Sharon Draper, our clothing choices can absolutely affect our wellbeing. When we wear ill-fitting clothes, or feel over- or under-dressed for an event, it's natural to feel self- conscious or even stressed. Conversely, she says, opting for clothes that fit well and ___26___ with your senseof style can improve your confidence. But can you improve your health through your ___27___clothing, without having to dash out and buy a whole new ___28___? "Absolutely," says Draper. If your goal is to improve your thinking, she recommends picking clothes that fit well and are unlikely to encourage restlessness, so, avoid bows, ties and unnecessary ___29___. It also helps to opt for clothes you ___30___as tying in with your goals, so, if you want to perform better at work, select pieces you view as professional. Draper says this fits in with the concept of behavioral activation, whereby ___31___ in a behavior (in this case, selecting clothes) can set you on the path to then achieving your goals (working harder). Another way to improve your ___32___of mind is to mix things up. Draper says we often fel stuck in a rut (常 规) if we wear the same clothes-even if they're our favorites-thus opting for an item you don't wear often, or adding something different to an outfit, such as a hat, can ___33___shit your mood. On days when you're really ___34___ to brave the world, Draper suggests selecting sentimental items of clothing, such as ones you wore on a special day, or given to you by a loved one, as clothes with ___35___associations can help you tap into constructiveemotions.
+
+ANSWERS: {"26": "B", "27": "D", "28": "O", "29": "A", "30": "I", "31": "E", "32": "G", "33": "J", "34": "M", "35": "F"}

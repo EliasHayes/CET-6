@@ -1,0 +1,182 @@
+[
+ {
+  "no": 26,
+  "t": "词义辨析",
+  "ev": "the U.S. Energy Information Administration (EIA) said in a report ___26___yesterday.",
+  "a": "原文说美国能源信息署（EIA）在昨天___的一份报告中披露了高校减煤数据。空格是 report 的后置定语，后有 yesterday，需填表被动、意为“发布”的过去分词：K released。A abandoned（放弃）、G mobilized（动员）语义不通；H negligent 是形容词，不能作后置定语。"
+ },
+ {
+  "no": 27,
+  "t": "词义辨析",
+  "ev": "All 57 schools that were burning coal in 2008 are using less now, and 20 have ____27___ coal completely",
+  "a": "原文说2008年烧煤的57所学校如今用量都在下降，其中20所已完全___煤炭。have 后接副词 completely，需过去分词构成现在完成时；宾语是 coal，需“弃用”之意。A abandoned 与 coal 搭配即“弃煤”，符合语境。K released（释放、发布）不能与 coal 搭配表弃用；G mobilized（动员）语义不合；D contrive 是动词原形，形式不符。"
+ },
+ {
+  "no": 28,
+  "t": "词义辨析",
+  "ev": "Most universities have turned to natural gas as a ___28___, with state funding backing the fuel switch.",
+  "a": "原文说多数高校已转用天然气作为___，并有州政府资金支持这一燃料转换。不定冠词 a 后需单数名词，turn to A as a B 表“把A当作B”，此处应指“替代品”。L replacement 意为“替代品、替换物”，与前文减煤、后文 fuel switch 呼应。C consumption（消耗）、F investments（投资）、N surplus（剩余）均不能表达“替代”之意。"
+ },
+ {
+  "no": 29,
+  "t": "固定搭配",
+  "ev": "campus coal use has a history dating back to the 1800s when ___29___to power was scarce.",
+  "a": "原文说校园用煤的历史可追溯到19世纪，那时___电力十分稀缺。空格是从句主语，需单数名词并与 to power 搭配；access to sth 为固定搭配，表“获得……的机会”，access to power was scarce 即“电力供应匮乏”。C consumption 通常接 of 而非 to；F investments 与 scarce 语义不合；E duplications 语义不通。"
+ },
+ {
+  "no": 30,
+  "t": "词义辨析",
+  "ev": "encouraged more electricity generation by allowing institutions to sell ___30___power to utilities.",
+  "a": "原文说1978年《公共事业管制政策法》允许院校向公用事业公司出售___电力，从而鼓励更多发电。sell 后接名词 power，需形容词或名词作定语；院校自用之余的电才可出售，N surplus“剩余的”构成的 surplus power 即“剩余电力”。I neutral（中立的）、O void（无效的）、H negligent（疏忽的）都不能表“余电”之意。"
+ },
+ {
+  "no": 31,
+  "t": "词义辨析",
+  "ev": "About 665 schools are part of the program, which aims to ___31___greenhouse gas emissions.",
+  "a": "原文说约665所学校参与该计划，其目标是___温室气体排放。不定式 to 后需动词原形，宾语为 greenhouse gas emissions；上文提到高校签署气候承诺、大幅减煤，故此处应表“削减”。M slash 意为“大幅度削减”，与 emissions 搭配自然。D contrive（设法做到）语义不通；J reductions 是名词，形式不符；A abandoned 为过去式。"
+ },
+ {
+  "no": 32,
+  "t": "固定搭配",
+  "ev": "Thirty percent of the participants have pledged to be carbon ___32___ within 20 years.",
+  "a": "原文说30%的参与学校承诺在20年内做到碳___。be 后需形容词或名词作表语，且与 carbon 构成固定搭配；carbon neutral 意为“碳中和”，是气候承诺中的常用表达，故填 I。H negligent（疏忽的）、N surplus（过剩的）、O void（缺乏的）都不能与 carbon 搭配表此意。"
+ },
+ {
+  "no": 33,
+  "t": "词义辨析",
+  "ev": "which also leads campaigns for universities to withdraw their ___33___in coal and other fossil fuels",
+  "a": "原文说“超越煤炭”运动还推动高校撤回在煤炭和其他化石燃料上的___。their 后需名词并与 in 搭配；withdraw one's investments in sth 即“撤回对……的投资”，F investments 符合。J reductions、E duplications、C consumption 与 withdraw...in 搭配不当或语义不合。"
+ },
+ {
+  "no": 34,
+  "t": "词义辨析",
+  "ev": "The largest coal use ____34___at colleges were in Michigan, Missouri, Tennessee and Indiana.",
+  "a": "原文说高校煤炭使用___最大的州是密歇根、密苏里、田纳西和印第安纳。该句谓语是 were，说明 the largest coal use ___ 是主语，空格需填名词复数；下文列举各州削减百分比，可见此处指“降幅”。J reductions 意为“减少、降低”，符合。C consumption（消耗量）与后文 cut 数据不呼应；E duplications 语义不通。"
+ },
+ {
+  "no": 35,
+  "t": "词义辨析",
+  "ev": "Indiana's universities alone cut coal ___35___by 81 percent between 2008 and 2015.",
+  "a": "原文说仅印第安纳州的高校在2008至2015年间就把煤炭___削减了81%。cut 后需名词与 coal 组成宾语；与 cut 搭配且意为“消耗量”的只有 C consumption，cut coal consumption by 81% 即“煤炭消耗量削减81%”。J reductions 语义重复且与 cut 搭配不当；E duplications 与文意相反。"
+ },
+ {
+  "no": 36,
+  "t": "细节辨认",
+  "ev": "when Beethoven first performed his 7th Symphony, audiences forced the orchestra to perform encores (重 演) of certain movements immediately, applauding wildly.",
+  "a": "E 段开头说古典音乐的听众“并不总是那么有礼貌”，随即以贝多芬第七交响曲首演时观众狂呼、迫使乐团立即重奏为例，段末又说近几十年歌剧观众不再掩饰、想喊就喊“Bravo”。可见观众狂热失控并不罕见，与题干 not a rare occurrence、behaved wildly 对应，选 E。B 段说今天音乐厅秩序井然，恰为反例。"
+ },
+ {
+  "no": 37,
+  "t": "推理判断",
+  "ev": "these organizations are all saying the same thing: we want more general audiences, to break down cultural barriers,\" he said.",
+  "a": "L 段引格林伯格的话：这些机构口口声声说“想要更多普通观众、打破文化壁垒”，转头却提出一些非常 snooty 的做法，令人发疯。由此可推断它们并非真心欢迎普通观众，与题干 don't actually mean it 对应，选 L。H 段讲的是增设字幕以开放“通道”，是实际举措而非口是心非；M 段谈观众热情与音乐家反应的互动，与题干无关。"
+ },
+ {
+  "no": 38,
+  "t": "同义转述",
+  "ev": "In 1913, classical music sparked a riot in Paris. Igor Stravinsky was introducing his revolutionary Rite of Spring",
+  "a": "A 段说1913年斯特拉文斯基在巴黎推出芭蕾《春之祭》，旋律不和谐、编舞非正统，观众中的纯粹派大声表示不满，最终引发骚乱。题干 was in chaos 对应 sparked a riot，unconventional 对应 unorthodox，the capital of France 对应 Paris，选 A。E 段虽也写观众狂热，但说的是贝多芬与歌剧观众喝彩，并非巴黎首演骚乱。"
+ },
+ {
+  "no": 39,
+  "t": "同义转述",
+  "ev": "He suggested that the warmer an audience is, the better the musicians themselves will respond.",
+  "a": "M 段介绍评论家 John Terauds：他认为 the warmer an audience is, the better the musicians themselves will respond，即观众越热情、音乐家自身反应就越好，与题干完全对应，选 M。F 段是格林伯格说鼓掌无妨；N 段讲观众为何望而生畏；K 段讲学生抢票，均不涉及此点。"
+ },
+ {
+  "no": 40,
+  "t": "细节辨认",
+  "ev": "The Huffington Post recently ran a Great Debate on this issue and many commenters came out on the side of silence.",
+  "a": "D 段就“听音乐会该不该鼓掌”展开讨论，说《赫芬顿邮报》为此举办大辩论，许多评论者都站在“保持安静”一边，并引用评论者的话说屏息静听才是最 rewarding 的体验。题干 many commenters argued for ... quietly 正对应 came out on the side of silence，选 D。K 段讲学生低价票，M 段讲观众热情，均不切题干。"
+ },
+ {
+  "no": 41,
+  "t": "推理判断",
+  "ev": "But now it's commonplace to find titles on the seatback in front of you-choose a language, sit back, and understand what's going on.",
+  "a": "H 段说歌剧最初设字幕时纯粹派反对，认为观众应当事先研究作品（study the works before attending）；但如今座椅靠背上就能看到字幕，选好语言坐下便能看懂剧情，自然不必再做功课。题干 on the seatback screen 对应 on the seatback，选 H。D 段谈鼓掌，L 段谈打破壁垒。"
+ },
+ {
+  "no": 42,
+  "t": "细节辨认",
+  "ev": "In fact, it's hard to picture any kind of disruptive activity at all (unless someone's cell phone happens to go off and then you'd better watch your back).",
+  "a": "B 段说今天很难想象美国交响乐大厅里会发生类似骚乱，连手机响一下都得当心，段末又以“彬彬有礼的氛围笼罩着多数古典音乐演出”收束，说明人们普遍认为听古典音乐时不该被打扰，选 B。题干 there should be no disturbance 对应原文 it's hard to picture any kind of disruptive activity。A 段是1913年骚乱现场，恰为反例。"
+ },
+ {
+  "no": 43,
+  "t": "同义转述",
+  "ev": "What can higher institutions do with any of that? And if they appeal to these outlets, do they risk compromising the integrity or the intelligence of the music?",
+  "a": "O 段先提电视选秀中非正统歌剧演员大受欢迎，随即发问：更高级的机构若诉诸这些平台，是否会损害音乐的完整性。题干 resort to 对应 appeal to，television medium 对应 these outlets，compromising the integrity 直接对应原文，选 O。N 段讲观众怕穿错衣服、怕鼓错掌，与“损害音乐完整性”无关。"
+ },
+ {
+  "no": 44,
+  "t": "细节辨认",
+  "ev": "The orchestra also continues to offer $25 annual memberships to Philadelphia students, who can buy rush tickets to every concert on the schedule.",
+  "a": "K 段说乐团继续以每年25美元向费城学生提供会员资格，他们可买到每场音乐会的 rush tickets，瓦尔格莫称每晚约有300到350名学生涌入，选 K。题干 heavily discounted rush tickets 对应 $25 会员与 rush tickets，young students 对应 Philadelphia students 与 kids。M 段只提“买了便宜票的学生”，属易混干扰。"
+ },
+ {
+  "no": 45,
+  "t": "细节辨认",
+  "ev": "Back in February, Terauds wrote on his blog about how going to classical performances can be intimidating.",
+  "a": "N 段说特劳德斯在博客中写到，去听古典音乐会可能令人望而生畏：有人以为自己必须盛装打扮，必须事先了解音乐，还担心鼓掌鼓错时机。这些礼节性要求正是题干 formalities 与 intimidate 的对应，选 N。B 段说音乐厅彬彬有礼却非吓人；M 段提到学生多的夜晚“不那么令人生畏”，均非此意。"
+ },
+ {
+  "no": 46,
+  "t": "细节辨认",
+  "ev": "the differences between people's rates of aging lie in the complex interactions among genes, social relationships, environments and lifestyles.",
+  "a": "首段说几千年来人们一直追问为何有人健康、有人未老先衰，而近来科学家越来越清楚：衰老速度的差异在于基因、社会关系、环境和生活方式之间复杂的相互作用（complex interactions），故 A 正确。B 项基因影响衰老属第二段内容且并非新发现；C 项原文只说生活方式影响基因表达，未提各种基因如何表达；D 项“人们为何长期关注衰老”无中生有。"
+ },
+ {
+  "no": 47,
+  "t": "细节辨认",
+  "ev": "the way you live can influence how they express themselves. Some lifestyle factors may even turn genes on or shut them off.",
+  "a": "首段说即使天生带有一组特定基因，生活方式也会影响它们如何表达（influence how they express themselves），某些生活方式因素甚至能“打开或关闭”基因，可见生活方式可决定基因能否发挥作用，B 正确。A 项把第二段“端粒随细胞分裂缩短”与生活方式混为一谈；C 项不利影响的主体是思维模式；D 项原文说科学家尚不清楚细胞受到的其他压力。"
+ },
+ {
+  "no": 48,
+  "t": "推理判断",
+  "ev": "What this means: aging is a dynamic process that could possibly be accelerated or slowedand, in some aspects, even reversed.",
+  "a": "原文说“这意味着：衰老是一个动态过程，可能被加速或减缓，在某些方面甚至可以逆转”，而前文指出端粒随细胞分裂缩短是细胞衰老的主要原因之一，故端粒的缩短过程也可被逆转，C 正确。A 项“端粒数量影响细胞生长”与 D 项“端粒健康影响细胞分裂”原文均无依据；B 项把“端粒长度决定细胞老化速度”偷换为“决定生活质量”。"
+ },
+ {
+  "no": 49,
+  "t": "细节辨认",
+  "ev": "Scientists have learned that several thought patterns appear to be unhealthy for telomeres, and one of them is cynical hostility.",
+  "a": "原文说科学家发现几种思维模式对端粒不利（unhealthy for telomeres），其中之一就是愤世嫉俗的敌意，下文并举例说明敌意得分高者端粒更短，故 B 正确。A 项把“高度愤怒、常认为他人不可信”曲解为“产生对抗性思维模式”；C 项原文只说易怒，未说会频繁发脾气；D 项排队一例是说明其心理状态，并非在排队者中煽动骚动。"
+ },
+ {
+  "no": 50,
+  "t": "推理判断",
+  "ev": "One of the keys to enjoying good health is simply doing your part to foster healthy cell renewal.",
+  "a": "末段说衰老是动态过程，可能加速、减缓甚至在某些方面逆转；又说“你的端粒在倾听你”，饮食、应对挑战的方式、运动量都会影响端粒；最后指出保持健康的关键之一是尽力促进健康的细胞更新，可见衰老在一定程度上可控，D 正确。A 项“因人而异”出自首段；B 项“需进一步探索”无中生有；C 项与原文“端粒并非简单执行遗传密码的指令”相反。"
+ },
+ {
+  "no": 51,
+  "t": "细节辨认",
+  "ev": "The breakthrough could help solve the global plastic pollution crisis by enabling for the first time the full recycling of bottles.",
+  "a": "首段说科学家偶然造出能分解塑料饮料瓶的酶，这一突破能首次实现瓶子的完全回收（full recycling），从而帮助解决全球塑料污染危机，B 正确。A 项把 by accident（偶然）曲解为“在实验室事故中被鉴定出来”；C 项“经不懈努力取得”与“意外所得”相反；D 项“引发塑料行业彻底改革”原文未提。"
+ },
+ {
+  "no": 52,
+  "t": "细节辨认",
+  "ev": "The new research was spurred by the discovery in 2016 of the first bacterium that had naturally evolved to eat plastic at a waste dump in Japan.",
+  "a": "第二段说这项新研究源于2016年在日本垃圾场发现的第一种“自然进化到以塑料为食”的细菌（naturally evolved to eat plastic），可见该菌天生具备消耗塑料的能力，A 正确。B 项“繁殖速度高”原文未提；C 项原文只强调它启发了研究，真正实现完全回收靠的是改良后的酶；D 项原文说的是科学家已揭示酶的结构，并非“化学结构未知”。"
+ },
+ {
+  "no": 53,
+  "t": "细节辨认",
+  "ev": "tests showed they had accidentally made the molecule even better at breaking down the plastic used for drinks bottles.",
+  "a": "第三段说国际团队调整该酶本为观察它如何进化，测试却显示他们“意外地”让这个分子分解饮料瓶塑料的能力更强（accidentally made the molecule even better），A 正确。B 项“发现一种非凡化学物质”无中生有；C 项原文是揭示酶的结构，并未说改变了其基本分子构成；D 项第四段所说的“加快”指分解塑料的过程，不是酶的进化过程。"
+ },
+ {
+  "no": 54,
+  "t": "推理判断",
+  "ev": "but I believe there is a public interest here: perception is changing so much that companies are starting to look at how they can properly recycle these bottles.",
+  "a": "麦吉汉说，对制造商而言多生产塑料比尝试回收容易得多，但他相信这里有公众利益，观念变化很大，公司已开始考虑如何妥善回收这些瓶子（companies are starting to look at how they can properly recycle），D 正确。A 项把“大量生产”偷换为“大规模回收”；B 项“带来巨大商机”原文未提，回收是出于公众利益；C 项原文只说观念在变，未说公众一直关注回收。"
+ },
+ {
+  "no": 55,
+  "t": "推理判断",
+  "ev": "A full life-cycle assessment would be needed to ensure that the technology does not solve one environmental problemwasteat the expense of others",
+  "a": "末段阿萨帕吉克教授认可该酶有用，但补充说需要做全生命周期评估，以确保这项技术不会“在解决一个环境问题（废弃物）的同时以其他环境问题为代价”（包括额外温室气体排放），即要评估其可能的负面环境影响，C 正确。A 项把“额外温室气体排放”这一例子当作“开发减排技术”；B 项“酶的生产成本”原文未提；D 项原文未说这是“第一步”。"
+ }
+]

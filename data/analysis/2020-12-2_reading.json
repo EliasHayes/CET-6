@@ -1,0 +1,182 @@
+[
+  {
+    "no": 26,
+    "t": "词义辨析",
+    "ev": "Hotels in San Francisco are experiencing ___26___rates between 70 and 80 percent.",
+    "a": "空格前是 experiencing，后接 rates，需填名词与 rates 构成名词词组。上文说订票量下降50%、取消量上升300%，出行锐减使酒店业萧条，故填 vacancy，vacancy rates 即\"（客房）空置率\"。I) scale、H) preference、G) predictions 均不能表示\"入住率低\"。"
+  },
+  {
+    "no": 27,
+    "t": "固定搭配",
+    "ev": "Universities, now emptying their campuses, have never tried online learning on this ___27___.",
+    "a": "空格前有介词 on 和指示代词 this，需填名词。句意为\"正在清空校园的大学从未尝试过如此___的线上教学\"，on this scale 是固定搭配，意为\"以如此大的规模\"，故填 scale。A) credentials\"资格证书\"、N) vacancy\"空缺\"、O) wedge\"楔子\"都不能与 on this ... 构成表示\"规模\"的搭配，语义也不合。"
+  },
+  {
+    "no": 28,
+    "t": "固定搭配",
+    "ev": "White-collar companies like Amazon, Apple, and the New York Times are asking employees to work from home for the___28___future.",
+    "a": "空格位于定冠词 the 与名词 future 之间，需填形容词。for the foreseeable future 是固定搭配，意为\"在可预见的将来\"，与\"要求员工居家办公\"的语境一致，故填 foreseeable。C) cumulative\"累积的\"、E) federal\"联邦的\"、K) subtle\"微妙的\"均不能与 future 搭配表此意。"
+  },
+  {
+    "no": 29,
+    "t": "词义辨析",
+    "ev": "will take lives, ___29___economies and destroy routines, but it will pass.",
+    "a": "由并列的 take lives 和 destroy routines 可知空格需动词原形，与 economies 构成动宾短语。全句说疫情\"夺走生命、___经济、打乱日常\"，需带贬义的动词，故填 strangle\"扼杀\"。M) survive 语义相反且不及物；L) summoned 是过去式；O) wedge 与 economy 搭配不当。"
+  },
+  {
+    "no": 30,
+    "t": "词义辨析",
+    "ev": "has dented that human desire to shake hands, despite technologists'___30___to the contrary.",
+    "a": "空格前是名词所有格 technologists'，后接 to the contrary，需填名词。句意说没有\"分散化\"技术削弱人们握手的欲望，这与技术专家当初的___恰恰相反，故填 predictions\"预测\"。A) credentials\"资历\"、I) scale\"规模\"、N) vacancy\"空缺\"语义不合；H) preference 不表\"预言\"。"
+  },
+  {
+    "no": 31,
+    "t": "词义辨析",
+    "ev": "Small ___31___ create small societal shifts; big ones change things for good.",
+    "a": "空格前有形容词 Small，后接谓语 create，需填名词复数作主语，且与下文 big ones 呼应。后文举的罢工、流感大流行都是带破坏性的事件，故填 disruptions\"扰乱、动荡\"。G) predictions 是复数但不表破坏性事件；C) cumulative、K) subtle 是形容词；A) credentials 与语境无关。"
+  },
+  {
+    "no": 32,
+    "t": "固定搭配",
+    "ev": "The New York transit strike of 1980 is ___32___ with prompting several long-term changes in the city,",
+    "a": "空格前是 be 动词 is，后接介词 with，需填过去分词构成被动语态。be credited with 是固定搭配，意为\"被认为促成／做了……\"，句中指1980年纽约公交罢工被认为推动了公交车道、自行车道等长期变化，故填 credited。L) summoned\"召唤、传唤\"一般以人、会议作宾语，与 strike 不搭配；其余选项不是过去分词，语法不符。"
+  },
+  {
+    "no": 33,
+    "t": "词义辨析",
+    "ev": "Here and now, this might not even be a question of ___33___.",
+    "a": "空格前是介词 of，需填名词作 question 的后置宾语。上文把社会事件分成 small disruptions 与 big ones，此处说\"事到如今，这甚至可能不是一个___问题\"，即不取决于人们主观上愿把它归为哪一类，故填 preference\"偏好\"。A) credentials、N) vacancy、O) wedge 均与\"归类取舍\"无关。"
+  },
+  {
+    "no": 34,
+    "t": "词义辨析",
+    "ev": "It's not clear that the cruise industry will ___34___.",
+    "a": "空格前是助动词 will，后面没有宾语，需填不及物动词原形。后两句\"不确定公共交通会不会破产\"\"基础设施或许都不到位\"表明此处是对邮轮业前景的预测，需\"存续、挺过去\"之义，故填 survive。J) strangle 是及物动词且语义相反；O) wedge、I) scale 作动词时也需宾语，且与\"能否存续\"无关。"
+  },
+  {
+    "no": 35,
+    "t": "词义辨析",
+    "ev": "Or that public transit won't go broke without ___35___ assistance.",
+    "a": "空格夹在 without 与名词 assistance 之间，句子成分完整，需填形容词。本文背景是美国，without federal assistance 即\"没有联邦（政府）的援助\"，故填 federal。C) cumulative\"累积的\"、F) foreseeable\"可预见的\"、K) subtle\"微妙的\"修饰 assistance 均不合语境。"
+  },
+  {
+    "no": 36,
+    "t": "同义转述",
+    "ev": "Some of today's narratives about the future seem to suggest that we too, like Prometheus, will be saved by a new Hercules, a divine engineer,",
+    "a": "E段开篇说，如今一些关于未来的叙事似乎在暗示：我们也会像普罗米修斯一样，被一位新的\"赫拉克勒斯\"、一位神圣工程师所拯救，后文点明这指地球工程、冷聚变、超光速飞船之类的尖端技术，与题干\"有人认为尖端新技术能把自己从生态灾难中救出\"对应。F段虽也谈技术救世，但落脚点是\"我们可能找错了地方\"（反驳），而非描述这种梦想本身。"
+  },
+  {
+    "no": 37,
+    "t": "同义转述",
+    "ev": "the most tragic form of loss... is the loss of the capacity to imagine that things could be different",
+    "a": "I段引用主要未来哲学家之一恩斯特·布洛赫《希望的原理》中的话：\"最悲惨的损失形式……是丧失想象事物可能不同的能力\"，与题干\"丧失不同思考的能力最为不幸\"对应：one great thinker 对应 Ernst Bloch，most unfortunate 对应 the most tragic form of loss。G、H段虽也讲希望，却无思想家论断。"
+  },
+  {
+    "no": 38,
+    "t": "同义转述",
+    "ev": "Today we can no longer ignore the ecological curses that we have released in our search for warmth and comfort.",
+    "a": "C段首句说\"今天我们再也无法忽视自己在追求温暖与舒适时释放出的生态诅咒\"，no longer ignore 对应题干 urgent attention should be paid，in our search for warmth and comfort 对应 our pursuit of a comfortable life。B、F两段均无此意。"
+  },
+  {
+    "no": 39,
+    "t": "细节归纳",
+    "ev": "In 2017, 6 per cent of US consumers claimed to be strictly vegetarian, up from 1 per cent in 2014.",
+    "a": "K段先点出\"即使在美国这样的快餐国家（the fast-food nation），小农场和城市花园也在增多\"，接着给出数据：2017年有6%的美国消费者自称严格素食者，高于2014年的1%。两组数据合起来正是题干\"素食者人数在上升\"。J段讲意大利慢食运动的起源与扩张，A段是\"缓慢希望\"的总起，均未涉及素食者数量变化。"
+  },
+  {
+    "no": 40,
+    "t": "细节归纳",
+    "ev": "The acceleration of human production, consumption and travel has changed the animate and inanimate spheres.",
+    "a": "D段说人类生产、消费与出行的加速改变了有生命与无生命的领域，随后列举物种灭绝、森林砍伐、河流筑坝、洪水、臭氧耗竭、海洋系统退化等\"都在加速\"，可见题干\"生态系统恶化因人类生产与消费剧增而加速\"。C段只讲生态诅咒与灾难叙事，缺少\"加速\"的因果链；G段提出要\"拉平曲线\"，属对策而非问题描述。"
+  },
+  {
+    "no": 41,
+    "t": "同义转述",
+    "ev": "we need to find ways that help us flatten the hockey-stick curves that reflect our ever-faster pace of ecological destruction and social acceleration.",
+    "a": "G段首句说\"有一点很清楚：我们需要找到办法，把那条反映我们日益加快的生态破坏与社会加速步伐的'曲棍球棒曲线'拉平\"，This much is clear 对应 It is obvious，flatten 对应 curb。F段结尾虽有\"So what do we do?\"的提问，但答案在G段，故不选F。"
+  },
+  {
+    "no": 42,
+    "t": "同义转述",
+    "ev": "They are 'slow' in their unfolding, and they are slow because they come with setbacks.",
+    "a": "A段指出，我们的世界充满\"缓慢希望\"的故事，其动力正是\"改变是可能的（change is possible）\"；这些故事展开得\"缓慢\"，之所以缓慢是因为伴随挫折（come with setbacks）。题干 it may take time and involve setbacks 即其同义转述。H段讲需要什么样的故事，I段讲希望哲学。"
+  },
+  {
+    "no": 43,
+    "t": "同义转述",
+    "ev": "The fact that we now imagine our planet as a whole does not mean that the 'rescue' of our planet will come with one big global stroke of genius and technology.",
+    "a": "F段说，即便我们现在把地球想象成一个整体，也不意味着\"拯救\"地球会靠天才与技术的一次全球性大动作（one big global stroke of genius and technology）实现，它更可能来自许多小的行动；段首还提醒，指望\"解围之神\"式技术救星可能 looking in the wrong place。E段只是描述技术救世的幻想，并未否定。"
+  },
+  {
+    "no": 44,
+    "t": "同义转述",
+    "ev": "What makes us 'authentic' as humans are visions of our 'potential'. In other words: living in hope makes us human.",
+    "a": "I段末尾说，使我们成为\"真正的\"人的是对自身\"潜力\"的愿景，\"换言之，生活在希望中使我们成为人（living in hope makes us human）\"；前文还提到人类心智的产物含\"一个更美好世界的轮廓\"。题干 hopes for a better world 与 human nature 正对应这两处。H段只是提出需要缓慢希望的故事。"
+  },
+  {
+    "no": 45,
+    "t": "同义转述",
+    "ev": "has allowed us to alter and control the natural world. The myth also reminds us that these advances have come at a price:",
+    "a": "B段说，技术（从火与石器到农业、蒸汽机、化石燃料、核能）\"使我们能够改变和控制自然世界\"；神话同时提醒这些进步\"是有代价的（come at a price）\"，潘多拉盒子里的邪恶与诅咒就是惩罚。题干 given us the power to change 与 paid a price 正是这两处的转述。C段重点在\"今天无法再忽视\"。"
+  },
+  {
+    "no": 46,
+    "t": "细节辨认",
+    "ev": "Nowhere is this more visible than in India.",
+    "a": "首段前两句说，素食者不愿被强迫吃肉，而对新的\"星球饮食\"提议却隐含着\"反向强迫\"（reverse compulsion）——即强迫人们吃素；这种情形\"在印度最为明显\"，故B\"人们不愿被强迫吃植物性食物\"正确。A项\"积极看法\"、C项\"食物偏好\"、D项\"不愿放弃饮食习惯\"都不是原文所指。"
+  },
+  {
+    "no": 47,
+    "t": "推理判断",
+    "ev": "In countries like India, that call could become a tool to aggravate an already tense political situation and stress already undernourishedpopulations.",
+    "a": "报告呼吁全球转向以植物为主的饮食，原文说在印度这样的国家，\"这一呼吁可能成为加剧本已紧张的政治局势、给本已营养不良的人群再添压力的工具\"，故C\"使他们更加营养不良\"。A项\"彻底改变饮食习惯\"属过度推断；B项\"远离政治\"反向；D项\"大幅减少食物选择\"曲解原意。"
+  },
+  {
+    "no": 48,
+    "t": "推理判断",
+    "ev": "there is a vast difference between what people would wish to consume and what they have to consume",
+    "a": "原文说，在印度\"人们想吃的和他们不得不吃的之间存在巨大差异\"，原因是阶级、宗教、文化、成本、地理等无数障碍，可见许多人根本无法获得自己想吃的食物，B项正确。A项\"饮食不会因报告而改变\"与第五段（穆斯林、基督徒等被迫放弃传统食物）相反；C项\"以谷物为主的素食越来越受欢迎\"曲解了政策制定者长期推行的说法；D项\"政策制定者帮助消除障碍\"与\"存在无数障碍\"矛盾。"
+  },
+  {
+    "no": 49,
+    "t": "推理判断",
+    "ev": "calls for a plant-based diet modeled on India risk offering another whip with which to beat already vulnerable communities in developing countries",
+    "a": "原文说，呼吁效仿印度推广植物性饮食，\"有可能成为抽打发展中国家本已脆弱群体的又一根鞭子\"；紧接着指出，以富裕西方为对象的饮食建议忽视了在低收入国家，营养不良的儿童恰恰能从牛奶等动物源食物中获益。可见这种模式可能使低收入国家的营养问题更糟，D项正确。A项\"有利于传统以肉食为主的人群\"、B项\"打击发展中国家经济\"、C项\"缩小贫富国家差距\"原文均无依据。"
+  },
+  {
+    "no": 50,
+    "t": "推理判断",
+    "ev": "The government, however, seems to have given the report a thumbs-up.",
+    "a": "第五段说\"政府似乎对这份报告大加赞赏（given the report a thumbs-up）\"，却不去改善获取健康营养食物的途径，而是为依赖企业的方案开门，忽视环境与经济代价，最终会摧毁本地食物体系——即以人民的长远利益为代价，故A。B项\"受穷人欢迎\"、C项\"公开谴责\"、D项\"在印度遭抵制\"均与原文相反或无据。"
+  },
+  {
+    "no": 51,
+    "t": "细节辨认",
+    "ev": "they moan about it ceaselessly, but find some excuse to dismiss any solution that's proposed.",
+    "a": "原文说习惯性抱怨者不停抱怨（moan about it ceaselessly），却总能找借口\"否决别人提出的任何方案（dismiss any solution that's proposed）\"，并可\"免除任何做出改变的义务\"。C项的 dismiss others' proposals 与 taking no responsibility 即此转述。"
+  },
+  {
+    "no": 52,
+    "t": "推理判断",
+    "ev": "For example, if I were to discover a newborn at my front door, it wouldn't be my fault, but it most certainly would be my responsibility.",
+    "a": "作者举\"家门口发现新生儿\"的例子：这不是我的错（not my fault），但一定是我的责任（my responsibility）；前一句\"But there's a confusion here\"点明这一混淆就是本段所说的\"责任/过错谬误\"，故举例意在说明责任与过错应区分，D项。A、B、C三项均非该例用意。"
+  },
+  {
+    "no": 53,
+    "t": "细节辨认",
+    "ev": "Should you find yourself on the receiving end of this kind of complaining, there's an ingenious way to shut it down-which is to agree with it, ardently.",
+    "a": "作者说，如果你成了这类抱怨的接收方，有一个巧妙的办法可以\"终止它（shut it down）\"——就是\"热情地赞同它（agree with it, ardently）\"，A项\"用赞同阻止他们继续\"正是此意。B项\"热情同情地倾听\"是过度引申；C项\"要求更多证据\"、D项\"说服他们澄清混淆\"原文均未提及。"
+  },
+  {
+    "no": 54,
+    "t": "推理判断",
+    "ev": "so they're prompted instead to generate ideas about how they might change things.",
+    "a": "原文说，习惯性抱怨者面对\"过度确认\"时常重新听见自己的抱怨并开始反驳，\"自己完全无能为力\"的念头突然显得不现实，于是\"反而被促使去思考如何改变现状（generate ideas about how they might change things）\"，B项对应。C项曲解 complaints afresh；D项只是中间反应；A项原文无据。"
+  },
+  {
+    "no": 55,
+    "t": "推理判断",
+    "ev": "evading responsibility feels comfortable, but turns out to be a prison; whereas assuming responsibility feels unpleasant, but ends up being freeing.",
+    "a": "文章最后一句点出\"责任/过错谬误\"的反讽：逃避责任（evading responsibility）感觉舒服却像一座监狱，而承担责任令人不快最终却带来解脱（ends up being freeing）。故摆脱习惯性抱怨就要承担责任以解放自己，C项。A项\"分析该谬误\"、B项\"避开社交陷阱\"、D项\"等待奇迹\"均属误读。"
+  }
+]

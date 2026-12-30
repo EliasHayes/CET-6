@@ -1,0 +1,152 @@
+[
+  {
+    "no": 1,
+    "t": "细节辨认",
+    "ev": "It's my tenth wedding anniversary next week, and I promised Jane that I would book a citybreak for us as I have annual leave to take",
+    "a": "男士说下周是他结婚十周年纪念日，已答应Jane安排一次city break，因为有annual leave可用，正在试着预订巴塞罗那。A项\"庆祝十周年结婚纪念日\"正是对该信息的概括转述。B项\"在巴塞罗那庆祝晋升\"无中生有；C项\"给妻子惊喜\"属过度推断，原文只说想找个暖和的地方celebrate；D项\"请假去巴塞罗那\"曲解了have annual leave to take（有年假要用）。"
+  },
+  {
+    "no": 2,
+    "t": "因果关系",
+    "ev": "Everything is either wildly expensive or already fully booked.",
+    "a": "男士说周年纪念日looming，他还在scrambling to find accommodation，因为所有住处要么贵得离谱、要么已全部订满，因此开始感到frantic。A项\"找不到便宜的住宿\"是对该句的概括转述。B项\"此时节温暖的地方很少\"与原文想去暖和处庆祝无关；C项\"度假前有很多事要做\"、D项\"担心巴塞罗那不如预期\"原文均未提及。"
+  },
+  {
+    "no": 3,
+    "t": "细节辨认",
+    "ev": "why don't you do a couple of nights in somewhere really glamorous, and then do the rest of the week a bit further up the coast, where the accommodation is cheaper",
+    "a": "女士建议：既然要待一整周，不如先在最豪华的地方住两晚，剩下的时间住到海岸更远处、住宿更便宜的地方，用差价offset昂贵那几晚的费用。B项是其同义转述。A项\"租车省交通费\"和C项\"全包式住宿\"都是男士听完后自己想到的（rent a car / all inclusive），并非女士建议；D项只截取\"海岸更远、住宿便宜\"一半，漏掉了\"豪华住两晚\"这一关键。"
+  },
+  {
+    "no": 4,
+    "t": "同义转述",
+    "ev": "Considering Jane is terrified of heights, I think if I try to make her do that, I would come back divorced.",
+    "a": "女士力荐登教堂顶层，但说要爬很陡的螺旋梯；男士答：考虑到Jane is terrified of heights，逼她上去恐怕\"回来就离婚了\"。D项\"她害怕高处\"是terrified of heights的同义转述。A项\"她一定会喜欢大教堂\"与男士因此不敢带她上去相反；B项来自女士的感叹That sounds so romantic；C项是对男士自述logistical nightmare的曲解。"
+  },
+  {
+    "no": 5,
+    "t": "身份关系",
+    "ev": "Filling prescriptions, talking to patients about their medications, that kind of thing.",
+    "a": "男士说自己忙着常规工作——filling prescriptions（配药）、与患者谈用药；女士回应Same here，还说上午接了个有趣病例、建议患者向医生double check。可见两人都是pharmacists，D项正确。A项\"常互相分享经历\"无依据；B项\"享受与患者交流\"是对talking to patients的曲解；C项把男士感叹病例棘手的that's always tricky说成\"总处理棘手问题\"。"
+  },
+  {
+    "no": 6,
+    "t": "同义转述",
+    "ev": "She actually followed my advice, and the doctor ended up switching the patient's medication.",
+    "a": "女士说她把药物相互作用的问题尽量讲清，并建议患者向医生再次核对，结果患者actually followed my advice，医生最终换了药。C项\"患者采纳了她的建议\"是followed my advice的同义转述。A项\"医生承认错误\"原文只说换药；B项\"患者另看了医生\"无依据；D项把\"她建议患者与医生核对\"偷换成\"医生与她核对\"。"
+  },
+  {
+    "no": 7,
+    "t": "细节辨认",
+    "ev": "I've been working on a new medication therapy management program for our patients with chronic conditions.",
+    "a": "男士明确说自己在做a new medication therapy management program，服务对象是chronic conditions患者，用来帮助他们更有效地用药。B项为原词复现。A项\"更高效接种流感疫苗的提案\"来自女士提到的flu shots；C项\"劝说固执患者的新策略\"来自男士提到的too stubborn；D项\"相似病症\"与chronic conditions不符。"
+  },
+  {
+    "no": 8,
+    "t": "细节辨认",
+    "ev": "Medication non -adherence is a big problem, especially for older patients.",
+    "a": "女士在问过\"是否用短信提醒\"后说：Medication non-adherence（不遵医嘱用药）是个大问题，尤其对老年患者。C项为原词复现。A项\"无法发送短信\"是对text message提醒的曲解；B项\"不信任药学专家\"无中生有；D项\"需要不断提醒\"只是对reminders一词的臆测，原文并未把\"需要提醒\"说成问题本身。"
+  },
+  {
+    "no": 9,
+    "t": "细节辨认",
+    "ev": "On the whole, passionate people are thought of in a positive light and considered likely to achieve their goals.",
+    "a": "文章说，在美国passion常出现在job descriptions和面试中，总体上passionate people被视为积极的存在，并被认为likely to achieve their goals。A项是achieve their goals的同义转述。B项把\"被视为积极\"偷换成\"他们积极看事物\"；C项来自\"激情的重要性是否被overstated\"；D项\"在面试中占主导\"过度推断。"
+  },
+  {
+    "no": 10,
+    "t": "推理判断",
+    "ev": "According to a new study from Stanford University, passion may be less important in certain cultures",
+    "a": "斯坦福新研究指出，激情在certain cultures中可能不那么重要，激情被视为成功关键只反映a distinctly Western model of motivation，可见其重要性因文化而异，C项正确。A项\"对他人强烈的责任感\"是集体主义文化人群的特点，与激情无关；B项\"普遍模式\"与Western model相反；D项\"被低估\"与overstated（被夸大）相反。"
+  },
+  {
+    "no": 11,
+    "t": "细节辨认",
+    "ev": "The effect of passion on performance was more subtle for those in more collectivistic societies such as Columbia or Thailand.",
+    "a": "研究发现，个人主义社会（美、澳、英）中激情与成就的联系更强；而在哥伦比亚、泰国等更具集体主义色彩的社会，激情对表现的影响more subtle。D项为原词复现。A项\"调查不充分\"无依据；B项\"更容易预测\"与\"微妙\"相反；C项\"被视为理所当然\"无中生有。"
+  },
+  {
+    "no": 12,
+    "t": "细节辨认",
+    "ev": "in nature is any regularly repeated arrangement of shapes or colors.",
+    "a": "文章给pattern下的定义是：自然界中的图案即形状或颜色以规律方式重复出现的任何排列（any regularly repeated arrangement of shapes or colors），D项为原词复现。A项\"偶然现象\"与coincidence的语境混淆；B项把\"图案形成所经历的基本物理化学过程\"当成图案本身；C项只取热带鱼条纹斑点这一例子，以偏概全。"
+  },
+  {
+    "no": 13,
+    "t": "因果关系",
+    "ev": "Patterns like these begin to form at a small scale when materials undergo processes like drying, freezing, wrinkling, diffusing and reacting.",
+    "a": "文章说这类图案在小尺度上始于materials undergo processes like drying, freezing, wrinkling, diffusing and reacting，这些变化随后产生肉眼可见的大尺度复杂图案，A项为同义转述。B项\"暴露于各种自然力\"无中生有；C项只说\"分子变化\"，漏掉干燥、冻结等基本物理化学过程；D项\"极端剧烈的变化\"无依据。"
+  },
+  {
+    "no": 14,
+    "t": "推理判断",
+    "ev": "If the water is freezing on a window, for example, random imperfections on the glass surface affect the stacking and create the larger pattern.",
+    "a": "文章先让读者想象冬季窗上的冰晶，紧接着问\"What creates that pattern?\"，再从水分子聚集、湿度温度到玻璃表面的random imperfections逐层解释图案如何形成。C项\"图案的形成\"是对该例说明对象的概括。A项\"分子聚集之美\"、B项\"欣赏图案的方式\"偏离主旨；D项\"影响聚类的因素\"只是例子中的细节，并非该例要说明的问题。"
+  },
+  {
+    "no": 15,
+    "t": "同义转述",
+    "ev": "The molecular processes involved are simple enough that they might generate a pattern by coincidence.",
+    "a": "文章说科学家并不总能知道某种图案的purpose，甚至不确定是否存在目的；涉及的分子过程足够简单，可能只是by coincidence生成图案。A项\"偶然形成的图案\"是同义转述。B项\"为特定目的而设计的图案\"与原文相反；C项\"带随机缺陷的图案\"讲的是玻璃表面的外部因素；D项\"人为干预\"无中生有。"
+  },
+  {
+    "no": 16,
+    "t": "细节辨认",
+    "ev": "Making a permanent lifestyle change is really difficult.",
+    "a": "演讲者说，即便我们决心为达成目标努力，人的natural tendency是迟早回到旧习惯，Making a permanent lifestyle change is really difficult。B项为原词复现。A项\"一次消除所有旧习惯\"来自old habits一词，原文并未说这是困难所在；C项\"实现所有设定的目标\"无依据；D项\"改善生活多个领域\"只是演讲者开头列举的愿望，不是困难本身。"
+  },
+  {
+    "no": 17,
+    "t": "细节辨认",
+    "ev": "people who filled out this sentence were two to three times more likely to actually exercise compared to a control group who did not make plans",
+    "a": "研究人员发现，填写了\"何时、何地、如何锻炼\"这句话的人，实际去锻炼的可能性是未制定计划的对照组的两到三倍；心理学家把这类具体计划称为implementation intentions，因为它陈述了你打算何时何地如何implement a particular behavior。A项为原词复现。B项把\"因计划而更可能行动\"倒成\"更可能制定计划\"；C、D两项取自\"专注单一目标者更易成功\"这一前提，张冠李戴。"
+  },
+  {
+    "no": 18,
+    "t": "细节辨认",
+    "ev": "when you begin practicing a new habit, it requires a lot of conscious effort to remember to do it.",
+    "a": "演讲者说，刚开始练新习惯时，需要耗费a lot of conscious effort才能remember to do it；坚持一段时间后行为模式变容易，最终成为mindless and automatic的常规。C项为原词复现。A项\"让过程自动化的能力\"是习惯养成之后的结果，不是起步所需；B项\"实用时间表\"、D项\"专注它带来的好处\"原文均未提。"
+  },
+  {
+    "no": 19,
+    "t": "细节辨认",
+    "ev": "One of the more bizarre things they found was that the haze in Pluto's atmosphere was much thicker than previously thought.",
+    "a": "文章说\"新视野号\"传回的较奇特发现之一，是Pluto大气中的haze比先前认为的much thicker，B项\"雾霾远比先前认为的浓\"是同义转述。A项\"与地球大气相似\"无中生有；C项把\"大气温度为零下333.4华氏度\"曲解成\"比早先估计低333.4度\"；D项来自quick measurements，原文说探测器做了快速测量，而非\"超出测量范围\"。"
+  },
+  {
+    "no": 20,
+    "t": "细节辨认",
+    "ev": "But on Earth, the overall temperature of the planet is dominated by the distribution of gases in our atmosphere.",
+    "a": "文章说地球上也会因固体颗粒悬浮而见到hazy skies，但地球的overall temperature主要由atmosphere中气体的distribution决定（火山颗粒反射阳光只是局部现象，且地球并非由该过程主导）。B项为原词复现。A项\"固体颗粒积累\"是雾霾天空的成因；C项\"反射阳光的粒子云\"来自火山喷发；D项\"气候变化加剧\"只是有人提议模仿火山效应。"
+  },
+  {
+    "no": 21,
+    "t": "同义转述",
+    "ev": "The researchers just have to wait and see if the light from the telescope validates their bright idea.",
+    "a": "文章说，作者们将有机会在James Webb望远镜升空后验证自己的设想，因为该望远镜能探测不同光谱，而冥王星多雾大气散射阳光时会发光；研究者只能等着看望远镜传来的光是否validates their bright idea。D项为同义转述。A项\"能否更好探测光谱\"是望远镜本身的能力；B项无中生有；C项\"大气是否散射阳光\"是模型的既定前提。"
+  },
+  {
+    "no": 22,
+    "t": "细节辨认",
+    "ev": "parents have a small window where they can influence their eight to ten year old children's music taste",
+    "a": "演讲开头指出，研究人员得出结论：父母影响8至10岁子女音乐品味只有很小的window，这24个月正值孩子能欣赏诗意歌词却还没因父母偏好而尴尬的年龄。C项\"父母可塑造8至10岁孩子的音乐品味\"是同义转述（influence→mould）。A项把\"音乐品味\"偷换成\"音乐天赋\"；B项把\"尚未因父母偏好而尴尬\"说成\"因父母不欣赏而尴尬\"；D项把appreciate（欣赏）说成\"创作\"。"
+  },
+  {
+    "no": 23,
+    "t": "细节辨认",
+    "ev": "During adolescence, children tend to gravitate away from their parents' choices and are more influenced by their peers.",
+    "a": "Eggermann博士说，关键期在10岁之前；到了青春期，孩子tend to gravitate away from their parents' choices，并且are more influenced by their peers。B项为原词复现。A项\"开始展现自己的音乐偏好\"未提；C项把\"远离父母的选择\"曲解为\"远离家\"；D项\"对新音乐更开放\"是10岁前儿童的特点（openness to new music），不是青春期。"
+  },
+  {
+    "no": 24,
+    "t": "细节辨认",
+    "ev": "Dr. Eggerman claims introducing children to a variety of musical styles is the key to fostering good taste in later life.",
+    "a": "Eggermann博士称，introducing children to a variety of musical styles是日后培养良好品味的关键；他还说在关键期前多听不同流派，孩子成年后会更爱听各类音乐。D项为原词复现。A项\"接受音乐专家的建议\"无中生有；B项\"管理情绪的能力\"是广泛音乐品味带来的benefit之一；C项\"熟悉不同流派\"源自familiarization，是解释为何有效的依据，而非核心做法。"
+  },
+  {
+    "no": 25,
+    "t": "同义转述",
+    "ev": "They can also help create positive memories about artists and bands by going to concerts and live music events together.",
+    "a": "演讲结尾说，父母还可以通过going to concerts and live music events together，帮孩子建立对艺术家和乐队的positive memories。C项为同义转述。A项\"增强孩子对自己音乐的欣赏\"未提；B项与原文相反，原文建议不要把最喜欢的音乐push too hard；D项\"尽早介绍\"是对before this critical period的曲解。"
+  }
+]

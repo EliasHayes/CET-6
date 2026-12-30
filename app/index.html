@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>CET-6 全题型学习 · 52 套真题</title>
+  <meta name="description" content="CET-6 全题型学习：52 套真题，听力、精听、阅读、翻译、写作与整卷模拟，支持离线使用。">
+  <meta name="theme-color" content="#3d5af1">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <meta name="apple-mobile-web-app-title" content="六级学习">
+  <meta name="format-detection" content="telephone=no">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" type="image/png" sizes="192x192" href="icons/icon-192.png">
+  <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+  <header class="mobile-topbar" id="mobileTopbar">
+    <a class="mobile-brand" href="#/home" aria-label="六级学习首页">
+      <span class="brand-mark">C6</span>
+      <span class="mobile-brand-text">
+        <strong>六级学习</strong>
+        <small>52 套真题 · 离线题库</small>
+      </span>
+    </a>
+    <button class="icon-btn mobile-theme" id="mobileThemeBtn" type="button" aria-label="切换深浅色" title="切换深浅色">◐</button>
+  </header>
+  <div class="app">
+    <aside class="sidebar">
+      <div class="brand">
+        <div class="brand-mark">C6</div>
+        <div class="brand-text">
+          <strong>CET-6 全题型</strong>
+          <small>52 套真题 · 正式版</small>
+        </div>
+      </div>
+      <nav class="nav" id="nav"></nav>
+      <div class="sidebar-foot">
+        <button class="icon-btn" id="themeBtn" type="button">◐ 深色模式</button>
+      </div>
+    </aside>
+    <main class="main" id="view"></main>
+  </div>
+  <nav class="mobile-tabbar" id="mobileTab" aria-label="主导航"></nav>
+  <div class="mobile-sheet-mask" id="mobileSheetMask"></div>
+  <section class="mobile-sheet" id="mobileMore" aria-label="更多功能" aria-hidden="true">
+    <div class="mobile-sheet-handle"></div>
+    <div class="mobile-sheet-head">
+      <div>
+        <strong>更多功能</strong>
+        <small>专项训练与学习记录</small>
+      </div>
+      <button type="button" class="btn sm" data-more-close="1">完成</button>
+    </div>
+    <div class="mobile-sheet-grid" id="mobileMoreLinks"></div>
+    <p class="mobile-sheet-note">所有题目、音频与学习记录均保存在本机，可离线使用。</p>
+  </section>
+  <div class="toast" id="toast"></div>
+
+  <script src="data/papers.js"></script>
+  <script src="data/jingting.js"></script>
+  <script src="data/analysis.js"></script>
+  <script src="assets/app.js"></script>
+</body>
+</html>

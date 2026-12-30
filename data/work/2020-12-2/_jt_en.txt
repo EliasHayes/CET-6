@@ -1,0 +1,194 @@
+KEYS ['id', 'title', 'audio', 'duration', 'source', 'model', 'created', 'segments', 'zhSource']
+N 192
+[0] College English Test, Band 6, Part 2, Listening Comprehension, Section A, Directions.
+[1] In this section you will hear two long conversations. At the end of each conversation, you will hear four questions. Both the conversation and the questions will be spoken only once. after you hear a question, you must choose the best answer, from the four choices marked A, B, C, and Then mark the corresponding letter on answer sheet 1 with a single line through the center.
+[2] Conversation 1 This is unbelievable, unlike any video game I've ever played before.
+[3] It's so boring, yet so relaxing at the same time.
+[4] How did you hear about this driving simulator?
+[5] My brother introduced it to me last year.
+[6] I was surprised to find how educational and realistic it was.
+[7] It's called Euro Truck Simulator, but they have other versions as well for America and so on.
+[8] I was really drawn to the scenery.
+[9] The routes go through parts of the country you don't normally see as a tourist.
+[10] Yeah, I can see that.
+[11] It seems so simple.
+[12] Just transporting cargo from point A to point be, driving from one city to another.
+[13] But I really appreciate all the details that go into the game.
+[14] It's even given me a new appreciation for the logistics industry and traffic on the road.
+[15] I completely agree.
+[16] My brother also introduced me to some videos of someone that streams their game online.
+[17] It was fascinating to watch really.
+[18] This guy drove very carefully, abate all the road signs and traffic rules, such a contrast to most violent games.
+[19] Honestly, playing has inspired me to look into the industry more.
+[20] I've read articles about how self -driving trucks may soon be available, and could greatly impact cargo logistics.
+[21] Considering all that goes into driving these larger vehicles, it's amazing that we could soon have that kind of technology.
+[22] Huh, I've gone one step further.
+[23] I registered to take a safe driving course to improve my real life driving skills.
+[24] In a way, I feel like I have a head start compared to other students in the class.
+[25] Playing this video game has given me some maneuvering practice already.
+[26] I'm not sure how accurate the video game is compared to real life situations, situations, but if it results in more drivers looking both ways before entering an intersection, I'd say that's a positive outcome.
+[27] Questions 1 -4 are based on the conversation you have just heard.
+[28] Question 1. What are the speakers mainly talking about?
+[29] Question 2. What does the man say about the driving simulator?
+[30] Question 3. What does the woman say she really appreciates?
+[31] Question 4. What outcome does the woman expect from the driving simulator?
+[32] Conversation 2.
+[33] How do you like being self -employed?
+[34] There are obvious benefits, though I don't seem to have the freedom I anticipated, as I just don't seem able to decline work offers.
+[35] And working alone, there have been times when I've found that money alone provides insufficient motivation.
+[36] Have you experienced the same since you began working for yourself?
+[37] Sometimes yes, unlike the rest of the workforce who have managers to prompt motivation whenever they're feeling lazy or bored.
+[38] We, self -employed workers, perform our jobs without a manager to lift our spirits.
+[39] There's no one around to offer praise or initiate collaboration.
+[40] No one to make greater use of our interests and talents.
+[41] That's a fact.
+[42] Not every manager behaves with such awareness and care, of course.
+[43] And certainly not all managers have a clue how to motivate people.
+[44] Still, having a manager nearby at least indicates there's an opportunity that'll be decent enough to look out for you when your energy and focus begin to deplete.
+[45] The motivator I value most is autonomy.
+[46] I've learned not to sacrifice my prized autonomy by working all hours of the day and by saying yes to every client request.
+[47] Yes, I need to remind myself that I selected this lifestyle for the independence.
+[48] I don't miss aspects of permanent full -time employment I disliked, such as the office politics, job insecurity, inflexible hours and so on.
+[49] I wouldn't mind a bit more in the form of praise though, praise which is on the record.
+[50] That'll come with time.
+[51] Relatedness is inevitably cultivated via human interaction, engaging with clients, getting written testimony and recommendations, staying in contact with clients afterwards.
+[52] These are things you'll find will come into course and provide you with motivation.
+[53] You're right.
+[54] That's an area I do need to put some more effort into, building closer relationships with those who engage my services and skills.
+[55] questions 5 to 8 are based on the conversation you have just heard question 5 what does the man say about his life of being self -employed question
+[56] 6 what does the man say about managers question
+[57] 7 what do both speakers value most about self -employment question
+[58] 8 on what point does the man agree with the woman?
+[59] section B, directions.
+[60] In this section you'll hear two passages. At the end of each passage you'll hear three or four questions. Both the passage and the questions will be spoken only once. After you hear a question, you must choose the best answer from the four choices marked A, B, C and Then mark the corresponding letter on answer sheet one with a single line through the center.
+[61] Passage 1.
+[62] Weather is a constant force in our lives, but there's little marketing research on how it affects businesses.
+[63] Now a new study reveals how sunny and snowy conditions influence consumer behavior.
+[64] Those weather conditions trigger consumers to mentally visualize using products associated with the respective weather.
+[65] This leads to consumers placing a higher value on those products.
+[66] That is, they're willing to pay more money for them.
+[67] But the correlation is only found with products related to being outside.
+[68] How does this work?
+[69] Researchers give the example of a beach towel.
+[70] On a sunny day, consumers who see that product are not just looking at the towel itself, they are likely imagining themselves lying on the towel in the sun.
+[71] This mental picture of using the towel increases increases the value of the product in the consumer's mind.
+[72] Researchers put forward the following hypothesis to explain their findings.
+[73] They think the mental picture works in sunshine and snow because these weather conditions have a positive association with outside activities.
+[74] The effect is not seen with rainy weather.
+[75] Researchers assert this is because there aren't many activities that are enabled by rain.
+[76] Most products associated with rain, like umbrellas, are only used for protection from the weather and not for any activities.
+[77] Researchers believe that companies that sell a wide array of products online can benefit most from the insights this study provides.
+[78] Online sellers often use complex mathematical formulas to determine what products to feature and how to price those products.
+[79] Incorporating more data about whether would allow them to make better decisions.
+[80] This could bolster sales.
+[81] Questions 9 -11 are based on the passage you have just heard.
+[82] Question 9, what do we learn about the findings of the new study?
+[83] Question 10, what does the passage say may increase the value of products for consumers?
+[84] Question 11, how can the findings of the new study benefit online sellers disorders, according to the researchers.
+[85] Passage 2 Setting the office air conditioning at about 22 degrees Celsius has become standard practice across the world.
+[86] Numerous guidebooks across the world on heating, ventilation and air conditioning claim office performance peaks at 22 degrees.
+[87] Many people indeed find relief from soaring summer temperatures in air conditioned offices, but recent studies have challenged the accepted wisdom that a cool office is more productive.
+[88] The reality is more complex.
+[89] Researchers conducted a review of old studies relating to air conditioning and productivity.
+[90] They found that 22 degrees was probably a little chilly, even at the height of summer.
+[91] For a person dressed in typical summer clothing, an optimal range would be between 23 3 and 26 degrees, and people can even tolerate temperatures beyond this comfort zone as long as they can adjust their clothing and expectations.
+[92] In fact, even on very hot days, it makes sense to turn the air conditioning up.
+[93] People often chase just one optimum temperature, and this is understandable when people feel hot.
+[94] But there is a range of at least 3 to 4 degrees, trees, which does not have any adverse impact.
+[95] Another issue related to this is that people can become psychologically dependent on air conditioning.
+[96] If they are used in the environment which is air conditioned, they tend to refer lower temperatures.
+[97] But the studies found that almost all humans became accustomed to the new temperature.
+[98] It was only at the extreme the extreme ends of the temperature range where people's productivity suffered.
+[99] This range was above 26 degrees and below 19 degrees.
+[100] Questions 12 to 15 are based on the passage you have just heard.
+[101] Question 12. What is the accepted wisdom concerning the office environment?
+[102] Question 13. What did researchers find from the review of all studies relating to air conditioning and productivity?
+[103] Question. What do we learn about using a little less air -conditioning during hot weather?
+[104] Question 15. What happens when people are used to an air -conditioned environment?
+[105] Section Directions. In this section, you'll hear three recordings of lectures or talks followed by three or four questions. The recordings will be played only once. After you Here a question, you must choose the best answer from the four choices marked A, B, C and Then mark the corresponding letter on answer sheet one with a single line through the center.
+[106] Recording one.
+[107] Psychology research has tended to portray solitude as a negative experience.
+[108] Studies conducted in the 1970s and 1990s suggested that people felt less happy when alone as compared to being with others.
+[109] However, a new paper shows an alternative view of solitude, one in which solitude can be positive.
+[110] Let's start by looking at the earlier research.
+[111] It had a couple of shortcomings.
+[112] First, it measured emotion on a scale from positive to negative, overlooking the possibility that our positive and negative emotions can fluctuate independently.
+[113] Also, it categorized as simply positive or negative.
+[114] It didn't consider that emotions arouse us to different degrees and that both positive and negative emotions can arouse us a lot or a little.
+[115] That is, whether positive or negative, emotions can be either high arousal or low arousal.
+[116] High arousal emotions include excitement on the positive side or anger on the negative side, while low arousal ones include feeling calm on the positive side or lonely on the negative.
+[117] This new research attempted to overcome these shortcomings.
+[118] Researchers began with a simple study.
+[119] They asked participants to spend 15 minutes sitting alone without engaging in any activity and measured how this solitude influenced their emotional state.
+[120] This experiment specifically aimed to determine the effect of solitude on high arousal emotions.
+[121] It looked at positive emotions, such as being excited or interested, and negative emotions, including being scared or distressed.
+[122] The results were clear.
+[123] After fifteen minutes of solitude, the participants showed reductions in both types of emotion.
+[124] A second study measured the effects of solitude on low arousal emotions.
+[125] These included both positive and negative emotions, such as feeling calm, relaxed, sad, or lonely.
+[126] that experiment found that all of these emotions were increased by time alone.
+[127] Thus, it seems past depictions of solitude were wrong.
+[128] It doesn't have a simple emotional effect that can be characterized as good or bad.
+[129] Rather, it changes the intensity of our inner experience.
+[130] It amplifies quieter emotions, but it diminishes the intensity of stronger feelings.
+[131] It's worth clarifying that these findings relate to relatively brief periods of solitude.
+[132] This is distinct from prolonged loneliness.
+[133] Research has demonstrated that the latter is correlated with an assortment of negative, physical, and psychological effects.
+[134] How can people benefit from being alone?
+[135] The findings here suggest that people can use solitude to regulate their emotions.
+[136] Solitude can help us become quiet after excitement, calm after an angry episode or simply feel at peace.
+[137] Question 16 to 18 are based on the recording you have just heard.
+[138] Question 16, what is one of the criticisms directed at the early research on solitude?
+[139] Question 17, what do we learn about the results of the new research?
+[140] Question. What did the second experiment in the new research find about solitude?
+[141] In 1984, the World Chess Championship was called off abruptly due to the withered frame of a player who was competing for the title.
+[142] He wasn't alone in experiencing the extreme physical effects of the game.
+[143] Elite players can reportedly burn up to an absurd 6 ,000 calories in one day.
+[144] Does that mean that thinking harder is a simple route to losing weight?
+[145] Well, when the body is at rest, we know that the brain uses up a startling 20 -25 % of the body's overall energy.
+[146] This level of utilization actually makes the brain the most energy expensive organ in the body, and yet it makes up only 2 % of the body's weight overall.
+[147] So the more we put this organ to work, the more calories will burn?
+[148] Technically, the answer is yes for cognitively difficult tasks.
+[149] What counts as a difficult mental task varies between individuals, but generally it could be described as something that the brain cannot solve easily using previously learned routines or tasks that change the conditions continuously.
+[150] However, deep thinking will not burn off the calories gained from eating a sugary snack, because in relation to the brain's huge overall energy usage, which is devoted to a multitude of tasks, the energy required just to think harder is actually comparatively tiny.
+[151] We're unconscious of most of what uses up the brain's energy.
+[152] A lot of that activity is unrelated to conscious activities like learning how to sing or play the guitar.
+[153] The brain is able to allocate blood and thus energy to particular regions that are being active at that point, but the overall energy availability in the brain is thought to be constant.
+[154] So while there might be significant increases in energy use at localized regions of the brain when we perform difficult cognitive tasks when it comes to the whole brain's energy budget overall, these activities don't significantly alter it.
+[155] So why did the chess champion grow too skinny to compete in his chess competition?
+[156] The general consensus is that it mostly comes down to stress and reduced food consumption, not mental exhaustion.
+[157] Keeping your body pumped up for action for long periods of time is is very energy demanding.
+[158] If you can't eat as often or as much as you can or would normally then you might lose weight.
+[159] Questions 19 -21 are based on the recording you have just heard.
+[160] Question 19. What do we learn about the brain when the body is at rest?
+[161] Question 20. What does the speaker say about the consumption of the brain's energy?
+[162] Question. What do we learn about the overall energy availability in the brain?
+[163] Recording 3.
+[164] Tell me about yourself.
+[165] May seem like an easy job interview question, but the open -ended nature of this question often leaves job seekers at a loss where to start.
+[166] This common question is actually a critical test of a job candidate's communication skills, so it's important not to give an unprepared prepared response or mess it up.
+[167] Tell me about yourself is often the first question professional career coaches prepare people for when they give interview guidance.
+[168] It's the opportunity for the candidate to take control of the narrative and tell their story in a way that really matters to their audience.
+[169] It takes hard work and extensive preparation to answer this question well.
+[170] When a person goes to a job interview, their interviewer has presumably read their resume so they don't need to repeat the information.
+[171] But that's what most people will do, as it's their instinct to recite things that are already on their resume.
+[172] It's important for job seekers to do their homework on two crucial aspects.
+[173] First, they are not just telling someone a fact about themselves, they're telling a story, and stories take work to create.
+[174] Coming up with a good story means getting reflective about what made their career accomplishments, something they're proud of, and what strengths those accomplishments highlight.
+[175] Candidates shouldn't pick a broad, general strength to elaborate on, such as, I'm smart, I work hard, and I get things done.
+[176] To come up with multiple career accomplishments, or examples, for different interview questions, job seekers should talk with others, especially people who know them, partners, friends, or coworkers, workers who will bring up different stories than the ones they remember.
+[177] Secondly, candidates should know what's at stake for the company with this job opening.
+[178] What they really are asking you is, tell me why you are going to help me.
+[179] If the person is a prepared candidate, they should have already figured out those things.
+[180] They've read the job description and researched the company on the internet.
+[181] What job applicants ought to be looking for is what the company is up to.
+[182] you, what they are trying to accomplish, and what is preventing them from accomplishing those things, how long should it take to answer around a minute?
+[183] That's about right for most people's attention spans.
+[184] Under a minute could seem rushed, while over two minutes will start to feel more like a speech.
+[185] But the length of the answer is not an exact science, and candidates it's need to keep their career story focused and tailored to their audience.
+[186] Questions 22 to 25 are based on the recording you have just heard.
+[187] Question 22. What does the speakers say about the job interview question tell me about yourself.
+[188] Question 23. What will most people do when they come to a job interview?
+[189] Question. Why should job seekers talk with partners, friends and co -workers?
+[190] Question 25. What other important preparations should job seekers make before an interview?
+[191] That's the end of listening comprehension.

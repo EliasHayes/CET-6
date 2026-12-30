@@ -1,0 +1,152 @@
+[
+  {
+    "no": 1,
+    "t": "细节辨认",
+    "ev": "It's my last day at work tomorrow.",
+    "a": "对话开头男士说，明天是他最后一天上班，两周内开始新工作，人事部经理想在他离开前约谈一次。A项“将离开现在的工作”即此。B项把离职面谈(exit interview)说成求职面试；C项“两周后见新经理”错，原文是两周后开始新工作；D项“告诉管理层真实感受”只是他犹豫要不要做的事，不是事实。"
+  },
+  {
+    "no": 2,
+    "t": "同义转述",
+    "ev": "an exit interview is supposed to be private but often isn't In my company, the information gained from these interviews is often not confidential",
+    "a": "女士说离职面谈本应保密(is supposed to be private)却常常并非如此，她公司从这类面谈中得到的信息往往不保密，还会被拿去攻击别的经理或在高层之间交换。B项“应保密”中的should正是is supposed to的同义转述，private为原词重现。A项“应仔细分析”原文未提；C项“对高层很有用”只取了被当把柄的负面用途；D项“能改善求职前景”与原文相反。"
+  },
+  {
+    "no": 3,
+    "t": "因果关系",
+    "ev": "There is always the chance that it could affect my reputation and my ability to network in the industry.",
+    "a": "女士指出信息会外传后，男士说这让他重新考虑在离职面谈中透露什么，因为总有可能影响他的声誉和在行业内建立人脉的能力(ability to network in the industry)。C项“可能不利于未来职业前景”是其概括。A项“伤害同事”、B项“得罪直接上司”、D项“给面试官留下负面印象”原文均未提及。"
+  },
+  {
+    "no": 4,
+    "t": "细节辨认",
+    "ev": "Perhaps I would be better getting things off my chest by going to one of those rate your employer websites.",
+    "a": "男士最后说，或许他最好去那种给雇主打分的网站上一吐为快(get things off my chest)，并可以干脆不做面谈。A项“在给雇主打分的网站上发泄不满”与此对应。B项“与好友联络找更好的雇主”、C项“为离职面谈做练习”、D项“准备详尽的离职报告”原文都没有依据。"
+  },
+  {
+    "no": 5,
+    "t": "细节辨认",
+    "ev": "recently Jane you've become quite a celebrity since the release of your latest documentary",
+    "a": "主持人说，自从简的最新纪录片发行以来她已成了名人，并请她谈谈这部纪录片，女士随即介绍它记录的是她研究东南亚赤道雨林植被的考察。B项“她最新的纪录片”即所问话题。A项“她作为植物学家的职业生涯”、C项“她长达一个月的考察”、D项“她不成功的旅程”都不是主持人要她谈的内容。"
+  },
+  {
+    "no": 6,
+    "t": "细节归纳",
+    "ev": "The area we visited was accessible only by canoe, and the living conditions in the hut were primitive to say the least.",
+    "a": "女士说所访地区只能乘独木舟进入，小屋的居住条件“至少可以说很原始”，没有电、用水取自附近小溪，加上湿度几乎难以忍受，都说明条件艰苦。D项“不得不忍受许多艰辛”是归纳。A项“遭遇飓风”是后文缩短行程的原因；B项“像素食者一样生活”、C项“缺水”原文无据（有附近溪水）。"
+  },
+  {
+    "no": 7,
+    "t": "因果关系",
+    "ev": "Halfway through the trip, we received news that a hurricane was approaching, and we had to evacuate at very short notice.",
+    "a": "女士说行程过半时接到消息说飓风即将来临(a hurricane was approaching)，他们不得不在极短时间内撤离，所以原定一个月的考察只待了两周。D项“飓风要来了”即原因。A项“再也受不了湿度”只是无法工作的原因；B项“独木舟上没食物了”原文未提；C项把hurricane偷换成flood。"
+  },
+  {
+    "no": 8,
+    "t": "观点态度",
+    "ev": "We gathered a massive amount of data about the local plant life.",
+    "a": "主持人问这次行程是否算不成功，女士回答“绝对不是”，并说他们收集了大量关于当地植物的数据。C项fruitful“富有成果”与之对应。A项“令人难忘”、B项“难以忍受”、D项“平淡无奇”都不合：她只说湿度难受，并未否定成果，也未用“难忘”概括。"
+  },
+  {
+    "no": 9,
+    "t": "细节辨认",
+    "ev": "people exposed to jargon when reading about subjects like autonomous vehicles and surgical robots later said they were less interested in science",
+    "a": "新研究显示，读自动驾驶汽车、手术机器人等题材时接触专业术语的人，事后表示自己对科学的兴趣比读同类无术语文章的人更小，还觉得所知更少、更没资格讨论科学。B项“降低了外行人对科学的兴趣”对应less interested in science。A项“确保论证准确”、C项“伤害外行的尊严与自尊”、D项“使表达更明确”原文均未提。"
+  },
+  {
+    "no": 10,
+    "t": "细节辨认",
+    "ev": "In another study, researchers found that reading scientific articles containing jargon led people to doubt the actual science.",
+    "a": "原文说另一项研究发现，阅读含术语的科学文章会让人怀疑真正的科学本身；而文字更易读时结果相反，人们更容易被说服。C项“倾向于不相信真正的科学”即doubt the actual science。A项“看到科学的复杂性”、B项“对科学家十分敬重”、D项“能学会与科学家交流”原文均无。"
+  },
+  {
+    "no": 11,
+    "t": "同义转述",
+    "ev": "Scientists who want to communicate with the general public need to modify their language.",
+    "a": "舒尔曼承认术语适用于科学圈内的听众，但想与公众交流的科学家必须调整语言，也就是要消除术语(eliminate jargon)。B项do away with是eliminate的同义转述。A项“解释所有术语”与原文“即便解释了读者感受也一样”矛盾；C项“找合适话题”、D项“激发兴趣”都不是她的建议。"
+  },
+  {
+    "no": 12,
+    "t": "细节辨认",
+    "ev": "Patillo Higgins, a disreputable local businessman, became convinced that there was oil below the gassy hill.",
+    "a": "原文说当地声名不佳的商人希金斯确信这座冒气的小山下面有石油。A项“当地冒气小山之下有石油矿藏”即此。B项“喷出的气会危及当地儿童”是对孩子们常把山点着玩这一细节的曲解；C项把gas leakage（漏气）说成漏油；D项“小山可能引发大火”只是孩子们的行为，不是他的判断。"
+  },
+  {
+    "no": 13,
+    "t": "细节辨认",
+    "ev": "The sand under the hill defeated several attempts by Higgins' workers to make a proper hole.",
+    "a": "原文说当时油井不是钻出来的，基本上是挖出来的，而山下的沙子使希金斯的工人几次想挖成规整井眼都失败了。D项“山下的沙子”即障碍。A项“地下大量气体”、B项“缺乏必要技能”、C项“缺少合适工具”原文均未提，工人们只是当时不用钻机。"
+  },
+  {
+    "no": 14,
+    "t": "同义转述",
+    "ev": "decided to use a drill, and his innovations created the modern oil drilling industry.",
+    "a": "原文说卢卡斯队长经历几次挫折后决定使用钻机，他的创新造就了现代石油钻探业(created the modern oil drilling industry)。C项“催生了石油钻探工业”与之对应。A项“不如他声称的有效”、B项“使许多石油工人失业”、D项“多年后才普及”原文均无依据。"
+  },
+  {
+    "no": 15,
+    "t": "细节归纳",
+    "ev": "In those days, Texas was almost entirely rural, with no large cities and practically no industry.",
+    "a": "原文说当年得克萨斯几乎全是农村，没有大城市也几乎没有工业，棉花和牛肉是经济基础；希金斯的油井“改变了这一点”，此后既造就百万富翁也带来油价暴跌的暴涨暴跌模式。D项“从根本上改变了该州经济”是归纳。A项“毁掉棉花牛肉业”、B项“彻底毁掉乡村景观”、C项“造成全球石油过剩”均夸大或未提。"
+  },
+  {
+    "no": 16,
+    "t": "细节辨认",
+    "ev": "A primary cause of employee dissatisfaction according to fresh research is that many many believe they have terrible managers.",
+    "a": "原文说，最新研究显示员工不满的一个主要原因是很多人认为自己摊上了糟糕的经理(terrible managers)。D项“糟糕的经理”即此。A项“动机不足”、B项“严格的规定”、C项“不合适的工作”原文都未提及；后文还说多数经理并非恶意，只是不懂管理。"
+  },
+  {
+    "no": 17,
+    "t": "细节辨认",
+    "ev": "It was specifically stressful work environments, minimal training and a lack of accountability that were found to be the most blame worthy.",
+    "a": "第一个原因归于公司文化：压力大的工作环境、极少的培训和缺乏问责最该负责，这类职场常被称作toxic（有毒的）。B项“有毒的公司文化”即此。A项“培训无效”错，原文是minimal training（培训太少）；C项“经理负担过重”、D项“缺乏定期评估”原文未提。"
+  },
+  {
+    "no": 18,
+    "t": "细节辨认",
+    "ev": "A point worth making is that the study was based only on the perspective of employees.",
+    "a": "原文特别指出，这项研究只基于员工的视角，研究者并未询问高层领导对一线经理的看法，所以中层经理往往不知道自己很差。A项“只基于员工视角”正确。B项“提供了解决问题的有意义线索”未提；C项“从一线经理角度进行”与原文相反；D项“同时收集雇主和员工反馈”与“只基于员工”矛盾。"
+  },
+  {
+    "no": 19,
+    "t": "细节归纳",
+    "ev": "A range of factors has pushed Western Australia's desert region to the lead of this automation revolution.",
+    "a": "原文说一系列因素把西澳大利亚沙漠地区推到了这场自动化革命的前沿：该地矿业已使用240辆无人驾驶巨型卡车，并用自动化火车把铁矿运往港口。D项“正在经历自动化革命”与此一致。A项“以加速度扩张”、B项“给该地区带来繁荣”、C项“产出前所未有的利润”原文均未提。"
+  },
+  {
+    "no": 20,
+    "t": "细节归纳",
+    "ev": "This is because the more technology is put into the field, the more people are needed to deploy, maintain, and improve it.",
+    "a": "原文说“完全自动化矿山”其实是个误导性说法，因为投入的技术越多，就越需要人来部署、维护和改进，从而产生数据科学家、自动化与人工智能工程师等不同岗位。A项“创造大量新工作”是归纳。B项“更快耗尽资源”、C项“引起雇主与雇员冲突”、D项“要求重新培训非技术矿工”原文均未提。"
+  },
+  {
+    "no": 21,
+    "t": "观点态度",
+    "ev": "Workers unions have accepted the inevitability of the introduction of new technology, but they still have reservations about the rise of automation technology.",
+    "a": "原文说工会已接受新技术引入的必然性，但对自动化技术的兴起仍持保留态度，其主要担心是对偏远社区的潜在影响。C项“有保留地接受”对应accepted...but still have reservations。A项“等着看效果”、B项“张开双臂欢迎”、D项“强烈反对”都过于绝对，与“接受但保留”不符。"
+  },
+  {
+    "no": 22,
+    "t": "数字计算",
+    "ev": "According to official statistics, Thailand's annual road def rate is almost double the global average.",
+    "a": "原文说据官方统计，泰国每年的道路死亡率几乎是全球平均水平的两倍(almost double the global average)。B项“年死亡率约为全球平均的两倍”即此。A项“自2017年起逐步下降”未提；C项“致死人数超过任何传染病”是原文对全球情况的表述，不是泰国；D项“国民经济损失无法估量”原文未提。"
+  },
+  {
+    "no": 23,
+    "t": "推理判断",
+    "ev": "the overall number of deaths has been more or less static since the turn of the century, but that disguises a lot of changes in individual countries.",
+    "a": "该研究所称，自世纪之交以来死亡总人数基本保持不变，但这掩盖了各个国家的许多变化：穷国死亡人数上升，富国道路更安全，中等收入国家情况各异。C项“不能反映各国自身的变化”正是对此的概括。A项“不如声称的可靠”、B项“逐年起伏”未提；D项把后文对穷国富国的分别说明当成该统计的结论。"
+  },
+  {
+    "no": 24,
+    "t": "细节辨认",
+    "ev": "in China and South Africa, traffic deaths have been falling since 2000 and in India since 2012, and the Philippines reached its peak four years ago.",
+    "a": "原文说最重要也最有趣的变化发生在中等收入国家：中国和南非的交通死亡人数自2000年起下降，印度自2012年起下降，菲律宾四年前见顶。B项“许多国家道路死亡率下降”与之对应。A项“大量投资基础设施”原文说解决之道不只是更好的基础设施，未说这些国家在投资；C项“效仿泰国”错，是泰国能否效仿它们；D项“路上车辆增加”是穷国的特征。"
+  },
+  {
+    "no": 25,
+    "t": "细节归纳",
+    "ev": "The solution lies not just in better infrastructure, but in better social incentives.",
+    "a": "原文说解决之道不仅在于改善基础设施，还在于更好的社会激励：安全驾驶习惯是人们知道该做却常常不做的，危险驾驶并非固定的文化特征，人们会对真正执行的交通法规等激励做出反应。A项“培养更好的驾驶行为”是归纳。B项“废除所有过时交规”、C项“为司机提供更好培训”、D项“对超速加重处罚”原文均未提。"
+  }
+]

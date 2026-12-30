@@ -1,0 +1,131 @@
+name: Build Windows, macOS, Android and iOS
+
+on:
+  workflow_dispatch:
+  push:
+    tags:
+      - "v*"
+
+permissions:
+  contents: read
+
+concurrency:
+  group: cet6-build-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  windows:
+    name: Windows installer
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - run: npm run smoke
+      - run: npm run build:win
+      - uses: actions/upload-artifact@v4
+        with:
+          name: CET6-Windows-installer
+          if-no-files-found: error
+          path: |
+            dist/desktop/*.exe
+            dist/desktop/*.blockmap
+
+  macos:
+    name: macOS Intel + Apple Silicon
+    runs-on: macos-latest
+    env:
+      CSC_IDENTITY_AUTO_DISCOVERY: "false"
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - run: npm run build:mac
+      - run: |
+          for f in dist/desktop/CET6-Study-*.dmg dist/desktop/CET6-Study-*.zip; do
+            echo "Verifying $f"
+            [ -f "$f" ] || continue
+          done
+      - uses: actions/upload-artifact@v4
+        with:
+          name: CET6-macOS-x64-arm64
+          if-no-files-found: error
+          path: |
+            dist/desktop/*.dmg
+            dist/desktop/*.zip
+
+  android:
+    name: Android APK
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: "21"
+      - uses: android-actions/setup-android@v3
+      - run: sdkmanager "platforms;android-36" "build-tools;36.0.0" "platform-tools"
+      - run: npm ci
+      - run: npx cap sync android
+      - run: chmod +x android/gradlew
+      - run: ./gradlew assembleDebug --no-daemon
+        working-directory: android
+      - uses: actions/upload-artifact@v4
+        with:
+          name: CET6-Android-debug-apk
+          if-no-files-found: error
+          path: android/app/build/outputs/apk/debug/app-debug.apk
+
+  ios:
+    name: iOS simulator app + unsigned IPA
+    runs-on: macos-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - run: npx cap sync ios
+      - name: Resolve Swift packages
+        run: xcodebuild -project ios/App/App.xcodeproj -scheme App -resolvePackageDependencies
+      - name: Build simulator app
+        run: |
+          xcodebuild -project ios/App/App.xcodeproj -scheme App \
+            -configuration Debug -sdk iphonesimulator \
+            -destination 'generic/platform=iOS Simulator' \
+            -derivedDataPath "$RUNNER_TEMP/ios-sim" \
+            CODE_SIGNING_ALLOWED=NO build
+          mkdir -p dist/ios
+          ditto -c -k --keepParent \
+            "$RUNNER_TEMP/ios-sim/Build/Products/Debug-iphonesimulator/App.app" \
+            dist/ios/CET6-Study-ios-simulator.zip
+      - name: Build unsigned IPA for sideloading tools
+        run: |
+          xcodebuild -project ios/App/App.xcodeproj -scheme App \
+            -configuration Release -sdk iphoneos \
+            -destination 'generic/platform=iOS' \
+            -derivedDataPath "$RUNNER_TEMP/ios-device" \
+            CODE_SIGNING_ALLOWED=NO CODE_SIGNING_REQUIRED=NO CODE_SIGN_IDENTITY="" build
+          mkdir -p "$RUNNER_TEMP/ipa/Payload"
+          cp -R "$RUNNER_TEMP/ios-device/Build/Products/Release-iphoneos/App.app" \
+            "$RUNNER_TEMP/ipa/Payload/App.app"
+          cd "$RUNNER_TEMP/ipa"
+          zip -qry "$GITHUB_WORKSPACE/dist/ios/CET6-Study-ios-unsigned.ipa" Payload
+      - uses: actions/upload-artifact@v4
+        with:
+          name: CET6-iOS
+          if-no-files-found: error
+          path: |
+            dist/ios/CET6-Study-ios-simulator.zip
+            dist/ios/CET6-Study-ios-unsigned.ipa

@@ -1,0 +1,22 @@
+{
+  "appId": "com.cet6.study",
+  "appName": "六级学习",
+  "webDir": "app",
+  "server": {
+    "androidScheme": "https",
+    "iosScheme": "capacitor",
+    "hostname": "localhost",
+    "allowNavigation": []
+  },
+  "android": {
+    "backgroundColor": "#f4f6fb",
+    "allowMixedContent": false,
+    "captureInput": true
+  },
+  "ios": {
+    "backgroundColor": "#f4f6fb",
+    "contentInset": "automatic",
+    "limitsNavigationsToAppBoundDomains": false,
+    "scrollEnabled": true
+  }
+}

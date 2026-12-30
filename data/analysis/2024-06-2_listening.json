@@ -1,0 +1,152 @@
+[
+  {
+    "no": 1,
+    "t": "细节辨认",
+    "ev": "I read through maybe hundreds of online user reviews.",
+    "a": "男士说想买搅拌机已久，对买哪个具体型号做过深入研究（did thorough research on which specific model to get），还浏览了几百条网络用户评论，A 项正是此意的同义转述。C 项把 state-of-the-art 与 research 拼凑成“搜寻最先进型号”，属碎片信息误整合；B 项“不用机器搅拌食物”、D 项“深入研究厨房电器价格”原文均未提及。"
+  },
+  {
+    "no": 2,
+    "t": "细节辨认",
+    "ev": "I've never thought of getting one myself.",
+    "a": "男士介绍完搅拌机的妙处后，女士说“I've never thought of getting one myself”（我从未想过自己买一台），并称这对自己而言是很少用得上的东西，故 B 项正确。A 项“吃任何搅拌过的食物”、C 项“用机器做饭”、D 项“为自己做汤和果汁”都是男士一方的说法或凭空添加，女士并未表达。"
+  },
+  {
+    "no": 3,
+    "t": "细节辨认",
+    "ev": "Maybe not every morning, but three or four times a week, and it feels fantastic.",
+    "a": "男士说自己早上榨新鲜果汁，虽不是每天，但一周三四次，紧接着说“It's a really healthy habit”，即定期自榨果汁是健康习惯，D 项正确。A 项“在厨房发挥创意做每顿饭”出自女士的想象而非男士所言；B 项“注意个人卫生”、C 项“每天早上准时吃早餐”原文未提。"
+  },
+  {
+    "no": 4,
+    "t": "细节辨认",
+    "ev": "Did you know that store bought juice is like 10 % sugar?",
+    "a": "对话末尾男士反问：市售果汁含糖约 10%，即十分之一是糖，A 项与之完全对应。B 项“看起来健康诱人”与 D 项“含多种营养成分”说的是他自己榨的新鲜果汁；C 项是对末句 anything that tickled my fancy（合我心意的配料）的误用，与市售果汁无关。"
+  },
+  {
+    "no": 5,
+    "t": "细节辨认",
+    "ev": "Birkton has become one of the most popular tourist destinations in the country, and this has happened under your watch.",
+    "a": "女士在介绍完格林姆先生后直接发问：伯克顿已成为全国最受欢迎的旅游目的地之一，而这正是在您的任内发生的，“Just how did you achieve this?”，即问他如何带领居民从根本上改变村庄，D 项正确。A 项“如何让自己受欢迎”、C 项“他自己觉得村庄多迷人”、B 项“居民将如何把村庄变成景点”均非该问句内容。"
+  },
+  {
+    "no": 6,
+    "t": "细节辨认",
+    "ev": "In about ten years, Birkton has gone from a relatively unheard of, sleepy village to a must -see destination.",
+    "a": "女士说约十年间伯克顿从“a relatively unheard of, sleepy village”变成必游之地，即十年前外界对它相对不了解，C 项正确。A 项“只得到有限开发”与后文大规模改造相反；B 项“完全与世隔绝”过于绝对；D 项“拥有稀有自然资源”曲解了山丘河谷美丽未受开发的说法，原文并未说“稀有”。"
+  },
+  {
+    "no": 7,
+    "t": "细节辨认",
+    "ev": "This legislative proposal essentially set out to harmonise the aesthetic appearance of all the houses in Birkton.",
+    "a": "男士说 836 号动议旨在“harmonise the aesthetic appearance of all the houses”，即让全村房屋外观协调一致，D 项“所有房屋在美学上看起来相似”正确。A 项“和谐氛围”、B 项“与邻居和睦相处”都是利用 harmonise 设的干扰；C 项“舒适的住房条件”原文未提。"
+  },
+  {
+    "no": 8,
+    "t": "因果关系",
+    "ev": "The tourists we receive are a blessing, as they have completely revitalized our local economy.",
+    "a": "男士说游客是一种福气，因为他们“have completely revitalized our local economy”，即彻底振兴了当地经济，A 项正确。B 项说游客使居民自豪，但原文的 proud 是居民对村庄变化的态度，不是游客带来的；C 项“大大提高知名度”、D 项“给每个人带来幸福”原文未提。"
+  },
+  {
+    "no": 9,
+    "t": "同义转述",
+    "ev": "Researchers described it as the smallest ever remote controlled walking robot.",
+    "a": "短文说美国研究者造出能在硬币上行走的遥控机器人，西北大学团队的研究已发表在《科学机器人》上，研究人员称它是“the smallest ever remote controlled walking robot”，A 项 smallest...in the world 正是 the smallest ever 的同义转述。B 项“将要发表”时态不符；C 项“首次造出能弯曲爬行跳跃的机器人”不成立；D 项与 without special power 相反。"
+  },
+  {
+    "no": 10,
+    "t": "细节辨认",
+    "ev": "The engineers said this is because the robot is powered by the elastic property of its body.",
+    "a": "工程师解释机器人无需复杂硬件或特殊动力，原因是“the robot is powered by the elastic property of its body”，D 项正确。A 项“靠复杂硬件改变形状”与 without complex hardware 相反；B 项“由特殊微型电机驱动”未提；C 项“靠记忆移动”是对 shape memory alloy 的字面误读，实际是激光加热局部变形产生移动。"
+  },
+  {
+    "no": 11,
+    "t": "细节辨认",
+    "ev": "While the research is still in the exploratory phase, the team believes that technology could lead to micro -sized robots that can perform practical tasks in tightly confined spaces.",
+    "a": "短文结尾说团队相信该技术可造出在“tightly confined spaces”执行实际任务的微型机器人，并设想用于工业检修、清通动脉、止血、消除肿瘤等，B 项正确。A 项“代替人类探索”、C 项“探索堵塞动脉的结构”（原文是清通动脉）、D 项“协助高度复杂的手术”都是据个别词汇（exploratory、clogged arteries、surgical assistance）设的干扰。"
+  },
+  {
+    "no": 12,
+    "t": "同义转述",
+    "ev": "My traveling companion spent the entire three -hour ride throwing up in the bathroom, while I dozed happily on a plastic chair.",
+    "a": "讲者说渡轮颠簸航行时，旅伴整整三小时在洗手间呕吐，而她自己“dozed happily on a plastic chair”，即一路都在睡，B 项正确（slept 对应 dozed，the entire ride 对应 the entire three-hour ride）。A 项把呕吐的人说成她自己；C 项“只打了几分钟盹”、D 项“吹嘘马拉松比赛”原文未提。"
+  },
+  {
+    "no": 13,
+    "t": "细节辨认",
+    "ev": "Because elite sleepers are defined as the approximately three percent of the population who are biologically programmed to need less sleep than the rest of us.",
+    "a": "短文说睡眠精英约占人口 3%，天生被设定为需要更少睡眠，并带有罕见基因变异，可少睡而不冒认知下降风险，C 项 genetically determined 是原文 biologically programmed / rare genetic changes 的同义转述。A 项“对认知障碍大多免疫”绝对化；B 项“海上颠簸也能安然入睡”是讲者自己的例子；D 项“占 13%”与原文 3% 不符。"
+  },
+  {
+    "no": 14,
+    "t": "细节辨认",
+    "ev": "It may not be possible to change your own genes, but can you train yourself to need less sleep?",
+    "a": "讲者说基因或许改不了，但“can you train yourself to need less sleep?”——有没有非生物途径达到精英睡眠者状态，过去一年她一直在找这个答案，D 项正确。A 项“是否有办法达到精英地位”过于笼统；B 项“能否改变基因”已被原文否定；C 项“生孩子是否影响激情”只是背景交代。"
+  },
+  {
+    "no": 15,
+    "t": "细节辨认",
+    "ev": "After a year of tough scientific study, however, I have discovered being forced to get up early in the morning is very different from being an early bird.",
+    "a": "讲者说经过一年艰苦的科学研究，发现“being forced to get up early in the morning is very different from being an early bird”，即被迫早起不等于天生早起型，C 项正确（rise 对应 get up，differs from 对应 is very different from）。A、B、D 三项都是利用 passion、severely disrupted、jump out of bed at the crack of dawn 等词设的干扰。"
+  },
+  {
+    "no": 16,
+    "t": "细节辨认",
+    "ev": "we actually have very poor awareness of our own belief change, meaning that we will tend to underestimate how much we've been swayed by a convincing article.",
+    "a": "讲座引用《实验心理学季刊》的新论文：我们对自己看法变化的觉察度很差，往往会低估一篇有说服力的文章对自己的影响，D 项正确。A 项“不清楚有多少争议话题在讨论”曲解；B 项“没人比你更懂自己”是原文要推翻的常识；C 项“没人比以信服口吻说话的人更能改变你的观点”属无中生有。"
+  },
+  {
+    "no": 17,
+    "t": "细节辨认",
+    "ev": "The student's belief about physical punishment changed when they read a text that argued against their own initial position.",
+    "a": "讲座说学生读到与自己初始立场相反的文章时，对体罚的看法确实改变了，A 项正确。B 项“记忆促使他们形成当前看法”把因果说反，原文是回忆出的初始看法被拉向新看法；C 项“回想起最初的看法”与记忆偏差相悖；D 项“曾受体罚的经历困扰他们”原文未提。"
+  },
+  {
+    "no": 18,
+    "t": "细节辨认",
+    "ev": "It's likely the findings would be different in the context of changes to extreme or deeply held beliefs.",
+    "a": "结尾说研究者承认该研究涉及的多是温和看法的变化（mostly moderate beliefs），若换成极端或根深蒂固的信念，结果可能不同，C 项正确。A 项“与温和看法关系不大”与原文相反；B 项“未反映体罚看法的变化”也相反；D 项“没有更多证据就难以改变立场”原文未提。"
+  },
+  {
+    "no": 19,
+    "t": "推理判断",
+    "ev": "According to my analysis of data from the Census Bureau, the decline of American motherhood is real, occurring very quickly, and may continue for some time yet.",
+    "a": "讲者说根据她对人口普查局数据的分析，美国母亲占比的下降是真实的、发生得很快，且可能持续一段时间，C 项正确。B 项“美国人口过去 25 年持续增长”、D 项“生育率急剧下降”虽都出现过相应字眼，但张冠李戴；A 项“更多母亲倾向独居”原文未提。"
+  },
+  {
+    "no": 20,
+    "t": "细节辨认",
+    "ev": "One positive consequence of this age shift is that a larger proportion of new mothers are economically prepared to raise children.",
+    "a": "讲者说生育年龄后移的一个积极后果是：更多新手妈妈在经济上已准备好抚养孩子，B 项正确。A 项“更细心地照顾孩子”、C 项“更多女性为孩子感到骄傲”、D 项“更大比例的女性真正享受母亲角色”原文均未提及，属无中生有。"
+  },
+  {
+    "no": 21,
+    "t": "细节辨认",
+    "ev": "But one factor might be that the proportion of women who are the mothers of adult children is rising, and those adult children may spend more generously when it comes to celebrating the moms they they no longer live with.",
+    "a": "讲者说母亲节零售支出上升的一个可能因素是：有成年子女的母亲比例在上升，而这些成年子女为不再同住的母亲庆祝时花钱更慷慨，C 项正确。A 项“母亲身份含义大变”、B 项“更多母亲购物犒劳自己”原文未提；D 项“美国母亲人数稳步增长”与母亲占比下降的论述相反。"
+  },
+  {
+    "no": 22,
+    "t": "细节辨认",
+    "ev": "Since NASA published a paper in 1989 claiming that house plants can soak up pollution and toxic chemicals, businesses and homeowners have increasingly invested in greenery to help clean their air.",
+    "a": "录音开篇说 NASA 在 1989 年的论文中声称室内植物能“soak up pollution and toxic chemicals”，即吸收有毒化学物质，B 项正确。A 项“增加室内有毒污染物”与原文相反；C 项“美化家居环境”、D 项“吸收周围水分”原文未提。"
+  },
+  {
+    "no": 23,
+    "t": "细节辨认",
+    "ev": "The problem lies in the fact that NASA conducted their test in sealed containers that do not simulate the conditions in most people's homes or offices.",
+    "a": "录音指出问题在于 NASA 的实验是在“sealed containers that do not simulate the conditions in most people's homes or offices”中进行的，与多数家庭和办公室的条件不同，B 项正确。A 项把 1970 年代超级隔热的办公室与密封容器混为一谈；C 项“在外太空测试”原文只说是为航天员和生物圈、空间站考虑；D 项“无对照数据”未提。"
+  },
+  {
+    "no": 24,
+    "t": "细节辨认",
+    "ev": "In fact, natural ventilation is far better at cleaning the air.",
+    "a": "录音说对数十项研究的新评估发现，正常环境下室内植物的作用微乎其微，“In fact, natural ventilation is far better at cleaning the air”，即自然通风净化空气远胜植物，A 项正确。B 项“植物挥发化学物质更快”与原文低于常规换气率相反；C 项“门窗大开时通风最有效”、D 项“植物对空气没有不良影响”原文未提。"
+  },
+  {
+    "no": 25,
+    "t": "推理判断",
+    "ev": "But it's also a great example of how scientific research should continually re -examine and question findings to get closer to the ground",
+    "a": "录音说 NASA 每 100 平方英尺一盆植物的建议既说明科学发现会被误导或曲解，也是“a great example of how scientific research should continually re -examine and question findings”，即不断重审和质疑研究结果的必要性，D 项正确。A 项“误解科学发现的根本原因”、B 项“理解实际情况的艰难”、C 项“得出确切结论前应采取的步骤”均非原文论断。"
+  }
+]

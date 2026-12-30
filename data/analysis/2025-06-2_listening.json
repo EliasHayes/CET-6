@@ -1,0 +1,152 @@
+[
+  {
+    "no": 1,
+    "t": "细节辨认",
+    "ev": "Both applicants are quite strong.",
+    "a": "对话开头女士说今天内必须定下人选，男士答“Yes, but it isn't an easy choice to make”，并补充两名申请人都很strong（有实力），D项“两位候选人都很有竞争力”即其同义转述。A项是必须当天决定的程序要求，非他觉得难的原因；B项“两人都渴望这份工作”只对Rachel；C项“对流程看法不同”未提。"
+  },
+  {
+    "no": 2,
+    "t": "细节辨认",
+    "ev": "The only difference worth noting, perhaps, is that it looks like Rachel scored moderately stronger grades throughout high school and university.",
+    "a": "男士说唯一worth noting的差别是Rachel在高中和大学成绩moderately stronger（略高于Peter），女士亦认同，故B。A项“两人都恭敬专业”错在原文只如此评价Peter；C项“学业都出色”虽近“pretty much the same”，但非值得注意之处；D项physical未提。"
+  },
+  {
+    "no": 3,
+    "t": "推理判断",
+    "ev": "Maybe it was something about their body language.",
+    "a": "男士说并排比较时Peter显得more self-assured，并猜测“Maybe it was something about their body language”，故A。B项“经验积累”与practically no work experience相反；C项是女士猜测less nervous，非男士看法；D项“了解公司”是Rachel的表现。"
+  },
+  {
+    "no": 4,
+    "t": "细节辨认",
+    "ev": "If there's a tie and we can't come to an agreement, then we'll take it to John and let him cast the deciding vote.",
+    "a": "男士说若僵持不下（if there's a tie）就把此事交给John，由他cast the deciding vote，即让John做最终决定，D对。B项偷换成board（董事会），原文是人名John；A项“再次并排比较”是前文比较候选人的动作，不是僵局对策；C项“下次找办法打破僵局”原文未提。"
+  },
+  {
+    "no": 5,
+    "t": "主旨大意",
+    "ev": "We're here with Clementine Ortega, head designer of the private fashion label, Laurentge, to discuss her latest collection.",
+    "a": "男士开场介绍嘉宾是私人时装品牌L'Orange的首席设计师Clementine Ortega，此行是“to discuss her latest collection”，整段对话围绕她的最新系列展开，故B。A项只是品牌名这一背景信息；C项“本季新时尚潮流”泛化，原文说的是她的系列；D项“首席设计师的作用”未讨论。"
+  },
+  {
+    "no": 6,
+    "t": "细节辨认",
+    "ev": "Rather, I always try to incorporate something slightly absurd into my aesthetic.",
+    "a": "女士说“always try to incorporate something slightly absurd into my aesthetic”，C为原词复现。A、B两项与“not adhere to social norms and expectations”相反；D项ambiguous是她自己偏好的风格，并非刻意加入美学的元素，属偷换。"
+  },
+  {
+    "no": 7,
+    "t": "细节辨认",
+    "ev": "I like to merge styles that are often at opposite ends of the fashion spectrum.",
+    "a": "女士说“I like to merge styles that are often at opposite ends of the fashion spectrum”，A为原词复现。B项与“recreate their designs would have been futile”相反；C项是男士的评价；D项把亮片画在斗篷偷换为画在power suit上。"
+  },
+  {
+    "no": 8,
+    "t": "细节辨认",
+    "ev": "You have proven yourself a formidable young designer and we can't wait to see what creations you come up with next.",
+    "a": "对话结尾男士说“we can't wait to see what creations you come up with next”，即期待看到她的新作，B对。A项“索要签名”、D项“下次再交流想法”原文均未提及；C项indigenous aspects是男士评价本系列融入本土元素，不是他期待自己去做的事。"
+  },
+  {
+    "no": 9,
+    "t": "同义转述",
+    "ev": "The study revealed that 80 % of participating dogs successfully followed pointing gestures to a specific location, despite having never received prior training.",
+    "a": "研究显示80%参与犬只“followed pointing gestures to a specific location, despite having never received prior training”，D即此概括。A项“认出主人”曲解（流浪狗并无主人）；B项错在commands，原文是gestures；C项讲家犬来历，非本实验结论。"
+  },
+  {
+    "no": 10,
+    "t": "同义转述",
+    "ev": "Understanding how humans shape stray dogs' behavior may help alleviate this problem.",
+    "a": "原文说“Understanding how humans shape stray dogs' behavior may help alleviate this problem”，shape与C项impact同义，故C。A项借intelligent creatures、B项借domesticated dogs设干扰，均非缓解办法；D项“减少数量”未提。"
+  },
+  {
+    "no": 11,
+    "t": "细节辨认",
+    "ev": "Treating stray dogs with sensitivity and respect and giving them space, the researchers assert, can reduce much conflict.",
+    "a": "研究人员建议“Treating stray dogs with sensitivity and respect and giving them space…can reduce much conflict”，B几乎是原词复现。A项“反复训练驯服”、C项“让它们响应指令”与原文强调流浪狗未经训练、应给其空间相反；D项“观察并改进其行为”未提。"
+  },
+  {
+    "no": 12,
+    "t": "因果关系",
+    "ev": "The temperature inside the average fridge actually varies from front to back, bottom to top, and everywhere in between.",
+    "a": "原文说普通冰箱内部温度“varies from front to back, bottom to top, and everywhere in between”，正因如此食物摆放位置才格外重要，A项from place to place正是其概括。B项“便于取用”、C项“不同架子用途不同”都不是原因；D项把温度差异偷换成空间变化。"
+  },
+  {
+    "no": 13,
+    "t": "同义转述",
+    "ev": "The whole purpose of the modern refrigerator is to the growth of bacteria which thrive in temperatures from 4 .4 to 60 degrees Celsius.",
+    "a": "原文说现代冰箱的全部目的是减缓细菌繁殖（转写此处略去slow），细菌在4.4至60摄氏度最活跃，故C项prevent germs from growing quickly为同义转述。A项“减缓升温”、D项“尽可能久冷藏”未提；B项evenly cold air是开篇设问，与目的无关。"
+  },
+  {
+    "no": 14,
+    "t": "细节辨认",
+    "ev": "Store foods that are ready to eat or already cooked on the top shelf.",
+    "a": "原文说上层温度不如底层低，故“Store foods that are ready to eat or already cooked on the top shelf”，A对。B项中间层放鸡蛋、饮料和熟食是“上面没位置时”的备选；C项门内侧小格温度不稳定，原文明确要避免放易腐食物；D项底层后部最冷，留给易腐乳制品。"
+  },
+  {
+    "no": 15,
+    "t": "因果关系",
+    "ev": "Never store foods with high water content here because the water within them can and will freeze, effectively ruining them",
+    "a": "原文说“Never store foods with high water content here because the water within them can and will freeze, effectively ruining them”，D项ruined与原词一致。A项只说格外冰凉，未及后果；B项“难以解冻”、C项“会被污染”原文均未提及。"
+  },
+  {
+    "no": 16,
+    "t": "细节辨认",
+    "ev": "In one project, we are looking at hip fracture in older people, which is a common event, and we're trying to understand the impact of depression.",
+    "a": "讲话者说“we are looking at hip fracture in older people, which is a common event”，C为原词复现。A项抑郁、B项逐渐衰弱、D项致命感染都是髋部骨折后的后果（depression→feeble→infections→death），并非老年人中常见的现象本身。"
+  },
+  {
+    "no": 17,
+    "t": "细节辨认",
+    "ev": "I think the thing that excites me most about my research is that it feels real and relevant.",
+    "a": "讲话者说“the thing that excites me most about my research is that it feels real and relevant”，A为原词复现。B项“对心理学有贡献”未提，她只是反对只从心理学家视角看衰老；C项“胜过许多学者”、D项“在伯明翰以外获认可”是借个别词编造。"
+  },
+  {
+    "no": 18,
+    "t": "同义转述",
+    "ev": "we are now bringing together a lot of different techniques and a lot of different viewpoints to actually look at the sort of different factors affecting health.",
+    "a": "讲话者说不再只取单一视角（rather than just taking one perspective），而是“bringing together a lot of different techniques and a lot of different viewpoints”，即整合多种视角，D对。A、B、C三项（老少专家／先进技术／自身专业知识）均未提。"
+  },
+  {
+    "no": 19,
+    "t": "细节辨认",
+    "ev": "The market is huge, partly because most colleges and graduate schools don't teach basic organization, but cooking schools and professional kitchens do.",
+    "a": "讲话者说自我提升与个人组织类产品市场巨大，部分原因是“most colleges and graduate schools don't teach basic organization”，A为原词复现。B项“不专注教学技巧”、C项“轻视食谱”、D项“极少聘用名厨”原文均未提，celebrity chefs只是引子。"
+  },
+  {
+    "no": 20,
+    "t": "细节辨认",
+    "ev": "Students at the Culinary Institute of America America view it as a way of life.",
+    "a": "原文说“Students at the Culinary Institute of America view it as a way of life”，D为原词复现。A项借celebrity chefs设干扰；B项transformation说的是职业厨师以专注自律改变生活，非学生的看法；C项与原文相反。"
+  },
+  {
+    "no": 21,
+    "t": "细节辨认",
+    "ev": "But, practiced at its highest level, Mison Place says that time is precious, resources are are precious.",
+    "a": "结尾讲话者说“time is precious, resources are precious…Use them wisely”，即要明智地利用时间与资源，B对。A项respect本身也是被要求善用的宝贵之物，非建议内容；C项self-discipline出现在前文；D项由末句philosophy一词附会。"
+  },
+  {
+    "no": 22,
+    "t": "细节辨认",
+    "ev": "The mistake we make with this is that, whilst self -acceptance is imperative, it should actually be used as the basis for growth.",
+    "a": "讲话者说自我接纳虽imperative（至关重要），但“should actually be used as the basis for growth”，C项the basis for self-improvement与之对应。A项“努力工作的动机”、B项“停滞的原因”、D项“自信的理由”均未提；stagnate是不成长的后果。"
+  },
+  {
+    "no": 23,
+    "t": "细节辨认",
+    "ev": "by the time we've reached midlife, we've stopped dreaming about what we want to achieve, and feel quite negatively about goal -setting.",
+    "a": "讲话者说到了中年“we've stopped dreaming about what we want to achieve”，且对设定目标态度消极，即不再憧憬更大的进步，D对。A项“自信快乐满足”是未到中年时的状态，中年后反觉always falling short；B项未提；C项与原文相反。"
+  },
+  {
+    "no": 24,
+    "t": "因果关系",
+    "ev": "The problem with finding ourselves irritated for not achieving the goal is because the goal goal always changes, and we're always adapting",
+    "a": "讲话者解释我们因未达成目标而恼火，是因为“the goal always changes, and we're always adapting”，即必须不断适应变化的目标，B对。A项“落后于他人”原文说的是相对目标falling short；C项是后文另一层意思；D项“最初目标有缺陷”未提。"
+  },
+  {
+    "no": 25,
+    "t": "细节辨认",
+    "ev": "In measuring where we've come from, rather than where we're trying to get to, we see results.",
+    "a": "结尾讲话者说衡量自己从哪里来（the gain）而非要到哪里去（the goal）才能看到成果，并称这种转变“has an immediate positive impact on our thinking”，C对。B项“总衡量差距而非收益”与原文相反；A、D两项均系拼凑。"
+  }
+]

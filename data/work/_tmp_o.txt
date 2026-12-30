@@ -1,0 +1,5 @@
+﻿It is obvious that solutions must be found to curb the fast-worsening environment and social acceleration.
+ans G
+hit ['G']
+G段首句说"有一点很清楚：我们需要找到办法，把那条反映我们日益加快的生态破坏与社会加速步伐的'曲棍球棒曲线'拉平"，This much is clear 对应 It is obvious，flatten 对应 curb。F段结尾虽有"So what do we do?"的提问，但答案在G段，故不选F。
+EV we need to find ways that help us flatten the hockey-stick curves that reflect our ever-faster pace of ecological destruction and social acceleration.

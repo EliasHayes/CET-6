@@ -1,0 +1,152 @@
+[
+  {
+    "no": 1,
+    "t": "细节辨认",
+    "ev": "Mr. David Jackson, a staff writer at The New Yorker, is known for his non -fiction books of adventure.",
+    "a": "对话开头女士介绍嘉宾：大卫·杰克逊是《纽约客》的撰稿人（a staff writer），以冒险题材的非虚构作品闻名。A 项与原词对应，正确。B 项“冒险家”是把其作品题材误当作本人身份；C 项“小说家”与 non-fiction（非虚构）相反；D 项“四个孩子的父亲”与原文“11 岁和 14 岁两个孩子”不符。"
+  },
+  {
+    "no": 2,
+    "t": "细节辨认",
+    "ev": "They are independent, and they have their own curiosities and obsessions.",
+    "a": "男士认为这个年龄段“棒极了”，理由是孩子很独立（independent），并有自己的好奇与痴迷（curiosities and obsessions）。B 项 curious and autonomous 正是其同义转述。A 项“喜欢童话”是幼童特征；C 项“让父母头疼”与男士的正面评价相反；D 项“不懂政治”与原文可与之谈 politics 相悖。"
+  },
+  {
+    "no": 3,
+    "t": "细节辨认",
+    "ev": "I think at this age, editorial guidance is less important than encouragement.",
+    "a": "男士承认孩子会请他看作文，但他“只是尽量鼓励”，并强调这个年龄“编辑方面的指导不如鼓励重要”。C 项与之对应。A 项“提供大量编辑指导”被 less important than encouragement 否定；B 项“推荐范文”、D 项“教他们校对”原文均未提及，属无中生有。"
+  },
+  {
+    "no": 4,
+    "t": "细节辨认",
+    "ev": "I know that mine certainly did when I was a teenager.",
+    "a": "女士先说孩子们到了青春期对书的品位会改变（children's tastes in books change as they reach adolescence），随后补充自己十几岁时“也确实如此”。A 项“她对书的品位变了”为同义转述。B、C、D 三项谈“阅读的力量”“开眼看世界”“以不同方式看世界”，都是男士的观点，不是女士谈自己。"
+  },
+  {
+    "no": 5,
+    "t": "身份关系",
+    "ev": "In this episode of Money Talks, our guest is Molly Sanders, a university student and a successful young entrepreneur.",
+    "a": "主持人开场介绍嘉宾莫莉·桑德斯是“在校大学生，也是成功的年轻企业家”，D 项与之吻合。A 项“网站设计师”无据，她只是通过网站卖衣服；B 项“大学毕业生”错，原文是 university student（在读）；C 项“主街店主”与她在网上经营、且抱怨主街商店买不到合身衣服相反。"
+  },
+  {
+    "no": 6,
+    "t": "细节辨认",
+    "ev": "No one taught me to make clothes, and most of the things I made at first were disasters.",
+    "a": "女士否认受过设计或缝纫训练，也不承认是天生才能，并说“刚开始做的衣服大多是灾难”（disasters）。D 项“大多是失败之作”正是其同义转述。A 项“天生才能”被否定；B 项“受同学欢迎”是后来创业的契机，不是最初作品；C 项“反复被商店拒绝”原文未提。"
+  },
+  {
+    "no": 7,
+    "t": "因果关系",
+    "ev": "As you can see, I'm very tall, and I couldn't find clothes that fit me in ordinary shops, so I kept trying and developed my skills over time.",
+    "a": "被问为何屡败仍坚持，女士答“出于需要”：她个子很高，普通商店里买不到合身的衣服，只能自己动手并逐步练出手艺。C 项“找不到自己尺码的衣服”与原文对应。A 项“兴趣强烈”是结果而非原因；B 项“不喜欢成衣”、D 项“商店衣服太贵”原文均未提及。"
+  },
+  {
+    "no": 8,
+    "t": "推理判断",
+    "ev": "No, I'll keep things online to keep costs down, but I will add more clothes for children",
+    "a": "女士拒绝开实体店，坚持线上经营以降低成本，但会增加童装（甚至婴儿装），并扩充男装设计系列——即扩展业务范围，D 项为概括。A 项“去大学学服装设计”错，她主修金融；B 项“改进营销策略”未提；C 项“增加女装”错，女装本是现有主打。"
+  },
+  {
+    "no": 9,
+    "t": "细节辨认",
+    "ev": "The researchers say this is the first time that artificial intelligence has been used to find a powerful new antibiotic molecule.",
+    "a": "短文开头说研究人员用人工智能发现一种强效新型抗生素化合物，并称“这是人工智能首次被用来寻找强大的新型抗生素分子”，A 项与之对应。B 项偷换对象，原文是化合物能杀死耐药菌；C 项“识别最有害菌株”、D 项“用新抗生素清除人体内致命菌株”混淆了实验对象（mice）。"
+  },
+  {
+    "no": 10,
+    "t": "细节辨认",
+    "ev": "Antibiotic resistance is a serious threat to health and the problem is growing.",
+    "a": "短文自问“这为何重要”，答案就是抗生素耐药性：细菌获得抵抗药物的能力，已成为严重且不断加剧的健康威胁，所以研发新抗生素十分关键。B 项与之对应。A 项“菌株不断增加”表述含混；C 项“已知药物相似”只是研发乏力的表现；D 项泛说细菌威胁健康，未点出耐药这一核心。"
+  },
+  {
+    "no": 11,
+    "t": "细节辨认",
+    "ev": "Artificial intelligence is also able to predict if compounds are likely to be toxic.",
+    "a": "短文指出，人工智能除了能快速筛选海量化合物，还能预测化合物是否可能有毒，B 项为同义转述。A 项“无需实验测试”与原文 candidates that require experimental testing 相反；C 项“预见人类对药物的反应”无据；D 项“对抗耐药性”是整体意义，非 AI 的具体功能。"
+  },
+  {
+    "no": 12,
+    "t": "细节归纳",
+    "ev": "Whatever the particular theory, it's usually based on close observation of people we know.",
+    "a": "短文说多数人判断他人是否说谎的“理论”来自对熟人的观察，并被泛化为普遍理论；无论具体理论如何，“通常都以对我们认识的人的密切观察为基础”。C 项 by observation 与之对应。A 项“靠理论推演”、D 项“靠交谈”、B 项“靠概括”（generalize 是泛化的手段，非判断方式）均属曲解。"
+  },
+  {
+    "no": 13,
+    "t": "细节辨认",
+    "ev": "These are mostly harmless lies, but lies nonetheless.",
+    "a": "短文说我们平均每天被欺骗约 200 次，“这些大多是无害的谎言（mostly harmless lies），但终究是谎言”，D 项 harmless 为原词对应。A 项“容易察觉”、B 项“出于好意”、C 项“毫无根据”原文均未提及，属无中生有。"
+  },
+  {
+    "no": 14,
+    "t": "细节推断",
+    "ev": "The average person, you and me, tested rigorously on how well we detect lies, fails to do better than chance.",
+    "a": "短文说，对“你和我”这样的普通人做严格测试，我们辨别谎言的表现“并不比碰运气更好”（fails to do better than chance），许多研究都已证实这一点。A 项“多半靠碰巧”正是 chance 的转述。B 项“基本客观”、C 项“取决于精神警觉”、D 项“依赖分析能力”均无依据。"
+  },
+  {
+    "no": 15,
+    "t": "细节辨认",
+    "ev": "It turns out that if we're unable to see the face, but rather focus on the voice of the person in question, our accuracy rate improves considerably.",
+    "a": "新研究给出“出人意料”的建议：别再看，改成听（stop looking and listen instead）；看不到脸、只专注对方声音时，判断准确率会明显提高。B 项“认真听说话人”与之对应。A 项“直视对方眼睛”、D 项“看面部表情”仍属“看”；C 项“测呼吸频率”是把“训练呼吸可骗过测谎仪”误当建议。"
+  },
+  {
+    "no": 16,
+    "t": "细节推断",
+    "ev": "What patients want is to be treated with respect and consideration.",
+    "a": "讲者说患者希望被尊重和体谅（respect and consideration），但“据我的经验，愿意这样做的医院和医生太少”，由此可推知美国多数医院和医生对患者缺乏应有的尊重，A 项正确。B 项“目睹大量医患冲突”、C 项“要应对社工罢工”、D 项“不在乎患者花多少钱”原文均未提及。"
+  },
+  {
+    "no": 17,
+    "t": "细节辨认",
+    "ev": "and write down every single question and the answer, the name of every doctor and nurse, when people know you have their names, they behave better.",
+    "a": "凯伦·布鲁德尼建议：去医院一定带一位“代言人”，并把每个问题与答案、每位医生和护士的名字都记下来——“知道你有他们的名字，他们表现会好些”。D 项与之对应。A 项“表现得顺从感激”是讲者开头讽刺的应对策略；B 项“强烈要求被咨询”、C 项“不说负面的话”均非她的建议。"
+  },
+  {
+    "no": 18,
+    "t": "细节辨认",
+    "ev": "They want you to be totally passive.",
+    "a": "布鲁德尼说，病人若想掌控局面或要求被咨询、被告知，就会被视为“难缠”，“他们希望你完全被动”（totally passive），C 项 Passive 为原词对应。A 项“合作”、B 项“感激”、D 项“积极响应”都与“完全被动”的期待相反，是反向干扰。"
+  },
+  {
+    "no": 19,
+    "t": "细节推断",
+    "ev": "comes about when the ties people form with their fellow team members are such that they stay connected even after the team breaks up.",
+    "a": "讲者说，所谓有“活力”（vitality）的团队，是成员之间形成的联系使他们在团队解散后仍保持联络，C 项“成员在团队解散后仍保持联系”与之对应。A 项“虽有失败风险仍协作”、B 项“优先招募年轻有活力的成员”、D 项“专业上日益成熟”原文均未提及。"
+  },
+  {
+    "no": 20,
+    "t": "细节推断",
+    "ev": "with greater trust and mutual understanding, which motivates them to seek further opportunities for collaboration.",
+    "a": "研究发现，团队成员的人口特征（性别、族裔）越相似，越可能在团队解散后长期保持往来；联系建立后相似性会强化联系，使彼此更信任、更相互理解，从而“有动力寻求进一步合作”。B 项“相似有利于未来合作”正确。A 项“差异影响生产力”反向且未提；C 项忽略“相似”前提；D 项属第二个因素。"
+  },
+  {
+    "no": 21,
+    "t": "细节推断",
+    "ev": "the four of us have very little in common and are completely different demographically.",
+    "a": "讲者以自身经历指出研究的不一致之处：他目前所在团队是所经历过最成功、最有凝聚力的，但四个人几乎没有共同点、人口统计特征完全不同，可见该团队的特点正是多样性（diversity），A 项正确。B 项“目标很不一致”、C 项“背景相似”均与原文相反；D 项“由独特机制连接”未提。"
+  },
+  {
+    "no": 22,
+    "t": "细节辨认",
+    "ev": "To properly build wealth, experts recommend saving 20 % of your income and living off the remaining 80%.",
+    "a": "讲座谈节俭时说，专家建议把收入的 20% 存起来，靠剩下的 80% 生活，A 项与之对应。B 项“预期致富而消费”是原文批评的做法；C 项“靠很小一部分收入生活”错，原文是 80%；D 项“能存多少存多少”与“存 20%”这一具体比例不符。"
+  },
+  {
+    "no": 23,
+    "t": "细节推断",
+    "ev": "financial planners advise that you should leave your investments alone and focus on a long -term investment plan.",
+    "a": "讲座说信心使人量入为出、也使人理性投资；理财规划师建议不要凭情绪做投资决策，而应“别乱动投资，专注于长期投资计划”，D 项正确。A 项“应对非理性情绪”表述含混；B 项“保证投资获利”绝对化；C 项“成为成功的理财规划师”无据。"
+  },
+  {
+    "no": 24,
+    "t": "细节辨认",
+    "ev": "millionaires don't count on anyone else to make them rich and they don't blame anyone else if they fall short.",
+    "a": "讲座说百万富翁不指望别人让自己致富，未达目标也不怪别人；他们专注自己可控的事，把日常习惯对准既定目标，往往目标明确、勤奋，D 项“坚持而不气馁”是概括。A 项“靠别人担责”、C 项“自责”与“不怪任何人”相反；B 项“及时改变投资策略”与“别乱动投资”相反。"
+  },
+  {
+    "no": 25,
+    "t": "细节辨认",
+    "ev": "Essentially, they don't yield to pressure to buy the latest thing or to keep up with others or what they have acquired.",
+    "a": "讲者说百万富翁抗拒“生活方式膨胀”，不屈服于压力去买最新款、去跟别人攀比或攀比已有的东西，因此显得“社交上漠不关心”。B 项“不试图与别人攀比”与 keep up with others 对应。A 项“不抵制新生活方式”相反；C 项“不在乎已拥有什么”曲解；D 项“不逼自己致富”未提。"
+  }
+]

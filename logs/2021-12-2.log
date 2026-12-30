@@ -1,9 +1,0 @@
-[*] loading model base.en (cpu/int8) ...
-    model ready in 2.2s
-[*] transcribing 2021-12-2.mp3 ...
-    3001 words, audio 1616.0s, elapsed 118.9s
-    grouped into 224 cues
-    merged 34 fragment(s) (directions / question labels)
-    dropped 1 whisper boundary artefact(s)
-[ok] wrote data\2021-12-2.json
-     next:  python tools/build.py   (then open index.html)

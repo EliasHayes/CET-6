@@ -1,295 +1,656 @@
 {
- "id": "2019-12-2",
- "pdf": "papers/2019-12-2.pdf",
- "questions": [
-  {
-   "n": 1,
-   "section": "A",
-   "stem": "",
-   "options": {
-    "A": "Magazine reporter.",
-    "B": "Fashion designer.",
-    "C": "Website designer.",
-    "D": "Features editor."
+ "paper_id": "2019-12-2",
+ "year": 2019,
+ "month": 12,
+ "set": 2,
+ "title": "2019年12月 第2套",
+ "has_audio": true,
+ "listening": {
+  "has_audio": true,
+  "audio": "",
+  "questions": [
+   {
+    "no": 1,
+    "section": "A",
+    "options": [
+     "Magazine reporter.",
+     "Fashion designer.",
+     "Website designer.",
+     "Features editor."
+    ],
+    "answer": "D"
+   },
+   {
+    "no": 2,
+    "section": "A",
+    "options": [
+     "Designing sports clothing.",
+     "Consulting fashion experts.",
+     "Answering daily emails.",
+     "Interviewing job-seekers."
+    ],
+    "answer": "C"
+   },
+   {
+    "no": 3,
+    "section": "A",
+    "options": [
+     "It is challenging.",
+     "It is fascinating.",
+     "It is tiresome.",
+     "It is fashionable."
+    ],
+    "answer": "B"
+   },
+   {
+    "no": 4,
+    "section": "A",
+    "options": [
+     "Her persistence.",
+     "Her experience.",
+     "Her competence.",
+     "Her confidence."
+    ],
+    "answer": "A"
+   },
+   {
+    "no": 5,
+    "section": "A",
+    "options": [
+     "It is enjoyable.",
+     "It is educational.",
+     "It is divorced from real life.",
+     "It is adapted from a drama."
+    ],
+    "answer": "A"
+   },
+   {
+    "no": 6,
+    "section": "A",
+    "options": [
+     "All the roles are played by famous actors and actresses.",
+     "It is based on the real-life experiences of some celebrities.",
+     "Its plots and events reveal a lot about Frankie's actual life.",
+     "It is written,directed,edited and produced by Frankie himself."
+    ],
+    "answer": "D"
+   },
+   {
+    "no": 7,
+    "section": "A",
+    "options": [
+     "Go to the theater and enjoy it.",
+     "Recommend it to her friends.",
+     "Watch it with the man.",
+     "Download and watch it."
+    ],
+    "answer": "D"
+   },
+   {
+    "no": 8,
+    "section": "A",
+    "options": [
+     "It has drawn criticisms from scientists.",
+     "It has been showing for over a decade.",
+     "It is a ridiculous piece of satire.",
+     "It is against common sense."
+    ],
+    "answer": "B"
+   },
+   {
+    "no": 9,
+    "section": "B",
+    "options": [
+     "They are likely to get injured when moving too fast.",
+     "They believe in team spirit for good performance.",
+     "They need to keep moving to avoid getting hurt.",
+     "They have to learn how to avoid body contact."
+    ],
+    "answer": "C"
+   },
+   {
+    "no": 10,
+    "section": "B",
+    "options": [
+     "They do not have many years to live after retirement.",
+     "They tend to live a longer life with early retirement.",
+     "They do not start enjoying life until full retirement.",
+     "They keep themselves busy even after retirement."
+    ],
+    "answer": "A"
+   },
+   {
+    "no": 11,
+    "section": "B",
+    "options": [
+     "It prevents us from worrying.",
+     "It slows down our aging process.",
+     "It enables us to accomplish more in life.",
+     "It provides us with more chances to learn. Passage Two"
+    ],
+    "answer": "A"
+   },
+   {
+    "no": 12,
+    "section": "B",
+    "options": [
+     "It tends to dwell upon their joyous experiences.",
+     "It wanders for almost half of their waking time.",
+     "It has trouble concentrating after a brain injury.",
+     "It tends to be affected by their negative feelings."
+    ],
+    "answer": "B"
+   },
+   {
+    "no": 13,
+    "section": "B",
+    "options": [
+     "To find how happiness relates to daydreaming.",
+     "To observe how one's mind affects one's behavior.",
+     "To see why daydreaming impacts what one is doing.",
+     "To study the relation between health and daydreaming."
+    ],
+    "answer": "A"
+   },
+   {
+    "no": 14,
+    "section": "B",
+    "options": [
+     "It helps them make good decisions.",
+     "It helps them tap their potentials.",
+     "It contributes to their creativity.",
+     "It contributes to deep thinking."
+    ],
+    "answer": "C"
+   },
+   {
+    "no": 15,
+    "section": "B",
+    "options": [
+     "Subjects with clear goals in mind outperformed those without clear goals.",
+     "The difference in performance between the two groups was insignificant.",
+     "Non-daydreamers were more focused on their tasks than daydreamers.",
+     "Daydreamers did better than non-daydreamers in task performance."
+    ],
+    "answer": "D"
+   },
+   {
+    "no": 16,
+    "section": "C",
+    "options": [
+     "They are the oldest buildings in Europe.",
+     "They are part of the Christian tradition.",
+     "They are renovated to attract tourists.",
+     "They are in worsening condition."
+    ],
+    "answer": "D"
+   },
+   {
+    "no": 17,
+    "section": "C",
+    "options": [
+     "They have a history of 14 centuries.",
+     "They are 40 metres tall on average.",
+     "They are without foundations.",
+     "They consist of several storeys."
+    ],
+    "answer": "C"
+   },
+   {
+    "no": 18,
+    "section": "C",
+    "options": [
+     "Wood was harmonious with nature.",
+     "Wooden buildings kept the cold out.",
+     "Timber was abundant in Scandinavia.",
+     "The Vikings liked wooden structures."
+    ],
+    "answer": "C"
+   },
+   {
+    "no": 19,
+    "section": "C",
+    "options": [
+     "Similarities between human babies and baby animals.",
+     "Cognitive features of different newly born mammals.",
+     "Adults' influence on children.",
+     "Abilities of human babies."
+    ],
+    "answer": "D"
+   },
+   {
+    "no": 20,
+    "section": "C",
+    "options": [
+     "They can distinguish a happy tune from a sad one.",
+     "They love happy melodies more than sad ones.",
+     "They fall asleep easily while listening to music.",
+     "They are already sensitive to beats and rhythms."
+    ],
+    "answer": "A"
+   },
+   {
+    "no": 21,
+    "section": "C",
+    "options": [
+     "Infants'facial expressions.",
+     "Babies' emotions.",
+     "Babies interaction with adults.",
+     "Infants' behaviors."
+    ],
+    "answer": "B"
+   },
+   {
+    "no": 22,
+    "section": "C",
+    "options": [
+     "It may harm the culture of today's workplace.",
+     "It may hinder individual career advancement.",
+     "It may result in unwillingness to take risks.",
+     "It may put too much pressure on team members."
+    ],
+    "answer": "B"
+   },
+   {
+    "no": 23,
+    "section": "C",
+    "options": [
+     "They can hardly give expression to their original views.",
+     "They can become less motivated to do projects of their own.",
+     "They may find it hard to get their contributions recognized.",
+     "They may end up losing confidence and creativity."
+    ],
+    "answer": "C"
+   },
+   {
+    "no": 24,
+    "section": "C",
+    "options": [
+     "They can enlarge their professional circle.",
+     "They can get chances to engage in research.",
+     "They can make the best use of their expertise.",
+     "They can complete the project more easily."
+    ],
+    "answer": "A"
+   },
+   {
+    "no": 25,
+    "section": "C",
+    "options": [
+     "It may cause lots of arguments in a team.",
+     "It may prevent making a timely decision.",
+     "It may give rise to a lot of unnecessary expenses.",
+     "It may deprive a team of business opportunities. Part III"
+    ],
+    "answer": "B"
    }
-  },
-  {
-   "n": 2,
-   "section": "A",
-   "stem": "",
-   "options": {
-    "A": "Designing sports clothing.",
-    "B": "Consulting fashion experts.",
-    "C": "Answering daily emails.",
-    "D": "Interviewing job-seekers."
-   }
-  },
-  {
-   "n": 3,
-   "section": "A",
-   "stem": "",
-   "options": {
-    "A": "It is challenging.",
-    "B": "It is fascinating.",
-    "C": "It is tiresome.",
-    "D": "It is fashionable."
-   }
-  },
-  {
-   "n": 4,
-   "section": "A",
-   "stem": "",
-   "options": {
-    "A": "Her persistence.",
-    "B": "Her experience.",
-    "C": "Her competence.",
-    "D": "Her confidence."
-   }
-  },
-  {
-   "n": 5,
-   "section": "A",
-   "stem": "",
-   "options": {
-    "A": "It is enjoyable.",
-    "B": "It is educational.",
-    "C": "It is divorced from real life.",
-    "D": "It is adapted from a drama."
-   }
-  },
-  {
-   "n": 6,
-   "section": "A",
-   "stem": "",
-   "options": {
-    "A": "All the roles are played by famous actors and actresses.",
-    "B": "It is based on the real-life experiences of some celebrities.",
-    "C": "Its plots and events reveal a lot about Frankie's actual life.",
-    "D": "It is written,directed,edited and produced by Frankie himself."
-   }
-  },
-  {
-   "n": 7,
-   "section": "A",
-   "stem": "",
-   "options": {
-    "A": "Go to the theater and enjoy it.",
-    "B": "Recommend it to her friends.",
-    "C": "Watch it with the man.",
-    "D": "Download and watch it."
-   }
-  },
-  {
-   "n": 8,
-   "section": "A",
-   "stem": "",
-   "options": {
-    "A": "It has drawn criticisms from scientists. 2019.12第1页/共37页（第2套） <<<PAGE 2>>>",
-    "B": "It has been showing for over a decade.",
-    "C": "It is a ridiculous piece of satire.",
-    "D": "It is against common sense."
-   }
-  },
-  {
-   "n": 9,
-   "section": "B",
-   "stem": "",
-   "options": {
-    "A": "They are likely to get injured when moving too fast.",
-    "B": "They believe in team spirit for good performance.",
-    "C": "They need to keep moving to avoid getting hurt.",
-    "D": "They have to learn how to avoid body contact."
-   }
-  },
-  {
-   "n": 10,
-   "section": "B",
-   "stem": "",
-   "options": {
-    "A": "They do not have many years to live after retirement.",
-    "B": "They tend to live a longer life with early retirement.",
-    "C": "They do not start enjoying life until full retirement.",
-    "D": "They keep themselves busy even after retirement."
-   }
-  },
-  {
-   "n": 11,
-   "section": "B",
-   "stem": "",
-   "options": {
-    "A": "It prevents us from worrying.",
-    "B": "It slows down our aging process.",
-    "C": "It enables us to accomplish more in life.",
-    "D": "It provides us with more chances to learn. Passage Two"
-   }
-  },
-  {
-   "n": 12,
-   "section": "B",
-   "stem": "",
-   "options": {
-    "A": "It tends to dwell upon their joyous experiences.",
-    "B": "It wanders for almost half of their waking time.",
-    "C": "It has trouble concentrating after a brain injury.",
-    "D": "It tends to be affected by their negative feelings."
-   }
-  },
-  {
-   "n": 13,
-   "section": "B",
-   "stem": "",
-   "options": {
-    "A": "To find how happiness relates to daydreaming.",
-    "B": "To observe how one's mind affects one's behavior.",
-    "C": "To see why daydreaming impacts what one is doing.",
-    "D": "To study the relation between health and daydreaming."
-   }
-  },
-  {
-   "n": 14,
-   "section": "B",
-   "stem": "",
-   "options": {
-    "A": "It helps them make good decisions.",
-    "B": "It helps them tap their potentials.",
-    "C": "It contributes to their creativity.",
-    "D": "It contributes to deep thinking."
-   }
-  },
-  {
-   "n": 15,
-   "section": "B",
-   "stem": "",
-   "options": {
-    "A": "Subjects with clear goals in mind outperformed those without clear goals.",
-    "B": "The difference in performance between the two groups was insignificant.",
-    "C": "Non-daydreamers were more focused on their tasks than daydreamers.",
-    "D": "Daydreamers did better than non-daydreamers in task performance. 2019.12第2页/共37页（第2套） <<<PAGE 3>>>"
-   }
-  },
-  {
-   "n": 16,
-   "section": "C",
-   "stem": "",
-   "options": {
-    "A": "They are the oldest buildings in Europe.",
-    "B": "They are part of the Christian tradition.",
-    "C": "They are renovated to attract tourists.",
-    "D": "They are in worsening condition."
-   }
-  },
-  {
-   "n": 17,
-   "section": "C",
-   "stem": "",
-   "options": {
-    "A": "They have a history of 14 centuries.",
-    "B": "They are 40 metres tall on average.",
-    "C": "They are without foundations.",
-    "D": "They consist of several storeys."
-   }
-  },
-  {
-   "n": 18,
-   "section": "C",
-   "stem": "",
-   "options": {
-    "A": "Wood was harmonious with nature.",
-    "B": "Wooden buildings kept the cold out.",
-    "C": "Timber was abundant in Scandinavia.",
-    "D": "The Vikings liked wooden structures."
-   }
-  },
-  {
-   "n": 19,
-   "section": "C",
-   "stem": "",
-   "options": {
-    "A": "Similarities between human babies and baby animals.",
-    "B": "Cognitive features of different newly born mammals.",
-    "C": "Adults' influence on children.",
-    "D": "Abilities of human babies."
-   }
-  },
-  {
-   "n": 20,
-   "section": "C",
-   "stem": "",
-   "options": {
-    "A": "They can distinguish a happy tune from a sad one.",
-    "B": "They love happy melodies more than sad ones.",
-    "C": "They fall asleep easily while listening to music.",
-    "D": "They are already sensitive to beats and rhythms."
-   }
-  },
-  {
-   "n": 21,
-   "section": "C",
-   "stem": "",
-   "options": {
-    "A": "Infants'facial expressions.",
-    "B": "Babies' emotions.",
-    "C": "Babies interaction with adults.",
-    "D": "Infants' behaviors."
-   }
-  },
-  {
-   "n": 22,
-   "section": "C",
-   "stem": "",
-   "options": {
-    "A": "It may harm the culture of today's workplace.",
-    "B": "It may hinder individual career advancement.",
-    "C": "It may result in unwillingness to take risks.",
-    "D": "It may put too much pressure on team members."
-   }
-  },
-  {
-   "n": 23,
-   "section": "C",
-   "stem": "",
-   "options": {
-    "A": "They can hardly give expression to their original views.",
-    "B": "They can become less motivated to do projects of their own. 2019.12第3页/共37页（第2套） <<<PAGE 4>>>",
-    "C": "",
-    "D": ""
-   }
-  },
-  {
-   "n": 24,
-   "section": "C",
-   "stem": "",
-   "options": {
-    "A": "They can enlarge their professional circle.",
-    "B": "They can get chances to engage in research.",
-    "C": "They can make the best use of their expertise.",
-    "D": "They can complete the project more easily."
-   }
-  },
-  {
-   "n": 25,
-   "section": "C",
-   "stem": "",
-   "options": {
-    "A": "It may cause lots of arguments in a team.",
-    "B": "It may prevent making a timely decision.",
-    "C": "It may give rise to a lot of unnecessary expenses.",
-    "D": "It may deprive a team of business opportunities."
-   }
-  }
- ],
- "bad": [
-  23
- ],
- "parsedFrom": "ocr",
- "answers": {
-  "4": "D",
-  "8": "A",
-  "10": "C",
-  "15": "B",
-  "18": "D",
-  "21": "D",
-  "25": "B"
+  ]
  },
- "answersFrom": "ocr-ans-pdf"
+ "reading": {
+  "banked_cloze": {
+   "passage": "Directions:In this section, there is a passage with ten blanks. You are required to select one word for each blank from a list of choices given in a word bank following the passage. Read the passage through carefully before making your choices. Each choice in the bank is identified by a letter. Please mark the corresponding letter for each item on Answer Sheet 2 with a single line through the centre. You may not use any of the words in the bank more than once. When considering risk factors associated with serious chronic diseases, we often think about health indicators such as cholesterol, blood pressure, and body weight. But poor diet and physical inactivity also each increase the risk of heart disease and have a role to play in the development of some cancers. Perhaps worse,the ___26___ effects of an unhealthy diet and insufficient exercise are not limited to your body. Recent research has also shown that ___27___in a high-fat and high-sugar diet may have negative effects on your brain,causing learning and memory___28___Studies have found obesity is associated with impairments in cognitive functioning, as ___29___by a range of learning and memory tests, such as the ability to remember a list of words presented some minutes or hours earlier. There is also a growing body of evidence that diet-induced cognitive impairments can emerge ____30___—within weeks or even days. For ex- ample,one study found healthy adults___31___to a high-fat diet for five days showed impaired attention, memory,and mood compared with a low-fat diet control group. Another study also found eating a high-fat and high-sugar breakfast each day for as little as four days resulted in problems with learning and memory ____32___ to those observed in overweight and obese individuals. Body weight was not hugely different between the groups eating a healthy diet and those on high fat and sugar diets. So this shows negative___33___of poor dietary intake can occur even when body weight has not changed ___34___: Thus,body weight is not always the best in- dicator of health and a thin person still needs to eat well and exercise___35___.",
+   "word_bank": [
+    {
+     "key": "A",
+     "word": "assessed"
+    },
+    {
+     "key": "B",
+     "word": "assigned"
+    },
+    {
+     "key": "C",
+     "word": "consequences"
+    },
+    {
+     "key": "D",
+     "word": "conspicuously"
+    },
+    {
+     "key": "E",
+     "word": "deficits"
+    },
+    {
+     "key": "F",
+     "word": "designated"
+    },
+    {
+     "key": "G",
+     "word": "detrimental"
+    },
+    {
+     "key": "H",
+     "word": "digestion"
+    },
+    {
+     "key": "I",
+     "word": "excelling"
+    },
+    {
+     "key": "J",
+     "word": "indulging"
+    },
+    {
+     "key": "K",
+     "word": "loopholes"
+    },
+    {
+     "key": "L",
+     "word": "rapidly"
+    },
+    {
+     "key": "M",
+     "word": "redundant"
+    },
+    {
+     "key": "N",
+     "word": "regularly"
+    },
+    {
+     "key": "O",
+     "word": "similar"
+    }
+   ],
+   "answers": {
+    "26": "G",
+    "27": "J",
+    "28": "E",
+    "29": "A",
+    "30": "L",
+    "31": "B",
+    "32": "O",
+    "33": "C",
+    "34": "D",
+    "35": "N"
+   }
+  },
+  "paragraph_matching": {
+   "paragraphs": [
+    {
+     "label": "A",
+     "text": "Have young people never had it so good? Or do they face more challenges than any previous generation? Our current era in the West is one of high wealth. This means minors enjoy material benefits and legal protections that would have been the envy of those living in [...] most popular explanations, among some experts and the popular media, is that excessive \"screen time\" is to blame. (This refers to all the attention young people devote to their phones,tablets and laptops.)However,this is a contentious theory and such claims have been treated skeptically by some scholars based on their reading of the relevant data."
+    },
+    {
+     "label": "B",
+     "text": "Now a new study has provided another contribution to the debate,uncovering strong evidence that adolescent wellbeing in the United States really is experiencing a decline and arguing that the most likely cause is the electronic riches we have given them. The background to this is that from the 1960s into the early 2000s,measures of average wellbeing went up in the US. This was especially true for younger people. It reflected the fact that these decades saw a climb in general standards of living and avoidance of mass societal traumas like full-scale war or economic deprivation. However, the \"screen time\" hypothesis, advanced by researchers such as Jean Twenge,is that electronic devices and excessive time spent online may have reversed these trends in recent years, causing problems for young people's psychological health."
+    },
+    {
+     "label": "C",
+     "text": "To investigate, Twenge and her colleagues dived into the \"Monitoring the Future\" dataset based on annual surveys of American school students from grades 8,10, and 12 that started in 1991. In total,1.1 million young people answered various questions related to their wellbeing. Twenge's team's analysis of the answers confirmed the earlier, well-established wellbeing climb, with scores rising across the 1990s,and into the later 2000s. This was found across measures like self-esteem life satisfaction,happiness and satisfaction with individual domains like job, neighborhood, or friends. But around 2012 these measures started to decline. This continued through 2016,the most recent year for which data is available."
+    },
+    {
+     "label": "D",
+     "text": "Twenge and her colleagues wanted to understand why this change in average wellbeing occurred. However,it is very hard to demonstrate causes using non-experimental data such as this. In fact, when Twenge previously used this data to suggest a screen time effect, some commentators were quick to raise this problem. They argued that her causal-sounding claims rested on correlational data, and that she had not adequately accounted for other potential causal factors. This time around, Twenge and her team make a point of saying that they are not trying to establish causes as such,but that they are assessing the plausibility of potential causes."
+    },
+    {
+     "label": "E",
+     "text": "First,they explain that if a given variable is playing a role in affecting wellbeing, then we should expect any change in that variable to correlate with the observed changes in wellbeing. If not, it is not plausible that the variable is a causal factor. So the researchers looked at time spent in a number of activities that could plausibly be driving the wellbeing decline. Less sport,and fewer meetings with peers correlated with lower wellbeing,as did less time reading print media( newspapers) and, surprisingly,less time doing homework. (This last finding would appear to contradict another popular hypothesis that it is our burdening of students with assignments that is causing all the problems.) In addition, more TV watching and more electronic communication both correlated with lower wellbeing. All these effects held true for measures of happiness, life satisfaction and self-esteem, with the effects stronger in the 8th and 10th-graders."
+    },
+    {
+     "label": "F",
+     "text": "Next, Twenge's team dug a little deeper into the data on screen time. They found that adolescents who spent a very small amount of time on digital devices-a couple of hours a week-had the highest wellbeing. Their wellbeing was even higher than those who never used such devices. However,higher doses of screen time were clearly associated with lower happiness. Those spending 10-19 hours per week on their devices were 41 percent more likely to be unhappy than lower-frequency users. Those who used such devices 40 hours a week or more( one in ten teenagers) were twice as likely to be unhappy. The data was slightly complicated by the fact that there was a tendency for kid who were social in the real world to also use more online communication, but by bracketing out different cases it became clear that the real-world sociality component correlated with greater wellbeing, whereas greater time on screens or online only correlated with poorer wellbeing."
+    },
+    {
+     "label": "G",
+     "text": "So far, so plausible. But the next question is, are the drops in average wellbeing happening at the same time as trend toward increased electronic device usage? It looks like it-after all, 2012 was the tipping point when more than half of Americans began owning smartphones. Twenge and her colleagues also found that across the key years of 2013-16, wellbeing was indeed lowest in years where adolescents spent more time online, on social media, and reading news online,and when more youth in the United States had smartphones. And in a second analysis,they found that where technology went,dips in wellbeing followed. For in[...]ing, rather than the other way around. This does not prove causality,but is consistent with it. Meanwhile,TV use did not show this tracking. TV might make you less happy, but this is not what seems to be driving the recent declines in young people's average happiness."
+    },
+    {
+     "label": "H",
+     "text": "A similar but reversed pattern was found for the activities associated with greater wellbeing. For example, years when people spent more time with friends were better years for wellbeing (and followed by better years). Sadly,the data also showed face-to-face socializing and sports activity had declined over the period covered by the survey."
+    },
+    {
+     "label": "I",
+     "text": "There is another explanation that Twenge and her colleagues wanted to address: the impact of the great recession of 2007-2009, which hit a great number of American families and might be affecting adolescents. The dataset they used did not include economic data, so instead the researchers looked at whether the 2013-16 wellbeing decline was tracking economic indicators. They found some evidence that some crude measures, like income inequality,correlated with changes in wellbeing, but economic measures with a more direct impact, like family income and unemployment rates( which put families into difficulties),had no relationship with wellbeing. The researchers also note the recession hit some years before we see the beginning of the wellbeing drop,and before the steepest wellbeing decline, which occurred in 2013."
+    },
+    {
+     "label": "J",
+     "text": "The researchers conclude that electronic communication was the only adolescent activity that increased at the same time psychological wellbeing declined. I suspect that some experts in the field will be keen to address alternative explanations, such as unassessed variables playing a role in the wellbeing decline. But the new work does go further than previous research and suggests that screen time should still be considered a potential barrier to young people's flourishing."
+    }
+   ],
+   "questions": [
+    {
+     "no": 36,
+     "statement": "The year when most Americans began using smartphones was identified as a turning point in young Americans' level of happiness.",
+     "answer": "G"
+    },
+    {
+     "no": 37,
+     "statement": "Scores in various wellbeing measures began to go downward among young Americans in recent years.",
+     "answer": "C"
+    },
+    {
+     "no": 38,
+     "statement": "Unfortunately,activities involving direct contact with people, which contributed to better wellbeing, were found to be on the decline.",
+     "answer": "H"
+    },
+    {
+     "no": 39,
+     "statement": "In response to past critics, Twenge and her co-researchers stress they are not trying to prove that the use of digital devices reduces young people's wellbeing.",
+     "answer": "D"
+    },
+    {
+     "no": 40,
+     "statement": "In the last few decades of the 20th century , living standards went up and economic depressions were largely averted in the US.",
+     "answer": "B"
+    },
+    {
+     "no": 41,
+     "statement": "Contrary to popular belief,doing homework might add to students' wellbeing.",
+     "answer": "E"
+    },
+    {
+     "no": 42,
+     "statement": "The author believes the researchers' new study has gone a step further regarding the impact of screen time on wellbeing.",
+     "answer": "J"
+    },
+    {
+     "no": 43,
+     "statement": "The researchers found that extended screen time makes young people less happy.",
+     "answer": "F"
+    },
+    {
+     "no": 44,
+     "statement": "Data reveals that economic inequality rather than family income might affect people's wellbeing.",
+     "answer": "I"
+    },
+    {
+     "no": 45,
+     "statement": "Too much screen time is widely believed to be the cause of unhappiness among today's young people.",
+     "answer": "A"
+    }
+   ]
+  },
+  "careful_reading": {
+   "passages": [
+    {
+     "id": 1,
+     "text": "\"The dangerous thing about lying is people don't understand how the act changes us.\" says Dan Ariely, behavioural psychologist at Duke University. Psychologists have documented children lying as early as the age of two. Some experts even consider lying a developmental milestone,like crawling and walking, because it requires sophisticated planning, attention and the ability to see a situation from someone else's perspective to manipulate them. But,for most people,lying gets limited as we develop a sense of morality and the ability to self-regulate. Harvard cognitive neuroscientist Joshua Greene says , for most of us ,lying takes work. In studies,he gave subjects a chance to deceive for monetary gain while examining their brains in a functional MRI machine, which maps blood flow to active parts of the brain. Some peo- ple told the truth instantly and instinctively. But others opted to lie, and they showed increased activity in their frontal parietal (颅腔壁的)control network,which is involved in difficult or complex thinking. This suggests that they were deciding between truth and dishon- esty-and ultimately opting for the latter. For a follow-up analysis, he found that people whose neural (神经的)reward centres were more active when they won money were also more likely to be among the group of liars-suggesting that lying may have to do with the in- ability to resist temptation. External conditions also matter in terms of when and how often we lie. We are more likely to lie,research shows, when we are able to rationalise it, when we are stressed and fa- tigued or see others being dishonest. And we are less likely to lie when we have moral re- minders or when we think others are watching. \"We as a society need to understand that, when we don't punish lying, we increase the probability it will happen again,\" Ariely says. In a 2016 study published in the journal Nature Neuroscience, Ariely and colleagues showed how dishonesty alters peoples brains,making it easier to tell lies in the future. When people uttered a falsehood, the scientists noticed a burst of activity in their amygdala. The amygdala is a crucial part of the brain that produces fear,anxiety and emotional responses- including that sinking,guilty feeling you get when you lie. But when scientists had their sub- jects play a game in which they won money by deceiving their partner,they noticed the nega- tive signals from the amygdala began to decrease. Not only that, but when people faced no consequences for dishonesty, their falsehood tended to get even more sensational. This means that if you give people multiple opportunities to lie for their own benefit, they start with little lies which get bigger over time.",
+     "questions": [
+      {
+       "no": 46,
+       "stem": "Why do some experts consider lying a milestone in a child's development?",
+       "options": [
+        "It shows they have the ability to view complex situations from different angles.",
+        "It indicates they have an ability more remarkable than crawling and walking.",
+        "It represents their ability to actively interact with people around them.",
+        "It involves the coordination of both their mental and physical abilities."
+       ],
+       "answer": "A"
+      },
+      {
+       "no": 47,
+       "stem": "Why does the Harvard neuroscientist say that lying takes work?",
+       "options": [
+        "It is hard to choose from several options.",
+        "It is difficult to sound natural or plausible.",
+        "It requires speedy blood flow into one's brain.",
+        "It involves lots of sophisticated mental activity."
+       ],
+       "answer": "D"
+      },
+      {
+       "no": 48,
+       "stem": "Under what circumstances do people tend to lie?",
+       "options": [
+        "When they become too emotional.",
+        "When they face too much peer pressure.",
+        "When the temptation is too strong.",
+        "When the consequences are not imminent."
+       ],
+       "answer": "B"
+      },
+      {
+       "no": 49,
+       "stem": "When are people less likely to lie?",
+       "options": [
+        "When they are worn out and stressed.",
+        "When they are under watchful eyes.",
+        "When they think in a rational way.",
+        "When they have a clear conscience."
+       ],
+       "answer": "B"
+      },
+      {
+       "no": 50,
+       "stem": "What does the author think may happen if a liar is not punished?",
+       "options": [
+        "They may feel justified.",
+        "They will tell bigger lies.",
+        "They will become complacent.",
+        "They may mix lies and truths."
+       ],
+       "answer": "B"
+      }
+     ]
+    },
+    {
+     "id": 2,
+     "text": "Here's how the Pacific Northwest is preparing for \" The Big One\". It's the mother of all disaster drills for what could be the worst disaster in American history. California has spent years preparing for \" The Big One\"-the inevitable earthquake that will undoubtedly unleash all kinds of havoc along the famous San Andreas fault(断层).But what if the fault that runs along the Pacific Northwest delivers a gigantic earthquake of its own? If the people of the Cascadia region have anything to do with it, they won't be caught unawares.. The region is engaged in a multi-day earthquake-and-tsunami （海 啸） drill involving around 20, 000 people. The Cascadia Rising drill gives area residents and emergency respond- ers a chance to practice what to do in case of a 9.0-magnitude earthquake and tsunami along one of the nation's dangerous-and underestimated-faults.. called the most dangerous fault in America) ,but it's much lesser known than its California cousin. Nearly 7o0 miles long ,the earthquake zone is located by the North American Plate off the coast of Pacific British Columbia, Washington, Oregon and Northern California. Cascadia is what's known as a\"megathrust\" fault. Megathrust are created in earthquake zones-land plate boundaries where two plates converge. In the areas where one plate is be- neath another,stress builds up over time. During a megathrust event,all of that stress releases and some of the world's most powerful earthquakes occur. Remember the 9.1 earthquake and tsunami in the Indian Ocean off Sumatra in 2004? It was caused by a megathrust event as the India plate moved beneath the Burma micro-plate. The last time a major earthquake occurred along the Cascadia fault was in 1700, so offi- cials worry that another event could occur any time. To prevent that event from becoming a catastrophe,first responders will join members of the public in rehearsals that involve commu- nication, evacuation, search and rescue,and other scenarios. Thousands of casualties are expected if a 9.0 earthquake were to occur. First, the earth- quake would shake metropolitan areas including Seattle and Portland. This could trigger a tsu- nami that would create havoc along the coast. Not all casualties can necessarily be preven- tedbut by coordinating across local, state,and even national borders,officials hope that the worst-case scenario can be averted. on the exercise's website,officials explain that the report they prepare during this rehearsal will inform disaster management for years to come. For hundreds of thousands of Cascadia residents, \" The Big One\" isn't a question of if, only when. And it's never too early to get ready for the inevitable.",
+     "questions": [
+      {
+       "no": 51,
+       "stem": "What does \" The Big One\"refer to?",
+       "options": [
+        "A gigantic geological fault.",
+        "A large-scale exercise to prepare for disasters.",
+        "A massive natural catastrophe.",
+        "A huge tsunami on the California coast."
+       ],
+       "answer": "C"
+      },
+      {
+       "no": 52,
+       "stem": "What is the purpose of the Cascadia Rising drill?",
+       "options": [
+        "To prepare people for a major earthquake and tsunami.",
+        "To increase residents' awareness of imminent disasters.",
+        "To teach people how to adapt to post-disaster life.",
+        "To cope with the aftermath of a possible earthquake."
+       ],
+       "answer": "A"
+      },
+      {
+       "no": 53,
+       "stem": "What happens in case of a megathrust earthquake according to the passage?",
+       "options": [
+        "Two plates merge into one.",
+        "Boundaries bluer between plates.",
+        "A variety of forces converge.",
+        "Enormous stress is released."
+       ],
+       "answer": "D"
+      },
+      {
+       "no": 54,
+       "stem": "What do the officials hope to achieve through the drills?",
+       "options": [
+        "Coordinating various disaster-relief efforts.",
+        "Reducing casualties in the event of a disaster.",
+        "Minimizing property loss caused by disasters.",
+        "Establishing disaster and emergency management."
+       ],
+       "answer": "B"
+      },
+      {
+       "no": 55,
+       "stem": "What does the author say about \" The Big One\"?",
+       "options": [
+        "Whether it will occur remains to be seen.",
+        "How it will arrive is too early to predict.",
+        "Its occurrence is just a matter of time.",
+        "It keeps haunting Cascadia residents."
+       ],
+       "answer": "C"
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "translation": {
+  "source_zh": "荷花（lotusflower）是中国的名花之一，深受人们喜爱。中国许多地方的湖泊和池塘都适宜荷花生长。荷花色彩鲜艳，夏日清晨绽放，夜晚闭合，花期长达两三个月，吸引来自各地的游客前往观赏。荷花具有多种功能，既能绿化水面，又能美化庭园，还可净化水质、减少污染、改善环境。荷花迎骄阳而不惧，出污泥而不染，象征纯洁、高雅，常用来比喻人的高尚品德，历来是诗人画家创作的重要题材。荷花盛开的地方也是许多摄影爱好者经常光顾之地。"
+ },
+ "writing": {
+  "prompt": "(30 minutes) Directions: For this part,you are allowed 30 minutes to write an essay on the importance of having a sense of social responsibility. You should write at least 15o words but no more than 200 words. Part II",
+  "opening_sentence": "",
+  "min_words": 150,
+  "max_words": 200
+ },
+ "keys": {
+  "1": "D",
+  "2": "C",
+  "3": "B",
+  "4": "A",
+  "5": "A",
+  "6": "D",
+  "7": "D",
+  "8": "B",
+  "9": "C",
+  "10": "A",
+  "11": "A",
+  "12": "B",
+  "13": "A",
+  "14": "C",
+  "15": "D",
+  "16": "D",
+  "17": "C",
+  "18": "C",
+  "19": "D",
+  "20": "A",
+  "21": "B",
+  "22": "B",
+  "23": "C",
+  "24": "A",
+  "25": "B",
+  "26": "G",
+  "27": "J",
+  "28": "E",
+  "29": "A",
+  "30": "L",
+  "31": "B",
+  "33": "C",
+  "34": "D",
+  "35": "N",
+  "36": "G",
+  "40": "B",
+  "41": "E",
+  "42": "J",
+  "43": "F",
+  "44": "I",
+  "45": "A",
+  "46": "A",
+  "47": "D",
+  "48": "B",
+  "49": "B",
+  "50": "B",
+  "52": "A",
+  "53": "D",
+  "54": "B",
+  "55": "C",
+  "32": "O",
+  "37": "C",
+  "38": "H",
+  "39": "D",
+  "51": "C"
+ }
 }

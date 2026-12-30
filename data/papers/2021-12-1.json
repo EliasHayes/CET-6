@@ -1,291 +1,664 @@
 {
- "id": "2021-12-1",
- "pdf": "papers/2021-12-1.pdf",
- "questions": [
-  {
-   "n": 1,
-   "section": "A",
-   "stem": "",
-   "options": {
-    "A": "He was enjoying his holiday.",
-    "B": "He was recovering in hospital.",
-    "C": "He was busy writing his essays.",
-    "D": "He was fighting a throat infection."
+ "paper_id": "2021-12-1",
+ "year": 2021,
+ "month": 12,
+ "set": 1,
+ "title": "2021年12月 第1套",
+ "has_audio": true,
+ "listening": {
+  "has_audio": true,
+  "audio": "",
+  "questions": [
+   {
+    "no": 1,
+    "section": "A",
+    "options": [
+     "He was enjoying his holiday.",
+     "He was recovering in hospital.",
+     "He was busy writing his essays.",
+     "He was fighting a throat infection."
+    ],
+    "answer": "A"
+   },
+   {
+    "no": 2,
+    "section": "A",
+    "options": [
+     "He broke his wrist.",
+     "He lost his antibiotics.",
+     "He slipped on ice and fell.",
+     "He was laughed at by some girls."
+    ],
+    "answer": "C"
+   },
+   {
+    "no": 3,
+    "section": "A",
+    "options": [
+     "Turn to her father for help.",
+     "Call the repair shop to fix it.",
+     "Ask the manufacturer for repairs.",
+     "Replace it with a brand-new one."
+    ],
+    "answer": "B"
+   },
+   {
+    "no": 4,
+    "section": "A",
+    "options": [
+     "Help David retrieve his essays.",
+     "Introduce David to her parents.",
+     "Offer David some refreshments.",
+     "Accompany David to his home."
+    ],
+    "answer": "C"
+   },
+   {
+    "no": 5,
+    "section": "A",
+    "options": [
+     "She is a critic of works on military affairs.",
+     "She is an acclaimed hostess of Book Talk.",
+     "She is a researcher of literary genres.",
+     "She is a historian of military history."
+    ],
+    "answer": "D"
+   },
+   {
+    "no": 6,
+    "section": "A",
+    "options": [
+     "It is about the military history of Europe.",
+     "It is set in the 18th and 19th centuries.",
+     "It is her fifth book of military history.",
+     "It is a war novel set in the future."
+    ],
+    "answer": "D"
+   },
+   {
+    "no": 7,
+    "section": "A",
+    "options": [
+     "She visited soldiers' wives and mothers.",
+     "She conducted surveys of many soldiers.",
+     "She met a large number of soldiers in person.",
+     "She looked into the personal lives of soldiers."
+    ],
+    "answer": "D"
+   },
+   {
+    "no": 8,
+    "section": "A",
+    "options": [
+     "She doesn't have much freedom for imagination.",
+     "It is not easy to make her readers believe in her.",
+     "It is difficult to attract young readers.",
+     "She has to combine fact with fiction."
+    ],
+    "answer": "A"
+   },
+   {
+    "no": 9,
+    "section": "B",
+    "options": [
+     "Santa Claus.",
+     "A polar bear.",
+     "Cocoa seeds.",
+     "A glass bottle."
+    ],
+    "answer": "D"
+   },
+   {
+    "no": 10,
+    "section": "B",
+    "options": [
+     "To attract customer attention.",
+     "To keep up with the times.",
+     "To combat counterfeits.",
+     "To promote its sales."
+    ],
+    "answer": "C"
+   },
+   {
+    "no": 11,
+    "section": "B",
+    "options": [
+     "It resembles a picture in the encyclopedia.",
+     "It appears in the shape of a cocoa seed.",
+     "It has the drink's logo in the middle.",
+     "It displays the image of Santa Claus."
+    ],
+    "answer": "B"
+   },
+   {
+    "no": 12,
+    "section": "B",
+    "options": [
+     "It often occurs among commuters.",
+     "It promotes mutual understanding.",
+     "It improves their mood considerably.",
+     "It takes a great deal of effort to sustain."
+    ],
+    "answer": "C"
+   },
+   {
+    "no": 13,
+    "section": "B",
+    "options": [
+     "Social anxiety.",
+     "Excessive caution.",
+     "Lack of social skills.",
+     "Preference for solitude."
+    ],
+    "answer": "A"
+   },
+   {
+    "no": 14,
+    "section": "B",
+    "options": [
+     "People usually regard it as an unforgettable lesson.",
+     "Human brains tend to dwell on negative events.",
+     "Negative events often hurt people deeply.",
+     "People generally resent being rejected."
+    ],
+    "answer": "B"
+   },
+   {
+    "no": 15,
+    "section": "B",
+    "options": [
+     "Contagious.",
+     "Temporary.",
+     "Unpredictable.",
+     "Measurable."
+    ],
+    "answer": "A"
+   },
+   {
+    "no": 16,
+    "section": "C",
+    "options": [
+     "It depends heavily on tourism.",
+     "It is flourishing in foreign trade.",
+     "It is mainly based on agriculture.",
+     "It relies chiefly on mineral export."
+    ],
+    "answer": "C"
+   },
+   {
+    "no": 17,
+    "section": "C",
+    "options": [
+     "Tobacco.",
+     "Bananas.",
+     "Coffee.",
+     "Sugar."
+    ],
+    "answer": "D"
+   },
+   {
+    "no": 18,
+    "section": "C",
+    "options": [
+     "They toil on farms.",
+     "They live a poor life.",
+     "They live in Spanish-style houses.",
+     "They hire people to do housework."
+    ],
+    "answer": "B"
+   },
+   {
+    "no": 19,
+    "section": "C",
+    "options": [
+     "They will be more demanding of their next generation.",
+     "They will end up lonely, dependent and dissatisfied.",
+     "They will experience more setbacks than successes.",
+     "They will find it difficult to get along with others."
+    ],
+    "answer": "B"
+   },
+   {
+    "no": 20,
+    "section": "C",
+    "options": [
+     "Failure to pay due attention to their behavior.",
+     "Unwillingness to allow them to play with toys.",
+     "Unwillingness to satisfy their wishes immediately.",
+     "Failure to spend sufficient quality time with them."
+    ],
+    "answer": "D"
+   },
+   {
+    "no": 21,
+    "section": "C",
+    "options": [
+     "It will enable them to learn from mistakes.",
+     "It will help them to handle disappointment.",
+     "It will do much good to their mental health.",
+     "It will build their ability to endure hardships."
+    ],
+    "answer": "B"
+   },
+   {
+    "no": 22,
+    "section": "C",
+    "options": [
+     "Failing to make sufficient preparations.",
+     "Looking away from the hiring manager.",
+     "Saying the wrong thing at the wrong time.",
+     "Making a wrong judgment of the interview."
+    ],
+    "answer": "C"
+   },
+   {
+    "no": 23,
+    "section": "C",
+    "options": [
+     "Complaining about their previous job.",
+     "Inquiring about their salary to be paid.",
+     "Exaggerating their academic background.",
+     "Understating their previous achievements."
+    ],
+    "answer": "A"
+   },
+   {
+    "no": 24,
+    "section": "C",
+    "options": [
+     "Those who have both skill and experience.",
+     "Those who get along well with colleagues.",
+     "Those who take initiative in their work.",
+     "Those who are loyal to their managers."
+    ],
+    "answer": "C"
+   },
+   {
+    "no": 25,
+    "section": "C",
+    "options": [
+     "Ability to shoulder new responsibilities.",
+     "Experience of performing multiple roles.",
+     "Readiness to work to flexible schedules.",
+     "Skills to communicate with colleagues."
+    ],
+    "answer": "A"
    }
-  },
-  {
-   "n": 2,
-   "section": "A",
-   "stem": "",
-   "options": {
-    "A": "He broke his wrist.",
-    "B": "He lost his antibiotics.",
-    "C": "He slipped on ice and fell.",
-    "D": "He was laughed at by some girls."
-   }
-  },
-  {
-   "n": 3,
-   "section": "A",
-   "stem": "",
-   "options": {
-    "A": "Turn to her father for help.",
-    "B": "Call the repair shop to fix it.",
-    "C": "Ask the manufacturer for repairs.",
-    "D": "Replace it with a brand-new one."
-   }
-  },
-  {
-   "n": 4,
-   "section": "A",
-   "stem": "",
-   "options": {
-    "A": "Help David retrieve his essays.",
-    "B": "Introduce David to her parents.",
-    "C": "Offer David some refreshments.",
-    "D": "Accompany David to his home."
-   }
-  },
-  {
-   "n": 5,
-   "section": "A",
-   "stem": "",
-   "options": {
-    "A": "She is a criticof works on military affairs.",
-    "B": "She is an acclaimedhostess of Book Talk.",
-    "C": "She is a researcher of literary genres.",
-    "D": "She is a historian of military history."
-   }
-  },
-  {
-   "n": 6,
-   "section": "A",
-   "stem": "",
-   "options": {
-    "A": "It is about the military history of Europe.",
-    "B": "It is set in the 18th and 19th centuries.",
-    "C": "It is her fifth book of military history.",
-    "D": "It is a war novel set in the future. 2021-12-CET6(第 1套)-1 <<<PAGE 2>>>"
-   }
-  },
-  {
-   "n": 7,
-   "section": "A",
-   "stem": "",
-   "options": {
-    "A": "She visited soldiers'wives and mothers.",
-    "B": "She conducted surveys of many soldiers",
-    "C": "She met a large number of soldiers in person.",
-    "D": "She looked into the personal lives of soldiers."
-   }
-  },
-  {
-   "n": 8,
-   "section": "A",
-   "stem": "",
-   "options": {
-    "A": "She doesn't have much freedom for imagination.",
-    "B": "It is not easy to make her readers believe in her.",
-    "C": "It is difficult to attract young readers.",
-    "D": "She has to combinefact with fiction."
-   }
-  },
-  {
-   "n": 9,
-   "section": "B",
-   "stem": "",
-   "options": {
-    "A": "Santa Claus.",
-    "B": "A polar bear.",
-    "C": "Cocoa seeds.",
-    "D": "A glass bottle."
-   }
-  },
-  {
-   "n": 10,
-   "section": "B",
-   "stem": "",
-   "options": {
-    "A": "To attract customer attention.",
-    "B": "To keep up with the times.",
-    "C": "To combat counterfeits.",
-    "D": "To promote its sales."
-   }
-  },
-  {
-   "n": 11,
-   "section": "B",
-   "stem": "",
-   "options": {
-    "A": "It resembles a picture in the encyclopedia.",
-    "B": "It appears in the shape of a cocoa seed.",
-    "C": "It has the drink's logo in the middle.",
-    "D": "It displays the image of Santa Claus."
-   }
-  },
-  {
-   "n": 12,
-   "section": "B",
-   "stem": "",
-   "options": {
-    "A": "It often occurs among commuters.",
-    "B": "It promotes mutual understanding.",
-    "C": "It improves their mood considerably.",
-    "D": "It takes a great deal of effort to sustain."
-   }
-  },
-  {
-   "n": 13,
-   "section": "B",
-   "stem": "",
-   "options": {
-    "A": "Social anxiety.",
-    "B": "Excessive caution.",
-    "C": "Lack of social skills.",
-    "D": "Preference for solitude."
-   }
-  },
-  {
-   "n": 14,
-   "section": "B",
-   "stem": "",
-   "options": {
-    "A": "People usually regard it as an unforgettable lesson.",
-    "B": "Human brains tend to dwell on negative events.",
-    "C": "Negative events often hurt people deeply.",
-    "D": "People generally resent being rejected."
-   }
-  },
-  {
-   "n": 15,
-   "section": "B",
-   "stem": "",
-   "options": {
-    "A": "Contagious.",
-    "B": "",
-    "C": "",
-    "D": "Measurable."
-   }
-  },
-  {
-   "n": 16,
-   "section": "C",
-   "stem": "",
-   "options": {
-    "A": "It depends heavily on tourism.",
-    "B": "It is flourishing in foreign trade.",
-    "C": "It is mainly based on agriculture.",
-    "D": "It relies chiefly on mineral export."
-   }
-  },
-  {
-   "n": 17,
-   "section": "C",
-   "stem": "",
-   "options": {
-    "A": "Tobacco.",
-    "B": "Bananas.",
-    "C": "Coffee.",
-    "D": "Sugar."
-   }
-  },
-  {
-   "n": 18,
-   "section": "C",
-   "stem": "",
-   "options": {
-    "A": "They toil on farms.",
-    "B": "They live a poor life.",
-    "C": "They live in Spanish-style houses.",
-    "D": "They hire people to do housework. 2021-12-CET6(第 1套)-2 <<<PAGE 3>>>"
-   }
-  },
-  {
-   "n": 19,
-   "section": "C",
-   "stem": "",
-   "options": {
-    "A": "They will be more demanding of their next generation.",
-    "B": "They will end up lonely, dependent and dissatisfied.",
-    "C": "They will experience more setbacks than successes.",
-    "D": "They will find it difficult to get along with others."
-   }
-  },
-  {
-   "n": 20,
-   "section": "C",
-   "stem": "",
-   "options": {
-    "A": "Failure to pay due attention to their behavior.",
-    "B": "Unwillingness to allow them to play with toys.",
-    "C": "Unwillingness to satisfy their wishes immediately.",
-    "D": "Failure to spend sufficientquality time with them."
-   }
-  },
-  {
-   "n": 21,
-   "section": "C",
-   "stem": "",
-   "options": {
-    "A": "It will enable them to learn from mistakes.",
-    "B": "It will help them to handle disappointment.",
-    "C": "It will do much good to their mental health.",
-    "D": "It will build their ability to endure hardships."
-   }
-  },
-  {
-   "n": 22,
-   "section": "C",
-   "stem": "",
-   "options": {
-    "A": "Failing to make sufficient preparations.",
-    "B": "Looking away from the hiring manager.",
-    "C": "Saying the wrong thing at the wrong time.",
-    "D": "Making a wrong judgment of the interview."
-   }
-  },
-  {
-   "n": 23,
-   "section": "C",
-   "stem": "",
-   "options": {
-    "A": "Complaining about their previous job.",
-    "B": "Inquiring about their salary to be paid.",
-    "C": "Exaggerating their academic background.",
-    "D": "Understating their previous achievements."
-   }
-  },
-  {
-   "n": 24,
-   "section": "C",
-   "stem": "",
-   "options": {
-    "A": "Those who have both skill and experience.",
-    "B": "Those who get along well with colleagues.",
-    "C": "Those who take initiative in their work.",
-    "D": "Those who are loyal to their managers."
-   }
-  },
-  {
-   "n": 25,
-   "section": "C",
-   "stem": "",
-   "options": {
-    "A": "Ability to shoulder new responsibilities.",
-    "B": "Experience of performing multipleroles.",
-    "C": "Readiness to work to flexible schedules.",
-    "D": "Skills to communicate with colleagues."
-   }
-  }
- ],
- "bad": [
-  15
- ],
- "parsedFrom": "ocr",
- "answers": {
-  "5": "D",
-  "24": "A",
-  "25": "A"
+  ]
  },
- "answersFrom": "ocr-ans-pdf"
+ "reading": {
+  "banked_cloze": {
+   "passage": "If you think life is wonderful and expect it to stay that way, then you may have a good chance of living to a ripe old age, at least that is what the findings of a new study suggest. That study found that participants who reported the highest levels of optimism were far more likely to live to age 85 or ___26___. This was compared to those participants who reported the lowest levels of optimism. It is ___27___ that the findings held even after the researchers considered factors that could ___28___ the link, including whether participants had health conditions such as heart disease or cancer, or whether they experienced depression. The results add to a growing body of evidence that certain psychological factors may predict a longer life ___29___. For example, previous studies have found that more optimistic people have a lower risk of developing chronic diseases, and a lower risk of ___30___ death. However, the new study appears to be the first to ___31___ look at the relationship between optimism and longevity. The researchers ___32___ that the link found in the new study was not as strong when they factored in the effects of certain health behaviors, including exercise levels, sleep habits and diet. This suggests that these behaviors may, at least in part, explain the link. In other words, optimism may ___33___ good habits that bolster health. It is also important to note that the study found only a ___34___, as researchers did not prove for certain that optimism leads to a longer life. However, if the findings are true, they suggest that optimism could serve as a psychological ___35___ that promotes health and a longer life.",
+   "word_bank": [
+    {
+     "key": "A",
+     "word": "affect"
+    },
+    {
+     "key": "B",
+     "word": "beyond"
+    },
+    {
+     "key": "C",
+     "word": "conceded"
+    },
+    {
+     "key": "D",
+     "word": "correlation"
+    },
+    {
+     "key": "E",
+     "word": "foster"
+    },
+    {
+     "key": "F",
+     "word": "henceforth"
+    },
+    {
+     "key": "G",
+     "word": "lofty"
+    },
+    {
+     "key": "H",
+     "word": "noteworthy"
+    },
+    {
+     "key": "I",
+     "word": "plausibly"
+    },
+    {
+     "key": "J",
+     "word": "premature"
+    },
+    {
+     "key": "K",
+     "word": "reconciled"
+    },
+    {
+     "key": "L",
+     "word": "span"
+    },
+    {
+     "key": "M",
+     "word": "specifically"
+    },
+    {
+     "key": "N",
+     "word": "spiral"
+    },
+    {
+     "key": "O",
+     "word": "trait"
+    }
+   ],
+   "answers": {
+    "26": "B",
+    "27": "H",
+    "28": "A",
+    "29": "L",
+    "30": "J",
+    "31": "M",
+    "32": "C",
+    "33": "E",
+    "34": "D",
+    "35": "O"
+   }
+  },
+  "paragraph_matching": {
+   "paragraphs": [
+    {
+     "label": "A",
+     "text": "Last week, Burberry's annual report revealed that £28.6 million worth of stock was burnt last year. The news has left investors and consumers outraged but comes as little surprise to those in the fashion industry."
+    },
+    {
+     "label": "B",
+     "text": "The practice of destroying unsold stock, and even rolls of unused fabric, is commonplace for luxury labels. Becoming too widely available at a cheaper price through discount stores discourages full-price sales. Sending products for recycling leaves them vulnerable to being stolen and sold on the black market. Jasmine Bina, CEO of brand strategy agency Concept Bureau explains, \"Typically, luxury brands rally around exclusivity to protect their business interests, namely intellectual property and preservation of brand equity (资产).\" She stated she had heard rumors of stock burning but not specific cases until this week."
+    },
+    {
+     "label": "C",
+     "text": "Another reason for the commonplace practice is a financial incentive for brands exporting goods to America. United States Customs states that if imported merchandise is unused and destroyed under their supervision, 99% of the duties, taxes or fees paid on the merchandise may be recovered. It is incredibly difficult to calculate how much dead stock currently goes to waste. While there are incentives to do it, there's no legal obligation to report it."
+    },
+    {
+     "label": "D",
+     "text": "A source, who chose to remain anonymous, shared her experience working in a Burberry store in New York in October 2016. \"My job was to toss items in boxes so they could be sent to be burned. It was killing me inside because all that leather and fur went to waste and animals had died for nothing. I couldn't stay there any longer, their business practices threw me off the roof.\" In May this year, Burberry announced it was taking fur out of its catwalk shows and reviewing its use elsewhere in the business. \"Even though we asked the management, they refused to give us detailed answers as to why they would do this with their collection,\" continued the source, who left her role within two weeks. She has since worked with another high-profile, luxury label."
+    },
+    {
+     "label": "E",
+     "text": "In an online forum post, which asked if it's true that Louis Vuitton burned its bags, Ahmed Bouchfaa, who claimed to work for Louis Vuitton, responded that the brand holds sales of old stock for staff members twice a year. Items which have still not sold after several sales are destroyed. \"Louis Vuitton doesn't have public sales. They either sell a product at a given price or discontinue it. This is to make sure that everybody pays the same price for an item,\" he says. He goes on to disclose the strict guidelines around the employee sales: \"You may buy gifts for someone, but they track each item, and if your gift ends up online they know who to ask.\" One investor commenting on the Burberry figures was reportedly outraged that the unsold goods were not even offered to investors before they were destroyed."
+    },
+    {
+     "label": "F",
+     "text": "Richemont, who owns several luxury brands, hit the headlines in May for taking back £437 million of watches for destruction in the last two years to avoid marked-down prices. It's not just luxury brands either. In October last year, a Danish TV show exposed H&M for burning 12 tonnes of unsold clothing since 2013. In a statement, the high street retailer defended itself by saying that the burnt clothing had failed safety tests: \"The products to which the media are referring have been tested in external laboratories. The test results show that one of the products is mold infested and the other product contains levels of lead that are too high. Those products have rightly been stopped in accordance with our safety routines.\" In March, a report revealed that H&M was struggling with $4.3 billion worth of unsold stock. The brand told The New York Times that the plan was to reduce prices to move the stock, arguably encouraging consumers to buy and throw away with little thought."
+    },
+    {
+     "label": "G",
+     "text": "Over-production is perhaps the biggest concern for Burberry. While there has been much outrage at the elitist connotation of burning goods rather than making them affordable, executives at the British fashion house are no doubt struggling to defend how they miscalculated production. The waste has been put down to burning old cosmetic stock to make way for their new beauty range. However, while the value of destroyed stock is up from £26.9 million last year, it's an even more significant increase from 2016's figure of £18.8 million, highlighting that this is an ongoing issue."
+    },
+    {
+     "label": "H",
+     "text": "In September 2016, Burberry switched to a \"see now, buy now\" catwalk show format. The move was a switch to leverage on the coverage of their fashion week show to make stock available immediately to consumers. This is opposed to the traditional format of presenting to the industry, taking orders for production and becoming available in six months' time. While Burberry announced \"record-breaking\" online reach and engagement, there has been little evidence to suggest that the strategy has had a significant effect on sales, particularly as the hype slows across the season. In February they made adjustments to the format, dropping some catwalk items immediately and promising that others would launch in the coming months."
+    },
+    {
+     "label": "I",
+     "text": "In a statement, Burberry denied that switching to \"see now, buy now\" has had an impact on waste. A Burberry spokesperson further said, \"On the occasions when disposal of products is necessary, we do so in a responsible manner. We are always seeking ways to reduce and revalue our waste. This is a core part of our strategy and we have forged partnerships and committed support to innovative organizations to help reach this goal.\""
+    },
+    {
+     "label": "J",
+     "text": "One such partnership is with Elvis & Kresse, an accessories brand working with reclaimed materials. Co-founder Kresse Wesling said, \"Late last year we launched an ambitious five-year partnership with the Burberry Foundation. The main aim of this is to scale our leather rescue project, starting with off-cuts from the production of Burberry leather goods. We are working tirelessly to expand our solutions and would love to welcome anyone to our workshop to come and see what we are doing.\" At the moment, the partnership only addresses waste at the production stage and not unsold goods."
+    },
+    {
+     "label": "K",
+     "text": "While these are honorable schemes, it makes it harder for Burberry to defend these latest figures. Fifteen years ago, Burberry was at crisis point as their signature check pattern was widely imitated by cheap, imitation brands. It deterred luxury consumers who found their expensive clothing more closely associated with working-class youth culture than a prestigious heritage fashion house. In the year 2004, at the height of over-exposure of the Burberry check, the brand's turnover was £715.5 million. Under Christopher Bailey as creative director they turned the brand around and this past year revenue hit £2.73 billion."
+    },
+    {
+     "label": "L",
+     "text": "Bina believes that brands need to readdress their exclusivity tactic. Exclusivity is starting to be challenged. Access to fashion, and the brands who police it, are becoming less and less relevant. Things like health, enlightenment, and social and environmental responsibility are the new luxuries. These all come from within, not without. That's the challenge that traditional luxury brands will have to contend with in the mid-to long-term future."
+    }
+   ],
+   "questions": [
+    {
+     "no": 36,
+     "statement": "Burberry's executives are trying hard to attribute their practice of destroying old products to miscalculated production.",
+     "answer": "G"
+    },
+    {
+     "no": 37,
+     "statement": "Selling products at a discount will do greater harm to luxury brands than destroying them.",
+     "answer": "B"
+    },
+    {
+     "no": 38,
+     "statement": "Imitated Burberry products discouraged luxury consumers from buying its genuine products.",
+     "answer": "K"
+    },
+    {
+     "no": 39,
+     "statement": "Staff members of a luxury brand may buy its old stock at cheaper prices, but they are not allowed to resell them.",
+     "answer": "E"
+    },
+    {
+     "no": 40,
+     "statement": "In future traditional luxury brands will have to adapt their business strategies to the changing concepts of luxury.",
+     "answer": "L"
+    },
+    {
+     "no": 41,
+     "statement": "One luxury brand employee quit her job because she simply couldn't bear to see the destruction of unsold products.",
+     "answer": "D"
+    },
+    {
+     "no": 42,
+     "statement": "Destroying old stock is a practice not just of luxury brands but of less prestigious fashion brands.",
+     "answer": "F"
+    },
+    {
+     "no": 43,
+     "statement": "Burberry is working with a partner to make full use of leather materials to reduce waste.",
+     "answer": "J"
+    },
+    {
+     "no": 44,
+     "statement": "Burberry's plan to destroy its unsold products worth millions of dollars aroused public indignation.",
+     "answer": "A"
+    },
+    {
+     "no": 45,
+     "statement": "Burberry's change of marketing strategy to make a product available as soon as consumers see it on the fashion show did not turn out to be as effective as expected.",
+     "answer": "H"
+    }
+   ]
+  },
+  "careful_reading": {
+   "passages": [
+    {
+     "id": 1,
+     "text": "Social media is absolutely everywhere. Billions of people use social media on a daily basis to create, share, and exchange ideas, messages, and information. Both individuals and businesses post regularly to engage and interact with people from around the world. It is a powerful communication medium that simultaneously provides immediate, frequent, permanent, and wide-reaching information across the globe. People post their lives on social media for the world to see. Facebook, Twitter, Linkedln, and countless other social channels provide a quick and simple way to glimpse into a job candidate's personal life-both the positive and negative sides of it. Social media screening is tempting to use as part of the hiring process, but should employers make use of it when researching a potential candidate 's background? Incorporating the use of social media to screen job candidates is not an uncommon practice. A 201 8 survey found that almost 70% of employers use social media to screen candidates before hiring them. But there are consequences and potential legal risks involved too. When done inappropriately, social media screening can be considered unethical or even illegal. Social media screening is essentially scrutinizing a job candidate's private life. It can reveal information about protected characteristics like age, race, nationality, disability, gender, religion, etc., and that could bias a hiring decision. Pictures or comments on a private page that are taken out of context could ruin a perfectly good candidate's chances of getting hired. This process could potentially give an unfair advantage to one candidate over another. It creates an unequal playing field and potentially provides hiring managers with information that can impact their hiring decision in a negative way. It's hard to ignore social media as a screening tool. While there are things that you shouldn't see, there are some things that can be lawfully considered-making it a valuable source of relevant information too. Using social media screening appropriately can help ensure that you don't hire a toxic employee who will cost you money or stain your company's reputation. Consider the lawful side of this process and you may be able to hire the best employee ever. There is a delicate balance. Screening job candidates on social media must be done professionally and responsibly. Companies should stipulate that they will never ask for passwords, be consistent, document decisions, consider the source used and be aware that other laws may apply. In light of this it is probably best to look later in the process and ask human resources for help in navigating it. Social media is here to stay. But before using social media to screen job candidates, consulting with management and legal teams beforehand is essential in order to comply with all laws.",
+     "questions": [
+      {
+       "no": 46,
+       "stem": "What does the author mainly discuss in the passage?",
+       "options": [
+        "The advantage of using social media in screening job candidates.",
+        "The potentially invasive nature of social media in everyday life.",
+        "Whether the benefits of social media outweigh the drawbacks.",
+        "Whether social media should be used to screen job candidates."
+       ],
+       "answer": "D"
+      },
+      {
+       "no": 47,
+       "stem": "What might happen when social media is used to screen job candidates?",
+       "options": [
+        "Moral or legal issues might arise.",
+        "Company reputation might suffer.",
+        "Sensational information might surface.",
+        "Hiring decisions might be complicated."
+       ],
+       "answer": "A"
+      },
+      {
+       "no": 48,
+       "stem": "When could online personal information be detrimental to candidates?",
+       "options": [
+        "When it is separated from context.",
+        "When it is scrutinised by an employer.",
+        "When it is magnified to a ruinous degree.",
+        "When it is revealed to the human resources."
+       ],
+       "answer": "A"
+      },
+      {
+       "no": 49,
+       "stem": "How can employers use social media information to their advantage while avoiding unnecessary risks?",
+       "options": [
+        "By tipping the delicate balance.",
+        "By using it in a legitimate way.",
+        "By keeping personal information on record.",
+        "By separating relevant from irrelevant data."
+       ],
+       "answer": "B"
+      },
+      {
+       "no": 50,
+       "stem": "What does the author suggest doing before screening job candidates on social media?",
+       "options": [
+        "Hiring professionals to navigate the whole process.",
+        "Anticipating potential risks involved in the process.",
+        "Seeking advice from management and legal experts.",
+        "Stipulating a set of rules for asking specific questions."
+       ],
+       "answer": "C"
+      }
+     ]
+    },
+    {
+     "id": 2,
+     "text": "In recent years, the food industry has increased its use of labels. Whether the labels say 'non-GMO (非转基因的)' or 'no sugar,' or 'zero carbohydrates'， consumers are increasingly demanding more information about what's in their food. One report found that 39 percent of consumers would switch from the brands they currently buy to others that provide clearer, more accurate product information. Food manufacturers are responding to the report with new labels to meet that demand, and they're doing so with an eye towards giving their products an advantage over the competition, and bolstering profits. This strategy makes intuitive sense. If consumers say they want transparency, tell them exactly what is in your product. That is simply supplying a certain demand. But the marketing strategy in response to this consumer demand has gone beyond articulating what is in a product, to labeling what is NOT in the food. These labels are known as \"absence claims\" labels, and they represent an emerging labeling trend that is detrimental both to the consumers who purchase the products and the industry that supplies them. For example, Hunt's put a non-GM label on its canned crushed tomatoes a few years ago-despite the fact that at the time there was no such thing as a GMO tomato on the market. Some dairy companies label that creates unnecessary fear around food. While creating labels that play on consumer fears and misconceptions about their food may give a company a temporary marketing advantage over competing products on the grocery aisle, in the long term this strategy will have just the opposite effect: by injecting fear into the discourse about our food, we run the risk of eroding consumer trust in not just a single product, but the entire food business. Eventually, it becomes a question in consumers, minds: Were these foods ever safe? By purchasing and consuming these types of products, have I already done some kind of harm to my family or the planet? For food manufacturers, it will mean damaged consumer trust and lower sales for everyone. And this isn't just supposition. A recent study found that absence claims labels can create a stigma around foods even when there is no scientific evidence that they cause harm. It's clear that food manufacturers must tread carefully when it comes to using absence claims. In addition to the likely negative long-term impact on sales, this verbal trick sends a message that innovations in farming and food processing are unwelcome, eventually leading to less efficiency, fewer choices for consumers, and ultimately, more costly food products. If we allow this kind of labeling to continue, we will all lose.",
+     "questions": [
+      {
+       "no": 51,
+       "stem": "What trend has been observed in a report?",
+       "options": [
+        "Food manufacturers' rising awareness of product safety.",
+        "Food manufacturers' changing strategies to bolster profits.",
+        "Consumers' growing demand for eye-catching food labels.",
+        "Consumers' increasing desire for clear product information."
+       ],
+       "answer": "D"
+      },
+      {
+       "no": 52,
+       "stem": "What is the new marketing strategy of food manufacturers?",
+       "options": [
+        "Stressing the absence of certain elements in their products.",
+        "Articulating the unique nutritional value of their products.",
+        "Supplying detailed information of their products.",
+        "Designing transparent labels for their products."
+       ],
+       "answer": "A"
+      },
+      {
+       "no": 53,
+       "stem": "What point does the author make about non-GMO labels?",
+       "options": [
+        "They are increasingly attracting customers' attention.",
+        "They create lots of trouble for GMO food producers.",
+        "They should be used more for vegetables and milk.",
+        "They cause anxiety about food among consumers."
+       ],
+       "answer": "D"
+      },
+      {
+       "no": 54,
+       "stem": "What does the author say absence claims labels will do to food manufacturers?",
+       "options": [
+        "Cause changes in their marketing strategies.",
+        "Help remove stigma around their products.",
+        "Erode consumer trust and reduce sales.",
+        "Decrease support from food scientists."
+       ],
+       "answer": "C"
+      },
+      {
+       "no": 55,
+       "stem": "What does the author suggest food manufacturers do?",
+       "options": [
+        "Take measures to lower the cost of food products.",
+        "Exercise caution about the use of absence claims.",
+        "Welcome new innovations in food processing.",
+        "Promote efficiency and increase food variety."
+       ],
+       "answer": "B"
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "translation": {
+  "source_zh": "中国共产党第一次全国代表大会会址位于上海兴业路76号，是一栋典型的上海式住宅，建于的第一个纲领和第一个决议，选举产生了中央领导机构，宣告了中国共产党的诞生。1952年9月， 中共一大会址修复，建立纪念馆并对外开放。纪念馆除了介绍参加一大的代表之外，还介绍党的历史发展进程，现已成为了解党史，缅怀革命先烈的爱国主义教育基地。"
+ },
+ "writing": {
+  "prompt": "(30 minutes) Directions: For this part, you are allowed 3O minutes to write an essay related to the short passage given below. In your essay, you are to comment on the phenomenon described in the passage and suggest measures to address the issue. You should write at least 150 words but no more than 200 words. Young people spend a lot of time on the Internet. However, they are sometimes unable to recognize false information on the Internet, judge the reliability of online information sources, or tell real news stories from fake ones. Part II",
+  "opening_sentence": "",
+  "min_words": 150,
+  "max_words": 200
+ },
+ "keys": {
+  "2": "C",
+  "3": "B",
+  "4": "C",
+  "5": "D",
+  "6": "D",
+  "7": "D",
+  "8": "A",
+  "9": "D",
+  "10": "C",
+  "13": "A",
+  "14": "B",
+  "15": "A",
+  "16": "C",
+  "19": "B",
+  "20": "D",
+  "21": "B",
+  "22": "C",
+  "25": "A",
+  "27": "H",
+  "33": "E",
+  "36": "G",
+  "37": "B",
+  "38": "K",
+  "39": "E",
+  "40": "L",
+  "42": "F",
+  "43": "J",
+  "44": "A",
+  "46": "D",
+  "47": "A",
+  "48": "A",
+  "49": "B",
+  "50": "C",
+  "51": "D",
+  "52": "A",
+  "53": "D",
+  "54": "C",
+  "55": "B",
+  "1": "A",
+  "11": "B",
+  "12": "C",
+  "17": "D",
+  "18": "B",
+  "23": "A",
+  "24": "C",
+  "26": "B",
+  "28": "A",
+  "29": "L",
+  "30": "J",
+  "31": "M",
+  "32": "C",
+  "34": "D",
+  "35": "O",
+  "41": "D",
+  "45": "H"
+ }
 }

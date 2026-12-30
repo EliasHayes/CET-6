@@ -1,293 +1,676 @@
 {
- "id": "2019-06-2",
- "pdf": "papers/2019-06-2.pdf",
- "questions": [
-  {
-   "n": 1,
-   "section": "A",
-   "stem": "",
-   "options": {
-    "A": "Why Roman Holiday was more famous than Breakfast at Tiffany's.",
-    "B": "Why Audrey Hepburn had more female fans than male ones.",
-    "C": "Why the woman wanted to be like Audrey Hepburn.",
-    "D": "Why so many girls adored Audrey Hepburn."
+ "paper_id": "2019-06-2",
+ "year": 2019,
+ "month": 6,
+ "set": 2,
+ "title": "2019年6月 第2套",
+ "has_audio": true,
+ "listening": {
+  "has_audio": true,
+  "audio": "",
+  "questions": [
+   {
+    "no": 1,
+    "section": "A",
+    "options": [
+     "Why Roman Holiday was more famous than Breakfast at Tiffany's.",
+     "Why Audrey Hepburn had more female fans than male ones.",
+     "Why the woman wanted to be like Audrey Hepburn.",
+     "Why so many girls adored Audrey Hepburn."
+    ],
+    "answer": "D"
+   },
+   {
+    "no": 2,
+    "section": "A",
+    "options": [
+     "Her unique personality.",
+     "Her physical condition:",
+     "Her shift of interest to performing arts.",
+     "Her family's suspension of financial aid."
+    ],
+    "answer": "B"
+   },
+   {
+    "no": 3,
+    "section": "A",
+    "options": [
+     "She was not an outgoing person.",
+     "She was easy-going on the whole.",
+     "She was modest and hardworking.",
+     "She was usually not very optimistic."
+    ],
+    "answer": "A"
+   },
+   {
+    "no": 4,
+    "section": "A",
+    "options": [
+     "She was influenced by the roles she played in the films.",
+     "Her parents taught her to sympathize with the needy.",
+     "She learned to volunteer when she was a child.",
+     "Her family benefited from other people's help."
+    ],
+    "answer": "D"
+   },
+   {
+    "no": 5,
+    "section": "A",
+    "options": [
+     "Give a presentation.",
+     "Raise some questions.",
+     "Start a new company.",
+     "Attend a board meeting."
+    ],
+    "answer": "A"
+   },
+   {
+    "no": 6,
+    "section": "A",
+    "options": [
+     "It will cut production costs.",
+     "It will raise productivity.",
+     "No staff will be dismissed.",
+     "No new staff will be hired."
+    ],
+    "answer": "C"
+   },
+   {
+    "no": 7,
+    "section": "A",
+    "options": [
+     "The timeline of restructuring.",
+     "The reasons for restructuring.",
+     "The communication channels.",
+     "The company's new missions."
+    ],
+    "answer": "B"
+   },
+   {
+    "no": 8,
+    "section": "A",
+    "options": [
+     "By consulting their own department managers.",
+     "By emailing questions to the man or the woman.",
+     "By exploring various channels of communication.",
+     "By visiting the company's own computer network."
+    ],
+    "answer": "D"
+   },
+   {
+    "no": 9,
+    "section": "B",
+    "options": [
+     "It helps passengers to take care of their pet animals.",
+     "It has animals to help passengers carry their luggage.",
+     "It uses therapy animals to soothe nervous passengers.",
+     "It allows passengers to have animals travel with them."
+    ],
+    "answer": "C"
+   },
+   {
+    "no": 10,
+    "section": "B",
+    "options": [
+     "Avoiding possible dangers.",
+     "Finding their way around.",
+     "Identifying drug smugglers.",
+     "Looking after sick passengers."
+    ],
+    "answer": "B"
+   },
+   {
+    "no": 11,
+    "section": "B",
+    "options": [
+     "Schedule their flights around the animal visits.",
+     "Photograph the therapy animals at the airport.",
+     "Keep some animals for therapeutic purposes.",
+     "Bring their pet animals on board their plane."
+    ],
+    "answer": "A"
+   },
+   {
+    "no": 12,
+    "section": "B",
+    "options": [
+     "Beside a beautifully painted wall in Arles.",
+     "Beside the gate of an ancient Roman city.",
+     "At the site of an ancient Roman mansion.",
+     "At the entrance to a reception hall in Rome."
+    ],
+    "answer": "C"
+   },
+   {
+    "no": 13,
+    "section": "B",
+    "options": [
+     "A number of different images.",
+     "A number of mythological heroes.",
+     "Various musical instruments.",
+     "Paintings by famous French artists."
+    ],
+    "answer": "A"
+   },
+   {
+    "no": 14,
+    "section": "B",
+    "options": [
+     "The originality and expertise shown.",
+     "The worldly sophistication displayed.",
+     "The stunning images vividly depicted.",
+     "The impressive skills and costly dyes."
+    ],
+    "answer": "D"
+   },
+   {
+    "no": 15,
+    "section": "B",
+    "options": [
+     "His artistic taste is superb.",
+     "His identity remains unclear.",
+     "He was a collector of antiques.",
+     "He was a rich Italian merchant."
+    ],
+    "answer": "B"
+   },
+   {
+    "no": 16,
+    "section": "C",
+    "options": [
+     "They encourage international cooperation.",
+     "They lay stress on basic scientific research.",
+     "They place great emphasis on empirical studies.",
+     "They favour scientists from its member countries."
+    ],
+    "answer": "A"
+   },
+   {
+    "no": 17,
+    "section": "C",
+    "options": [
+     "Many of them wish to win international recogniton.",
+     "They believe that more hands will make light work.",
+     "They want to follow closely the international trend.",
+     "Many of their projects have become complicated."
+    ],
+    "answer": "D"
+   },
+   {
+    "no": 18,
+    "section": "C",
+    "options": [
+     "It requires mathematicians to work independently.",
+     "It is faced with many unprecedented challenges.",
+     "It lags behind other disciplines in collaboration.",
+     "It calls for more research funding to catch up."
+    ],
+    "answer": "C"
+   },
+   {
+    "no": 19,
+    "section": "C",
+    "options": [
+     "Scientists tried to send a balloon to Venus.",
+     "Scientists discovered water on Venus.",
+     "Scientists found Venus had atmosphere.",
+     "Scientists observed Venus from a space vehicle."
+    ],
+    "answer": "B"
+   },
+   {
+    "no": 20,
+    "section": "C",
+    "options": [
+     "It resembles Earth in many aspects.",
+     "It is the same as fiction has portrayed.",
+     "It is a paradise of romance for alien life.",
+     "It undergoes geological changes like Earth."
+    ],
+    "answer": "A"
+   },
+   {
+    "no": 21,
+    "section": "C",
+    "options": [
+     "It might have been hotter than it is today.",
+     "It might have been a cozy habitat for life.",
+     "It used to have more water than Earth.",
+     "It used to be covered with rainforests."
+    ],
+    "answer": "B"
+   },
+   {
+    "no": 22,
+    "section": "C",
+    "options": [
+     "Causes of sleeplessness.",
+     "Cross-cultural communication.",
+     "Cultural psychology.",
+     "Motivation and positive feelings."
+    ],
+    "answer": "C"
+   },
+   {
+    "no": 23,
+    "section": "C",
+    "options": [
+     "They attach great importance to sleep.",
+     "They often have trouble falling asleep.",
+     "They pay more attention to sleep efficiency.",
+     "They generally sleep longer than East Asians."
+    ],
+    "answer": "D"
+   },
+   {
+    "no": 24,
+    "section": "C",
+    "options": [
+     "By asking people to report their sleep habits.",
+     "By observing people's sleep patterns in labs.",
+     "By having people wear motion-detecting watches.",
+     "By videotaping people's daily sleeping processes."
+    ],
+    "answer": "C"
+   },
+   {
+    "no": 25,
+    "section": "C",
+    "options": [
+     "It has made remarkable progress in the past few decades.",
+     "It has not yet explored the cross-cultural aspect of sleep.",
+     "It has not yet produced anything conclusive.",
+     "It has attracted attention all over the world. Part II"
+    ],
+    "answer": "B"
    }
-  },
-  {
-   "n": 2,
-   "section": "A",
-   "stem": "",
-   "options": {
-    "A": "Her unique personality.",
-    "B": "Her physical condition:",
-    "C": "Her shift of interest to performing arts.",
-    "D": "Her family's suspension of financial aid."
-   }
-  },
-  {
-   "n": 3,
-   "section": "A",
-   "stem": "",
-   "options": {
-    "A": "She was not an outgoing person.",
-    "B": "She was easy-going on the whole.",
-    "C": "She was modest and hardworking.",
-    "D": "She was usually not very optimistic."
-   }
-  },
-  {
-   "n": 4,
-   "section": "A",
-   "stem": "",
-   "options": {
-    "A": "She was influenced by the roles she played in the films.",
-    "B": "Her parents taught her to sympathize with the needy.",
-    "C": "She learned to volunteer when she was a child.",
-    "D": "Her family benefited from other people's help."
-   }
-  },
-  {
-   "n": 5,
-   "section": "A",
-   "stem": "",
-   "options": {
-    "A": "Give a presentation.",
-    "B": "Raise some questions.",
-    "C": "Start a new company.",
-    "D": "Attend a board meeting."
-   }
-  },
-  {
-   "n": 6,
-   "section": "A",
-   "stem": "",
-   "options": {
-    "A": "It will cut production costs.",
-    "B": "It will raise productivity.",
-    "C": "No staff will be dismissed. 2019.6第1页/共36页（第2套） <<<PAGE 2>>>",
-    "D": "No new staff will be hired."
-   }
-  },
-  {
-   "n": 7,
-   "section": "A",
-   "stem": "",
-   "options": {
-    "A": "The timeline of restructuring.",
-    "B": "The reasons for restructuring.",
-    "C": "The communication channels.",
-    "D": "The company's new missions."
-   }
-  },
-  {
-   "n": 8,
-   "section": "A",
-   "stem": "",
-   "options": {
-    "A": "By consulting their own department managers.",
-    "B": "By emailing questions to the man or the woman.",
-    "C": "By exploring various channels of communication.",
-    "D": "By visiting the company's own computer network."
-   }
-  },
-  {
-   "n": 9,
-   "section": "B",
-   "stem": "",
-   "options": {
-    "A": "It helps passengers to take care of their pet animals.",
-    "B": "It has animals to help passengers carry their luggage.",
-    "C": "It uses therapy animals to soothe nervous passengers.",
-    "D": "It allows passengers to have animals travel with them."
-   }
-  },
-  {
-   "n": 10,
-   "section": "B",
-   "stem": "",
-   "options": {
-    "A": "Avoiding possible dangers.",
-    "B": "Finding their way around.",
-    "C": "Identifying drug smugglers.",
-    "D": "Looking after sick passengers."
-   }
-  },
-  {
-   "n": 11,
-   "section": "B",
-   "stem": "",
-   "options": {
-    "A": "Schedule their flights around the animal visits.",
-    "B": "Photograph the therapy animals at the airport.",
-    "C": "Keep some animals for therapeutic purposes.",
-    "D": "Bring their pet animals on board their plane."
-   }
-  },
-  {
-   "n": 12,
-   "section": "B",
-   "stem": "",
-   "options": {
-    "A": "Beside a beautifully painted wall in Arles.",
-    "B": "Beside the gate of an ancient Roman city.",
-    "C": "At the site of an ancient Roman mansion.",
-    "D": "At the entrance to a reception hall in Rome."
-   }
-  },
-  {
-   "n": 13,
-   "section": "B",
-   "stem": "",
-   "options": {
-    "A": "A number of different images.",
-    "B": "A number of mythological heroes.",
-    "C": "Various musical instruments.",
-    "D": "Paintings by famous French artists."
-   }
-  },
-  {
-   "n": 14,
-   "section": "B",
-   "stem": "",
-   "options": {
-    "A": "The originality and expertise shown.",
-    "B": "The worldly sophistication displayed.",
-    "C": "The stunning images vividly depicted.",
-    "D": "The impressive skills and costly dyes."
-   }
-  },
-  {
-   "n": 15,
-   "section": "B",
-   "stem": "",
-   "options": {
-    "A": "His artistic taste is superb.",
-    "B": "His identity remains unclear.",
-    "C": "He was a collector of antiques.",
-    "D": "He was a rich Italian merchant."
-   }
-  },
-  {
-   "n": 16,
-   "section": "C",
-   "stem": "",
-   "options": {
-    "A": "They encourage international cooperation.",
-    "B": "They lay stress on basic scientific research.",
-    "C": "They place great emphasis on empirical studies.",
-    "D": "They favour scientists from its member countries."
-   }
-  },
-  {
-   "n": 17,
-   "section": "C",
-   "stem": "",
-   "options": {
-    "A": "Many of them wish to win international recogniton.",
-    "B": "They believe that more hands will make light work.",
-    "C": "They want to follow closely the international trend.",
-    "D": "Many of their projects have become complicated."
-   }
-  },
-  {
-   "n": 18,
-   "section": "C",
-   "stem": "",
-   "options": {
-    "A": "It requires mathematicians to work independently.",
-    "B": "It is faced with many unprecedented challenges.",
-    "C": "It lags behind other disciplines in collaboration.",
-    "D": "It calls for more research funding to catch up."
-   }
-  },
-  {
-   "n": 19,
-   "section": "C",
-   "stem": "",
-   "options": {
-    "A": "Scientists tried to send a balloon to Venus.",
-    "B": "Scientists discovered water on Venus.",
-    "C": "Scientists found Venus had atmosphere.",
-    "D": "Scientists observed Venus from a space vehicle."
-   }
-  },
-  {
-   "n": 20,
-   "section": "C",
-   "stem": "",
-   "options": {
-    "A": "It resembles Earth in many aspects.",
-    "B": "It is the same as fiction has portrayed.",
-    "C": "It is a paradise of romance for alien life.",
-    "D": "It undergoes geological changes like Earth."
-   }
-  },
-  {
-   "n": 21,
-   "section": "C",
-   "stem": "",
-   "options": {
-    "A": "It might have been hotter than it is today.",
-    "B": "It might have been a cozy habitat for life.",
-    "C": "It used to have more water than Earth.",
-    "D": "It used to be covered with rainforests."
-   }
-  },
-  {
-   "n": 22,
-   "section": "C",
-   "stem": "",
-   "options": {
-    "A": "Causes of sleeplessness.",
-    "B": "Cross-cultural communication.",
-    "C": "Cultural psychology.",
-    "D": "Motivation and positive feelings."
-   }
-  },
-  {
-   "n": 23,
-   "section": "C",
-   "stem": "",
-   "options": {
-    "A": "They attach great importance to sleep.",
-    "B": "They often have trouble falling asleep.",
-    "C": "They pay more attention to sleep efficiency.",
-    "D": "They generally sleep longer than East Asians."
-   }
-  },
-  {
-   "n": 24,
-   "section": "C",
-   "stem": "",
-   "options": {
-    "A": "By asking people to report their sleep habits.",
-    "B": "By observing people's sleep patterns in labs.",
-    "C": "By having people wear motion-detecting watches.",
-    "D": "By videotaping people's daily sleeping processes."
-   }
-  },
-  {
-   "n": 25,
-   "section": "C",
-   "stem": "",
-   "options": {
-    "A": "It has made remarkable progress in the past few decades.",
-    "B": "It has not yet explored the cross-cultural aspect of sleep.",
-    "C": "It has not yet produced anything conclusive.",
-    "D": "It has attracted attention all over the world. 2019.6第3页/共36页（第2套） <<<PAGE 4>>> Part II"
-   }
-  }
- ],
- "bad": [],
- "parsedFrom": "ocr",
- "answers": {
-  "4": "D",
-  "8": "A",
-  "11": "C",
-  "15": "C",
-  "18": "A",
-  "21": "B",
-  "25": "C"
+  ]
  },
- "answersFrom": "ocr-ans-pdf"
+ "reading": {
+  "banked_cloze": {
+   "passage": "Pasta is no longer off the menu. after a new review of studies suggested that the carbohydrate can form part of a healthy diet, and even help people lose weight. For years, nutritionists have recommended that pasta be kept to a ___26___, to cut calories, prevent fat build-up and stop blood sugar ___27___ up. The low-carbohydrate food movement gave birth to such diets as the Arkins, Paleo and Keto, which advised swapping foods like bread, pasta and potatoes for vegetables, fish and meat. More recently the trend of swapping spaghetti for vegetables has been ___28___ by clean-eating experts. But now a ___29___ review and analysis of 30 studies by Canadian researchers found that not only does pasta not cause weight gain, but three meals a week can help people drop more than half a kilogram over four months. The reviewers found that pasta had been unfairly demonized (妖魔化)because it had been ___30___ in with other,more fat-promoting carbohydrates. \" The study found that pasta didn't ___31___ to weight gain or increase in body fat,\" said lead author Dr John Sievenpiper. “In ___32___ the evidence, we can now say with some confidence that pasta does not have an ___33___ effect on body weight outcomes when it is consumed as part of a healthy dietary pattern.\" In fact, analysis actually showed a small weight loss. So ___34___ to concerns, perhaps pasta can be part of a healthy diet. Those involved in the ___35___ trials on average ate 3.3 servings of pasta a week instead of other carbohydrates, one serving equaling around half a cup. They lost around half a kilogram over an average fallow-up of 12 weeks.",
+   "word_bank": [
+    {
+     "key": "A",
+     "word": "adverse"
+    },
+    {
+     "key": "B",
+     "word": "championed"
+    },
+    {
+     "key": "C",
+     "word": "clinical"
+    },
+    {
+     "key": "D",
+     "word": "contrary"
+    },
+    {
+     "key": "E",
+     "word": "contribute"
+    },
+    {
+     "key": "F",
+     "word": "intimate"
+    },
+    {
+     "key": "G",
+     "word": "lumped"
+    },
+    {
+     "key": "H",
+     "word": "magnified"
+    },
+    {
+     "key": "I",
+     "word": "minimum"
+    },
+    {
+     "key": "J",
+     "word": "radiating"
+    },
+    {
+     "key": "K",
+     "word": "ration"
+    },
+    {
+     "key": "L",
+     "word": "shooting"
+    },
+    {
+     "key": "M",
+     "word": "subscribe"
+    },
+    {
+     "key": "N",
+     "word": "systematic"
+    },
+    {
+     "key": "O",
+     "word": "weighing"
+    }
+   ],
+   "answers": {
+    "26": "I",
+    "27": "L",
+    "28": "B",
+    "29": "N",
+    "30": "G",
+    "31": "E",
+    "32": "O",
+    "33": "A",
+    "34": "D",
+    "35": "C"
+   }
+  },
+  "paragraph_matching": {
+   "paragraphs": [
+    {
+     "label": "A",
+     "text": "Retail profits are falling sharply.Stores are closing.Malls are emptying.The depressing stories just keep coming. Reading the earnings announcements of large retail stores like Macy's, Nordstrom,and Target is about as uplifting as a tour of an intensive care unit.The internet is apparently taking down yet another industry.Brick and mortar stores(实体店) seem to be going the way of the yellow pages.Sure enough, the Census Bureau just released data showing that online retail sales surged 15.2 percent between the first quarter of 2015 and the first quarter of 2016."
+    },
+    {
+     "label": "B",
+     "text": "But before you dump all of your retail stocks, there are more facts you should consider.Looking only at that 15.2 percent “ surge\"would be misleading.It was an increase that was on a small base of 6.9 percent.Even when a tiny number grows by a large percentage terms,it is often still tiny."
+    },
+    {
+     "label": "C",
+     "text": "More than 20 years after the internet was opened to commerce, the Census Bureau tells us that brick and mortar sales accounted for 92.3 percent of retail sales in the first quarter of 2016.Their data show that only 0.8 percent of retail sales shifted from offline to online between the beginning of 2015 and 2016."
+    },
+    {
+     "label": "D",
+     "text": "So,despite all the talk about drone(无人机) deliveries to your doorstep,all the retail executives expressing anxiety over consumers going online , and even a Presidential candidate exclaiming that Amazon has a \"huge antitrust problem\", the Census data suggest that physical retail is thriving. Of course, the closed stores, depressed executives, and sinking stocks suggest otherwise. What's the real story?"
+    },
+    {
+     "label": "E",
+     "text": "Many firms operating brick and mortar stores are in trouble.The retail industry is getting \"reinvented\", as we describe in our new book Matchmakers. It's standing in the path of what Schumpeter called a gale(大风)of creative destruction.That storm has been brewing for some time,and as it has reached gale force,most large retailers are searching for a response. As the CFO of Macy's put it recently,\" We're frankly scratching our heads.\""
+    },
+    {
+     "label": "F",
+     "text": "But it's not happening as experts predicted.In the peak of the dot.com bubble, brick and mortar retail was one of those industries the internet was going to kill and quickly.The dot.com bust discredited most predictions of that sort and in the years that followed,conventional retailers' confidence in the future increased as Census continued to report weak online sales.And then the gale hit."
+    },
+    {
+     "label": "G",
+     "text": "It is becoming increasingly clear that retail reinvention isn't a simple battle to the death between bricks and clicks.It is about devising retail models that work for people who are making increasing use of a growing array of internet-connected tools to change how they search,shop,and buy.Creative retailers are using the new technologies to innovate just about everything stores do from managing inventory, to marketing, to getting paid."
+    },
+    {
+     "label": "H",
+     "text": "More than drones dropping a new supply of underwear on your doorstep, Apple's massively successful brick-and-mortar-and-glass retail stores and Amazon's small steps in the same direction are what should keep old-fashioned retailers awake at night.Not to mention the large number of creative new retailers,like Bonobos,that are blending online and offline experiences in creative ways."
+    },
+    {
+     "label": "I",
+     "text": "Retail reinvention is not a simple process, and it's also not happening on what used to be called “\"Internet Time.\" Some internet-driven changes have happened quickly, of course. Craigslist quickly overtook newspaper classified ads and turned newspaper economics upside down.But many widely anticipated changes weren't quick, and some haven't really started. With the benefit of hindsight（后见之明）,it looks like the internet will transform the economy at something like the pace of other great inventions like electricity.B2B commerce, for example, didn't move mainly online by 2005 as many had predicted in 2000,nor even by 2016, but that doesn't mean it won't do so over the next few decades."
+    },
+    {
+     "label": "J",
+     "text": "But the gale is still blowing. The sudden decline in foot traffic in recent years,even though it hasn't been accompanied by a massive decline in physical sales, is a critical warning.People can shop more efficiently online and therefore don't need to go to as many stores to find what they want.There's a surplus of physical shopping space for the crowds, which is one reason why stores are downsizing and closing."
+    },
+    {
+     "label": "K",
+     "text": "The rise of the mobile phone has recently added a new level of complexity to the process of retail reinvention.Even five years ago most people faced a choice.Sit at your computer, probably at home or at the office, search and browse, and buy.Or head out to the mall ,or Main Street,look and shop,and buy.Now,just about everyone has a smartphone, connected to the internet almost everywhere almost all the time.Even when a retailer gets a customer to walk in the store,she can easily see if there's a better deal online or at another store nearby."
+    },
+    {
+     "label": "L",
+     "text": "So far, the main thing many large retailers have done in response to all this is to open online stores, so people will come to them directly rather than to Amazon and its smaller online rivals.Many are having the same problem that newspapers have had.Even if they get online traffic,they struggle to make enough money online to compensate for what they are losingoffline."
+    },
+    {
+     "label": "M",
+     "text": "A few seem to be making this work.Among large traditional retailers, Walmart recently reported the best results, leading its stock price to surge, while Macy's, Target, and Nordstrom's dropped.Yet Walmart's year-over-year online sales only grew 7 percent,leading its CEO to lament(哀叹),\"Growth here is too slow.\" Part of the problem is that almost two decades after Amazon filed the one-click patent, the online retail shopping and buying experience is filled with frictions.A recent study graded more than 600 internet retailers on how easy it was for consumers to shop, buy,and pay.Almost half of the sites didn't get a passing grade and only 18 percent got an A or B."
+    },
+    {
+     "label": "N",
+     "text": "The turmoil on the ground in physical retail is hard to square with the Census data. Unfortunately,part of the explanation is that the Census retail data are unreliable.Our deep look into those data and their preparation revealed serious problems. It seems likely that Census simply misclassifies a large chunk of online sales.It is certain that the Census procedures, which lump the online sales of major traditional retailers like Walmart with \"non-store retailers\" like food trucks, can mask major changes in individual retail categories. The bureau could easily present their data in more useful ways,but they have chosen not to."
+    },
+    {
+     "label": "O",
+     "text": "Despite the turmoil, brick and mortar won't disappear any time soon. The big questions are which,if any,of the large traditional retailers will still be on the scene in a decade or two because they have successfully reinvented themselves,which new players will operate busy stores on Main Streets and maybe even in shopping malls, and how the shopping and buying experience will have changed in each retail category.Investors shouldn't write off brick and mortar. Whether they should bet on the traditional players who run those stores now is another matter."
+    }
+   ],
+   "questions": [
+    {
+     "no": 36,
+     "statement": "Although online retailing has existed for some twenty years , nearly half of the internet retailers still fail to receive satisfactory feedback from consumers , according to a recent survey.",
+     "answer": "M"
+    },
+    {
+     "no": 37,
+     "statement": "Innovative retailers integrate internet technologies with conventional retailing to create new retail models.",
+     "answer": "G"
+    },
+    {
+     "no": 38,
+     "statement": "Despite what the Census data suggest, the value of physical retail's stocks has been dropping.",
+     "answer": "D"
+    },
+    {
+     "no": 39,
+     "statement": "Internet-driven changes in the retail industry didn't take place as quickly as widely anticipated.",
+     "answer": "I"
+    },
+    {
+     "no": 40,
+     "statement": "Statistics indicate that brick and mortar sales still made up the lion's share of the retail business.",
+     "answer": "C"
+    },
+    {
+     "no": 41,
+     "statement": "Companies that successfully combine online and offline business models may prove to be a big concern for traditional retailers.",
+     "answer": "H"
+    },
+    {
+     "no": 42,
+     "statement": "Brick and mortar retailers' faith in their business was strengthened when the dot.com bubble burst.",
+     "answer": "F"
+    },
+    {
+     "no": 43,
+     "statement": "Despite the tremendous challenges from online retailing , traditional retailing will be here to stay for quite some time.",
+     "answer": "O"
+    },
+    {
+     "no": 44,
+     "statement": "With the rise of online commerce,physical retail stores are likely to suffer the same fate as the yellow pages.",
+     "answer": "A"
+    },
+    {
+     "no": 45,
+     "statement": "The wide use of smartphones has made it more complex for traditional retailers to reinvent their business.",
+     "answer": "K"
+    }
+   ]
+  },
+  "careful_reading": {
+   "passages": [
+    {
+     "id": 1,
+     "text": "Professor Stephen Hawking has warned that the creation of powerful artificial intelligence (AI)will be \"either the best, or the worst thing,ever to happen to humanity\" and praised the creation of an academic institute dedicated to researching the future of intelligence as crucial to the future of our civilization and our species.' Hawking was speaking at the opening of the Leverhulme Centre for the Future of Intelligence ( LCFI) at Cambridge University, a multi-disciplinary institute that will attempt to tackle some of the open-ended questions raised by the rapid pace of development in AI research. 'We spend a great deal of time studying history,' Hawking said, 'which, let's face it, is mostly the history of stupidity.So it's a welcome change that people are studying instead the future of intelligence.\" While the world-renowned physicist has often been cautious about AI,raising concerns that humanity could be the architect of its own destruction if it createsa super-intelligence with a will of its own,he was also quick to highlight the positives that AI research can bring. \" The potential benefits of creating intelligence are huge,\" he said.\" We cannot predict what we might achieve when our own minds are amplified by AI.Perhaps with the tools of this new technological revolution, we will be able to undo some of the damage done to the natural world by the last one-industrialisation.And surely we will aim to finally eradicate disease and poverty.And every aspect of our lives will be transformed. In short, success in creating AI could be the biggest event in the history of our civilisation.\" Huw Price, the centre's academic director and the Bertrand Russell professor of philosophy at Cambridge University, where Hawking is also an academic, said that the centre came about partially as a result of the university's Centre for Existential Risk.That institute examined a wider range of potential problems for humanity, while the LCFI has a narrow focus. AI pioneer Margaret Boden,professor of cognitive science at the University of Sussex, praised the progress of such discussions.As recently as 2009, she said, the topic wasn't taken seriously,even among AI researchers.\" AI is hugely exciting,\" she said,\" but it has limitations, which present grave dangers given uncritical use.\" The academic community is not alone in warning about the potential dangers of AI as well as the potential benefits.A number of pioneers from the technology industry, most famously the entrepreneur Elon Musk,have also expressed their concerns about the damage that a super-intelligent AI could do to humanity.",
+     "questions": [
+      {
+       "no": 46,
+       "stem": "What did Stephen Hawking think of artificial intelligence?",
+       "options": [
+        "It would be vital to the progress of human civilisation.",
+        "It might be a blessing or a disaster in the making.",
+        "It might present challenges as well as opportunities.",
+        "It would be a significant expansion of human intelligence."
+       ],
+       "answer": "B"
+      },
+      {
+       "no": 47,
+       "stem": "What did Hawking say about the creation of the LCFI?",
+       "options": [
+        "It would accelerate the progress of AI research.",
+        "It would mark a step forward in the AI industry.",
+        "It was extremely important to the destiny of humankind.",
+        "It was an achievement of multi-disciplinary collaboration."
+       ],
+       "answer": "C"
+      },
+      {
+       "no": 48,
+       "stem": "What did Hawking say was a welcome change in AI research?",
+       "options": [
+        "The shift of research focus from the past to the future.",
+        "The shift of research from theory to implementation.",
+        "The greater emphasis on the negative impact of AI.",
+        "The increasing awareness of mankind's past stupidity."
+       ],
+       "answer": "A"
+      },
+      {
+       "no": 49,
+       "stem": "What concerns did Hawking raise about AI?",
+       "options": [
+        "It may exceed human intelligence sooner or later.",
+        "It may ultimately over-amplify the human mind.",
+        "Super-intelligence may cause its own destruction.",
+        "Super-intelligence may eventually ruin mankind."
+       ],
+       "answer": "D"
+      },
+      {
+       "no": 50,
+       "stem": "What do we learn about some entrepreneurs from the technology industry?",
+       "options": [
+        "They are much influenced by the academic community.",
+        "They are most likely to benefit from AI development.",
+        "They share the same concerns about AI as academics.",
+        "They believe they can keep AI under human control."
+       ],
+       "answer": "C"
+      }
+     ]
+    },
+    {
+     "id": 2,
+     "text": "The market for products designed specifically for older adults could reach $ 30 billion by next year,and startups（初创公司）want in on the action.What they sometimes lack is feedback from the people who they hope will use their products.So Brookdale, the country's largest owner of retirement communities , has been inviting a few select entrepreneurs just to move in for a few days, show off their products and hear what the residents have to say. That's what brought Dayle Rodriguez,28 ,all the way from England to the dining room of Brookdale South Bay in Torrance, California.Rodriguez is the community and marketing manager for a company called Sentab.The startup's product, Sentab TV, enables older adults who may not be comfortable with computers to access email, video chat and social media using just their televisions and a remote control. \"It's nothing new,it's nothing too complicated and it's natural because lots of people have TV remotes,\" says Rodriguez. But none of that is the topic of conversation in the Brookdale dining room.Instead, Rodriguez solicits residents' advice on what he should get on his cheeseburger and how he should spend the afternoon.Playing cards was on the agenda, as well as learning to play mahjong（麻将）. Rodriguez says it's important that residents here don't feel like he's selling them something.\"I've had more feedback in a passive approach,\"he says.\" Playing pool,playing cards, having dinner, having lunch,\" all work better \"than going through a survey of questions. When they get to know me and to trust me, knowing for sure I'm not selling them somethingthere'll be more honest feedback from them.\" Rodriguez is just the seventh entrepreneur to move into one of Brookdale's 1, 100 senior living communities.Other new products in the program have included a kind of full-body blow dyer and specially designed clothing that allows people with disabilities to dress and undress themselves.. Mary Lou Busch,93, agreed to try the Sentab system.She tells Rodriguez that it might be good for someone, but not for her. \"I have the computer and Face Time, which I talk with my family on,\" she explains.She also has an iPad and a smartphone.\" So I do pretty much everything I need to do.\" To be fair,ifRodriguez had wantedfeedback from some moretechnophobic(害怕技术的)seniors,he might have ended up in the wrong Brookdale community.This one is located in the heart of Southern California's aerospace corridor.Many residents have backgrounds in engineering,business and academic circles. But Rodriguez says he's still learning something important by moving into this Brookdale community :“ People are more tech-proficient than we thought.\" And besides, where else would he learn to play mahjong?",
+     "questions": [
+      {
+       "no": 51,
+       "stem": "What does the passage say about the startups?",
+       "options": [
+        "They never lose time in upgrading products for seniors.",
+        "They want to have a share of the seniors' goods market.",
+        "They invite seniors to their companies to try their products.",
+        "They try to profit from promoting digital products to seniors."
+       ],
+       "answer": "B"
+      },
+      {
+       "no": 52,
+       "stem": "Some entrepreneurs have been invited to Brookdale to",
+       "options": [
+        "have an interview with potential customers",
+        "conduct a survey of retirement communities",
+        "collect residents' feedback on their products",
+        "show senior residents how to use IT products"
+       ],
+       "answer": "C"
+      },
+      {
+       "no": 53,
+       "stem": "What do we know about Sentab TV?",
+       "options": [
+        "It is a TV program catering to the interest of the elderly.",
+        "It is a digital TV which enjoys popularity among seniors.",
+        "It is a TV specially designed for seniors to view programs.",
+        "It is a communication system via TV instead of a computer."
+       ],
+       "answer": "D"
+      },
+      {
+       "no": 54,
+       "stem": "What does Rodriguez say is important in promoting products?",
+       "options": [
+        "Winning trust from prospective customers.",
+        "Knowing the likes and dislikes of customers.",
+        "Demonstrating their superiority on the spot.",
+        "Responding promptly to customer feedback."
+       ],
+       "answer": "A"
+      },
+      {
+       "no": 55,
+       "stem": "What do we learn about the seniors in the Brookdale community?",
+       "options": [
+        "Most of them are interested in using the Sentab.",
+        "They are quite at ease with high-tech products.",
+        "They have much in common with seniors elsewhere.",
+        "Most of them enjoy a longer life than average people."
+       ],
+       "answer": "B"
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "translation": {
+  "source_zh": "成语（Chinese idioms）是汉语中一种独特的表达方式，大多由四个汉字组成。它们高度简练且形成固定，但通常能形象地表达深刻的含义。成语大多来源于中国古代的文学作品，通常与某些神话、传说或者历史事件有关。如果不知道某个成语的出处，就很难理解其确切含义。因此，学习成语有助于人们更好地理解中国传统文化。成语在日常会话和文学创作中广泛使用。恰当使用成语可以使一个人的语言更具表现力，交流更有效。"
+ },
+ "writing": {
+  "prompt": "(30 minutes) Directions: For this part, you are allowed 30 minutes to write an essay on the importance of mutual understanding and respect in interpersonal relationships. You should write at least 150 words but no more than 200 words. Part I",
+  "opening_sentence": "",
+  "min_words": 150,
+  "max_words": 200
+ },
+ "keys": {
+  "1": "D",
+  "2": "B",
+  "3": "A",
+  "4": "D",
+  "5": "A",
+  "6": "C",
+  "7": "B",
+  "8": "D",
+  "9": "C",
+  "10": "B",
+  "11": "A",
+  "12": "C",
+  "13": "A",
+  "14": "D",
+  "15": "B",
+  "16": "A",
+  "17": "D",
+  "18": "C",
+  "19": "B",
+  "20": "A",
+  "21": "B",
+  "22": "C",
+  "23": "D",
+  "24": "C",
+  "25": "B",
+  "26": "I",
+  "27": "L",
+  "28": "B",
+  "29": "N",
+  "30": "G",
+  "31": "E",
+  "33": "A",
+  "34": "D",
+  "35": "C",
+  "36": "M",
+  "37": "G",
+  "38": "D",
+  "39": "I",
+  "40": "C",
+  "44": "A",
+  "45": "K",
+  "46": "B",
+  "47": "C",
+  "48": "A",
+  "49": "D",
+  "50": "C",
+  "51": "B",
+  "53": "D",
+  "54": "A",
+  "55": "B",
+  "32": "O",
+  "41": "H",
+  "42": "F",
+  "43": "O",
+  "52": "C"
+ }
 }

@@ -1,0 +1,182 @@
+[
+ {
+  "no": 26,
+  "t": "词义辨析",
+  "ev": "Now it is clear that these improvements provide great benefits but also ___26___ health costs.",
+  "a": "城市改良带来巨大好处，但也___健康成本。but also 后需与 provide 并列的动词原形并带宾语 health costs；impose 可表“使承受”，即让人承受健康代价。foster（促进）、deter（阻止）语义不合；navigate、vibrate 为不及物动词，不能带宾语。"
+ },
+ {
+  "no": 27,
+  "t": "词义辨析",
+  "ev": "Recent studies show that urban ___27___ encourages more driving and is associated with heavier weight.",
+  "a": "that 从句中缺主语，空格前是形容词 urban、后接谓语 encourages，故需名词。本句承接上文“城市改良带来健康代价”，说明城市“扩张”促使人们更多开车并与体重增加相关，sprawl 即（城市）无序扩张。correlation、longevity、equity 虽为名词，但都不能与 urban 搭配指城市形态；dense 是形容词。"
+ },
+ {
+  "no": 28,
+  "t": "逻辑关系",
+  "ev": "This ___28___ suggests that the layout and design of cities can hinder or promote healthier lifestyle choices",
+  "a": "空格前有指示代词 This 指代上文“城市扩张—更多开车—体重增加”这一关联，后接谓语 suggests，需名词作主语。correlation（相关性）恰好概括上文，This correlation 即“这种关联”。sprawl 已用于 27 空；equity（公平）、longevity（长寿）与上文无关；imperative 是形容词，不能作主语。"
+ },
+ {
+  "no": 29,
+  "t": "固定搭配",
+  "ev": "promote healthier lifestyle choices and it is ___29___ that urban planners bear this in mind.",
+  "a": "and 后为并列分句，用 It is + 形容词 + that 从句句式，空格需形容词作表语。前半句说城市布局能阻碍或促进健康生活方式，故此处强调规划者“必须”牢记，It is imperative that... 为固定句式。correlation、longevity 是名词；dense、rotten、recreational 虽为形容词，都不表“必须”。"
+ },
+ {
+  "no": 30,
+  "t": "词义辨析",
+  "ev": "Of course cities still need to ___30___ standard public health practices, such as separating toxic facilities from homes",
+  "a": "need to 后接动词原形，宾语是 standard public health practices。Of course...still 表让步：城市仍须“促进”标准公共卫生做法，foster 即促进、推行。impose（强加）、deter（阻止）与 such as 后的正面举例不符；navigate、vibrate 不能带该宾语。"
+ },
+ {
+  "no": 31,
+  "t": "词义辨析",
+  "ev": "restricting heavy truck traffic through ___31___ residential areas.",
+  "a": "空格位于介词 through 与名词短语 residential areas 之间，需形容词与 residential 共同修饰 areas。此处举例说明限制重型卡车穿行“密集”居民区，dense 即密集的、稠密的。recreational（娱乐的）、rotten（腐烂的）与居民区搭配不当；irrespective 意为“不顾的”，只作表语，不作定语。"
+ },
+ {
+  "no": 32,
+  "t": "词义辨析",
+  "ev": "Many studies of ___32___ show that people live the longest in environments where physical activity is part of everyday life.",
+  "a": "介词 of 后需名词作宾语，show 后的宾语从句说“在体育活动融入日常的环境里人们寿命最长”，故空格须与寿命相关。longevity 意为长寿，studies of longevity 即“对长寿的研究”。equity（公平）、vicinity（附近）、correlation（相关性）都无法与“寿命最长”呼应。"
+ },
+ {
+  "no": 33,
+  "t": "词义辨析",
+  "ev": "Providing more walkable spaces, better protected bike lanes and more ___33___ spaces are important steps.",
+  "a": "more 后接名词 spaces，需形容词；此处与 more walkable spaces、better protected bike lanes 并列，都指供人活动的场所，recreational 即娱乐的、休闲的。dense、rotten 与“重要举措”的正面语境相反；irrespective 不作定语，不能修饰 spaces。"
+ },
+ {
+  "no": 34,
+  "t": "逻辑关系",
+  "ev": "Using public spaces in cities as places where people can exercise promotes ___34___, rather than allowing physical activity to become restricted to private gyms",
+  "a": "promotes 后需名词作宾语，rather than 引出对比：不该让锻炼只限于月费昂贵的私人健身房。把公共空间开放给大众锻炼，促进的正是“公平”，equity 即公平、公正。longevity、vicinity 与对比语义无关；deter 是动词，不能作 promotes 的宾语。"
+ },
+ {
+  "no": 35,
+  "t": "固定搭配",
+  "ev": "with often-expensive monthly fees that ___35___ less wealthy people from joining.",
+  "a": "that 引导定语从句修饰 fees，作从句主语，后接“…sb. from doing”结构，需动词原形。月费很高，故高额费用“阻止”不太富裕的人加入，deter sb. from doing sth. 即阻止某人做某事。foster（促进）相反；impose 不与 from doing 搭配；vibrate、navigate 不及物。"
+ },
+ {
+  "no": 36,
+  "t": "同义转述",
+  "ev": "However, research suggests that although this type of training may improve one's abilities at the tasks themselves, they don't seem to improve other abilities.",
+  "a": "D 段说各类“大脑训练”软件声称能锻炼大脑，但研究表明这类训练只能提高受训任务本身的能力，似乎不能提高其他能力，随后以“练找字母只提升找字母技能”作比，与题干 brain training 只提升特定任务能力完全对应，答案 D。B 段讲痴呆与健忘的区别，C 段讲大脑不是肌肉，均未涉及训练效果。"
+ },
+ {
+  "no": 37,
+  "t": "同义转述",
+  "ev": "In fact, it has been estimated that there are fewer monolingual speakers in the world than bilinguals and multilinguals.",
+  "a": "F 段第二句指出，据估计世界上只说一种语言的人比会两种及以上语言的人更少；题干以 the number...is greater than 反面转述 fewer...than，speak two languages or more 对应 bilinguals and multilinguals，答案 F。E 段只讲双语如何形成，未作人数估计。"
+ },
+ {
+  "no": 38,
+  "t": "细节辨认",
+  "ev": "At this time, the causes of the disease are not well understood, and consequently, there are no proven steps that people can take to prevent it.",
+  "a": "A 段先定义痴呆为认知能力的丧失，随即指出目前对病因还不甚了解，因此尚无经证实有效的预防措施，正是题干“不知道病因、也不知道怎么预防”的概括转述，答案 A。B 段谈对痴呆与衰老大脑的常见误解，K 段谈社交活动的作用，都不涉及病因与预防的未知状态。"
+ },
+ {
+  "no": 39,
+  "t": "同义转述",
+  "ev": "So we can't really say whether being socially active prevents the onset of dementia, or if people who don't have dementia are more likely to be socially active.",
+  "a": "K 段末句说，我们无法断定究竟是社交活跃能预防痴呆，还是没有痴呆的人更可能社交活跃；题干 It is hard to determine 对应 can't really say，people who are free from dementia 对应 people who don't have dementia，答案 K。"
+ },
+ {
+  "no": 40,
+  "t": "同义转述",
+  "ev": "The best evidence that foreign language learning confers cognitive benefits comes from research with those who are already bilingual (双语的).",
+  "a": "E 段第二句指出，外语学习能带来认知益处的最好证据，来自对已掌握两种语言者的研究，即“有证据表明学外语有益于认知能力”；题干 beneficial to boosting one's cognitive abilities 对应 confers cognitive benefits，答案 E。D 段强调大脑训练效果有限、不能迁移，方向相反。"
+ },
+ {
+  "no": 41,
+  "t": "同义转述",
+  "ev": "Crucially, Bialystok suggested that the positive benefits of being bilingual were only found in those who used both languages all the time.",
+  "a": "I 段末句说，比亚利斯托克提出，双语带来的积极作用只出现在那些一直使用两种语言的人身上，与题干 only those who always spoke two languages 对应，答案 I。H 段虽说双语者发病更晚，但未提出“必须一直使用两种语言”这一限定条件。"
+ },
+ {
+  "no": 42,
+  "t": "同义转述",
+  "ev": "Unlike muscles, the brain is always active and works even during periods of rest and sleep.",
+  "a": "C 段指出，与肌肉不同，大脑总是活跃的，即使在休息和睡眠期间也在工作，还补充脑细胞可终身存活，与题干“身体休息时大脑仍继续工作”一致，答案 C。D 段虽也说“大脑不是肌肉”，但重点在类比不准确和大脑训练能否迁移，未提休息时仍工作。"
+ },
+ {
+  "no": 43,
+  "t": "同义转述",
+  "ev": "bilingual individuals outperform their monolingual counterparts on a variety of cognitive tasks",
+  "a": "G 段第三句明确说，双语者在多种认知任务上优于单语者，并列举“遵循复杂指令”“切换到新指令”为例；题干 do better at a number of cognitive tasks 对应 outperform...on a variety of cognitive tasks，答案 G。H、I 段比较的是阿尔茨海默氏病的发病年龄，不是一般认知任务。"
+ },
+ {
+  "no": 44,
+  "t": "细节辨认",
+  "ev": "People with dementia have more serious problems, like feeling confused or getting lost in a familiar place.",
+  "a": "B 段先说痴呆与正常健忘不是一回事（举例：谁都会有想不起某个词的时候），随后指出痴呆患者的问题要严重得多，如在熟悉的地方迷路、感到困惑；题干 different from being merely forgetful 与 entails more serious trouble 分别对应这两处，答案 B。C 段只谈大脑与肌肉的差别。"
+ },
+ {
+  "no": 45,
+  "t": "同义转述",
+  "ev": "we would expect to see a lower incidence of Alzheimer's disease in bilinguals than in monolinguals, or at least a later onset of Alzheimer's for bilinguals.",
+  "a": "H 段开头说，若双语的好处能扩展到认知的其他方面，就应看到双语者患阿尔茨海默氏病几率低于单语者，或至少发病更晚，随后称“这一说法有证据支持”；题干 more monolinguals suffer...than bilinguals 正是原文 lower incidence 的反面转述，答案 H。"
+ },
+ {
+  "no": 46,
+  "t": "细节辨认",
+  "ev": "For research to serve its full purpose, the results must leave the confines of research laboratories and academic journals.",
+  "a": "第一段第二句说，要让研究充分发挥作用，成果必须走出研究实验室和学术期刊的范围，即须在学术界之外传播，D 项 properly communicated beyond the academic circle 与之对应。A 项无中生有；B 项“发表在著名期刊”恰是作者认为不够的做法；C 项照抄首句 creating products，答非所问。"
+ },
+ {
+  "no": 47,
+  "t": "细节辨认",
+  "ev": "Even articles freely available are usually written in academic language incomprehensible to the average reader.",
+  "a": "第三段说，没几家期刊允许所有人阅读这些成果，即使免费文章也通常用普通读者无法理解的学术语言写成；A 项 cannot understand the academic language 对应 incomprehensible to the average reader。B 项“被行话吓到”无中生有；C、D 两项的原因原文均未提及。"
+ },
+ {
+  "no": 48,
+  "t": "细节辨认",
+  "ev": "Pressures like this mean community-level outreach is not prioritised.",
+  "a": "第四段指出，终身教职制度下的研究人员主要目标是拿到终身教职，而这要靠把多篇论文发表在著名期刊上；这类压力使得 community-level outreach 不被优先考虑，故“首要考虑是获得终身教职”，答案 B。A 项“靠发表论文兴旺发达”文中无据；C 项把“获得终身教职”偷换为“在领域内获得认可”；D 项与第五段语义相反。"
+ },
+ {
+  "no": 49,
+  "t": "细节辨认",
+  "ev": "Engaging with other researchers and the public can lead to unexpected new connections and new ideas that could suggest fruitful new directions for research.",
+  "a": "第七段说分享成果的好处是双向的：与其他研究者和公众接触，能带来意想不到的新联系和新想法，从而为研究提示成果丰硕的新方向，故 A 项“帮助识别新的研究方向”正确。B 项“了解困扰社会的危机”、C 项“有效解决社会差异”是分享成果对社会的益处，不是研究者自身所得；D 项“与政府机构建立联系”原文未提。"
+ },
+ {
+  "no": 50,
+  "t": "细节辨认",
+  "ev": "There could be misunderstanding of the findings presented by the researcher because of technical terms.",
+  "a": "倒数第二段先说，因使用专业术语，公众可能对研究结果产生误解；接着说这可通过聘请专业撰稿人或宣传人员解决，他们帮助把研究译成更易懂的语言与媒体、公众分享，故 C 项“让公众正确理解其发表内容”正确。A 项把伦理委员会“强制分享”的要求误作雇佣理由；B 项“海外读者”无中生有；D 项“被著名期刊接受”与语境无关。"
+ },
+ {
+  "no": 51,
+  "t": "推理判断",
+  "ev": "Its prevalence appears unrelated to any rational assessment of risk. Spiders in the UK are almost all harmless.",
+  "a": "第二段先说怕蜘蛛很普遍，接着指出这种恐惧的盛行“与任何理性的风险评估无关”，而英国的蜘蛛几乎全都无害、农田蜘蛛还捕食与人类争作物的昆虫，可见蜘蛛长期被误解，A 正确。B 项与原文相反；C 项“厄运”并非文中所述的文化联想（原文说的是女巫与邪恶）；D 项只是首段交配季的描写。"
+ },
+ {
+  "no": 52,
+  "t": "细节辨认",
+  "ev": "But they are a constant source of human anxieties-with a cultural association with witches and wickedness dating back to the middle ages.",
+  "a": "第二段末句说，蜘蛛是人类焦虑的持续来源——与“女巫和邪恶”的文化关联可追溯到中世纪，即几百年来英国人把蜘蛛与邪恶相连，B 项 Evil 正确。A 项 Harm、C 项 Suffering 是蜘蛛给恐惧症患者造成的困扰，不是文化联想的内容；D 项 Aggression 原文未提。"
+ },
+ {
+  "no": 53,
+  "t": "细节辨认",
+  "ev": "A recent landmark study identified a 75% fall in insect populations between 1989 and 2016, with pesticide use thought to be to blame",
+  "a": "第四段先说飞虫数量大幅减少意味着蜘蛛食物供应减少，随后引用里程碑式研究：1989 至 2016 年昆虫数量下降 75%，罪魁祸首被认为是杀虫剂的使用和因开发而破坏野生区域，C 项“用于杀虫的化学品”即 pesticide 的同义转述。A 项“收集昆虫的悠久传统”只是研究传统；B 项“竞争者繁殖快”、D 项“野生动物灭绝”均属曲解。"
+ },
+ {
+  "no": 54,
+  "t": "细节辨认",
+  "ev": "conservationists are most concerned about those varieties that are threatened due to habitat loss and fragmentation",
+  "a": "第四段末句说，环保人士最关心的是那些因栖息地丧失和破碎化而受威胁的品种，这使它们无法迁徙，B 项“因失去自然家园而濒危”与之对应。A 项把“多数蜘蛛在沼泽和荒地繁衍”说成沼泽受污染，属无中生有；C 项杀虫剂说的是昆虫减少，非其最担忧之处；D 项说“失去迁徙能力”，原文只是无法迁徙，属偷换。"
+ },
+ {
+  "no": 55,
+  "t": "观点态度",
+  "ev": "it would be a good thing if more animal lovers recognised the ways in which spiders are simply terrific.",
+  "a": "末段先说蜘蛛不太可能像蜜蜂、鸟类或蝴蝶那样博得人类热情，随后以 But 转折表达愿望：当它们秋天一展光彩时，若有更多动物爱好者认识到蜘蛛的妙处，那将是件好事，D 项“更多人欣赏蜘蛛的光彩”与之对应。A 项“认识蜘蛛在生态系统中的独特地位”是借用前文个别词语；B 项与首句相反；C 项“足够的走廊”是上一段的设想。"
+ }
+]

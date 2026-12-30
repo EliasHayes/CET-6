@@ -1,0 +1,152 @@
+[
+ {
+  "no": 1,
+  "t": "细节辨认",
+  "ev": "So I've been thinking, this summer instead of our usual holiday rental, I'd like to try renting a campervan and exploring a bit more.",
+  "a": "对话开头女士说，今年夏天不再像往常那样租度假屋，而想租一辆露营车（campervan）多探索一些地方，即以新颖的方式度过假期，D项为同义转述。A项把renting a campervan误读为“租车代替开自家车”；B项“上网比价”原文未提；C项把exploring a bit more具体化为“探索更多避暑胜地”，无据。"
+ },
+ {
+  "no": 2,
+  "t": "细节辨认",
+  "ev": "I think my grandfather had a van like that.",
+  "a": "男士回忆说“我祖父当年也有过一辆那样的面包车”，A项once owned a van正是对had a van like that的同义替换。B项“游历广泛”文中未提；C项把男士本人的态度It doesn't sound that appealing to me安到了祖父身上；D项“不愿被拴在一个地方”是女士转述露营车的好处。"
+ },
+ {
+  "no": 3,
+  "t": "细节辨认",
+  "ev": "I've seen quite a few with solar panels that provide electricity for when you're stopped.",
+  "a": "女士说如今的露营车配备现代舒适设施，不少装了太阳能电池板（solar panels），停车时也能供电，即能自己发电，D项正确。A项“确保乘客安全”、B项“任何天气都能驾驶”、C项“通过电脑接收指令”原文均未提及，属无中生有。"
+ },
+ {
+  "no": 4,
+  "t": "同义转述",
+  "ev": "Imagine having that kind of freedom to go anywhere you want and work from anywhere in the world.",
+  "a": "女士描绘“能自由去任何想去的地方、在世界上任何地方工作”，B项“自由选择去哪和在哪工作”是其同义转述。A项“基本需求有保障”是男士表示愿意加入的条件，非女士所说；C项“放慢生活节奏”、D项“度假时骑山地车”分别是对travel at our own pace和男士询问山地车有无空间的误读。"
+ },
+ {
+  "no": 5,
+  "t": "细节辨认",
+  "ev": "Over the past month or so, it has become apparent that your performance has dipped.",
+  "a": "男士开门见山指出“过去一个月左右，你的工作表现明显下滑”，B项worsened over the past month正对应dipped。A项“错过几个重要约会”文中未提；C项把curtailed output与one step behind扩大成“落后于多数同事”；D项“身体健康恶化”混淆了performance与health。"
+ },
+ {
+  "no": 6,
+  "t": "细节辨认",
+  "ev": "I'm sorry, I'm going through some unfortunate family issues at the moment.",
+  "a": "女士说自己目前正碰上一些不幸的家庭问题（some unfortunate family issues），C项“家里的一些问题”是其同义改写。A项“严重的健康问题”、B项“精神紊乱”原文未提；D项“因产出减少而受罚”属无中生有，对话中并无处罚内容。"
+ },
+ {
+  "no": 7,
+  "t": "细节辨认",
+  "ev": "Look, you've been with us almost five years and I personally really value your proficiency at your job.",
+  "a": "男士说女士在公司近五年，他个人非常看重她的工作能力（proficiency at your job），这让他的工作轻松许多，A项work proficiency是其同义替换。B项“全力支持”、C项“他本人迷人的个性”、D项“他的管理能力”均非原文所指。"
+ },
+ {
+  "no": 8,
+  "t": "推理判断",
+  "ev": "Would it be possible to take the next two Mondays off?",
+  "a": "女士请求接下来两个周一休假，男士同意并说“那我们就这么办”，C项与之相符。A项“两周后复工”把two Mondays误作two weeks；B项“男士几周后恢复到百分百状态”弄错了主体，back at your 100%是男士对女士的期望；D项“男士帮女士恢复如常”原文未提。"
+ },
+ {
+  "no": 9,
+  "t": "同义转述",
+  "ev": "Research suggests that higher levels of education can lead to better health and even greater longevity.",
+  "a": "文章开篇指出研究显示受教育程度越高，健康状况越好、寿命更长（greater longevity），B项“活得更健康更长寿”是其同义转述。A项“影响情绪情感”、C项“显著改善财务状况”、D项“帮助取得更好工作业绩”均属无中生有，原文只把finances和emotions列为影响健康的其他因素。"
+ },
+ {
+  "no": 10,
+  "t": "细节辨认",
+  "ev": "The team found that a person whose spouse had a higher level of better health.",
+  "a": "研究团队发现配偶受教育程度更高的人健康状况更好（原句有OCR缺词），D项“配偶的受教育程度会影响一个人的健康”正确。A项“婚前婚后健康状况不同”、B项“健康与社会背景有关”都是研究为排除干扰而调整的变量，不是结论；C项“配偶越富有越健康”原文未提。"
+ },
+ {
+  "no": 11,
+  "t": "推理判断",
+  "ev": "Women in this sample had lower levels of education and lower occupational achievements than the men.",
+  "a": "文章结尾说样本中的女性受教育程度和职业成就都低于男性，反向推理即男性比自己的配偶受过更多教育，D项正确。A项借reap the benefits设陷，原文指个人可受益于伴侣的教育而非自身事业成就；B项借occupational achievements设陷；C项“夫妻有很多共同点”无据。"
+ },
+ {
+  "no": 12,
+  "t": "细节辨认",
+  "ev": "So understanding and accurately forecasting flood risks is a key challenge for vulnerable cities around the globe.",
+  "a": "文章指出，了解并准确预报洪水风险是全球易受洪灾城市面临的关键挑战，B项accurately forecasting对应原文accurately forecasting flood risks。A项“消除洪水根源”、C项“识别城市地质特征”、D项“查明不断变化的气候模式”原文均未提及。"
+ },
+ {
+  "no": 13,
+  "t": "细节辨认",
+  "ev": "He'll use those data to validate validate and improve his mathematical flooding model called tide watch.",
+  "a": "Loftis用手机应用在涨潮时收集普通市民的数据，目的是用这些数据验证并改进他的洪水数学模型（tide watch），C项为原文improve his mathematical flooding model的原词复现。A项“验证关于洪水严重性的假设”、B项“确定涨潮致洪的频率”、D项“检验项目的可行性”均无据。"
+ },
+ {
+  "no": 14,
+  "t": "同义转述",
+  "ev": "Loftus' mission is to know where the water goes before it goes there.",
+  "a": "文章明确说Loftis的任务是“在水到达之前就知道它会往哪去”，即在洪水到来前实时预测其路径，C项forecast rapid floods in real time是其概括。A项“研究涨潮对灾区的影响”、B项“教当地居民收集数据”、D项“对处理过的洪水数据分类”原文均未提及。"
+ },
+ {
+  "no": 15,
+  "t": "细节辨认",
+  "ev": "So, in 2017, Loftis and colleagues set up a group of 28 internet -connected water -level sensors throughout the flood -risk community of Norfolk, Virginia.",
+  "a": "2017年Loftis与同事在弗吉尼亚州诺福克洪水高风险社区安装了28个联网水位传感器，由它们回传水位与水流数据，A项正确。B项“用摄像机追踪涨潮”错，拍照片的是当地居民；C项超级计算机只是背景信息；D项“现场观察水流方向”未提及。"
+ },
+ {
+  "no": 16,
+  "t": "细节辨认",
+  "ev": "Now it's become something of a ritual to debate the value of a college degree.",
+  "a": "讲话开篇即说，如今“讨论大学学位的价值”已成了某种惯例（ritual），A项与之原词对应。B项“辩论当前调查数据的有效性”、C项“解释男性就业率的急剧下降”、D项“比较有无文凭的男性”虽在讲话中出现相关字眼，但都不是讲话者所说的惯例。"
+ },
+ {
+  "no": 17,
+  "t": "细节辨认",
+  "ev": "First, the researchers considered the issue of wages.",
+  "a": "讲话者介绍这篇工作论文时说“研究者首先考虑了工资问题”，C项The factor of wages正确。A项“女性就业人数增加”、D项“通货膨胀的影响”是后文提到的两个新解释及调整因素；B项“工作要求变化”原文未提。"
+ },
+ {
+  "no": 18,
+  "t": "细节辨认",
+  "ev": "They identified two new potential explanations, the first being the tremendous decline in marriage among men without college degrees since the 1960s",
+  "a": "讲话结尾说论文作者提出两个新的可能解释，第一个是自20世纪60年代以来没有大学文凭的男性结婚率大幅下降，D项正确。A项“通胀加剧时男性不愿接受低工资”、B项“有无文凭者的工资差距”、C项“更多工作要求有文凭”都是论文回顾的旧理论，不属于“新”解释。"
+ },
+ {
+  "no": 19,
+  "t": "细节辨认",
+  "ev": "It found animal welfare came top of a list of issues that people considered before buying clothes, with 42 % saying it was important to them.",
+  "a": "报告发现，人们买衣服前考虑的一系列问题中“动物福利”排在首位，42%的人认为它重要，B项“越来越多的人买衣服时优先考虑动物福利”正确。A项“保护濒危动物”、C项“要求释放笼中动物”、D项“追随成为素食主义者的潮流”均非报告内容，原文说的是少吃肉的趋势从厨房蔓延到衣橱。"
+ },
+ {
+  "no": 20,
+  "t": "细节辨认",
+  "ev": "At the top end, some of the world -renowned fashion designers have avoided leather and fur for some time.",
+  "a": "讲话者说在高端领域，一些世界知名时装设计师已有一段时间不使用皮革和毛皮，A项正确。B项“把所有产品标为纯素”、C项“产品中不用化学物质”、D项“使用蘑菇制成的丝绸替代品”虽都出现label/vegan、chemicals、silk substitute、mushrooms等词，但都不是这些设计师“一段时间以来”的做法。"
+ },
+ {
+  "no": 21,
+  "t": "细节辨认",
+  "ev": "However, it is unclear whether these new products can be considered ethical.",
+  "a": "讲话末尾明确指出，目前尚不清楚这些纯素新产品能否被视为符合道德（ethical），D项正确。A项“是否真的意味着实质变化”、B项“是否有效保护所有动物”、C项“是否可持续”原文并未说unclear；原文提到耐久性、污染、可回收性时只说这场争论很复杂。"
+ },
+ {
+  "no": 22,
+  "t": "细节辨认",
+  "ev": "We are living in history's most peaceful era, with violence of all kinds in steep decline.",
+  "a": "讲话者称我们正生活在历史上最和平的时代，各类暴力都急剧减少，A项正确，同时可排除B项“近年暴力增多”。C项与原文“物质与环境福利的每项指标都改善而非恶化”相反；D项也与原文相反，当时人们普遍认为世界正走向地狱。"
+ },
+ {
+  "no": 23,
+  "t": "细节辨认",
+  "ev": "In a 2015 survey for Yugav, 65 % of British people and 81 % of the French said they thought the world was getting worse.",
+  "a": "2015年舆观调查显示，65%的英国人和81%的法国人认为世界正在变糟，B项正确。A项“他们头脑不正常”是对Nobody in their right mind的误读；C项“他们不愿生活在上个世纪”是讲话者本人的判断；D项“他们相信给出的统计数据”与原文“这些人完全错了”相反。"
+ },
+ {
+  "no": 24,
+  "t": "推理判断",
+  "ev": "It is best explained as the result of various psychological biases",
+  "a": "讲话者说普遍的绝望情绪是非理性的，它更多反映我们自己而非世界的真实状况，最好的解释是若干心理偏差（psychological biases）的结果，C项正确。A项“大众媒体的主观性”原文未提；B项与原文相反；D项把“偏差曾对祖先有用”颠倒成“祖先的影响”。"
+ },
+ {
+  "no": 25,
+  "t": "细节辨认",
+  "ev": "In our evolutionary past, it was a very good thing that our attention could be easily easily seized by negative information",
+  "a": "讲话者说在进化的历史上，我们的注意力很容易被负面信息抓住其实是件大好事，D项“关注负面信息”正确。A项“广泛传播令人兴奋的消息”未提及；C项“计算危及生存的风险”是关注负面信息带来的好处之原因，非其本身；B项“搜罗令人沮丧或愤怒的故事”是当今媒体环境下的后果。"
+ }
+]

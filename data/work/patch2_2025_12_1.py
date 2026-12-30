@@ -1,0 +1,31 @@
+# -*- coding: utf-8 -*-
+import io
+
+p = r"D:\allproject\trae\CET-6\data\work\gen_2025_12_1.py"
+s = io.open(p, encoding="utf-8").read()
+
+reps = [
+ ("No chance. Sections 4, 5, 8 and 9 still have to be aligned to the new framework.",
+  "Sections 4, 5, 8 and 9 still have to be aligned to the new framework."),
+ ("题干\u201c几乎无需人工监管、完全自动化的汉堡餐厅已成为可能\u201d对应 C 段末句：fully automate a burger restaurant 与 Fully automated burger restaurants、little human supervision 与 minimal human oversight 同义。D 段只说自动化在降本行业里不可避免；H 段说目前机器人功能有限，方向相反。",
+  "题干\u201c几乎无需人工监管、完全自动化的汉堡餐厅已成为可能\u201d对应 C 段末句：fully automate a burger restaurant 与 Fully automated burger restaurants、little human supervision 与 minimal human oversight 同义。D 段讲自动化不可避免，H 段说机器人功能有限。"),
+ ("题干\u201c餐饮业技术创新失败的报道常登上头条\u201d对应 L 段首句：Embarrassing failures in restaurant tech frequently hit the headlines，front-page reports of failures 与 hit the headlines 对应。M 段讲工会担心员工利益，N 段讲岗位调整，都不涉及失败上头条。",
+  "题干\u201c餐饮业技术创新失败的报道常登上头条\u201d对应 L 段首句：Embarrassing failures in restaurant tech frequently hit the headlines，front-page reports 与 hit the headlines 对应。M 段讲工会担心员工，N 段讲岗位调整，均无关。"),
+ ("题干\u201c对人情味待客之道的珍视会让担心被机器人抢走工作的员工看到希望\u201d对应 M 段首句：fondness for human warmth in catering 与 attachment to the human art of hospitality、will give hope 与 will be heartening 同义。G 段讲高端餐厅，N 段讲岗位重组，均未提给员工希望。",
+  "题干\u201c对人情味待客之道的珍视会让担心被机器人抢走工作的员工看到希望\u201d对应 M 段首句：fondness for human warmth 与 attachment to the human art of hospitality、give hope 与 heartening 同义。G 段讲高端餐厅，N 段讲岗位重组，均未提给员工希望。"),
+ ("题干\u201c未来十年传统餐厅大量岗位将因机器人配送而消失\u201d对应 O 段第二句：jobs will go 与 many jobs will disappear、conventional bricks-built restaurants 与 traditional restaurants、boost ... delivery 与 due to robot delivery 同义。N 段说岗位会变化但不一定立即减少，方向相反。",
+  "题干\u201c未来十年传统餐厅大量岗位将因机器人配送消失\u201d对应 O 段第二句：jobs will go 与 jobs will disappear、bricks-built restaurants 与 traditional restaurants、boost delivery 与 due to robot delivery 同义。N 段说岗位会变化但不一定减少，方向相反。"),
+ ("题干\u201c人工智能与机器人专家认为顶尖机器人厨师还要很久才会出现\u201d对应 G 段第二句：谢菲尔德大学 AI 与机器人学教授 Noel Sharkey 说 a very long time before we see a five-star robot-chef，与 quite some time before a master robot-chef appears 同义。H 段说 Moley 已能按程序做菜，方向相反。",
+  "题干\u201c人工智能与机器人专家认为顶尖机器人厨师还要很久才出现\u201d对应 G 段第二句：AI 与机器人学教授 Noel Sharkey 说 a very long time before we see a five-star robot-chef，与 quite some time before a master robot-chef appears 同义。H 段说 Moley 已能按程序做菜，方向相反。"),
+ ("第三段末句建议\u201c必须重新审视极端个人自由所带来的危害\u201d，A 项 Reexamine its detrimental effects 是对 reevaluate the harm 的同义转述。B 项\u201c对失去挚爱满不在乎\u201d是作者批判的现象；C 项 chaos、turmoil 与 D 项 aggressive obstacle 只是借用原文词汇的干扰项，并非作者建议。",
+  "第三段末句建议\u201c必须重新审视极端个人自由所带来的危害\u201d，A 项 Reexamine its detrimental effects 是对 reevaluate the harm 的同义转述。B 项是作者批判的现象；C、D 两项只是借用 chaos、turmoil、aggressive obstacle 等原文词汇的干扰项。"),
+]
+
+for a, b in reps:
+    n = s.count(a)
+    if n != 1:
+        print("MISS(%d):" % n, a[:50]); continue
+    s = s.replace(a, b)
+
+io.open(p, "w", encoding="utf-8", newline="\n").write(s)
+print("patched2")

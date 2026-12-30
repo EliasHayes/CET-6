@@ -1,0 +1,152 @@
+[
+  {
+    "no": 1,
+    "t": "细节辨认",
+    "ev": "Oh, I haven't even started writing mine yet.",
+    "a": "男士问论文进展，女士答她连写都还没开始（I haven't even started writing mine yet），故 A 对。B 项“还没定题目”与原文相反，她已定题且正在查资料；C 项“在通读初稿”是男士自己做的事，属张冠李戴；D 项“在整理参考文献”原文只说资料不够，并未说在编参考文献。"
+  },
+  {
+    "no": 2,
+    "t": "细节辨认",
+    "ev": "I started by talking to my professor about where to look for information, and based on that, I found books in the library",
+    "a": "男士说他先和教授讨论去哪里找资料，据此到图书馆找书、在网上找知名期刊文章，即教授在“找资料”上给了他指点，B 对。A 项“借了很多书给他”原文未提；C 项“发表很多论文”无中生有；D 项“叫他使用电子资源要有选择”也未提及。"
+  },
+  {
+    "no": 3,
+    "t": "细节辨认",
+    "ev": "I think the problem is that my topic isn't viable, and honestly, my professor did warn me at the beginning that I might not be able to find enough material",
+    "a": "女士说自己的题目不可行，教授起初就提醒她可能找不到足够资料，说明教授并不看好这个选题，A 对。B 项“教授对她的题目不感兴趣”无依据；C 项“不希望她仓促完成论文”与原文无关；D 项“对论文长度没有明确说法”曲解，70 页是系里规定的最低长度。"
+  },
+  {
+    "no": 4,
+    "t": "推理判断",
+    "ev": "I'll start by including folklore from other regions of the country.",
+    "a": "男士建议把过于狭窄的题目扩大，女士称“把题目放宽是个好主意”，并说会先把其他地区的民间传说纳入进来，可见她采纳了男士的建议，D 对。A 项“改变研究方法”、B 项“把题目缩小”都与男士 broaden 的建议相反；C 项“多咨询教授”原文未提。"
+  },
+  {
+    "no": 5,
+    "t": "细节辨认",
+    "ev": "considering that your four books have sold a total of seven million copies worldwide",
+    "a": "女士介绍时提到，他的四本书全球共售出七百万册，被译成十二种语言，即作品在世界范围内畅销，C 对。A 项“翻译了 12 本书”偷换概念，原文是“被译成 12 种语言”；B 项“著名营养学家”原文只说他是写科学题材的名人作家；D 项“新书卖了一百万册”无依据。"
+  },
+  {
+    "no": 6,
+    "t": "因果关系",
+    "ev": "Well, people read my books because more than 60 % of Americans are overweight, or obese, and other countries are facing similar problems.",
+    "a": "男士解释人们读他的书是因为超过 60% 的美国人超重或肥胖，其他国家也面临同样问题，即“半数以上美国人超重”这一事实推动他写作，C 对。A 项“美国人想尝异国菜”未提；B 项“对食品安全信息的需求”属偷换；D 项“科普书难读”与原文相反，女士还夸他把难懂的科学写得通俗。"
+  },
+  {
+    "no": 7,
+    "t": "细节辨认",
+    "ev": "My last book was written primarily for the medical community, but this time I want to help ordinary people take control of their weight.",
+    "a": "男士明确说上一本书主要写给医学界（the medical community），这一本才面向普通人，D 对。A 项“普通大众”是他这本书的读者；B 项“超重者”、C 项“想减肥的人”都是本书的受众，不是上一本书的对象，均属张冠李戴。"
+  },
+  {
+    "no": 8,
+    "t": "同义转述",
+    "ev": "Briefly, I argue that every person needs to consider their metabolism and eat what suits their body's needs.",
+    "a": "男士说每个人都应考虑自己的新陈代谢，吃适合自己身体需要的食物，不提倡单一饮食，即主张因人而异的个性化饮食，B 对。A 项“改吃素”无依据；C 项“听从医生建议”原文未提；D 项“减少碳水摄入”与原文相反，他说有些人反而应多吃碳水。"
+  },
+  {
+    "no": 9,
+    "t": "细节辨认",
+    "ev": "Researchers discovered that placing rats in a stressful situation for just a few hours doubled the growth of new brain cells.",
+    "a": "短文说研究者发现，让老鼠处于压力状态几小时，其新脑细胞的增长就翻了一倍（doubled the growth of new brain cells），B 对。A 项“增长率急剧上升”含糊且把 doubled 说成 dramatically increased，偏离原文数据；C 项“出现抑郁迹象”、D 项“变得烦躁不安”均属无中生有。"
+  },
+  {
+    "no": 10,
+    "t": "推理判断",
+    "ev": "Viewed from a biological perspective, this makes sense, because animals that are better at remembering dangerous situations can avoid them in the future.",
+    "a": "短文指出，善于记住危险情境的动物将来能避开这些危险，人类同理，故人对危险记忆清晰是为了日后规避，A 对。B 项“为警告他人”、C 项“为弄清其缘由”、D 项“为反思成因”都偏离了原文“avoid them in the future”这一目的。"
+  },
+  {
+    "no": 11,
+    "t": "细节辨认",
+    "ev": "Scientists concede that chronic stress can make you more prone to illness",
+    "a": "短文说科学家承认长期压力会让人更易生病（more prone to illness），C 对。A 项“产生惊人的治疗作用”混淆了短期压力的益处；B 项“长期削弱免疫力”虽近似，但原文强调的是“更易生病”这一结果；D 项“抵御精神疾病”原文未提。"
+  },
+  {
+    "no": 12,
+    "t": "细节辨认",
+    "ev": "That's because it's not unusual for many leaders to prioritize email management over people management.",
+    "a": "短文说许多领导者常把邮件管理置于人员管理之上，对收件箱的执念使他们无暇顾及员工，即管理者普遍的问题是把过多时间花在处理邮件上，D 对。A 项“把自身利益置于员工之上”、B 项“被日常事务淹没”、C 项“缺乏与员工沟通的能力”原文均未如此表述。"
+  },
+  {
+    "no": 13,
+    "t": "因果关系",
+    "ev": "until, unfortunately, they inevitably transform into a major problem or crisis by virtue of neglect.",
+    "a": "短文说领导者忽视起初只是小问题（mild problems）的事，因疏忽它们最终不可避免地演变成重大问题或危机，D 对。A 项“领导力受质疑”、B 项“公司可能破产”、C 项“可能发生意外事件”原文都未提及，属无中生有。"
+  },
+  {
+    "no": 14,
+    "t": "细节辨认",
+    "ev": "As leaders, they are expected to motivate and inspire their team in pursuit of longer -term strategic goals",
+    "a": "短文说作为领导者，人们期望他们激励、鼓舞团队去追求长期战略目标，B 对。A 项“盯住员工”是原文提到的监控日常产出，属次要职责且被列在“不那么宏大但更实际”之后；C 项“牺牲某些近期目标”、D 项“在整体规划上更有雄心”均非原文所说。"
+  },
+  {
+    "no": 15,
+    "t": "细节辨认",
+    "ev": "The solution is cultivating self -control",
+    "a": "短文明确指出解决办法是培养自制力（cultivating self-control），并把它比作可通过锻炼强化的肌肉，A 对。B 项“过滤邮箱”、C 项“只在下班后回复”、D 项“只在必要时查看”都只是文中列举的具体做法，而非根本对策。"
+  },
+  {
+    "no": 16,
+    "t": "细节辨认",
+    "ev": "Well, a team of marketing professors has studied the importance of the visual aspect of food, and how that influences food choices.",
+    "a": "讲座说一组营销学教授研究了食物视觉方面的重要性以及它如何影响食物选择，即食物外观的重要性，D 对。A 项“增加健康食品供应的关键”曲解；B 项“改进市场调研的最佳途径”无中生有；C 项“广告对消费的影响”只是文中举例时的细节，不是该团队的研究主题。"
+  },
+  {
+    "no": 17,
+    "t": "细节辨认",
+    "ev": "medical professionals have tried to fight the obesity epidemic by focusing on the nutrients found in different foods",
+    "a": "讲座说医疗专业人士一直靠关注不同食物中的营养成分（碳水、脂肪、糖、热量）来对抗肥胖，A 对。B 项“强调食物多样性”、C 项“强调食物悦目的外观”都是营销学教授的主张；D 项“争取营销学教授支持”属无中生有。"
+  },
+  {
+    "no": 18,
+    "t": "同义转述",
+    "ev": "The researchers believe that other companies could bolster sales of healthy foods with similar ads, depicting their products as attractive and a source of pleasure.",
+    "a": "讲座结尾说，研究者认为其他公司可用类似广告提升健康食品销量，把产品描绘成有吸引力、能带来愉悦的东西，B 对。A 项“靠产品健康特性吸引顾客”恰是胡萝卜广告刻意避免的做法；C 项“向营销学教授咨询”、D 项“依赖广告促销”表述空泛，未抓住“视觉悦目”这一要点。"
+  },
+  {
+    "no": 19,
+    "t": "细节辨认",
+    "ev": "many countries have witnessed a surge in the number of small businesses and companies offering more environment -friendly cleaning products",
+    "a": "讲座说近年来许多国家提供更环保清洁产品的小企业和公司数量激增，且生意不错，C 对。A 项“需求猛增”原文说的是企业数量增加；B 项“遭到环保人士批评”未提；D 项“全球公司间竞争日趋激烈”与原文“dominated by large global companies”的旧格局不同，也不是近年变化。"
+  },
+  {
+    "no": 20,
+    "t": "细节辨认",
+    "ev": "The third reason is people's awareness of and knowledge about technology has never been greater.",
+    "a": "讲座列出第三个原因：人们对技术的了解和认知前所未有地高，过去怀疑新产品，如今相信技术能做到过去认为不可能的事，A 对。B 项“大规模生产使价格大降”、C 项“消费者偏爱新奇”、D 项“质量大大提高”原文均未提及。"
+  },
+  {
+    "no": 21,
+    "t": "细节辨认",
+    "ev": "Then, in many cases, customers are doing the marketing for these products by leaving threads of comments on social media, praising their virtues.",
+    "a": "讲座说顾客在社交媒体上留帖评论、称赞产品优点，等于替这些产品做了营销，B 对。A 项“只买这类产品做家庭清洁”无依据；C 项“在电视上演示效果”与原文“这些产品既不在商店出售，也不在电视和报刊上做广告”相反；D 项“互相告知产品无可比拟的优点”把 social media 换成了口头传播，不够准确。"
+  },
+  {
+    "no": 22,
+    "t": "细节辨认",
+    "ev": "the growing piles of pennies, quarters and euros could clog up the fountain's works.",
+    "a": "讲座开头说，硬币越积越多会堵塞喷泉的装置（clog up the fountain's works），B 项“阻碍喷泉运转”与之对应。A 项“加重清洁工负担”未提；C 项“打破历史悠久的仪式”与原文“throwing spare change into a fountain is a time-honored ritual”无关；D 项“污染喷泉水”无依据。"
+  },
+  {
+    "no": 23,
+    "t": "细节辨认",
+    "ev": "In New York City, for example, coins collected from fountains and public parks often go towards the fountain's maintenance",
+    "a": "讲座说纽约市公园喷泉里收集的硬币通常用于喷泉自身的维护，C 对。A 项“偶尔被好奇的游客捞走”与原文“多被会做生意的纽约人先捞走”不符；B 项“定期捐给慈善机构”是美国私人喷泉的做法；D 项“用作清洁工工资”未提。"
+  },
+  {
+    "no": 24,
+    "t": "细节辨认",
+    "ev": "Most of the money collected each night goes towards running a supermarket for the needy.",
+    "a": "讲座说罗马特雷维喷泉每晚收集的钱大部分用于经营一家面向贫困者的超市，C 对。A 项“投资于一系列企业”无依据；B 项“专用于喷泉维护”是纽约公园喷泉的做法；D 项“每月约四万美元”数字有误，原文是每天约 4000 美元。"
+  },
+  {
+    "no": 25,
+    "t": "细节辨认",
+    "ev": "banned him from the fountain after he fished out thousands of dollars and changed over 34 years using a magnetic stick",
+    "a": "讲座说当局最终抓住惯偷 Thomas Morgan，禁止他靠近喷泉，因为他用一根磁力棒在 34 年里捞走了数千美元零钱，D 对。A 项“因偷四名清洁工的钱被捕”把 2005 年四名清洁工被抓一事混入；B 项“被判 34 年监禁”曲解，34 年是作案年数；C 项“收集世界各地稀有硬币”无依据。"
+  }
+]

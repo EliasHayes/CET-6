@@ -1,0 +1,182 @@
+[
+ {
+  "no": 26,
+  "t": "词义辨析",
+  "ev": "The proposals ___26___ caps on rent increases, preventing landlords in the state from raising rent more than the rate of inflation in most cases.",
+  "a": "空格前是复数主语 proposals，后接宾语 caps，需及物动词原形作谓语；句意是两项提案对租金涨幅“强制设定”上限，impose caps on 为常用搭配，故填 J) impose。M) presume（假定）、H) entails 与 B) asserts（第三人称单数）形式或语义不合；L) notwithstanding 为副词，不能作谓语。"
+ },
+ {
+  "no": 27,
+  "t": "逻辑关系",
+  "ev": "There are exceptions for buildings less than 10 years old, public housing, improvements beyond maintenance, and a hardship ___27___.",
+  "a": "空格与 and 前的并列成分同构，需名词与 a hardship 构成“困难豁免”这一不受上限约束的情形，故填 I) exemption。N) rehabilitation（康复）、C) constituent（选民）与住房租金的豁免语境不合；O) reproaching 为动名词，意为“责备”，语义不符。"
+ },
+ {
+  "no": 28,
+  "t": "固定搭配",
+  "ev": "In a 2020 study, researchers at the U.S. Government Accountability Office estimated that every $100 in rent increase is ___28___ to a 9% rise in homelessness.",
+  "a": "空格夹在 be 动词与介词 to 之间，需形容词或过去分词；句意说租金每涨 100 美元就“与”无家可归人数上升 9%“相关联”，be correlated to 为固定搭配，故填 D) correlated。M) presume、B) asserts、H) entails 均为动词形式，无法构成系表结构。"
+ },
+ {
+  "no": 29,
+  "t": "词义辨析",
+  "ev": "telling the story of a ___29___ struggling to live in the community.",
+  "a": "空格前有不定冠词 a、后接现在分词短语，需可数名词单数；议员拉梅尔讲述的应是选区内居民的故事，constituent 意为“选民”，故填 C) constituent。N) rehabilitation、I) exemption 均为抽象名词，O) reproaching 为动名词表“责备”，都不能指人。"
+ },
+ {
+  "no": 30,
+  "t": "词义辨析",
+  "ev": "Ramel pointed out the ___30___ effect of double-digit rent increases",
+  "a": "空格位于定冠词 the 与名词 effect 之间，需形容词或分词；下文那位年轻人因房租上涨被迫搬离社区，可见影响是消极的，故填 F) devastating（毁灭性的）。E) determining 为动名词且语义为“决定”，A) anywhere 是副词，L) notwithstanding 不能修饰名词。"
+ },
+ {
+  "no": 31,
+  "t": "词义辨析",
+  "ev": "He was leaving our community because his landlord ___31___ him that his rent was going to go up by $600 a month.",
+  "a": "because 从句主语为 his landlord，空格后接间接宾语 him 与 that 从句，需过去式动词；句意是房东“通知”他房租每月要涨 600 美元，故填 K) notified。H) entails、B) asserts 为第三人称单数形式不符；M) presume 后不接双宾语。"
+ },
+ {
+  "no": 32,
+  "t": "词义辨析",
+  "ev": "The association ___32___ that the policy won't actually solve the problem of rental prices.",
+  "a": "主语 the association 为单数、后接 that 宾语从句，需第三人称单数动词；协会反对该立法并明确主张“该政策解决不了租金问题”，故填 B) asserts（断言）。M) presume 为原形，G) enacted、K) notified 为过去式，H) entails（意味着）语义与主语逻辑不合。"
+ },
+ {
+  "no": 33,
+  "t": "词义辨析",
+  "ev": "The rent control policy has failed everywhere it has been ___33___ in this county.",
+  "a": "空格前为 has been，后接地点状语，需过去分词构成被动语态；句意是本县凡“实施过”租金管控的地方都失败了，故填 G) enacted（实施、通过）。K) notified（通知）、D) correlated 与政策落地的语义不合；J) impose、M) presume 为原形，语法不符。"
+ },
+ {
+  "no": 34,
+  "t": "词义辨析",
+  "ev": "It has not fixed one housing problem ___34___.",
+  "a": "句子主谓宾已完整，需副词；上句说政策处处失败，本句进一步说它“在任何地方”都没解决一个住房问题，否定句中用 anywhere，故填 A) anywhere。L) notwithstanding 虽为副词但表让步，语义不通；B) asserts、G) enacted 为动词形式，不能作状语。"
+ },
+ {
+  "no": 35,
+  "t": "词义辨析",
+  "ev": "It also does not distinguish between rich and poor when ___35___ who gets the benefits of rent control",
+  "a": "when 后需现在分词短语作时间状语，逻辑主语为说话人 I；句意是它在“决定”谁能受益时不分贫富，故填 E) determining。F) devastating、O) reproaching 同为现在分词，但分别表“摧毁”与“责备”，语义不合；J) impose 为动词原形，语法不符。"
+ },
+ {
+  "no": 36,
+  "t": "细节辨认",
+  "ev": "That's when he created #nomads, a membership-based chat system which runs on the team communication platform known as Slack.",
+  "a": "D 段说他发现像他这样的人需要线上基础设施，于是创建了 #nomads 会员制聊天系统，用户可问同城人一些“游客不太会问”的实际问题。题干的 created a chat system、tourists normally don't seek 均对应此处。C 段只写身份与择地标准，F 段讲游民与游客之别，均未提该系统。"
+ },
+ {
+  "no": 37,
+  "t": "细节辨认",
+  "ev": "When you're a digital nomad, you don't actually have as much freedom as most people think you do.",
+  "a": "I 段引 Adams 的话说，身为数字游民，其实并没有大多数人以为的那么自由——他们有 deadline、有人依赖、还要养家。题干的 do not enjoy as much freedom as most people suppose 正是同义转述。F 段辨析游民身份，K 段讲特权来源，均未谈“自由被高估”。"
+ },
+ {
+  "no": 38,
+  "t": "同义转述",
+  "ev": "But unlike a tourist, they don't arrive in a foreign city without any responsibilities.",
+  "a": "F 段指出，与游客不同，数字游民抵达异国城市时并非毫无牵挂（without any responsibilities），即带着工作而来。题干的 Different from tourists 与 with work to do 正对应此句。E 段只说他们不受国界限制、与城市互动方式不同；H 段讲游民生活的弊端，均未作此对比。"
+ },
+ {
+  "no": 39,
+  "t": "同义转述",
+  "ev": "they believe living this way elevates what they're able to offer, by giving them a broader perspective on what they're building",
+  "a": "K 段末尾说，游民相信这种生活方式提升了他们能提供的价值（elevates what they're able to offer），因它带来更广视角并拓宽世界观。题干 broaden their vision、do a better job 对应 broader perspective 与 elevates...offer。L 段讲灵感，M 段讲公民身份，均非此意。"
+ },
+ {
+  "no": 40,
+  "t": "细节辨认",
+  "ev": "their first step might be to drop their bags at their hotel and to log on to TripAdvisor to find out the hours of a popular tourist attraction",
+  "a": "B 段说普通旅行者抵达曼谷、柏林等城市后，第一步（first step）可能是放下行李，再登录 TripAdvisor 查热门景点开放时间。题干的 first thing、search for information online 与之对应。A 段是总述，C 段强调 Levels 不是普通旅行者，均未写“抵达后的第一步”。"
+ },
+ {
+  "no": 41,
+  "t": "细节辨认",
+  "ev": "he says nomad life in foreign cities has its downsides, including finding adequate Wi-Fi for the bandwidth-hungry work his livelihood depends on",
+  "a": "H 段中 Adams 承认，在国外城市的游民生活有其 downsides（不利之处），比如要为赖以谋生、极耗带宽的工作找到足够快的 Wi-Fi。题干的 has its disadvantages 即对应 downsides。J 段说这些挑战反而带来机会，I 段强调自由有限，均未直接表述“生活有弊端”。"
+ },
+ {
+  "no": 42,
+  "t": "同义转述",
+  "ev": "Being able to travel and get around makes it easy to stay inspired",
+  "a": "L 段引述 Adams 的话：能够四处旅行走动，很容易保持灵感（stay inspired）。题干的 Travelling around、keep inspired 分别对应 Being able to travel and get around 与 stay inspired。G 段说旅行不为工作、只因成本考虑，K 段讲特权与视野，均未提“灵感”。"
+ },
+ {
+  "no": 43,
+  "t": "细节辨认",
+  "ev": "the number of people who are able to live this life is growing quickly",
+  "a": "E 段先界定数字游民多为 self-employed remote workers（自主创业的远程工作者），随后指出由于自由职业谋生日渐普遍、共享经济与数字工具涌现，能过这种生活的人数正在迅速增长（growing quickly）。题干的 fast increasing 即对应 growing quickly。F 段讲身份差别，H 段讲弊端，均未谈人数增长。"
+ },
+ {
+  "no": 44,
+  "t": "同义转述",
+  "ev": "Levels says that the nomad life has not only changed his notions of citizenship, but the people he chooses to spend time with as well.",
+  "a": "M 段说 Levels 表示，游民生活不仅改变了他对公民身份的看法（notions of citizenship），也改变了他选择与谁相处。题干 transformed...his idea of citizenship 与 choice of companions 正对应此句。E 段讲游民群体特征，K 段讲特权与视野，均未提“交往对象”的变化。"
+ },
+ {
+  "no": 45,
+  "t": "同义转述",
+  "ev": "a trip to a local doctor, immigration office or laundry—or a conflict with a local Airbnb host (the accommodation style of choice for most nomads)",
+  "a": "J 段说，去当地诊所、移民局、洗衣店，或与当地房东起冲突，再不方便也往往比去国家博物馆更有文化教益（far more culturally instructive）。题干的 Interactions with local people and institutions 与之对应。H 段讲弊端，K 段讲特权，均未比较文化收获。"
+ },
+ {
+  "no": 46,
+  "t": "细节辨认",
+  "ev": "it is neither practical nor desirable to imagine a world in which teenagers are prevented from accessing the platforms and messaging systems",
+  "a": "作者先承认儿童使用社交媒体确有问题，但认为设想一个青少年被阻止使用成年人也用来安排生活的平台的世界，既不现实（neither practical）也不可取（nor desirable），A 项为同义转述。B 项把“成年人用来安排生活”扩大为“对成人和儿童都有益”；C 项“给父母和孩子都带来问题”无据；D 项漏掉原文的评价。"
+ },
+ {
+  "no": 47,
+  "t": "同义转述",
+  "ev": "The finding that the alarmingly high rate of depression in British teenage girls is closely correlated to time spent on social media is extremely concerning.",
+  "a": "原文说英国女孩抑郁率高得惊人，且与她们使用社交媒体的时间密切相关（closely correlated to time spent on social media），即花时间越多越可能抑郁，B 项为同义转述。A 项“互动越频繁受骚扰越多”未提；C 项 two in five 仅 40%，够不上 Most；D 项与原文相反。"
+ },
+ {
+  "no": 48,
+  "t": "观点态度",
+  "ev": "Although the research does not prove that social media causes depression, the importance of the finding that there is a connection should not be underestimated.",
+  "a": "作者承认研究不能证明社交媒体导致抑郁，但强调“二者存在关联”这一发现的重要性不应被低估（should not be underestimated），C 项为同义转述，importance 原词复现。A 项“对网络欺凌的启示显而易见”无据；B 项把“重要性”偷换为“关键信息需立即关注”；D 项“不确定性不应被忽视”曲解原意。"
+ },
+ {
+  "no": 49,
+  "t": "观点态度",
+  "ev": "This idea has the virtue of simplicity, though some experts question its effects and call for a greater degree of differentiation",
+  "a": "卫生大臣汉考克想出台时间与年龄上限的官方指南，作者称其“胜在简单”，但一些专家质疑其效果（question its effects）并呼吁更大程度的差异化，可见专家认为该想法过于简单化、难奏效，D 项为同义转述。A 项“需迅速落实”、C 项“取决于如何实施”未提；B 项是作者对法定监管的评价，非专家意见。"
+ },
+ {
+  "no": 50,
+  "t": "推理判断",
+  "ev": "can offer a too-easy target for politicians keen to divert attention from inadequately resourced schools and health services",
+  "a": "末段说社交媒体公司并非万恶之源，倒成了政客“太好用的靶子”——他们急于转移人们对 inadequately resourced schools and health services（资源不足的学校与医疗服务）的注意力，可见后者也是年轻人心理问题的成因，A 项为同义转述。B 项把政客行为当原因，偷换对象；C 项谈的是对社交媒体的监管；D 项无据。"
+ },
+ {
+  "no": 51,
+  "t": "推理判断",
+  "ev": "reining in the use of tax havens—countries such as the Bahamas and Cayman Islands with very low or no effective tax rates—the problem has only gotten worse",
+  "a": "首段说 G20 十年前同意打击跨国企业滥用避税天堂，并催生了相应计划；但紧接着指出避税天堂并未被遏制，问题反而愈演愈烈（the problem has only gotten worse），可见该协议未达预期效果，C 项为概括。A 项“加剧非 G20 国家问题”未提；B 项把“这些国家本身是避税天堂”改成“协议冲击了它们”；D 项与“促成了计划”矛盾。"
+ },
+ {
+  "no": 52,
+  "t": "细节辨认",
+  "ev": "the growth of the tax avoidance industry in the 1980s and U.S. policies that made it easier to shift profits from high-tax countries to tax havens",
+  "a": "原文说大幅增长的主要原因有二：20 世纪 80 年代避税产业壮大，以及美国出台的使利润更易从高税国转出的政策（U.S. policies that made it easier...），B 项 lenient policies of the U.S. 为概括。A、D 两项原文未提；C 项把 high-tax countries 误读为“因课重税而转移”。"
+ },
+ {
+  "no": 53,
+  "t": "细节辨认",
+  "ev": "So far, the world as a whole has been trying to solve this problem by cutting or scrapping corporate taxes in a very gradual way.",
+  "a": "原文说迄今各国总体上是以 very gradual way 逐步降低甚至取消企业税（cutting or scrapping corporate taxes）来应对，A 项 reducing corporate taxes step by step 为同义转述。B 项把“企业税”换成“消费税”；C 项与各国竞相降税的实情相反；D 项只是降税结果。"
+ },
+ {
+  "no": 54,
+  "t": "细节辨认",
+  "ev": "agree on a global minimum corporate tax rate of, say, 20%, the problem of profit-shifting would largely disappear, as tax havens would simply cease to exist",
+  "a": "原文说若各国能就全球最低企业税率（a global minimum corporate tax rate，如 20%）达成一致，利润转移问题将基本消失，因为避税天堂会不复存在（cease to exist），D 项为同义转述。A 项“企业税与消费税一致”未提；B 项 generous rates 恰是转移诱因；C 项偷换为“就根本原因达成一致”。"
+ },
+ {
+  "no": 55,
+  "t": "推理判断",
+  "ev": "The U.S. has notably not been able to pass this legislation.",
+  "a": "文末指出 130 多国已于 2021 年签署该机制，欧盟、英国、日本等即将实施 15% 最低税率，而美国 notably 至今未能通过这项立法；前文还说美国跨国企业约占全球税收流失的一半。故短期内利润转移仍会持续，D 项为合理推断。A 项“继续降税即可解决”与原文相反；B 项“政府认识到严重性就消失”未提；C 项“企业支持”文中未涉及。"
+ }
+]
