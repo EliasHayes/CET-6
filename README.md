@@ -1,10 +1,10 @@
 # 六级学习 · CET-6 全题型
 
-[![Version](https://img.shields.io/badge/version-v2.0.1-3d5af1)](https://github.com/EliasHayes/CET-6/releases/tag/v2.0.1)
+[![Version](https://img.shields.io/badge/version-v2.0.2-3d5af1)](https://github.com/EliasHayes/CET-6/releases/tag/v2.0.2)
 [![Release](https://img.shields.io/github/v/release/EliasHayes/CET-6)](https://github.com/EliasHayes/CET-6/releases/latest)
 [![Platforms](https://img.shields.io/badge/platforms-Windows%20%7C%20Android%20%7C%20macOS%20%7C%20iOS%20%7C%20PWA-1f9d63)](#平台与产物)
 
-**v2.0.0 把原来的「六级精听」升级为覆盖听力、精听、阅读、翻译、写作和整卷模拟的完整六级学习应用；当前 v2.0.1 优化了开始练习的交互：点击套卷 → 弹窗确认 → 直接进入做题页。** 手机、平板和桌面共用 `app/` 里的同一份离线题库与交互代码；Windows、Android 已提供现成安装包，macOS / iOS 可使用 PWA，或从源码在 Mac 上构建原生应用。
+**v2.0.0 把原来的「六级精听」升级为覆盖听力、精听、阅读、翻译、写作和整卷模拟的完整六级学习应用；当前 v2.0.2 修复了精听本套导航缺失「对话 2」等目录项的问题，并补全 30 套目录校验。** 手机、平板和桌面共用 `app/` 里的同一份离线题库与交互代码；Windows、Android 已提供现成安装包，macOS / iOS 可使用 PWA，或从源码在 Mac 上构建原生应用。
 
 <p align="center">
   <img src="docs/screenshots/desktop-home.png" width="720" alt="Windows 桌面版首页">
@@ -21,8 +21,8 @@
 
 | 平台 | 下载 / 使用方式 | 当前状态 |
 |---|---|---|
-| Windows 10/11 x64 | [Releases](https://github.com/EliasHayes/CET-6/releases/tag/v2.0.1) 中的 `CET6-Study-2.0.1-windows-x64-setup.exe`（NSIS，约 229 MB） | ✅ 已构建；安装、启动、离线音频、卸载均已验证 |
-| Android 7.0+ | Releases 中的 `CET6-Study-2.0.1-android.apk`（Release，已签名，约 142 MB） | ✅ 已构建；Releases 同时提供上架用 `CET6-Study-2.0.1-android.aab` |
+| Windows 10/11 x64 | [Releases](https://github.com/EliasHayes/CET-6/releases/tag/v2.0.2) 中的 `CET6-Study-2.0.2-windows-x64-setup.exe`（NSIS，约 229 MB） | ✅ 已构建；安装、启动、离线音频、卸载均已验证 |
+| Android 7.0+ | Releases 中的 `CET6-Study-2.0.2-android.apk`（Release，已签名，约 142 MB） | ✅ 已构建；Releases 同时提供上架用 `CET6-Study-2.0.2-android.aab` |
 | PWA / 网页 | Releases 中的 `CET6-Web-PWA.zip`（约 115 MB） | ✅ 已构建；可安装到 Windows、macOS、Android、iPhone/iPad |
 | macOS 13+ 原生 | 源码中提供 Electron 配置；`npm run build:mac` 产出 Intel x64 / Apple Silicon arm64 的 `.dmg` 与 `.zip` | ⚠️ 本仓库尚未发布原生 DMG（在 Windows 上无法打包）；Mac 上可用 PWA 或本地构建 |
 | iPhone / iPad 原生 | 源码保留 Capacitor iOS 工程与 Actions 构建模板；需在 Mac + Xcode 用 Apple ID 签名 | ⚠️ 当前不发布 iOS 原生安装包；可直接把 PWA 添加到主屏幕 |
@@ -43,18 +43,18 @@
 
 ## 下载与使用
 
-最新版本下载页：[Releases v2.0.1](https://github.com/EliasHayes/CET-6/releases/tag/v2.0.1)
+最新版本下载页：[Releases v2.0.2](https://github.com/EliasHayes/CET-6/releases/tag/v2.0.2)
 
 ### Windows
 
-下载并双击 `CET6-Study-2.0.1-windows-x64-setup.exe`。可以选择安装目录并创建桌面 / 开始菜单快捷方式。安装包未使用商业代码签名证书，SmartScreen 首次提示“未知发布者”时选择“更多信息 → 仍要运行”。
+下载并双击 `CET6-Study-2.0.2-windows-x64-setup.exe`。可以选择安装目录并创建桌面 / 开始菜单快捷方式。安装包未使用商业代码签名证书，SmartScreen 首次提示“未知发布者”时选择“更多信息 → 仍要运行”。
 
 ### Android
 
-下载 `CET6-Study-2.0.1-android.apk`，发送到手机安装；首次需允许文件管理器 / 浏览器“安装未知应用”。
+下载 `CET6-Study-2.0.2-android.apk`，发送到手机安装；首次需允许文件管理器 / 浏览器“安装未知应用”。
 
 - APK 使用本项目 Release 密钥签名，未上传到 Google Play。
-- 需要上架时可使用 Releases 中的 `CET6-Study-2.0.1-android.aab`。
+- 需要上架时可使用 Releases 中的 `CET6-Study-2.0.2-android.aab`。
 - 后续升级包必须使用同一把签名密钥，否则无法覆盖安装。
 
 ### macOS
@@ -70,7 +70,7 @@ npm ci
 npm run build:mac
 ```
 
-生成 `dist/desktop/CET6-Study-2.0.1-macos-{x64,arm64}.dmg` 和 `.zip`。当前配置为 ad-hoc 签名，首次打开需右键 App →“打开”，或：
+生成 `dist/desktop/CET6-Study-2.0.2-macos-{x64,arm64}.dmg` 和 `.zip`。当前配置为 ad-hoc 签名，首次打开需右键 App →“打开”，或：
 
 ```bash
 xattr -dr com.apple.quarantine "/Applications/六级学习.app"
@@ -181,9 +181,18 @@ signing/                 Android 发布签名说明（密钥文件不入库）
 
 ## 版本记录
 
-更完整的发布说明见 [v2.0.1 发布说明](docs/release-v2.0.1.md)。
+更完整的发布说明见 [v2.0.2 发布说明](docs/release-v2.0.2.md)。
 
-### v2.0.1（当前）
+### v2.0.2（当前）
+
+- 修复精听“本套导航”缺失目录项：部分套卷的转写文本没有“Conversation 2”标记，旧逻辑只对短文 / 讲座做兜底，导致 10 套缺少「对话 2」；现在用“跳过 Conversation 1 的 Q1–4 题目朗读”定位第二篇对话正文。
+- 修复部分套卷 Section B 标题无法识别（如 2019-06-1 的“hear are two passages”），补全 30 套的 Section A/B/C、对话 1/2、短文 1/2、讲座 1/2/3 共 10 项目录。
+- 目录锚点落在“two.”“conversation”等纯标签残句时，自动前进到正文第一句；30 套共 210 个条目锚点已全部校验指向正文。
+- 自动化测试补齐全量目录完整性校验，以及 2024-06-2 点击「对话 2」后高亮第 42 句并跳到 228.1s 的端到端验证。
+- 补齐 Android `versionCode 4` / iOS `CURRENT_PROJECT_VERSION 4`，PWA 缓存版本更新为 `cet6-pwa-v4`。
+- 清理仓库中误提交的 Python 字节码缓存（`tools/__pycache__`），加入 `.gitignore`。
+
+### v2.0.1（历史版本）
 
 - 点击套卷卡片改为弹出确认框：显示所选套卷与模块；点「取消」留在目录页，点「确认进入 / 确认开始」直接进入做题页。
 - 移除听力、阅读、翻译、写作、精听与整卷模拟设置页底部的“开始”主按钮，阅读页保留独立的「随机抽一组」。

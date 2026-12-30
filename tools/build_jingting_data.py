@@ -21,6 +21,20 @@ AUDIO = {
 
 NUM = {'1': '1', '2': '2', '3': '3', 'one': '1', 'two': '2', 'too': '2', 'three': '3'}
 
+# 题目朗读句的常见开头（ASR 有时不写 "Question N"）
+QUESTION_START = re.compile(
+    r'^\s*["\u201c]?\s*(question\b|\d+\s*[\.\):]|what|why|how|which|when|where|who|whom|whose|according|for what|in what)',
+    re.I,
+)
+
+# 只有“Conversation 2.”“Passage 1.”“Recording 2.”“two.”之类的标签残句
+MARKER_ONLY = re.compile(
+    r'^\s*(?:(?:conversation|passage|patige|recording|recordings|section|part)\s*'
+    r'(?:one|two|three|four|too|1|2|3|4|i{1,3}|iv|v)?|(?:one|two|three|four|too|1|2|3|4))'
+    r'\s*[\.,;:!?"\'\u201d\u2019]*\s*$',
+    re.I,
+)
+
 
 def find(segs, pat, start=0):
     for i in range(max(0, start), len(segs)):
@@ -48,6 +62,45 @@ def after_questions(segs, i):
     return min(j, len(segs) - 1)
 
 
+def skip_questions(segs, start, limit):
+    """从 start 起跳过一段题目朗读（最多 6 句），返回正文起点。"""
+    j = start
+    end = min(limit, len(segs))
+    steps = 0
+    while j < end and steps < 6 and QUESTION_START.match(segs[j]['en']):
+        j += 1
+        steps += 1
+    return min(j, len(segs) - 1)
+
+
+def conversation2_start(segs, i_c1):
+    """原文缺少「Conversation 2」标记时：跳过 Conversation 1 的 4 道题，落到第二篇正文。
+
+    CET-6 听力题号固定：Conversation 1 = Q1–4、Conversation 2 = Q5–8。
+    「Questions 1–4」之后连续朗读的题目跳过，之后就是第二篇对话正文；
+    部分 ASR 会把「Conversation two」拆成独立残句，此时以该残句为锚点。
+    """
+    if i_c1 < 0:
+        return -1
+    a = find(segs, r'questions?\s*\d', i_c1 + 1)
+    if a < 0:
+        return -1
+    b = find(segs, r'questions?\s*(5|five)\b', a + 1)
+    limit = b if b > a else min(len(segs), a + 16)
+    start = skip_questions(segs, a + 1, limit)
+    return start if start < limit else a + 1
+
+
+def content_start(segs, idx, max_skip=3):
+    """锚点若落在纯标签残句上（如 'two.' / 'conversation'），前进到真正的正文起点。"""
+    j = idx
+    steps = 0
+    while 0 <= j < len(segs) and steps < max_skip and MARKER_ONLY.match((segs[j]['en'] or '').strip()):
+        j += 1
+        steps += 1
+    return j if 0 <= j < len(segs) else idx
+
+
 def build_sections(segs):
     n = len(segs)
     out = [{'label': 'Section A · 长对话', 'kind': 'sec', 'start': 0}]
@@ -56,8 +109,10 @@ def build_sections(segs):
     if i_c1 < 0:
         i_c1 = find(segs, r'conversation', 1)
     i_c2 = find(segs, r'^conversation[\s,]*?(2|two|too)\b', (i_c1 if i_c1 >= 0 else 0) + 1)
+    if i_c2 < 0:
+        i_c2 = conversation2_start(segs, i_c1)
 
-    i_secb = find(segs, r'section\s*b|hear two passages', (i_c2 if i_c2 >= 0 else 0) + 1)
+    i_secb = find(segs, r'section\s*b|two passages', (i_c2 if i_c2 >= 0 else 0) + 1)
     i_p1 = find(segs, r'^passage[\s,]*?(1|one)\b', (i_secb if i_secb >= 0 else 0) + 1)
     if i_p1 < 0 and i_secb >= 0:
         i_p1 = skip_directions(segs, i_secb + 1)
@@ -78,7 +133,7 @@ def build_sections(segs):
 
     def add(label, idx):
         if 0 <= idx < n:
-            out.append({'label': label, 'kind': 'item', 'start': idx})
+            out.append({'label': label, 'kind': 'item', 'start': content_start(segs, idx)})
 
     add('对话 1', i_c1)
     add('对话 2', i_c2)

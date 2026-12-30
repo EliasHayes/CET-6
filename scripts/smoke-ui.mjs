@@ -231,6 +231,32 @@ try {
     ok(await page.evaluate(() => Object.keys(JSON.parse(localStorage.getItem('cet6.full.v2')).notes || {}).some(k => k.indexOf('|jt:en:0') >= 0)), '精听标注写入本机记录');
     await ctx.close();
   }
+  {
+    const ctx = await browser.newContext({ viewport: { width: 1280, height: 900 } });
+    const page = await newPage(ctx);
+    await page.goto(baseUrl + '#/jingting', { waitUntil: 'load' });
+    await page.waitForSelector('[data-jtset="2024-06-2"]');
+    await page.locator('[data-jtset="2024-06-2"]').click();
+    await page.waitForSelector('#enterMask.show');
+    await page.locator('#enterMask [data-enter="ok"]').click();
+    await page.waitForSelector('.jt-layout');
+    const navLabels = await page.locator('.jt-sec').evaluateAll((els) => els.map((el) => el.textContent.trim()));
+    for (const need of ['Section A · 长对话', '对话 1', '对话 2', 'Section B · 短文', '短文 1', '短文 2', 'Section C · 讲座/讲话', '讲座 1', '讲座 2', '讲座 3']) {
+      ok(navLabels.includes(need), `2024-06-2 精听本套导航含「${need}」`);
+    }
+    const expectedStart = await page.evaluate(() => {
+      const set = window.CET6_JINGTING.filter((s) => s.id === '2024-06-2')[0];
+      const sec = set.sections.filter((s) => s.label === '对话 2')[0];
+      return { start: sec.start, s: set.segments[sec.start].s, en: set.segments[sec.start].en };
+    });
+    await page.locator('.jt-sec', { hasText: /^对话 2$/ }).click();
+    await page.waitForTimeout(500);
+    ok(expectedStart.en.includes('Thomas Benjamin Grimm'), '2024-06-2 的对话 2 正文起句正确');
+    ok(await page.locator('.jt-sent.active').getAttribute('data-seg') === String(expectedStart.start), '点击「对话 2」后高亮第 ' + (expectedStart.start + 1) + ' 句');
+    const jtTime = await page.evaluate(() => document.querySelector('#jtAudio').currentTime);
+    ok(Math.abs(jtTime - expectedStart.s) < 1.5, '点击「对话 2」后音频跳到第二篇对话起点（' + jtTime.toFixed(1) + 's）');
+    await ctx.close();
+  }
 
   /* ---------------- 手机浏览器 / PWA ---------------- */
   section('手机浏览器 390×844（触屏）');

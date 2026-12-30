@@ -442,6 +442,20 @@ ok(has('正确答案'), '听力错题给出正确答案');
 console.log('[7] 听力精听');
 const sets = win.CET6_JINGTING;
 ok(sets.length === 30, '内置 30 套精听数据（当前 ' + sets.length + '）');
+const NEED_NAV = ['Section A', '对话 1', '对话 2', 'Section B', '短文 1', '短文 2', 'Section C', '讲座 1', '讲座 2', '讲座 3'];
+const navMissing = [];
+sets.forEach(function (s) {
+  const labels = (s.sections || []).map(function (x) { return x.label; });
+  NEED_NAV.forEach(function (need) {
+    if (!labels.some(function (l) { return l.indexOf(need) === 0; })) navMissing.push(s.id + ':' + need);
+  });
+});
+ok(navMissing.length === 0, '30 套精听目录均包含 Section A/B/C、对话 1/2、短文 1/2、讲座 1/2/3' + (navMissing.length ? '（缺失：' + navMissing.slice(0, 5).join('、') + '）' : ''));
+const J2 = sets.filter(function (s) { return s.id === '2024-06-2'; })[0];
+const j2Sec = J2 ? J2.sections.filter(function (s) { return s.label === '对话 2'; })[0] : null;
+ok(!!j2Sec && J2.segments[j2Sec.start].en.indexOf('Thomas Benjamin Grimm') >= 0, '2024-06-2 的「对话 2」定位到第二篇对话正文而非题目');
+const J24 = sets.filter(function (s) { return s.id === '2019-06-1'; })[0];
+ok(!!J24 && J24.sections.some(function (s) { return s.label.indexOf('Section B') === 0; }), '2019-06-1 的 Section B 目录已补全');
 go('jingting');
 ok(has('class="exam-paper-list"') && !has('data-action="jt-start"'), '精听先进入套题目录页，点击套题确认后进入');
 enterSet(sets[0].id);
