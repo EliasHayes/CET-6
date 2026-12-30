@@ -692,6 +692,7 @@ try {
     ok((await page.locator('#updateTitle').innerText()).includes('v9.9.9'), '检查更新后确认框显示新版本号');
     ok((await page.locator('#updateDesc').innerText()).includes('v2.1.0') && (await page.locator('#updateDesc').innerText()).includes('10.0 MB'), '确认框显示当前版本与更新包大小');
     ok(await page.locator('#updateNotes li').count() === 2, '确认框展示更新说明');
+    ok((await page.locator('.update-hint').innerText()).includes('断点续传'), '更新确认框说明多源与断点续传');
     await page.locator('#updateCancel').click();
     await page.waitForTimeout(150);
     ok(!(await page.locator('#updateMask').evaluate((el) => el.classList.contains('show'))), '点「稍后」关闭更新确认框');
@@ -708,9 +709,11 @@ try {
     await page.waitForSelector('#updateMask.show');
     await page.locator('#updateGo').click();
     await page.waitForTimeout(120);
-    await page.evaluate(() => { window.__updateProgress({ received: 5242880, total: 10485760, percent: 50 }); });
+    await page.evaluate(() => { window.__updateProgress({ received: 5242880, total: 10485760, percent: 50, threads: 8, speed: 225280 }); });
     ok((await page.locator('#updateProgressText').innerText()).includes('50%'), '下载进度文本随事件更新到 50%');
     ok((await page.locator('#updateProgressBar').evaluate((el) => el.style.width)) === '50%', '下载进度条宽度更新到 50%');
+    ok((await page.locator('#updateProgressText').innerText()).includes('8 连接')
+      && (await page.locator('#updateProgressText').innerText()).includes('220 KB/s'), '下载进度显示并发连接数与速度');
     await page.evaluate(() => { window.__updateResolve({ ok: true, installing: true }); });
     await page.waitForTimeout(200);
     ok((await page.locator('#updateProgressText').innerText()).includes('安装程序') && (await page.locator('#updateProgressText').innerText()).includes('重启'), '下载完成后提示正在启动安装程序并重启');
@@ -895,6 +898,27 @@ try {
     const updateBuf = crypto.randomBytes(1024 * 1024);
     const updateSha = crypto.createHash('sha256').update(updateBuf).digest('hex');
     let baseHttp = '';
+    let rangeHits = 0;
+    const serveUpdateBuf = (req, res) => {
+      const range = req.headers.range;
+      if (range) {
+        const m = /^bytes=(\d+)-(\d*)$/.exec(range);
+        if (!m) { res.writeHead(416); res.end(); return; }
+        const start = Number(m[1]);
+        const end = m[2] ? Math.min(Number(m[2]), updateBuf.length - 1) : updateBuf.length - 1;
+        if (start > end || start >= updateBuf.length) { res.writeHead(416); res.end(); return; }
+        rangeHits++;
+        res.writeHead(206, {
+          'Content-Type': 'application/octet-stream',
+          'Content-Length': end - start + 1,
+          'Content-Range': 'bytes ' + start + '-' + end + '/' + updateBuf.length
+        });
+        res.end(updateBuf.subarray(start, end + 1));
+        return;
+      }
+      res.writeHead(200, { 'Content-Type': 'application/octet-stream', 'Content-Length': updateBuf.length });
+      res.end(updateBuf);
+    };
     const updateServer = http.createServer((req, res) => {
       if (req.url === '/update.json' || req.url === '/bad.json') {
         const manifest = {
@@ -905,6 +929,7 @@ try {
             'windows-x64': {
               name: 'test-update.exe',
               url: baseHttp + '/update.bin',
+              mirrors: [baseHttp + '/mirror.bin'],
               sha256: req.url === '/bad.json' ? '0'.repeat(64) : updateSha,
               size: updateBuf.length
             }
@@ -912,9 +937,8 @@ try {
         };
         res.writeHead(200, { 'Content-Type': 'application/json' });
         res.end(JSON.stringify(manifest));
-      } else if (req.url === '/update.bin') {
-        res.writeHead(200, { 'Content-Type': 'application/octet-stream', 'Content-Length': updateBuf.length });
-        res.end(updateBuf);
+      } else if (req.url === '/update.bin' || req.url === '/mirror.bin') {
+        serveUpdateBuf(req, res);
       } else {
         res.writeHead(404);
         res.end('not found');
@@ -949,6 +973,8 @@ try {
       ok(installed && installed.ok && installed.dryRun && installed.bytes === updateBuf.length, 'Electron 下载更新包并完成 SHA-256 校验（dry-run 不启动安装器）');
       const evs = await t1.w.evaluate(() => window.__updEvents);
       ok(evs.length > 0 && evs[evs.length - 1].percent === 100, 'Electron 下载过程上报了进度事件');
+      ok(evs.some((e) => e.threads > 1), 'Electron 多连接分块下载会上报并发连接数');
+      ok(rangeHits > 1, 'Electron 使用 HTTP Range 分块下载更新包');
     } finally {
       await t1.app.close();
       fs.rmSync(t1.profile, { recursive: true, force: true });

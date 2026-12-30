@@ -87,6 +87,11 @@
   };
   var LEVEL_NAME = { excellent: '优', good: '良', fair: '中', poor: '差' };
   var LEVEL_RATIO = { excellent: 0.9, good: 0.75, fair: 0.6, poor: 0.45 };
+  function fmtSpeed(bps) {
+    var n = Number(bps) || 0;
+    if (n >= 1024 * 1024) return (n / 1024 / 1024).toFixed(1) + ' MB/s';
+    return Math.max(0, Math.round(n / 1024)) + ' KB/s';
+  }
 
   /* ================= 状态 ================= */
   var STORE_KEY = 'cet6.full.v2';
@@ -390,7 +395,7 @@
   }
 
   /* ================= 应用内更新 ================= */
-  var APP_VERSION = '2.2.1';
+  var APP_VERSION = '2.2.2';
   var currentUpdateInfo = null;
   var updateBusy = false;
   var updateListenerBound = false;
@@ -484,7 +489,10 @@
     if (p.verifying) { setUpdateProgress(100, '下载完成，正在校验安装包…'); return; }
     var percent = Number(p.percent) || 0;
     var detail = (p.total ? ('（' + fmtMB(p.received) + ' / ' + fmtMB(p.total) + ' MB）') : '');
-    setUpdateProgress(percent, '正在下载更新包… ' + percent + '%' + detail);
+    var extra = '';
+    if (p.threads && Number(p.threads) > 1) extra += ' · ' + p.threads + ' 连接';
+    if (p.speed) extra += ' · ' + fmtSpeed(p.speed);
+    setUpdateProgress(percent, '正在下载更新包… ' + percent + '%' + detail + extra);
   }
 
   function applyWebUpdate() {

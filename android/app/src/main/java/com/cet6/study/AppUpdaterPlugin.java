@@ -21,30 +21,67 @@ import org.json.JSONObject;
 import java.io.BufferedInputStream;
 import java.io.BufferedReader;
 import java.io.File;
+import java.io.FileInputStream;
 import java.io.FileOutputStream;
 import java.io.InputStream;
 import java.io.InputStreamReader;
+import java.io.OutputStream;
 import java.net.HttpURLConnection;
 import java.net.URL;
 import java.nio.charset.StandardCharsets;
 import java.security.MessageDigest;
+import java.util.ArrayList;
+import java.util.Collections;
+import java.util.Comparator;
+import java.util.List;
 import java.util.Locale;
 import java.util.concurrent.ExecutorService;
 import java.util.concurrent.Executors;
+import java.util.concurrent.Future;
+import java.util.concurrent.TimeUnit;
+import java.util.concurrent.atomic.AtomicBoolean;
+import java.util.concurrent.atomic.AtomicInteger;
+import java.util.concurrent.atomic.AtomicLong;
+import java.util.concurrent.atomic.AtomicLongArray;
+import java.util.concurrent.atomic.AtomicReference;
+
+import okhttp3.OkHttpClient;
+import okhttp3.Request;
+import okhttp3.Response;
+import okhttp3.ResponseBody;
 
 /**
- * 应用内更新：检查 GitHub 最新 Release 的 update.json，下载并校验 APK 后交给系统安装器。
- * 版本清单与安装包均来自本仓库的 GitHub Release，不经过第三方服务器。
+ * 应用内更新：检查最新 Release 的 update.json，多下载源测速后多连接分块下载并校验 APK，
+ * 断线或重启后可复用已完成分块 / 单连接下载的 .part 文件继续下载。
  */
 @CapacitorPlugin(name = "AppUpdater")
 public class AppUpdaterPlugin extends Plugin {
     private static final String DEFAULT_MANIFEST = "https://github.com/EliasHayes/CET-6/releases/latest/download/update.json";
     private static final String USER_AGENT = "CET6-Study-Updater";
+    private static final int PROBE_BYTES = 64 * 1024;
+    private static final long CHUNK_SIZE = 512 * 1024;
+    private static final int DOWNLOAD_THREADS = 6;
+    private static final int MAX_ATTEMPTS = 2;
     private final ExecutorService executor = Executors.newSingleThreadExecutor();
+    private final OkHttpClient probeClient = new OkHttpClient.Builder()
+            .followRedirects(true)
+            .followSslRedirects(true)
+            .connectTimeout(15, TimeUnit.SECONDS)
+            .readTimeout(15, TimeUnit.SECONDS)
+            .callTimeout(20, TimeUnit.SECONDS)
+            .build();
+    private final OkHttpClient downloadClient = new OkHttpClient.Builder()
+            .followRedirects(true)
+            .followSslRedirects(true)
+            .connectTimeout(25, TimeUnit.SECONDS)
+            .readTimeout(120, TimeUnit.SECONDS)
+            .writeTimeout(30, TimeUnit.SECONDS)
+            .build();
 
-    private volatile String pendingUrl = null;
+    private volatile List<String> pendingUrls = Collections.emptyList();
     private volatile String pendingSha256 = null;
     private volatile String pendingName = null;
+    private volatile long pendingSize = 0;
 
     private String currentVersion() {
         try {
@@ -75,11 +112,21 @@ public class AppUpdaterPlugin extends Plugin {
         return 0;
     }
 
+    private static boolean allowedUrl(String url, boolean allowHttp) {
+        if (url == null) return false;
+        if (url.startsWith("https://")) return true;
+        return allowHttp && url.startsWith("http://");
+    }
+
+    private static String message(Throwable e) {
+        return e == null ? "未知错误" : (e.getMessage() == null ? e.toString() : e.getMessage());
+    }
+
     private HttpURLConnection openConnection(String urlString, boolean forDownload) throws Exception {
         HttpURLConnection conn = (HttpURLConnection) new URL(urlString).openConnection();
         conn.setInstanceFollowRedirects(true);
-        conn.setConnectTimeout(20000);
-        conn.setReadTimeout(forDownload ? 30000 : 20000);
+        conn.setConnectTimeout(30000);
+        conn.setReadTimeout(forDownload ? 60000 : 45000);
         conn.setRequestProperty("User-Agent", USER_AGENT);
         conn.setRequestProperty("Accept", "*/*");
         conn.connect();
@@ -88,13 +135,12 @@ public class AppUpdaterPlugin extends Plugin {
             String location = conn.getHeaderField("Location");
             conn.disconnect();
             if (location == null || location.isEmpty()) throw new IllegalStateException("重定向缺少地址");
-            // 最多跟随 8 次；GitHub Release 资产会重定向到 objects.githubusercontent.com
             String current = location;
             for (int i = 0; i < 8; i++) {
                 HttpURLConnection next = (HttpURLConnection) new URL(current).openConnection();
                 next.setInstanceFollowRedirects(true);
-                next.setConnectTimeout(20000);
-                next.setReadTimeout(forDownload ? 30000 : 20000);
+                next.setConnectTimeout(30000);
+                next.setReadTimeout(forDownload ? 60000 : 45000);
                 next.setRequestProperty("User-Agent", USER_AGENT);
                 next.connect();
                 int c = next.getResponseCode();
@@ -102,7 +148,7 @@ public class AppUpdaterPlugin extends Plugin {
                     String loc = next.getHeaderField("Location");
                     next.disconnect();
                     if (loc == null || loc.isEmpty()) throw new IllegalStateException("重定向缺少地址");
-                    current = loc;
+                    current = new URL(new URL(current), loc).toString();
                     continue;
                 }
                 if (c != 200) {
@@ -121,18 +167,28 @@ public class AppUpdaterPlugin extends Plugin {
     }
 
     private String fetchText(String urlString) throws Exception {
-        HttpURLConnection conn = openConnection(urlString, false);
-        try (BufferedReader reader = new BufferedReader(new InputStreamReader(conn.getInputStream(), StandardCharsets.UTF_8))) {
-            StringBuilder sb = new StringBuilder();
-            String line;
-            while ((line = reader.readLine()) != null) {
-                sb.append(line).append('\n');
-                if (sb.length() > 2 * 1024 * 1024) throw new IllegalStateException("更新清单过大");
+        Exception last = null;
+        for (int attempt = 1; attempt <= 3; attempt++) {
+            HttpURLConnection conn = null;
+            try {
+                conn = openConnection(urlString, false);
+                try (BufferedReader reader = new BufferedReader(new InputStreamReader(conn.getInputStream(), StandardCharsets.UTF_8))) {
+                    StringBuilder sb = new StringBuilder();
+                    String line;
+                    while ((line = reader.readLine()) != null) {
+                        sb.append(line).append('\n');
+                        if (sb.length() > 2 * 1024 * 1024) throw new IllegalStateException("更新清单过大");
+                    }
+                    return sb.toString();
+                }
+            } catch (Exception e) {
+                last = e;
+                if (attempt < 3) Thread.sleep(700L * attempt);
+            } finally {
+                if (conn != null) conn.disconnect();
             }
-            return sb.toString();
-        } finally {
-            conn.disconnect();
         }
+        throw last == null ? new IllegalStateException("更新清单读取失败") : last;
     }
 
     private static String bytesToHex(byte[] bytes) {
@@ -141,11 +197,41 @@ public class AppUpdaterPlugin extends Plugin {
         return sb.toString();
     }
 
+    private static String sha256(File file) throws Exception {
+        MessageDigest digest = MessageDigest.getInstance("SHA-256");
+        try (InputStream in = new FileInputStream(file)) {
+            byte[] buf = new byte[64 * 1024];
+            int n;
+            while ((n = in.read(buf)) != -1) digest.update(buf, 0, n);
+        }
+        return bytesToHex(digest.digest());
+    }
+
+    private static long[] parseContentRange(String header) {
+        if (header == null) return null;
+        java.util.regex.Matcher m = java.util.regex.Pattern.compile("^bytes (\\d+)-(\\d+)/(\\d+|\\*)$").matcher(header.trim());
+        if (!m.matches()) return null;
+        long start = Long.parseLong(m.group(1));
+        long end = Long.parseLong(m.group(2));
+        long total = "*".equals(m.group(3)) ? 0 : Long.parseLong(m.group(3));
+        return new long[]{start, end, total};
+    }
+
+    private void emitProgress(long received, long total, int threads, boolean verifying) {
+        JSObject p = new JSObject();
+        p.put("received", received);
+        p.put("total", total > 0 ? total : 0);
+        p.put("percent", total > 0 ? Math.min(100, Math.round(received * 100.0 / total)) : 0);
+        if (threads > 1) p.put("threads", threads);
+        if (verifying) p.put("verifying", true);
+        notifyListeners("downloadProgress", p);
+    }
+
     @PluginMethod
     public void check(final PluginCall call) {
         final String manifestUrl = call.getString("manifestUrl", DEFAULT_MANIFEST);
         final boolean allowHttp = Boolean.TRUE.equals(call.getBoolean("allowHttp", false));
-        if (!manifestUrl.startsWith("https://") && !(allowHttp && manifestUrl.startsWith("http://"))) {
+        if (!allowedUrl(manifestUrl, allowHttp)) {
             call.reject("更新地址不受信任");
             return;
         }
@@ -160,14 +246,22 @@ public class AppUpdaterPlugin extends Plugin {
                     boolean available = compareVersions(latest, current) > 0;
                     JSONObject assets = manifest.optJSONObject("assets");
                     JSONObject android = assets != null ? assets.optJSONObject("android") : null;
-                    pendingUrl = null;
-                    pendingSha256 = null;
-                    pendingName = null;
+                    List<String> urls = new ArrayList<>();
                     if (available && android != null && !android.optString("url", "").isEmpty()) {
-                        pendingUrl = android.optString("url", "");
-                        pendingSha256 = android.optString("sha256", "").toLowerCase(Locale.US);
-                        pendingName = android.optString("name", "update.apk");
+                        String primary = android.optString("url", "");
+                        if (allowedUrl(primary, allowHttp)) urls.add(primary);
+                        JSONArray mirrors = android.optJSONArray("mirrors");
+                        if (mirrors != null) {
+                            for (int i = 0; i < mirrors.length(); i++) {
+                                String m = mirrors.optString(i, "");
+                                if (allowedUrl(m, allowHttp) && !urls.contains(m)) urls.add(m);
+                            }
+                        }
                     }
+                    pendingUrls = Collections.unmodifiableList(urls);
+                    pendingSha256 = available && urls.isEmpty() ? null : android == null ? null : android.optString("sha256", "").toLowerCase(Locale.US);
+                    pendingName = android == null ? null : android.optString("name", "update.apk");
+                    pendingSize = android == null ? 0 : android.optLong("size", 0);
                     JSObject result = new JSObject();
                     result.put("ok", true);
                     result.put("current", current);
@@ -184,24 +278,328 @@ public class AppUpdaterPlugin extends Plugin {
                         }
                     }
                     result.put("notes", notesOut);
-                    result.put("unsupportedPlatform", available && pendingUrl == null);
-                    if (pendingUrl != null) {
-                        result.put("size", android.optLong("size", 0));
+                    result.put("unsupportedPlatform", available && urls.isEmpty());
+                    if (!urls.isEmpty()) {
+                        result.put("size", pendingSize);
                         result.put("assetName", pendingName);
                     }
                     call.resolve(result);
                 } catch (Exception e) {
-                    call.reject("检查更新失败: " + (e.getMessage() == null ? e.toString() : e.getMessage()), e);
+                    call.reject("检查更新失败: " + message(e), e);
                 }
             }
         });
     }
 
+    private static class SourceProbe {
+        String url;
+        boolean rangeSupported;
+        long total;
+        long bytes;
+        long elapsed;
+        String error;
+        double speed() { return (double) bytes / Math.max(1L, elapsed); }
+    }
+
+    private SourceProbe probeSource(String url, long expectedSize) {
+        SourceProbe p = new SourceProbe();
+        p.url = url;
+        long started = System.currentTimeMillis();
+        try {
+            Request request = new Request.Builder()
+                    .url(url)
+                    .header("User-Agent", USER_AGENT)
+                    .header("Range", "bytes=0-" + (PROBE_BYTES - 1))
+                    .build();
+            try (Response response = probeClient.newCall(request).execute()) {
+                int code = response.code();
+                long total = 0;
+                boolean range = false;
+                if (code == 206) {
+                    long[] cr = parseContentRange(response.header("Content-Range"));
+                    if (cr == null || cr[0] != 0) throw new IllegalStateException("下载源返回的分块范围不正确");
+                    range = true;
+                    total = cr[2];
+                } else if (code == 200) {
+                    ResponseBody body = response.body();
+                    total = body == null ? 0 : body.contentLength();
+                } else {
+                    throw new IllegalStateException("下载源返回 HTTP " + code);
+                }
+                if (expectedSize > 0 && total > 0 && total != expectedSize) throw new IllegalStateException("下载源文件大小不一致");
+                if (response.body() == null) throw new IllegalStateException("下载源没有返回数据");
+                try (InputStream in = response.body().byteStream()) {
+                    byte[] buf = new byte[16 * 1024];
+                    int n;
+                    while ((n = in.read(buf)) != -1) {
+                        p.bytes += n;
+                        if (p.bytes >= PROBE_BYTES || (total > 0 && p.bytes >= total)) break;
+                    }
+                }
+                if (p.bytes <= 0) throw new IllegalStateException("下载源没有返回数据");
+                p.rangeSupported = range;
+                p.total = total;
+                p.elapsed = Math.max(1, System.currentTimeMillis() - started);
+                return p;
+            }
+        } catch (Exception e) {
+            p.error = message(e);
+            p.elapsed = Math.max(1, System.currentTimeMillis() - started);
+            return p;
+        }
+    }
+
+    private List<SourceProbe> probeAll(List<String> urls, long expectedSize) throws Exception {
+        ExecutorService pool = Executors.newFixedThreadPool(Math.min(4, Math.max(1, urls.size())));
+        try {
+            List<Future<SourceProbe>> futures = new ArrayList<>();
+            for (final String url : urls) {
+                futures.add(pool.submit(() -> probeSource(url, expectedSize)));
+            }
+            List<SourceProbe> results = new ArrayList<>();
+            for (Future<SourceProbe> f : futures) {
+                try {
+                    results.add(f.get(25, TimeUnit.SECONDS));
+                } catch (Exception e) {
+                    SourceProbe p = new SourceProbe();
+                    p.error = message(e);
+                    results.add(p);
+                }
+            }
+            return results;
+        } finally {
+            pool.shutdownNow();
+        }
+    }
+
+    private void downloadChunk(int index, List<String> urls, File partsDir, long start, long end, AtomicLongArray progress) throws Exception {
+        long expected = end - start + 1;
+        File target = new File(partsDir, "part-" + index + ".bin");
+        if (target.exists() && target.length() == expected) {
+            progress.set(index, expected);
+            return;
+        }
+        File tmp = new File(partsDir, "part-" + index + ".tmp");
+        Exception last = null;
+        for (String url : urls) {
+            for (int attempt = 1; attempt <= MAX_ATTEMPTS; attempt++) {
+                progress.set(index, 0);
+                try {
+                    if (tmp.exists() && !tmp.delete()) throw new IllegalStateException("无法清理临时分块");
+                    Request request = new Request.Builder()
+                            .url(url)
+                            .header("User-Agent", USER_AGENT)
+                            .header("Range", "bytes=" + start + "-" + end)
+                            .build();
+                    try (Response response = downloadClient.newCall(request).execute()) {
+                        if (response.code() != 206) throw new IllegalStateException("下载源未返回 206 分块（HTTP " + response.code() + "）");
+                        long[] cr = parseContentRange(response.header("Content-Range"));
+                        if (cr == null || cr[0] != start || cr[1] != end) throw new IllegalStateException("下载源返回的分块范围不正确");
+                        long received = 0;
+                        ResponseBody body = response.body();
+                        if (body == null) throw new IllegalStateException("下载源没有返回数据");
+                        try (InputStream in = new BufferedInputStream(body.byteStream()); OutputStream out = new FileOutputStream(tmp)) {
+                            byte[] buf = new byte[64 * 1024];
+                            int n;
+                            while ((n = in.read(buf)) != -1) {
+                                out.write(buf, 0, n);
+                                received += n;
+                                progress.set(index, received);
+                                if (received > expected) throw new IllegalStateException("分块数据过多");
+                            }
+                        }
+                        if (received != expected) throw new IllegalStateException("分块下载不完整");
+                        if (target.exists() && !target.delete()) throw new IllegalStateException("无法替换旧分块");
+                        if (!tmp.renameTo(target)) {
+                            try (InputStream in = new FileInputStream(tmp); OutputStream out = new FileOutputStream(target)) {
+                                byte[] buf = new byte[64 * 1024];
+                                int n;
+                                while ((n = in.read(buf)) != -1) out.write(buf, 0, n);
+                            }
+                            if (!tmp.delete()) tmp.deleteOnExit();
+                        }
+                        progress.set(index, expected);
+                        return;
+                    }
+                } catch (Exception e) {
+                    last = e;
+                    progress.set(index, 0);
+                    if (tmp.exists()) tmp.delete();
+                    if (attempt < MAX_ATTEMPTS) Thread.sleep(800L * attempt);
+                }
+            }
+        }
+        throw new Exception("分块下载失败: " + message(last));
+    }
+
+    private void downloadChunks(List<String> urls, File finalFile, long total) throws Exception {
+        File partsDir = new File(finalFile.getParentFile(), finalFile.getName() + ".parts");
+        if (!partsDir.exists() && !partsDir.mkdirs()) throw new IllegalStateException("无法创建分块目录");
+        final int count = (int) Math.ceil((double) total / CHUNK_SIZE);
+        final AtomicLongArray progress = new AtomicLongArray(count);
+        for (int i = 0; i < count; i++) {
+            long expected = Math.min(CHUNK_SIZE, total - (long) i * CHUNK_SIZE);
+            File part = new File(partsDir, "part-" + i + ".bin");
+            if (part.exists() && part.length() == expected) progress.set(i, expected);
+            else if (part.exists()) part.delete();
+        }
+        final AtomicInteger nextIndex = new AtomicInteger(0);
+        final AtomicReference<Exception> failure = new AtomicReference<>();
+        final AtomicBoolean done = new AtomicBoolean(false);
+        Thread reporter = new Thread(() -> {
+            while (!done.get()) {
+                long sum = 0;
+                for (int i = 0; i < count; i++) sum += progress.get(i);
+                emitProgress(sum, total, DOWNLOAD_THREADS, false);
+                try { Thread.sleep(300); } catch (InterruptedException e) { break; }
+            }
+        });
+        reporter.setDaemon(true);
+        reporter.start();
+        ExecutorService pool = Executors.newFixedThreadPool(DOWNLOAD_THREADS);
+        try {
+            for (int w = 0; w < DOWNLOAD_THREADS; w++) {
+                pool.submit(() -> {
+                    while (failure.get() == null) {
+                        int i = nextIndex.getAndIncrement();
+                        if (i >= count) return;
+                        long start = (long) i * CHUNK_SIZE;
+                        long expected = Math.min(CHUNK_SIZE, total - start);
+                        File existing = new File(partsDir, "part-" + i + ".bin");
+                        if (existing.exists() && existing.length() == expected) { progress.set(i, expected); continue; }
+                        try {
+                            downloadChunk(i, urls, partsDir, start, start + expected - 1, progress);
+                        } catch (Exception e) {
+                            failure.compareAndSet(null, e);
+                            return;
+                        }
+                    }
+                });
+            }
+            pool.shutdown();
+            if (!pool.awaitTermination(2, TimeUnit.HOURS)) {
+                pool.shutdownNow();
+                throw new IllegalStateException("分块下载超时");
+            }
+        } finally {
+            if (failure.get() != null) pool.shutdownNow();
+            done.set(true);
+            reporter.interrupt();
+            try { reporter.join(1000); } catch (InterruptedException ignored) { /* ignore */ }
+        }
+        if (failure.get() != null) throw failure.get();
+        long totalWritten = 0;
+        try (FileOutputStream out = new FileOutputStream(finalFile)) {
+            byte[] buf = new byte[64 * 1024];
+            for (int i = 0; i < count; i++) {
+                File part = new File(partsDir, "part-" + i + ".bin");
+                try (InputStream in = new FileInputStream(part)) {
+                    int n;
+                    while ((n = in.read(buf)) != -1) {
+                        out.write(buf, 0, n);
+                        totalWritten += n;
+                    }
+                }
+            }
+        }
+        if (totalWritten != total) throw new IllegalStateException("合并后的更新包大小不正确: " + totalWritten + " / " + total);
+        deleteRecursive(partsDir);
+        emitProgress(total, total, DOWNLOAD_THREADS, false);
+    }
+
+    private void downloadSingle(List<String> urls, File finalFile, long expectedSize) throws Exception {
+        File part = new File(finalFile.getPath() + ".part");
+        Exception last = null;
+        for (String url : urls) {
+            for (int attempt = 1; attempt <= MAX_ATTEMPTS; attempt++) {
+                try {
+                    long offset = part.exists() ? part.length() : 0;
+                    if (expectedSize > 0 && offset > expectedSize) {
+                        if (!part.delete()) throw new IllegalStateException("无法清理旧的下载文件");
+                        offset = 0;
+                    }
+                    Request.Builder builder = new Request.Builder().url(url).header("User-Agent", USER_AGENT);
+                    if (offset > 0) builder.header("Range", "bytes=" + offset + "-");
+                    try (Response response = downloadClient.newCall(builder.build()).execute()) {
+                        int code = response.code();
+                        if (code == 416 && expectedSize > 0 && offset == expectedSize) {
+                            if (finalFile.exists()) finalFile.delete();
+                            if (!part.renameTo(finalFile)) copyFile(part, finalFile);
+                            emitProgress(expectedSize, expectedSize, 1, false);
+                            return;
+                        }
+                        boolean append = false;
+                        long total = expectedSize;
+                        if (code == 206) {
+                            long[] cr = parseContentRange(response.header("Content-Range"));
+                            if (cr == null || cr[0] != offset) throw new IllegalStateException("下载源返回的分块范围不正确");
+                            append = offset > 0;
+                            if (cr[2] > 0) total = cr[2];
+                        } else if (code == 200) {
+                            append = false;
+                            offset = 0;
+                            ResponseBody rb = response.body();
+                            if (rb != null && rb.contentLength() > 0) total = rb.contentLength();
+                        } else {
+                            throw new IllegalStateException("下载源返回 HTTP " + code);
+                        }
+                        ResponseBody body = response.body();
+                        if (body == null) throw new IllegalStateException("下载源没有返回数据");
+                        long received = offset;
+                        long lastEmit = 0;
+                        try (InputStream in = new BufferedInputStream(body.byteStream()); FileOutputStream out = new FileOutputStream(part, append)) {
+                            byte[] buf = new byte[64 * 1024];
+                            int n;
+                            while ((n = in.read(buf)) != -1) {
+                                out.write(buf, 0, n);
+                                received += n;
+                                long now = System.currentTimeMillis();
+                                if (now - lastEmit > 200) {
+                                    lastEmit = now;
+                                    emitProgress(received, total > 0 ? total : received, 1, false);
+                                }
+                            }
+                        }
+                        if (expectedSize > 0 && received != expectedSize) throw new IllegalStateException("下载不完整: " + received + " / " + expectedSize);
+                        if (finalFile.exists() && !finalFile.delete()) throw new IllegalStateException("无法替换旧安装包");
+                        if (!part.renameTo(finalFile)) {
+                            copyFile(part, finalFile);
+                            if (!part.delete()) part.deleteOnExit();
+                        }
+                        emitProgress(received, total > 0 ? total : received, 1, false);
+                        return;
+                    }
+                } catch (Exception e) {
+                    last = e;
+                    if (attempt < MAX_ATTEMPTS) Thread.sleep(800L * attempt);
+                }
+            }
+        }
+        throw new Exception("下载更新包失败: " + message(last));
+    }
+
+    private static void copyFile(File from, File to) throws Exception {
+        try (InputStream in = new FileInputStream(from); OutputStream out = new FileOutputStream(to)) {
+            byte[] buf = new byte[64 * 1024];
+            int n;
+            while ((n = in.read(buf)) != -1) out.write(buf, 0, n);
+        }
+    }
+
+    private static void deleteRecursive(File file) {
+        if (file == null || !file.exists()) return;
+        File[] children = file.listFiles();
+        if (children != null) for (File c : children) deleteRecursive(c);
+        //noinspection ResultOfMethodCallIgnored
+        file.delete();
+    }
+
     @PluginMethod
     public void downloadAndInstall(final PluginCall call) {
-        final String urlString = pendingUrl;
+        final List<String> urls = pendingUrls;
         final String sha = pendingSha256;
-        if (urlString == null || urlString.isEmpty()) {
+        final long expectedSize = pendingSize;
+        if (urls == null || urls.isEmpty()) {
             call.reject("请先检查更新");
             return;
         }
@@ -209,56 +607,83 @@ public class AppUpdaterPlugin extends Plugin {
             @Override
             public void run() {
                 File outFile = null;
-                HttpURLConnection conn = null;
+                File dir = null;
+                String base = sha != null && sha.length() >= 12 ? sha.substring(0, 12) : "latest";
                 try {
-                    File dir = new File(getContext().getCacheDir(), "updates");
+                    dir = new File(getContext().getCacheDir(), "updates");
                     if (!dir.exists() && !dir.mkdirs()) throw new IllegalStateException("无法创建更新目录");
-                    outFile = new File(dir, "cet6-update.apk");
-                    conn = openConnection(urlString, true);
-                    long total = conn.getContentLengthLong();
-                    long received = 0;
-                    long lastEmit = 0;
-                    MessageDigest digest = MessageDigest.getInstance("SHA-256");
-                    try (InputStream in = new BufferedInputStream(conn.getInputStream());
-                         FileOutputStream out = new FileOutputStream(outFile)) {
-                        byte[] buf = new byte[64 * 1024];
-                        int n;
-                        while ((n = in.read(buf)) != -1) {
-                            out.write(buf, 0, n);
-                            digest.update(buf, 0, n);
-                            received += n;
-                            long now = System.currentTimeMillis();
-                            if (now - lastEmit > 120) {
-                                lastEmit = now;
-                                JSObject p = new JSObject();
-                                p.put("received", received);
-                                p.put("total", total > 0 ? total : 0);
-                                p.put("percent", total > 0 ? Math.min(100, Math.round(received * 100.0 / total)) : 0);
-                                notifyListeners("downloadProgress", p);
+                    outFile = new File(dir, "cet6-update-" + base + ".apk");
+                    if (outFile.exists() && sha != null && !sha.isEmpty()) {
+                        try {
+                            if (sha.equalsIgnoreCase(sha256(outFile))) {
+                                installApk(call, outFile);
+                                return;
                             }
+                        } catch (Exception ignored) { /* download again */ }
+                    }
+                    List<SourceProbe> probes = probeAll(urls, expectedSize);
+                    List<SourceProbe> good = new ArrayList<>();
+                    for (SourceProbe p : probes) if (p.error == null && p.bytes > 0) good.add(p);
+                    if (good.isEmpty()) {
+                        StringBuilder details = new StringBuilder();
+                        for (SourceProbe p : probes) {
+                            if (p.error == null) continue;
+                            if (details.length() > 0) details.append("；");
+                            details.append(p.error);
+                        }
+                        throw new IllegalStateException("所有下载源都无法连接：" + details);
+                    }
+                    Collections.sort(good, new Comparator<SourceProbe>() {
+                        @Override
+                        public int compare(SourceProbe a, SourceProbe b) {
+                            return Double.compare(b.speed(), a.speed());
+                        }
+                    });
+                    List<String> ordered = new ArrayList<>();
+                    List<String> rangeUrls = new ArrayList<>();
+                    long total = expectedSize;
+                    for (SourceProbe p : good) {
+                        ordered.add(p.url);
+                        if (p.rangeSupported && total > 0 && p.total == total && !rangeUrls.contains(p.url)) rangeUrls.add(p.url);
+                    }
+                    if (total <= 0) {
+                        for (SourceProbe p : good) if (p.total > 0) { total = p.total; break; }
+                    }
+                    Exception parallelError = null;
+                    if (!rangeUrls.isEmpty() && total > 0) {
+                        try {
+                            downloadChunks(rangeUrls, outFile, total);
+                        } catch (Exception e) {
+                            parallelError = e;
                         }
                     }
-                    String actual = bytesToHex(digest.digest());
-                    if (sha != null && !sha.isEmpty() && !sha.equalsIgnoreCase(actual)) {
-                        //noinspection ResultOfMethodCallIgnored
-                        outFile.delete();
-                        throw new SecurityException("更新包校验失败（SHA-256 不一致），已取消安装");
+                    if (parallelError != null || rangeUrls.isEmpty()) {
+                        try {
+                            downloadSingle(ordered, outFile, total);
+                            deleteRecursive(new File(outFile.getParentFile(), outFile.getName() + ".parts"));
+                        } catch (Exception singleError) {
+                            if (parallelError != null) {
+                                throw new IllegalStateException(message(parallelError) + "；备用单连接下载也失败：" + message(singleError));
+                            }
+                            throw singleError;
+                        }
                     }
-                    JSObject verifying = new JSObject();
-                    verifying.put("received", received);
-                    verifying.put("total", total > 0 ? total : received);
-                    verifying.put("percent", 100);
-                    verifying.put("verifying", true);
-                    notifyListeners("downloadProgress", verifying);
+                    if (sha != null && !sha.isEmpty()) {
+                        String actual = sha256(outFile);
+                        if (!sha.equalsIgnoreCase(actual)) {
+                            //noinspection ResultOfMethodCallIgnored
+                            outFile.delete();
+                            deleteRecursive(new File(outFile.getParentFile(), outFile.getName() + ".parts"));
+                            File part = new File(outFile.getPath() + ".part");
+                            //noinspection ResultOfMethodCallIgnored
+                            part.delete();
+                            throw new SecurityException("更新包校验失败（SHA-256 不一致），已取消安装");
+                        }
+                    }
+                    emitProgress(outFile.length(), outFile.length(), DOWNLOAD_THREADS, true);
                     installApk(call, outFile);
                 } catch (Exception e) {
-                    if (outFile != null) {
-                        //noinspection ResultOfMethodCallIgnored
-                        outFile.delete();
-                    }
-                    call.reject("下载更新包失败: " + (e.getMessage() == null ? e.toString() : e.getMessage()), e);
-                } finally {
-                    if (conn != null) conn.disconnect();
+                    call.reject("下载更新包失败: " + message(e), e);
                 }
             }
         });
@@ -302,7 +727,7 @@ public class AppUpdaterPlugin extends Plugin {
                     result.put("installing", true);
                     call.resolve(result);
                 } catch (Exception e) {
-                    call.reject("启动系统安装界面失败: " + (e.getMessage() == null ? e.toString() : e.getMessage()), e);
+                    call.reject("启动系统安装界面失败: " + message(e), e);
                 }
             }
         });

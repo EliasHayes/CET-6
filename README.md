@@ -1,10 +1,10 @@
 # 六级学习 · CET-6 全题型
 
-[![Version](https://img.shields.io/badge/version-v2.2.1-3d5af1)](https://github.com/EliasHayes/CET-6/releases/tag/v2.2.1)
+[![Version](https://img.shields.io/badge/version-v2.2.2-3d5af1)](https://github.com/EliasHayes/CET-6/releases/tag/v2.2.2)
 [![Release](https://img.shields.io/github/v/release/EliasHayes/CET-6)](https://github.com/EliasHayes/CET-6/releases/latest)
 [![Platforms](https://img.shields.io/badge/platforms-Windows%20%7C%20Android%20%7C%20macOS%20%7C%20iOS%20%7C%20PWA-1f9d63)](#平台与产物)
 
-**v2.0.0 把原来的「六级精听」升级为覆盖听力、精听、阅读、翻译、写作和整卷模拟的完整六级学习应用；当前 v2.2.1 修复阅读选词填空无法在文章与词库选项划词标注的问题，同时修复 Android 端 WebDAV 创建目录报 MKCOL、坚果云「测试连接」误报 HTTP 409，并在应用密码处补充客户端获取步骤；Windows 与 Android 的学习记录可自动合并，同时保留应用内「检查更新」与精听本套导航修复。** 手机、平板和桌面共用 `app/` 里的同一份离线题库与交互代码；Windows、Android 已提供现成安装包，macOS / iOS 可使用 PWA，或从源码在 Mac 上构建原生应用。
+**v2.0.0 把原来的「六级精听」升级为覆盖听力、精听、阅读、翻译、写作和整卷模拟的完整六级学习应用；当前 v2.2.2 重点改进应用内更新的下载速度与可靠性：Windows / Android 支持多连接分块、断点续传、自动选源与失败重试，并包含 v2.2.1 的选词填空划词、Android 云同步与坚果云 409 修复。** 手机、平板和桌面共用 `app/` 里的同一份离线题库与交互代码；Windows、Android 已提供现成安装包，macOS / iOS 可使用 PWA，或从源码在 Mac 上构建原生应用。
 
 <p align="center">
   <img src="docs/screenshots/desktop-home.png" width="720" alt="Windows 桌面版首页">
@@ -21,8 +21,8 @@
 
 | 平台 | 下载 / 使用方式 | 当前状态 |
 |---|---|---|
-| Windows 10/11 x64 | [Releases](https://github.com/EliasHayes/CET-6/releases/tag/v2.2.1) 中的 `CET6-Study-2.2.1-windows-x64-setup.exe`（NSIS，约 229 MB） | ✅ 已构建；`win-unpacked` 启动、离线音频验证通过（未用真实安装器测试） |
-| Android 7.0+ | Releases 中的 `CET6-Study-2.2.1-android.apk`（Release，已签名，约 142 MB） | ✅ 已构建；Releases 同时提供上架用 `CET6-Study-2.2.1-android.aab` |
+| Windows 10/11 x64 | [Releases](https://github.com/EliasHayes/CET-6/releases/tag/v2.2.2) 中的 `CET6-Study-2.2.2-windows-x64-setup.exe`（NSIS，约 229 MB） | ✅ 已构建；`win-unpacked` 启动、离线音频验证通过（未用真实安装器测试） |
+| Android 7.0+ | Releases 中的 `CET6-Study-2.2.2-android.apk`（Release，已签名，约 142 MB） | ✅ 已构建；Releases 同时提供上架用 `CET6-Study-2.2.2-android.aab` |
 | PWA / 网页 | Releases 中的 `CET6-Web-PWA.zip`（约 115 MB） | ✅ 已构建；可安装到 Windows、macOS、Android、iPhone/iPad |
 | macOS 13+ 原生 | 源码中提供 Electron 配置；`npm run build:mac` 产出 Intel x64 / Apple Silicon arm64 的 `.dmg` 与 `.zip` | ⚠️ 本仓库尚未发布原生 DMG（在 Windows 上无法打包）；Mac 上可用 PWA 或本地构建 |
 | iPhone / iPad 原生 | 源码保留 Capacitor iOS 工程与 Actions 构建模板；需在 Mac + Xcode 用 Apple ID 签名 | ⚠️ 当前不发布 iOS 原生安装包；可直接把 PWA 添加到主屏幕 |
@@ -45,18 +45,18 @@
 
 ## 下载与使用
 
-最新版本下载页：[Releases v2.2.1](https://github.com/EliasHayes/CET-6/releases/tag/v2.2.1)
+最新版本下载页：[Releases v2.2.2](https://github.com/EliasHayes/CET-6/releases/tag/v2.2.2)
 
 ### Windows
 
-下载并双击 `CET6-Study-2.2.1-windows-x64-setup.exe`。可以选择安装目录并创建桌面 / 开始菜单快捷方式。安装包未使用商业代码签名证书，SmartScreen 首次提示“未知发布者”时选择“更多信息 → 仍要运行”。安装后，后续版本可在应用内点击「检查更新」自动下载安装，无需重新到 Release 手动下载。
+下载并双击 `CET6-Study-2.2.2-windows-x64-setup.exe`。可以选择安装目录并创建桌面 / 开始菜单快捷方式。安装包未使用商业代码签名证书，SmartScreen 首次提示“未知发布者”时选择“更多信息 → 仍要运行”。安装后，后续版本可在应用内点击「检查更新」自动下载安装，无需重新到 Release 手动下载。
 
 ### Android
 
-下载 `CET6-Study-2.2.1-android.apk`，发送到手机安装；首次需允许文件管理器 / 浏览器“安装未知应用”。安装后，后续版本可在「更多 → 检查更新」中自动下载并交给系统安装器；首次自动安装需允许「六级学习」安装未知应用。
+下载 `CET6-Study-2.2.2-android.apk`，发送到手机安装；首次需允许文件管理器 / 浏览器“安装未知应用”。安装后，后续版本可在「更多 → 检查更新」中自动下载并交给系统安装器；首次自动安装需允许「六级学习」安装未知应用。
 
 - APK 使用本项目 Release 密钥签名，未上传到 Google Play。
-- 需要上架时可使用 Releases 中的 `CET6-Study-2.2.1-android.aab`。
+- 需要上架时可使用 Releases 中的 `CET6-Study-2.2.2-android.aab`。
 - 后续升级包必须使用同一把签名密钥，否则无法覆盖安装。
 
 ### macOS
@@ -72,7 +72,7 @@ npm ci
 npm run build:mac
 ```
 
-生成 `dist/desktop/CET6-Study-2.2.1-macos-{x64,arm64}.dmg` 和 `.zip`。当前配置为 ad-hoc 签名，首次打开需右键 App →“打开”，或：
+生成 `dist/desktop/CET6-Study-2.2.2-macos-{x64,arm64}.dmg` 和 `.zip`。当前配置为 ad-hoc 签名，首次打开需右键 App →“打开”，或：
 
 ```bash
 xattr -dr com.apple.quarantine "/Applications/六级学习.app"
@@ -192,7 +192,7 @@ signing/                 Android 发布签名说明（密钥文件不入库）
 ## 测试
 
 - `npm run smoke`：Node DOM 桩回归，覆盖首页、阅读三题型、划线 / 荧光笔 / 生词本、听力、精听、翻译、写作、整卷模拟、记录、主题、解析、年份筛选等。
-- `npm run test:ui`：真实 Chrome（桌面 1440、手机 390 / 320、触屏选词标注、PWA 离线与音频 Range）、Electron 源码运行、本地 MP3 元数据读取，以及应用内更新流程（按钮 / 确认框 / 进度 UI、PWA `update.json`、Electron 主进程从本地测试源下载 1 MB 更新包并校验 SHA-256、哈希不一致时拦截安装）。
+- `npm run test:ui`：真实 Chrome（桌面 1440、手机 390 / 320、触屏选词标注、PWA 离线与音频 Range）、Electron 源码运行、本地 MP3 元数据读取，以及应用内更新流程（按钮 / 确认框 / 进度 UI、并发连接数与速度显示、Range 多连接分块下载、SHA-256 校验、哈希不一致时拦截安装）。
 - `npm run verify:packaged`：启动打包后的 Electron 程序，检查 asar 内页面、题库、本地音频、精听数据与 preload 更新 API。
 - `npm run update:manifest`：校验 `app.js` 的 `APP_VERSION` 与 `package.json` 一致，生成含各安装包 SHA-256 的 `dist/update.json` 并同步 `app/update.json` / 根目录 `update.json`。
 
@@ -202,9 +202,18 @@ signing/                 Android 发布签名说明（密钥文件不入库）
 
 ## 版本记录
 
-更完整的发布说明见 [v2.2.1 发布说明](docs/release-v2.2.1.md)。
+更完整的发布说明见 [v2.2.2 发布说明](docs/release-v2.2.2.md)。
 
-### v2.2.1（当前）
+### v2.2.2（当前）
+
+- 应用内更新新增多连接分块下载：Windows 最多 8 条连接，Android 最多 6 条连接；实测多连接比单连接明显更快，并可根据当前网络自动选择 GitHub 或备用镜像。
+- 支持断点续传：下载中断、超时或重新打开应用后，已完成的分块会被复用；单连接下载保留 `.part` 文件，点击「重试」继续下载。
+- 下载无数据超时从 30 秒延长到 120 秒；下载失败会自动重试，并可在多个下载源之间回退；安装包仍强制校验清单中的 SHA-256。
+- 更新进度显示下载速度与并发连接数；更新确认框说明多源、断点续传。Android 使用 OkHttp 分块下载并保留分块，Windows 由 `desktop/update-downloader.js` 实现。
+- 包含 v2.2.1 全部修复：选词填空划词标注、Android WebDAV MKCOL、坚果云 409 与应用密码提示。
+- 版本升级到 2.2.2：Android `versionCode 8`、iOS `CURRENT_PROJECT_VERSION 8`、PWA 缓存 `cet6-pwa-v8`。
+
+### v2.2.1（历史版本）
 
 - 修复阅读选词填空无法划词标注：原文与词库选项补齐可标注块，练习页与整卷模拟都不再跳过原文选区绑定；跨越原文空位时按 `___26___` 原文偏移换算，划线、荧光笔和生词标记位置准确；词库选项改为按钮语义的 `div`，并保留点击填空与键盘操作，Android 15 模拟器长按选词与标注条实测通过。
 - 修复 Android 端点「立即同步」报错 `Expected one of [...] but was MKCOL`：`WebDavPlugin` 从 `HttpURLConnection` 改用 OkHttp 直接发送 `MKCOL`、`PUT`、`GET` 等 WebDAV 方法，Android 15 模拟器已实测创建目录、上传与回读成功。

@@ -17,15 +17,23 @@ if (!m || m[1] !== version) {
 }
 const notes = JSON.parse(fs.readFileSync(path.join(ROOT, 'update-notes.json'), 'utf8'));
 const publishedAt = new Date().toISOString().slice(0, 10);
+/* 备用下载源：境外网络会优先选 GitHub 直连；国内网络自动选最快的可用源。
+   所有安装包仍会用清单中的 SHA-256 校验，镜像只承担传输。 */
+const MIRROR_PREFIXES = [
+  'https://gh-proxy.com/',
+  'https://ghproxy.net/'
+];
 
 function asset(rel, name) {
   const file = path.join(ROOT, rel, name);
   if (!fs.existsSync(file)) throw new Error('缺少构建产物：' + file);
   const buf = fs.readFileSync(file);
   const sha256 = crypto.createHash('sha256').update(buf).digest('hex');
+  const url = `https://github.com/EliasHayes/CET-6/releases/download/${tag}/${name}`;
   return {
     name,
-    url: `https://github.com/EliasHayes/CET-6/releases/download/${tag}/${name}`,
+    url,
+    mirrors: MIRROR_PREFIXES.map((prefix) => prefix + url),
     sha256,
     size: buf.length
   };

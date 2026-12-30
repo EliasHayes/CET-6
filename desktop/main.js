@@ -9,6 +9,7 @@ const https = require('https');
 const http = require('http');
 const path = require('path');
 const { spawn } = require('child_process');
+const { downloadUpdate } = require('./update-downloader');
 
 const APP_ID = 'com.cet6.study';
 const APP_NAME = '六级学习';
@@ -55,7 +56,7 @@ function httpGetBuffer(url, redirects, onResponse) {
     const mod = /^https:/i.test(url) ? https : http;
     const req = mod.get(url, {
       headers: { 'User-Agent': 'CET6-Study-Updater', 'Accept': '*/*' },
-      timeout: 30000
+      timeout: 45000
     }, function (res) {
       const status = res.statusCode || 0;
       if (status >= 300 && status < 400 && res.headers.location) {
@@ -85,10 +86,18 @@ function httpGetBuffer(url, redirects, onResponse) {
 }
 
 function fetchUpdateManifest() {
-  return httpGetBuffer(UPDATE_MANIFEST_URL, 0).then(function (buf) {
-    try { return JSON.parse(buf.toString('utf8')); }
-    catch (e) { throw new Error('更新清单格式错误'); }
-  });
+  let lastError = null;
+  function attempt(n) {
+    return httpGetBuffer(UPDATE_MANIFEST_URL, 0).then(function (buf) {
+      try { return JSON.parse(buf.toString('utf8')); }
+      catch (e) { throw new Error('更新清单格式错误'); }
+    }).catch(function (err) {
+      lastError = err;
+      if (n >= 3) throw lastError;
+      return new Promise(function (resolve) { setTimeout(resolve, 700 * n); }).then(function () { return attempt(n + 1); });
+    });
+  }
+  return attempt(1);
 }
 
 function normalizeNotes(notes) {
@@ -113,7 +122,14 @@ async function checkForUpdate() {
   const asset = platformAsset(manifest);
   pendingUpdate = null;
   if (available && asset && asset.url) {
-    pendingUpdate = { version: latest, url: asset.url, sha256: String(asset.sha256 || '').toLowerCase(), name: String(asset.name || 'update.bin') };
+    pendingUpdate = {
+      version: latest,
+      url: asset.url,
+      mirrors: Array.isArray(asset.mirrors) ? asset.mirrors.map(String) : [],
+      sha256: String(asset.sha256 || '').toLowerCase(),
+      name: String(asset.name || 'update.bin'),
+      size: Number(asset.size || 0)
+    };
   }
   return {
     ok: true,
@@ -127,61 +143,6 @@ async function checkForUpdate() {
     size: pendingUpdate ? Number(asset.size || 0) : 0,
     dryRun: UPDATE_DRY_RUN
   };
-}
-
-function downloadFile(url, dest, onProgress) {
-  return new Promise(function (resolve, reject) {
-    let settled = false;
-    function fail(err) {
-      if (settled) return;
-      settled = true;
-      reject(err instanceof Error ? err : new Error(String(err)));
-    }
-    if (!allowedUpdateUrl(url)) return fail(new Error('更新地址不受信任'));
-    fs.mkdirSync(path.dirname(dest), { recursive: true });
-    const out = fs.createWriteStream(dest);
-    let received = 0, total = 0, lastEmit = 0;
-    function start(u, redirects) {
-      if (!allowedUpdateUrl(u)) { out.destroy(); return fail(new Error('更新地址不受信任')); }
-      if (redirects > 8) { out.destroy(); return fail(new Error('更新地址重定向过多')); }
-      const mod = /^https:/i.test(u) ? https : http;
-      const req = mod.get(u, {
-        headers: { 'User-Agent': 'CET6-Study-Updater', 'Accept': '*/*' },
-        timeout: 30000
-      }, function (res) {
-        const status = res.statusCode || 0;
-        if (status >= 300 && status < 400 && res.headers.location) {
-          res.resume();
-          return start(new URL(res.headers.location, u).toString(), redirects + 1);
-        }
-        if (status !== 200) {
-          res.resume();
-          out.destroy();
-          return fail(new Error('下载更新包失败：HTTP ' + status));
-        }
-        total = Number(res.headers['content-length'] || 0);
-        res.on('data', function (chunk) {
-          received += chunk.length;
-          const now = Date.now();
-          if (onProgress && (now - lastEmit > 120 || (total && received >= total))) {
-            lastEmit = now;
-            onProgress(received, total);
-          }
-        });
-        res.on('error', function (err) { out.destroy(); fail(err); });
-        res.pipe(out);
-      });
-      req.on('timeout', function () { req.destroy(new Error('下载更新包超时')); });
-      req.on('error', function (err) { out.destroy(); fail(err); });
-    }
-    out.on('error', fail);
-    out.on('finish', function () {
-      if (settled) return;
-      settled = true;
-      resolve({ bytes: received, total: total });
-    });
-    start(url, 0);
-  });
 }
 
 function sha256File(file) {
@@ -199,19 +160,43 @@ async function downloadAndInstallUpdate() {
   if (process.platform !== 'win32') throw new Error('当前平台暂不支持应用内自动更新，请前往 GitHub Releases 下载');
   const dir = path.join(app.getPath('temp'), 'cet6-update', pendingUpdate.version);
   const dest = path.join(dir, pendingUpdate.name.replace(/[\\/:*?"<>|]/g, '_'));
-  const result = await downloadFile(pendingUpdate.url, dest, function (received, total) {
-    if (mainWindow && !mainWindow.isDestroyed()) {
-      mainWindow.webContents.send('cet6-update:progress', {
-        received: received,
-        total: total,
-        percent: total ? Math.min(100, Math.round(received / total * 100)) : 0
-      });
-    }
-  });
+  let result = null;
+  if (pendingUpdate.sha256 && fs.existsSync(dest)) {
+    try {
+      if (await sha256File(dest) === pendingUpdate.sha256) {
+        result = { bytes: fs.statSync(dest).size, total: fs.statSync(dest).size, mode: 'cached' };
+      }
+    } catch (e) { /* ignore and download again */ }
+  }
+  if (!result) {
+    let lastSent = 0, lastBytes = 0, lastTime = Date.now(), lastSpeed = 0;
+    result = await downloadUpdate(pendingUpdate, dest, {
+      allowHttp: UPDATE_ALLOW_HTTP,
+      onProgress: function (received, total, info) {
+        if (!mainWindow || mainWindow.isDestroyed()) return;
+        const now = Date.now();
+        if (now - lastTime >= 300) {
+          lastSpeed = Math.max(0, (received - lastBytes) / Math.max(1, now - lastTime) * 1000);
+          lastBytes = received;
+          lastTime = now;
+        }
+        if (now - lastSent < 150 && !(total && received >= total)) return;
+        lastSent = now;
+        mainWindow.webContents.send('cet6-update:progress', {
+          received: received,
+          total: total,
+          percent: total ? Math.min(100, Math.round(received / total * 100)) : 0,
+          speed: Math.round(lastSpeed),
+          threads: info && info.threads ? info.threads : 1
+        });
+      }
+    });
+  }
   if (pendingUpdate.sha256) {
     const hash = await sha256File(dest);
     if (hash !== pendingUpdate.sha256) {
       try { fs.unlinkSync(dest); } catch (e) { /* ignore */ }
+      try { fs.rmSync(dest + '.parts', { recursive: true, force: true }); } catch (e) { /* ignore */ }
       throw new Error('更新包校验失败（SHA-256 不一致），已取消安装');
     }
   }

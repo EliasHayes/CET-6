@@ -1146,6 +1146,7 @@ body.enter-open { overflow: hidden; }
 .sync-pass-help ol { margin: 4px 0 0; padding-left: 20px; }
 .sync-pass-help li { margin: 2px 0; }
 .sync-pass-help .sync-pass-help-note { margin-top: 6px; color: var(--text-3); font-size: 12px; }
+.update-hint { margin: 10px 0 0; font-size: 12px; line-height: 1.6; color: var(--text-3); }
 .sync-help { margin: 12px 0 0; font-size: 12px; line-height: 1.6; color: var(--text-3); }
 .sync-status {
   margin: 10px 0 0;
