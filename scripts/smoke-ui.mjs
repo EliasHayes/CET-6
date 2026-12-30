@@ -666,6 +666,8 @@ try {
     await page.addInitScript(() => {
       window.__updateMode = 'available';
       window.__updateResolve = null;
+      window.__updateInstallResolve = null;
+      window.__updateOpts = null;
       window.__updateProgress = null;
       window.CET6_UPDATE = {
         check: () => {
@@ -680,7 +682,8 @@ try {
             notes: ['更新说明第一条', '更新说明第二条'], size: 10485760
           });
         },
-        downloadAndInstall: () => new Promise((resolve) => { window.__updateResolve = resolve; }),
+        downloadAndInstall: (opts) => { window.__updateOpts = opts; return new Promise((resolve) => { window.__updateResolve = resolve; }); },
+        installReady: () => new Promise((resolve) => { window.__updateInstallResolve = resolve; }),
         onProgress: (cb) => { window.__updateProgress = cb; return () => {}; }
       };
     });
@@ -707,17 +710,39 @@ try {
     await page.evaluate(() => { window.__updateMode = 'available'; });
     await page.locator('#updateBtn').click();
     await page.waitForSelector('#updateMask.show');
+    ok((await page.locator('#updateGo').innerText()) === '后台下载更新', '更新确认框提供后台下载按钮');
     await page.locator('#updateGo').click();
-    await page.waitForTimeout(120);
+    await page.waitForTimeout(150);
+    ok(await page.evaluate(() => window.__updateOpts && window.__updateOpts.deferInstall === true), '更新下载使用延后安装模式');
+    ok(!(await page.locator('#updateMask').evaluate((el) => el.classList.contains('show'))), '开始下载后自动关闭弹窗，不阻塞使用');
+    ok((await page.locator('#updateBtn').innerText()).includes('下载中'), '侧边栏显示后台下载状态');
     await page.evaluate(() => { window.__updateProgress({ received: 5242880, total: 10485760, percent: 50, threads: 8, speed: 225280 }); });
+    ok((await page.locator('#updateBtn').innerText()).includes('50%'), '关闭弹窗后更新入口继续显示下载百分比');
+    await page.locator('#updateBtn').click();
+    await page.waitForSelector('#updateMask.show');
+    ok(await page.locator('#updateGo').isDisabled(), '后台下载中重新打开弹窗仍显示下载状态');
     ok((await page.locator('#updateProgressText').innerText()).includes('50%'), '下载进度文本随事件更新到 50%');
     ok((await page.locator('#updateProgressBar').evaluate((el) => el.style.width)) === '50%', '下载进度条宽度更新到 50%');
     ok((await page.locator('#updateProgressText').innerText()).includes('8 连接')
       && (await page.locator('#updateProgressText').innerText()).includes('220 KB/s'), '下载进度显示并发连接数与速度');
-    await page.evaluate(() => { window.__updateResolve({ ok: true, installing: true }); });
+    ok((await page.locator('#updateCancel').innerText()) === '后台下载', '下载中关闭按钮文案为后台下载');
+    await page.locator('#updateCancel').click();
+    await page.waitForTimeout(100);
+    ok(!(await page.locator('#updateMask').evaluate((el) => el.classList.contains('show'))), '下载中可关闭弹窗继续做题');
+    await page.evaluate(() => { window.__updateResolve({ ok: true, downloaded: true, installReady: true }); });
     await page.waitForTimeout(200);
-    ok((await page.locator('#updateProgressText').innerText()).includes('安装程序') && (await page.locator('#updateProgressText').innerText()).includes('重启'), '下载完成后提示正在启动安装程序并重启');
-    ok(!(await page.locator('#updateGo').isVisible()), '安装阶段隐藏「下载并安装」按钮');
+    ok((await page.locator('#updateBtn').innerText()).includes('安装更新'), '下载完成但未自动安装，入口提示安装更新');
+    ok((await page.locator('#toast').innerText()).includes('已下载完成'), '后台下载完成提示不打断当前操作');
+    await page.locator('#updateBtn').click();
+    await page.waitForSelector('#updateMask.show');
+    ok((await page.locator('#updateGo').innerText()) === '安装并重启', '下载完成后再由用户点击安装并重启');
+    ok((await page.locator('#updateProgressText').innerText()).includes('下载完成'), '更新确认框显示更新已下载完成');
+    await page.locator('#updateGo').click();
+    await page.waitForTimeout(150);
+    ok((await page.locator('#updateProgressText').innerText()).includes('安装程序'), '点击安装后提示正在启动安装程序');
+    await page.evaluate(() => { window.__updateInstallResolve({ ok: true, installing: true }); });
+    await page.waitForTimeout(200);
+    ok((await page.locator('#updateProgressText').innerText()).includes('自动重启'), '安装程序启动后提示完成后自动重启');
     await ctx.close();
   }
   {
@@ -964,13 +989,15 @@ try {
     };
     const t1 = await launchUpdateTest('/update.json');
     try {
-      ok(await t1.w.evaluate(() => !!(window.CET6_UPDATE && window.CET6_UPDATE.check && window.CET6_UPDATE.downloadAndInstall)), 'Electron preload 暴露受控更新 API，页面拿不到 Node');
+      ok(await t1.w.evaluate(() => !!(window.CET6_UPDATE && window.CET6_UPDATE.check && window.CET6_UPDATE.downloadAndInstall && window.CET6_UPDATE.installReady)), 'Electron preload 暴露受控更新与暂存安装 API，页面拿不到 Node');
       const checked = await t1.w.evaluate(() => window.CET6_UPDATE.check());
       ok(checked && checked.ok && checked.available && checked.latest === '9.9.9' && checked.current === pkgVersion, 'Electron 主进程读取更新清单并判断有新版本');
       ok(Array.isArray(checked.notes) && checked.notes[0] === '测试更新说明', 'Electron 更新清单返回更新说明');
       await t1.w.evaluate(() => { window.__updEvents = []; window.CET6_UPDATE.onProgress((p) => window.__updEvents.push(p)); });
-      const installed = await t1.w.evaluate(() => window.CET6_UPDATE.downloadAndInstall());
+      const installed = await t1.w.evaluate(() => window.CET6_UPDATE.downloadAndInstall({ deferInstall: true }));
       ok(installed && installed.ok && installed.dryRun && installed.bytes === updateBuf.length, 'Electron 下载更新包并完成 SHA-256 校验（dry-run 不启动安装器）');
+      const readyInstall = await t1.w.evaluate(() => window.CET6_UPDATE.installReady());
+      ok(readyInstall && readyInstall.ok && readyInstall.dryRun, 'Electron 已下载更新包可延后调用暂存安装 API（dry-run）');
       const evs = await t1.w.evaluate(() => window.__updEvents);
       ok(evs.length > 0 && evs[evs.length - 1].percent === 100, 'Electron 下载过程上报了进度事件');
       ok(evs.some((e) => e.threads > 1), 'Electron 多连接分块下载会上报并发连接数');

@@ -155,7 +155,33 @@ function sha256File(file) {
   });
 }
 
-async function downloadAndInstallUpdate() {
+function launchInstaller(dest) {
+  /* /S 静默安装；--updated 允许覆盖运行中的应用；--force-run 安装完成后自动重新打开。 */
+  const child = spawn(dest, ['/S', '--updated', '--force-run'], { detached: true, stdio: 'ignore', windowsHide: false });
+  child.on('error', function () { /* 交给下方超时退出后的用户手动重开 */ });
+  child.unref();
+  pendingUpdate = null;
+  setTimeout(function () { app.quit(); }, 900);
+  return { ok: true, installing: true };
+}
+
+async function installDownloadedUpdate() {
+  if (!pendingUpdate || !pendingUpdate.installerPath) throw new Error('更新包尚未下载完成');
+  const dest = pendingUpdate.installerPath;
+  if (!fs.existsSync(dest)) throw new Error('更新包不存在，请重新检查更新');
+  if (pendingUpdate.sha256) {
+    const hash = await sha256File(dest);
+    if (hash !== pendingUpdate.sha256) {
+      try { fs.unlinkSync(dest); } catch (e) { /* ignore */ }
+      throw new Error('更新包校验失败（SHA-256 不一致），已取消安装');
+    }
+  }
+  if (UPDATE_DRY_RUN) return { ok: true, dryRun: true };
+  return launchInstaller(dest);
+}
+
+async function downloadAndInstallUpdate(options) {
+  options = options || {};
   if (!pendingUpdate) throw new Error('请先检查更新');
   if (process.platform !== 'win32') throw new Error('当前平台暂不支持应用内自动更新，请前往 GitHub Releases 下载');
   const dir = path.join(app.getPath('temp'), 'cet6-update', pendingUpdate.version);
@@ -203,14 +229,10 @@ async function downloadAndInstallUpdate() {
   if (mainWindow && !mainWindow.isDestroyed()) {
     mainWindow.webContents.send('cet6-update:progress', { received: result.bytes, total: result.total || result.bytes, percent: 100, verifying: true });
   }
+  pendingUpdate.installerPath = dest;
   if (UPDATE_DRY_RUN) return { ok: true, dryRun: true, bytes: result.bytes, path: dest };
-  /* /S 静默安装；--updated 允许覆盖运行中的应用；--force-run 安装完成后自动重新打开。 */
-  const child = spawn(dest, ['/S', '--updated', '--force-run'], { detached: true, stdio: 'ignore', windowsHide: false });
-  child.on('error', function () { /* 交给下方超时退出后的用户手动重开 */ });
-  child.unref();
-  pendingUpdate = null;
-  setTimeout(function () { app.quit(); }, 900);
-  return { ok: true, installing: true };
+  if (options.deferInstall) return { ok: true, downloaded: true, installReady: true, version: pendingUpdate.version };
+  return launchInstaller(dest);
 }
 
 /* ------------------------- 坚果云 / WebDAV 同步 ------------------------- */
@@ -338,8 +360,12 @@ if (!gotLock) {
       try { return await checkForUpdate(); }
       catch (e) { return { ok: false, error: (e && e.message) || String(e) }; }
     });
-    ipcMain.handle('cet6-update:install', async () => {
-      try { return await downloadAndInstallUpdate(); }
+    ipcMain.handle('cet6-update:install', async (_event, opts) => {
+      try { return await downloadAndInstallUpdate(opts || {}); }
+      catch (e) { return { ok: false, error: (e && e.message) || String(e) }; }
+    });
+    ipcMain.handle('cet6-update:install-ready', async () => {
+      try { return await installDownloadedUpdate(); }
       catch (e) { return { ok: false, error: (e && e.message) || String(e) }; }
     });
     ipcMain.handle('cet6-sync:request', async (_event, opts) => webdavRequest(opts || {}));

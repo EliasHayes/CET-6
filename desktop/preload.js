@@ -5,7 +5,8 @@ const { contextBridge, ipcRenderer } = require('electron');
 
 contextBridge.exposeInMainWorld('CET6_UPDATE', {
   check: () => ipcRenderer.invoke('cet6-update:check'),
-  downloadAndInstall: () => ipcRenderer.invoke('cet6-update:install'),
+  downloadAndInstall: (opts) => ipcRenderer.invoke('cet6-update:install', opts || {}),
+  installReady: () => ipcRenderer.invoke('cet6-update:install-ready'),
   onProgress: (cb) => {
     if (typeof cb !== 'function') return function () {};
     const listener = (_event, data) => {

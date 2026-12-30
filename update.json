@@ -1,7 +1,9 @@
 {
-  "version": "2.2.2",
+  "version": "2.2.3",
   "publishedAt": "2026-12-30",
   "notes": [
+    "应用内更新改为后台下载：开始后自动收起弹窗，可继续做题，侧边栏与手机「更多」显示下载进度",
+    "下载完成并通过校验后不会自动退出，改为由你点击「安装并重启」；也可稍后再安装",
     "应用内更新支持多连接分块下载（Windows 8 连接、Android 6 连接）与断点续传，网络中断后可继续",
     "自动测速 GitHub 与备用镜像并选择最快下载源；下载失败自动重试，无数据超时延长到 120 秒",
     "更新进度显示下载速度与连接数；包含选词填空划词、Android 云同步与坚果云 409 修复",
@@ -14,34 +16,34 @@
   ],
   "assets": {
     "windows-x64": {
-      "name": "CET6-Study-2.2.2-windows-x64-setup.exe",
-      "url": "https://github.com/EliasHayes/CET-6/releases/download/v2.2.2/CET6-Study-2.2.2-windows-x64-setup.exe",
+      "name": "CET6-Study-2.2.3-windows-x64-setup.exe",
+      "url": "https://github.com/EliasHayes/CET-6/releases/download/v2.2.3/CET6-Study-2.2.3-windows-x64-setup.exe",
       "mirrors": [
-        "https://gh-proxy.com/https://github.com/EliasHayes/CET-6/releases/download/v2.2.2/CET6-Study-2.2.2-windows-x64-setup.exe",
-        "https://ghproxy.net/https://github.com/EliasHayes/CET-6/releases/download/v2.2.2/CET6-Study-2.2.2-windows-x64-setup.exe"
+        "https://gh-proxy.com/https://github.com/EliasHayes/CET-6/releases/download/v2.2.3/CET6-Study-2.2.3-windows-x64-setup.exe",
+        "https://ghproxy.net/https://github.com/EliasHayes/CET-6/releases/download/v2.2.3/CET6-Study-2.2.3-windows-x64-setup.exe"
       ],
-      "sha256": "2b8b066fff2236b52ed23ebc1ebe255fa10b59aa56f4c5638d5e6c7b3499e48b",
-      "size": 240491883
+      "sha256": "963410f1e3c60b0a3761519d5ff127e5629f0eb2bb7dfc0981617b11c13c46f2",
+      "size": 240481460
     },
     "android": {
-      "name": "CET6-Study-2.2.2-android.apk",
-      "url": "https://github.com/EliasHayes/CET-6/releases/download/v2.2.2/CET6-Study-2.2.2-android.apk",
+      "name": "CET6-Study-2.2.3-android.apk",
+      "url": "https://github.com/EliasHayes/CET-6/releases/download/v2.2.3/CET6-Study-2.2.3-android.apk",
       "mirrors": [
-        "https://gh-proxy.com/https://github.com/EliasHayes/CET-6/releases/download/v2.2.2/CET6-Study-2.2.2-android.apk",
-        "https://ghproxy.net/https://github.com/EliasHayes/CET-6/releases/download/v2.2.2/CET6-Study-2.2.2-android.apk"
+        "https://gh-proxy.com/https://github.com/EliasHayes/CET-6/releases/download/v2.2.3/CET6-Study-2.2.3-android.apk",
+        "https://ghproxy.net/https://github.com/EliasHayes/CET-6/releases/download/v2.2.3/CET6-Study-2.2.3-android.apk"
       ],
-      "sha256": "5c1d1ca0cc093fe9ff33a7e7d0a72f69c316f4f1dde8716bd0f3659e8aec68b9",
-      "size": 148984819
+      "sha256": "4c13957185e401ae1fe38cd2ec40c018d32f0053f59abfcbb3e2920e26e09ffa",
+      "size": 148986535
     },
     "pwa": {
       "name": "CET6-Web-PWA.zip",
-      "url": "https://github.com/EliasHayes/CET-6/releases/download/v2.2.2/CET6-Web-PWA.zip",
+      "url": "https://github.com/EliasHayes/CET-6/releases/download/v2.2.3/CET6-Web-PWA.zip",
       "mirrors": [
-        "https://gh-proxy.com/https://github.com/EliasHayes/CET-6/releases/download/v2.2.2/CET6-Web-PWA.zip",
-        "https://ghproxy.net/https://github.com/EliasHayes/CET-6/releases/download/v2.2.2/CET6-Web-PWA.zip"
+        "https://gh-proxy.com/https://github.com/EliasHayes/CET-6/releases/download/v2.2.3/CET6-Web-PWA.zip",
+        "https://ghproxy.net/https://github.com/EliasHayes/CET-6/releases/download/v2.2.3/CET6-Web-PWA.zip"
       ],
-      "sha256": "e7a4efe507e61d9e5dcf102b01a070ca7901e33bfaa7b93385b52b3e314a5d63",
-      "size": 120853310
+      "sha256": "012fb031131ab34298691b580578c9b00c092b2299d48d91ab8c44cc534c0251",
+      "size": 120854684
     }
   }
 }

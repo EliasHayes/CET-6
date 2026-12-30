@@ -30,7 +30,7 @@ try {
   ok(await app.evaluate(({ app }) => app.isPackaged), '以 packaged 模式运行');
   ok(await win.title() && (await win.locator('#nav .nav-item').count()) === 9, '页面标题与 9 个模块入口完整');
   ok((await win.url()).includes('app.asar'), '从 app.asar 加载网页资源');
-  ok(await win.evaluate(() => !!(window.CET6_UPDATE && typeof window.CET6_UPDATE.check === 'function' && typeof window.CET6_UPDATE.downloadAndInstall === 'function')), '打包版通过 preload 暴露应用内更新 API');
+  ok(await win.evaluate(() => !!(window.CET6_UPDATE && typeof window.CET6_UPDATE.check === 'function' && typeof window.CET6_UPDATE.downloadAndInstall === 'function' && typeof window.CET6_UPDATE.installReady === 'function')), '打包版通过 preload 暴露应用内更新与后台暂存安装 API');
   ok(await win.evaluate(() => !!(window.CET6_SYNC && typeof window.CET6_SYNC.request === 'function')), '打包版通过 preload 暴露 WebDAV 云同步 API');
   const duration = await win.evaluate(() => new Promise((resolve, reject) => {
     const audio = new Audio('audio/2024-06-1.mp3');

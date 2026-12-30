@@ -82,6 +82,7 @@ public class AppUpdaterPlugin extends Plugin {
     private volatile String pendingSha256 = null;
     private volatile String pendingName = null;
     private volatile long pendingSize = 0;
+    private volatile File downloadedApkFile = null;
 
     private String currentVersion() {
         try {
@@ -599,6 +600,7 @@ public class AppUpdaterPlugin extends Plugin {
         final List<String> urls = pendingUrls;
         final String sha = pendingSha256;
         final long expectedSize = pendingSize;
+        final boolean deferInstall = Boolean.TRUE.equals(call.getBoolean("deferInstall", false));
         if (urls == null || urls.isEmpty()) {
             call.reject("请先检查更新");
             return;
@@ -616,6 +618,15 @@ public class AppUpdaterPlugin extends Plugin {
                     if (outFile.exists() && sha != null && !sha.isEmpty()) {
                         try {
                             if (sha.equalsIgnoreCase(sha256(outFile))) {
+                                downloadedApkFile = outFile;
+                                if (deferInstall) {
+                                    JSObject ready = new JSObject();
+                                    ready.put("ok", true);
+                                    ready.put("downloaded", true);
+                                    ready.put("installReady", true);
+                                    call.resolve(ready);
+                                    return;
+                                }
                                 installApk(call, outFile);
                                 return;
                             }
@@ -681,12 +692,45 @@ public class AppUpdaterPlugin extends Plugin {
                         }
                     }
                     emitProgress(outFile.length(), outFile.length(), DOWNLOAD_THREADS, true);
+                    downloadedApkFile = outFile;
+                    if (deferInstall) {
+                        JSObject ready = new JSObject();
+                        ready.put("ok", true);
+                        ready.put("downloaded", true);
+                        ready.put("installReady", true);
+                        call.resolve(ready);
+                        return;
+                    }
                     installApk(call, outFile);
                 } catch (Exception e) {
                     call.reject("下载更新包失败: " + message(e), e);
                 }
             }
         });
+    }
+
+    @PluginMethod
+    public void installDownloaded(final PluginCall call) {
+        File apk = downloadedApkFile;
+        if (apk == null || !apk.exists()) {
+            File dir = new File(getContext().getCacheDir(), "updates");
+            File[] files = dir.listFiles();
+            if (files != null) {
+                long newest = -1;
+                for (File f : files) {
+                    String name = f.getName();
+                    if (name.startsWith("cet6-update-") && name.endsWith(".apk") && f.isFile() && f.lastModified() > newest) {
+                        newest = f.lastModified();
+                        apk = f;
+                    }
+                }
+            }
+        }
+        if (apk == null || !apk.exists()) {
+            call.reject("更新包尚未下载完成");
+            return;
+        }
+        installApk(call, apk);
     }
 
     private void installApk(final PluginCall call, final File apkFile) {

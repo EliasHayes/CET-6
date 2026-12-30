@@ -3,7 +3,7 @@
    注意：每次升级发布网页版时请更新 VERSION。 */
 'use strict';
 
-var VERSION = 'cet6-pwa-v8';
+var VERSION = 'cet6-pwa-v9';
 var PRECACHE = [
   './',
   './index.html',

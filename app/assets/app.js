@@ -377,7 +377,7 @@
         if (e.preventDefault) e.preventDefault();
         closeEnterDialog(false);
       }
-      if (e.key === 'Escape' && !updateBusy) {
+      if (e.key === 'Escape' && updatePhase !== 'installing') {
         var um = document.getElementById('updateMask');
         if (um && um.classList.contains('show')) {
           if (e.preventDefault) e.preventDefault();
@@ -395,9 +395,14 @@
   }
 
   /* ================= 应用内更新 ================= */
-  var APP_VERSION = '2.2.2';
+  var APP_VERSION = '2.2.3';
   var currentUpdateInfo = null;
   var updateBusy = false;
+  var updateReady = false;
+  var updateChecking = false;
+  var updatePhase = 'idle';
+  var updateLastMessage = '';
+  var updateLastProgress = { percent: 0, received: 0, total: 0, speed: 0, threads: 0 };
   var updateListenerBound = false;
 
   function cmpVersion(a, b) {
@@ -437,7 +442,7 @@
   }
 
   function hideUpdateDialog() {
-    if (updateBusy) return;
+    if (updateBusy && updatePhase === 'installing') return;
     var mask = document.getElementById('updateMask');
     if (!mask) return;
     mask.classList.remove('show');
@@ -445,11 +450,26 @@
     if (document.body) document.body.classList.remove('enter-open');
   }
 
-  function showUpdateDialog(info) {
+  function updateProgressText(p) {
+    var percent = Number(p.percent) || 0;
+    var detail = (p.total ? ('（' + fmtMB(p.received) + ' / ' + fmtMB(p.total) + ' MB）') : '');
+    var extra = '';
+    if (p.threads && Number(p.threads) > 1) extra += ' · ' + p.threads + ' 连接';
+    if (p.speed) extra += ' · ' + fmtSpeed(p.speed);
+    return '正在下载更新包… ' + percent + '%' + detail + extra;
+  }
+
+  function refreshUpdateEntry() {
+    if (updateBusy) setUpdateEntryText(updatePhase === 'installing' ? '正在安装更新…' : ('⬇ 下载中 ' + (updateLastProgress.percent || 0) + '%'));
+    else if (updateReady) setUpdateEntryText('⬆ 安装更新');
+    else setUpdateEntryText('⟳ 检查更新');
+  }
+
+  function renderUpdateDialog() {
+    var info = currentUpdateInfo;
+    if (!info) return;
     var mask = document.getElementById('updateMask');
     if (!mask) { toast('发现新版本 v' + info.latest + '，请前往 Releases 下载'); return; }
-    currentUpdateInfo = info;
-    updateBusy = false;
     var title = document.getElementById('updateTitle');
     var desc = document.getElementById('updateDesc');
     var notes = document.getElementById('updateNotes');
@@ -457,42 +477,88 @@
     var cancel = document.getElementById('updateCancel');
     var go = document.getElementById('updateGo');
     var icon = document.getElementById('updateIcon');
-    if (title) title.textContent = (info.web ? '发现新版本 v' : '发现新版本 v') + info.latest;
+    if (title) title.textContent = '发现新版本 v' + info.latest;
     if (desc) desc.textContent = '当前版本 v' + (info.current || APP_VERSION) + ' → 最新版本 v' + info.latest + (info.size ? ' · 更新包 ' + fmtMB(info.size) + ' MB' : '');
     if (notes) {
       var list = Array.isArray(info.notes) ? info.notes : (info.notes ? String(info.notes).split(/\r?\n/).filter(function (s) { return s.trim(); }) : []);
       notes.innerHTML = list.slice(0, 8).map(function (x) { return '<li>' + esc(x) + '</li>'; }).join('');
     }
-    if (icon) icon.textContent = '⬆';
-    if (progress) { progress.classList.remove('show', 'error'); }
+    if (icon) icon.textContent = (updatePhase === 'ready' && updateReady && !updateLastMessage) ? '✓' : '⬆';
+    if (progress) progress.classList.remove('error');
     var bar = document.getElementById('updateProgressBar');
     if (bar) bar.style.width = '0%';
-    if (cancel) { cancel.disabled = false; cancel.style.display = ''; cancel.textContent = info.web ? '稍后' : '稍后'; }
-    if (go) { go.disabled = false; go.style.display = ''; go.textContent = info.web ? '立即更新' : '下载并安装'; }
+    if (updatePhase === 'installing') {
+      if (cancel) { cancel.disabled = true; cancel.style.display = ''; cancel.textContent = '请稍候'; }
+      if (go) { go.disabled = true; go.style.display = 'none'; }
+      setUpdateProgress(100, updateLastMessage || '正在启动安装程序…');
+    } else if (updateBusy && updatePhase === 'downloading') {
+      if (cancel) { cancel.disabled = false; cancel.style.display = ''; cancel.textContent = '后台下载'; }
+      if (go) { go.disabled = true; go.style.display = ''; go.textContent = '下载中…'; }
+      if (updateLastProgress.received) setUpdateProgress(updateLastProgress.percent, updateProgressText(updateLastProgress));
+      else setUpdateProgress(0, '准备下载更新包…');
+    } else if (updateReady) {
+      if (cancel) { cancel.disabled = false; cancel.style.display = ''; cancel.textContent = '稍后'; }
+      if (go) { go.disabled = false; go.style.display = ''; go.textContent = '安装并重启'; }
+      setUpdateProgress(100, updateLastMessage || '下载完成并通过校验，点击「安装并重启」完成更新');
+    } else if (updatePhase === 'dryrun') {
+      if (cancel) { cancel.disabled = false; cancel.textContent = '关闭'; }
+      if (go) go.style.display = 'none';
+      setUpdateProgress(100, updateLastMessage || '已完成下载与 SHA-256 校验（测试模式，未启动安装程序）');
+    } else if (updatePhase === 'installed') {
+      if (cancel) { cancel.disabled = true; cancel.textContent = '请稍候'; }
+      if (go) go.style.display = 'none';
+      setUpdateProgress(100, '下载完成，正在启动安装程序…');
+    } else if (updatePhase === 'error') {
+      if (cancel) { cancel.disabled = false; cancel.textContent = '关闭'; }
+      if (go) { go.disabled = false; go.style.display = ''; go.textContent = '重试'; }
+      setUpdateProgress(0, updateLastMessage || '更新失败，请稍后重试', true);
+    } else {
+      if (progress) progress.classList.remove('show');
+      if (cancel) { cancel.disabled = false; cancel.style.display = ''; cancel.textContent = '稍后'; }
+      if (go) { go.disabled = false; go.style.display = ''; go.textContent = info.web ? '立即更新' : '后台下载更新'; }
+    }
     mask.classList.add('show');
     mask.setAttribute('aria-hidden', 'false');
     if (document.body) document.body.classList.add('enter-open');
     if (go && go.focus) setTimeout(function () { if (mask.classList.contains('show') && !updateBusy) { try { go.focus({ preventScroll: true }); } catch (e) { /* ignore */ } } }, 20);
   }
 
-  function markUpdateError(message) {
+  function showUpdateDialog(info) {
+    currentUpdateInfo = info;
     updateBusy = false;
-    setUpdateProgress(0, message || '更新失败，请稍后重试', true);
-    var cancel = document.getElementById('updateCancel');
-    var go = document.getElementById('updateGo');
-    if (cancel) { cancel.disabled = false; cancel.textContent = '关闭'; }
-    if (go) { go.disabled = false; go.style.display = ''; go.textContent = '重试'; }
+    updateReady = false;
+    updateChecking = false;
+    updatePhase = 'available';
+    updateLastMessage = '';
+    updateLastProgress = { percent: 0, received: 0, total: 0, speed: 0, threads: 0 };
+    renderUpdateDialog();
+  }
+
+  function markUpdateError(message, openDialog) {
+    updateBusy = false;
+    updateReady = false;
+    updatePhase = 'error';
+    updateLastMessage = message || '更新失败，请稍后重试';
+    setUpdateEntryText('⟳ 检查更新');
+    var mask = document.getElementById('updateMask');
+    if (openDialog === true || (mask && mask.classList.contains('show'))) renderUpdateDialog();
   }
 
   function updateProgressFromNative(p) {
     if (!p) return;
-    if (p.verifying) { setUpdateProgress(100, '下载完成，正在校验安装包…'); return; }
+    if (p.verifying) {
+      updateLastProgress.percent = 100;
+      if (document.getElementById('updateMask') && document.getElementById('updateMask').classList.contains('show')) {
+        setUpdateProgress(100, '下载完成，正在校验安装包…');
+      }
+      return;
+    }
     var percent = Number(p.percent) || 0;
-    var detail = (p.total ? ('（' + fmtMB(p.received) + ' / ' + fmtMB(p.total) + ' MB）') : '');
-    var extra = '';
-    if (p.threads && Number(p.threads) > 1) extra += ' · ' + p.threads + ' 连接';
-    if (p.speed) extra += ' · ' + fmtSpeed(p.speed);
-    setUpdateProgress(percent, '正在下载更新包… ' + percent + '%' + detail + extra);
+    updateLastProgress = { percent: percent, received: p.received || 0, total: p.total || 0, speed: p.speed || 0, threads: p.threads || 1 };
+    if (!updateBusy) return;
+    setUpdateEntryText('⬇ 下载中 ' + percent + '%');
+    var mask = document.getElementById('updateMask');
+    if (mask && mask.classList.contains('show')) setUpdateProgress(percent, updateProgressText(updateLastProgress));
   }
 
   function applyWebUpdate() {
@@ -509,48 +575,164 @@
   }
 
   function confirmUpdateDownload() {
-    if (updateBusy || !currentUpdateInfo) return;
+    if (!currentUpdateInfo) return;
+    if (updateReady) { installUpdateNow(); return; }
+    if (updateBusy) return;
     var info = currentUpdateInfo;
+    if (info.web) {
+      updateBusy = true;
+      updatePhase = 'downloading';
+      setUpdateProgress(0, '正在应用更新…');
+      applyWebUpdate();
+      return;
+    }
     updateBusy = true;
+    updateReady = false;
+    updatePhase = 'downloading';
+    updateLastMessage = '';
+    updateLastProgress = { percent: 0, received: 0, total: 0, speed: 0, threads: 0 };
     var cancel = document.getElementById('updateCancel');
     var go = document.getElementById('updateGo');
-    if (cancel) cancel.disabled = true;
-    if (go) go.disabled = true;
-    setUpdateProgress(0, info.web ? '正在应用更新…' : '准备下载更新包…');
-    if (info.web) { applyWebUpdate(); return; }
+    if (cancel) { cancel.disabled = false; cancel.style.display = ''; cancel.textContent = '后台下载'; }
+    if (go) { go.disabled = true; go.style.display = ''; go.textContent = '下载中…'; }
+    setUpdateProgress(0, '准备下载更新包…');
+    setUpdateEntryText('⬇ 下载中 0%');
+    hideUpdateDialog();
+    toast('更新将在后台下载，可继续使用');
     var done = function (res) {
-      if (!res || !res.ok) { markUpdateError(res && res.error); return; }
+      if (!res || !res.ok) {
+        markUpdateError(res && res.error, false);
+        toast('更新下载失败：' + ((res && res.error) || '未知错误') + '，重试可继续');
+        return;
+      }
       if (res.dryRun) {
         updateBusy = false;
-        setUpdateProgress(100, '已完成下载与 SHA-256 校验（测试模式，未启动安装程序）');
-        if (go) go.style.display = 'none';
-        if (cancel) { cancel.disabled = false; cancel.textContent = '关闭'; }
+        updateReady = false;
+        updatePhase = 'dryrun';
+        updateLastMessage = '已完成下载与 SHA-256 校验（测试模式，未启动安装程序）';
+        refreshUpdateEntry();
+        var mask0 = document.getElementById('updateMask');
+        if (mask0 && mask0.classList.contains('show')) renderUpdateDialog();
         return;
       }
       if (res.needsPermission) {
-        markUpdateError('需要允许「六级学习」安装未知应用：请在系统设置中打开该权限，返回后再次点击「检查更新」。');
-        if (go) go.style.display = 'none';
+        updateBusy = false;
+        updateReady = true;
+        updatePhase = 'ready';
+        updateLastMessage = '需要允许「六级学习」安装未知应用：请在系统设置中打开该权限，返回后再次点击「安装并重启」。';
+        refreshUpdateEntry();
+        var mask1 = document.getElementById('updateMask');
+        if (mask1 && mask1.classList.contains('show')) renderUpdateDialog();
         return;
       }
-      setUpdateProgress(100, '下载完成，正在' + (androidUpdater() ? '打开系统安装界面，请点击「安装」' : '启动安装程序，应用将自动重启') + '…');
-      if (go) go.style.display = 'none';
-      if (cancel) { cancel.disabled = true; cancel.textContent = '请稍候'; }
+      if (res.installReady || res.downloaded) {
+        updateBusy = false;
+        updateReady = true;
+        updatePhase = 'ready';
+        updateLastMessage = '';
+        updateLastProgress.percent = 100;
+        refreshUpdateEntry();
+        var mask2 = document.getElementById('updateMask');
+        if (mask2 && mask2.classList.contains('show')) renderUpdateDialog();
+        else {
+          toast('更新 v' + (info.latest || '') + ' 已下载完成，点击「安装更新」安装');
+        }
+        return;
+      }
+      if (res.installing) {
+        updateBusy = false;
+        updateReady = false;
+        updatePhase = 'installed';
+        refreshUpdateEntry();
+        var mask3 = document.getElementById('updateMask');
+        if (mask3 && mask3.classList.contains('show')) renderUpdateDialog();
+        return;
+      }
       updateBusy = false;
+      updatePhase = 'error';
+      updateLastMessage = '更新流程返回了未知状态';
+      refreshUpdateEntry();
     };
-    var fail = function (err) { markUpdateError(err && err.message ? err.message : String(err || '更新失败')); };
+    var fail = function (err) {
+      var msg = err && err.message ? err.message : String(err || '更新失败');
+      markUpdateError(msg, false);
+      toast('更新下载失败：' + msg + '，重试可继续');
+    };
     if (window.CET6_UPDATE && typeof window.CET6_UPDATE.downloadAndInstall === 'function') {
-      window.CET6_UPDATE.downloadAndInstall().then(done, fail);
+      window.CET6_UPDATE.downloadAndInstall({ deferInstall: true }).then(done, fail);
       return;
     }
     var nativeUpdater = androidUpdater();
     if (nativeUpdater) {
-      nativeUpdater.downloadAndInstall().then(done, fail);
+      nativeUpdater.downloadAndInstall({ deferInstall: true }).then(done, fail);
       return;
     }
     fail(new Error('当前环境不支持自动更新'));
   }
 
+  function installUpdateNow() {
+    if (updateBusy || !updateReady || !currentUpdateInfo) return;
+    updateBusy = true;
+    updatePhase = 'installing';
+    updateLastMessage = '';
+    refreshUpdateEntry();
+    var mask = document.getElementById('updateMask');
+    if (mask && mask.classList.contains('show')) renderUpdateDialog();
+    var done = function (res) {
+      if (!res || !res.ok) {
+        updateBusy = false;
+        updatePhase = 'ready';
+        updateReady = true;
+        if (res && res.needsPermission) {
+          updateLastMessage = '需要允许「六级学习」安装未知应用：请在系统设置中打开该权限，返回后再次点击「安装并重启」。';
+        } else {
+          updateLastMessage = (res && res.error) || '启动安装程序失败，请重试';
+        }
+        refreshUpdateEntry();
+        var m1 = document.getElementById('updateMask');
+        if (m1 && m1.classList.contains('show')) renderUpdateDialog();
+        return;
+      }
+      if (res.dryRun) {
+        updateBusy = false;
+        updateReady = false;
+        updatePhase = 'dryrun';
+        updateLastMessage = '已完成下载与 SHA-256 校验（测试模式，未启动安装程序）';
+        refreshUpdateEntry();
+        return;
+      }
+      updateBusy = false;
+      updateReady = true;
+      updatePhase = 'ready';
+      updateLastMessage = '已启动安装程序，完成后会自动重启；如未弹出，可再次点击「安装并重启」。';
+      refreshUpdateEntry();
+      var m2 = document.getElementById('updateMask');
+      if (m2 && m2.classList.contains('show')) renderUpdateDialog();
+    };
+    var fail = function (err) {
+      updateBusy = false;
+      updatePhase = 'ready';
+      updateReady = true;
+      updateLastMessage = err && err.message ? err.message : '启动安装程序失败，请重试';
+      refreshUpdateEntry();
+      var m = document.getElementById('updateMask');
+      if (m && m.classList.contains('show')) renderUpdateDialog();
+    };
+    if (window.CET6_UPDATE && typeof window.CET6_UPDATE.installReady === 'function') {
+      window.CET6_UPDATE.installReady().then(done, fail);
+      return;
+    }
+    var nativeUpdater = androidUpdater();
+    if (nativeUpdater && typeof nativeUpdater.installDownloaded === 'function') {
+      nativeUpdater.installDownloaded().then(done, fail);
+      return;
+    }
+    fail(new Error('当前环境不支持后台安装，请重新检查更新'));
+  }
+
   function handleUpdateCheckResult(res) {
+    updateChecking = false;
+    if (updateBusy || updateReady) return;
     setUpdateEntryText('⟳ 检查更新');
     if (!res || !res.ok) { toast('检查更新失败：' + ((res && res.error) || '网络异常')); return; }
     if (!res.available) { toast('当前已是最新版本 v' + (res.current || APP_VERSION)); return; }
@@ -573,29 +755,38 @@
       }
       if (navigator.serviceWorker && navigator.serviceWorker.getRegistration) {
         return navigator.serviceWorker.getRegistration().then(function (reg) {
-          if (!reg) { toast('当前已是最新版本 v' + APP_VERSION); return; }
+          if (!reg) { updateChecking = false; toast('当前已是最新版本 v' + APP_VERSION); return; }
           return reg.update().then(function () {
             if (reg.waiting) {
               handleUpdateCheckResult({ ok: true, available: true, current: APP_VERSION, latest: latest || APP_VERSION, notes: ['已从服务器获取到新的页面资源。'], web: true });
             } else {
+              updateChecking = false;
               toast('当前已是最新版本 v' + (latest || APP_VERSION));
             }
           });
         });
       }
+      updateChecking = false;
       toast('当前已是最新版本 v' + (latest || APP_VERSION));
     }).catch(function () {
+      updateChecking = false;
       setUpdateEntryText('⟳ 检查更新');
       toast('检查更新失败，请检查网络后重试');
     });
   }
 
   function requestUpdateCheck() {
-    if (updateBusy) return;
+    if (updateBusy || updateReady) {
+      if (currentUpdateInfo) renderUpdateDialog();
+      return;
+    }
+    if (updateChecking) return;
+    updateChecking = true;
     setUpdateEntryText('正在检查…');
     var nativeUpdater = androidUpdater();
     if (window.CET6_UPDATE && typeof window.CET6_UPDATE.check === 'function') {
       window.CET6_UPDATE.check().then(handleUpdateCheckResult, function (err) {
+        updateChecking = false;
         setUpdateEntryText('⟳ 检查更新');
         toast('检查更新失败：' + (err && err.message ? err.message : '网络异常'));
       });
@@ -603,6 +794,7 @@
     }
     if (nativeUpdater) {
       nativeUpdater.check().then(handleUpdateCheckResult, function (err) {
+        updateChecking = false;
         setUpdateEntryText('⟳ 检查更新');
         toast('检查更新失败：' + (err && err.message ? err.message : '网络异常'));
       });
@@ -624,7 +816,7 @@
     var mask = document.getElementById('updateMask');
     if (mask) {
       mask.addEventListener('click', function (e) {
-        if (updateBusy) return;
+        if (updateBusy && updatePhase === 'installing') return;
         if (e.target === mask) { hideUpdateDialog(); return; }
         var b = e.target && e.target.closest ? e.target.closest('[data-update]') : null;
         if (!b) return;
