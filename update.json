@@ -1,0 +1,29 @@
+{
+  "version": "2.1.0",
+  "publishedAt": "2026-12-30",
+  "notes": [
+    "新增应用内「检查更新」：自动下载、校验并安装新版本",
+    "修复精听本套导航缺失「对话 2」/「Section B」",
+    "修复精听单句循环跨句失效，翻译与精听句子支持划词标注"
+  ],
+  "assets": {
+    "windows-x64": {
+      "name": "CET6-Study-2.1.0-windows-x64-setup.exe",
+      "url": "https://github.com/EliasHayes/CET-6/releases/download/v2.1.0/CET6-Study-2.1.0-windows-x64-setup.exe",
+      "sha256": "146d9dd7d2f91a999164db81464f702e1f19409e622bef60f82238da96364183",
+      "size": 240485384
+    },
+    "android": {
+      "name": "CET6-Study-2.1.0-android.apk",
+      "url": "https://github.com/EliasHayes/CET-6/releases/download/v2.1.0/CET6-Study-2.1.0-android.apk",
+      "sha256": "88e78f45a49ce7e5b54ec37d03464b202499220fc1b9a3ad1169b870989292ec",
+      "size": 148561776
+    },
+    "pwa": {
+      "name": "CET6-Web-PWA.zip",
+      "url": "https://github.com/EliasHayes/CET-6/releases/download/v2.1.0/CET6-Web-PWA.zip",
+      "sha256": "156d1c7590bbd30930c233d172333da2da4e6c3238447abb76af2f0b4f933ce9",
+      "size": 120846389
+    }
+  }
+}

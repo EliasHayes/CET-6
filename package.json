@@ -1,6 +1,6 @@
 {
   "name": "cet6-study",
-  "version": "2.0.2",
+  "version": "2.1.0",
   "private": true,
   "description": "六级学习 · CET-6 全题型：Windows、macOS、Android、iOS 与 PWA 共用一套离线题库",
   "author": "CET-6 Study",
@@ -17,6 +17,7 @@
     "verify:packaged": "node scripts/verify-packaged.mjs",
     "icons": "node scripts/generate-icons.mjs",
     "build:web": "node scripts/package-web.mjs",
+    "update:manifest": "node scripts/make-update-manifest.mjs",
     "build:win": "electron-builder --win nsis --x64 --publish never",
     "build:mac": "electron-builder --mac dmg zip --x64 --arm64 --publish never",
     "build:android": "powershell -NoProfile -ExecutionPolicy Bypass -File scripts/build-android.ps1",

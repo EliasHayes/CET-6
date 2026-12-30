@@ -2,14 +2,231 @@
    Windows / macOS / Linux 共用；网页资源与手机端来自同一个 app/ 目录。 */
 'use strict';
 
-const { app, BrowserWindow, Menu, shell } = require('electron');
+const { app, BrowserWindow, Menu, shell, ipcMain } = require('electron');
+const crypto = require('crypto');
+const fs = require('fs');
+const https = require('https');
+const http = require('http');
 const path = require('path');
+const { spawn } = require('child_process');
 
 const APP_ID = 'com.cet6.study';
 const APP_NAME = '六级学习';
+/* 正式版从 GitHub 最新 Release 的 update.json 读取版本与安装包；本地测试可通过环境变量指向测试源。 */
+const UPDATE_MANIFEST_URL = process.env.CET6_UPDATE_URL || 'https://github.com/EliasHayes/CET-6/releases/latest/download/update.json';
+const UPDATE_ALLOW_HTTP = !!process.env.CET6_UPDATE_URL;
+const UPDATE_DRY_RUN = process.env.CET6_UPDATE_DRY_RUN === '1';
 let mainWindow = null;
+let pendingUpdate = null;
 
 if (process.platform === 'win32') app.setAppUserModelId(APP_ID);
+
+/* ------------------------- 应用内更新 ------------------------- */
+
+function parseVersion(v) {
+  return String(v || '0').replace(/^v/i, '').split('.').map(function (x) { return parseInt(x, 10) || 0; });
+}
+
+function compareVersions(a, b) {
+  const pa = parseVersion(a), pb = parseVersion(b);
+  const n = Math.max(pa.length, pb.length);
+  for (let i = 0; i < n; i++) {
+    const x = pa[i] || 0, y = pb[i] || 0;
+    if (x !== y) return x > y ? 1 : -1;
+  }
+  return 0;
+}
+
+function allowedUpdateUrl(url) {
+  if (/^https:\/\//i.test(url)) return true;
+  return UPDATE_ALLOW_HTTP && /^http:\/\//i.test(url);
+}
+
+function httpGetBuffer(url, redirects, onResponse) {
+  return new Promise(function (resolve, reject) {
+    let settled = false;
+    function fail(err) {
+      if (settled) return;
+      settled = true;
+      reject(err instanceof Error ? err : new Error(String(err)));
+    }
+    if (!allowedUpdateUrl(url)) return fail(new Error('更新地址不受信任'));
+    if (redirects > 8) return fail(new Error('更新地址重定向过多'));
+    const mod = /^https:/i.test(url) ? https : http;
+    const req = mod.get(url, {
+      headers: { 'User-Agent': 'CET6-Study-Updater', 'Accept': '*/*' },
+      timeout: 30000
+    }, function (res) {
+      const status = res.statusCode || 0;
+      if (status >= 300 && status < 400 && res.headers.location) {
+        res.resume();
+        const next = new URL(res.headers.location, url).toString();
+        httpGetBuffer(next, redirects + 1, onResponse).then(resolve, fail);
+        return;
+      }
+      if (status !== 200) {
+        res.resume();
+        return fail(new Error('更新服务器返回 HTTP ' + status));
+      }
+      if (onResponse) onResponse(res);
+      const chunks = [];
+      let size = 0;
+      res.on('data', function (c) { chunks.push(c); size += c.length; });
+      res.on('end', function () {
+        if (settled) return;
+        settled = true;
+        resolve(Buffer.concat(chunks, size));
+      });
+      res.on('error', fail);
+    });
+    req.on('timeout', function () { req.destroy(new Error('连接更新服务器超时')); });
+    req.on('error', fail);
+  });
+}
+
+function fetchUpdateManifest() {
+  return httpGetBuffer(UPDATE_MANIFEST_URL, 0).then(function (buf) {
+    try { return JSON.parse(buf.toString('utf8')); }
+    catch (e) { throw new Error('更新清单格式错误'); }
+  });
+}
+
+function normalizeNotes(notes) {
+  if (Array.isArray(notes)) return notes.map(String);
+  if (typeof notes === 'string' && notes.trim()) return notes.split(/\r?\n/).map(function (s) { return s.trim(); }).filter(Boolean);
+  return [];
+}
+
+function platformAsset(manifest) {
+  const assets = (manifest && manifest.assets) || {};
+  if (process.platform === 'win32') return assets['windows-x64'] || assets.windows || null;
+  if (process.platform === 'darwin') return assets['macos-arm64'] || assets['macos-x64'] || null;
+  return null;
+}
+
+async function checkForUpdate() {
+  const manifest = await fetchUpdateManifest();
+  const current = app.getVersion();
+  const latest = String(manifest.version || '').replace(/^v/i, '');
+  if (!latest) throw new Error('更新清单缺少版本号');
+  const available = compareVersions(latest, current) > 0;
+  const asset = platformAsset(manifest);
+  pendingUpdate = null;
+  if (available && asset && asset.url) {
+    pendingUpdate = { version: latest, url: asset.url, sha256: String(asset.sha256 || '').toLowerCase(), name: String(asset.name || 'update.bin') };
+  }
+  return {
+    ok: true,
+    current: current,
+    latest: latest,
+    available: available,
+    notes: normalizeNotes(manifest.notes),
+    publishedAt: manifest.publishedAt || '',
+    unsupportedPlatform: available && !pendingUpdate,
+    assetName: pendingUpdate ? pendingUpdate.name : '',
+    size: pendingUpdate ? Number(asset.size || 0) : 0,
+    dryRun: UPDATE_DRY_RUN
+  };
+}
+
+function downloadFile(url, dest, onProgress) {
+  return new Promise(function (resolve, reject) {
+    let settled = false;
+    function fail(err) {
+      if (settled) return;
+      settled = true;
+      reject(err instanceof Error ? err : new Error(String(err)));
+    }
+    if (!allowedUpdateUrl(url)) return fail(new Error('更新地址不受信任'));
+    fs.mkdirSync(path.dirname(dest), { recursive: true });
+    const out = fs.createWriteStream(dest);
+    let received = 0, total = 0, lastEmit = 0;
+    function start(u, redirects) {
+      if (!allowedUpdateUrl(u)) { out.destroy(); return fail(new Error('更新地址不受信任')); }
+      if (redirects > 8) { out.destroy(); return fail(new Error('更新地址重定向过多')); }
+      const mod = /^https:/i.test(u) ? https : http;
+      const req = mod.get(u, {
+        headers: { 'User-Agent': 'CET6-Study-Updater', 'Accept': '*/*' },
+        timeout: 30000
+      }, function (res) {
+        const status = res.statusCode || 0;
+        if (status >= 300 && status < 400 && res.headers.location) {
+          res.resume();
+          return start(new URL(res.headers.location, u).toString(), redirects + 1);
+        }
+        if (status !== 200) {
+          res.resume();
+          out.destroy();
+          return fail(new Error('下载更新包失败：HTTP ' + status));
+        }
+        total = Number(res.headers['content-length'] || 0);
+        res.on('data', function (chunk) {
+          received += chunk.length;
+          const now = Date.now();
+          if (onProgress && (now - lastEmit > 120 || (total && received >= total))) {
+            lastEmit = now;
+            onProgress(received, total);
+          }
+        });
+        res.on('error', function (err) { out.destroy(); fail(err); });
+        res.pipe(out);
+      });
+      req.on('timeout', function () { req.destroy(new Error('下载更新包超时')); });
+      req.on('error', function (err) { out.destroy(); fail(err); });
+    }
+    out.on('error', fail);
+    out.on('finish', function () {
+      if (settled) return;
+      settled = true;
+      resolve({ bytes: received, total: total });
+    });
+    start(url, 0);
+  });
+}
+
+function sha256File(file) {
+  return new Promise(function (resolve, reject) {
+    const hash = crypto.createHash('sha256');
+    const stream = fs.createReadStream(file);
+    stream.on('data', function (chunk) { hash.update(chunk); });
+    stream.on('error', reject);
+    stream.on('end', function () { resolve(hash.digest('hex')); });
+  });
+}
+
+async function downloadAndInstallUpdate() {
+  if (!pendingUpdate) throw new Error('请先检查更新');
+  if (process.platform !== 'win32') throw new Error('当前平台暂不支持应用内自动更新，请前往 GitHub Releases 下载');
+  const dir = path.join(app.getPath('temp'), 'cet6-update', pendingUpdate.version);
+  const dest = path.join(dir, pendingUpdate.name.replace(/[\\/:*?"<>|]/g, '_'));
+  const result = await downloadFile(pendingUpdate.url, dest, function (received, total) {
+    if (mainWindow && !mainWindow.isDestroyed()) {
+      mainWindow.webContents.send('cet6-update:progress', {
+        received: received,
+        total: total,
+        percent: total ? Math.min(100, Math.round(received / total * 100)) : 0
+      });
+    }
+  });
+  if (pendingUpdate.sha256) {
+    const hash = await sha256File(dest);
+    if (hash !== pendingUpdate.sha256) {
+      try { fs.unlinkSync(dest); } catch (e) { /* ignore */ }
+      throw new Error('更新包校验失败（SHA-256 不一致），已取消安装');
+    }
+  }
+  if (mainWindow && !mainWindow.isDestroyed()) {
+    mainWindow.webContents.send('cet6-update:progress', { received: result.bytes, total: result.total || result.bytes, percent: 100, verifying: true });
+  }
+  if (UPDATE_DRY_RUN) return { ok: true, dryRun: true, bytes: result.bytes, path: dest };
+  /* /S 静默安装；--updated 允许覆盖运行中的应用；--force-run 安装完成后自动重新打开。 */
+  const child = spawn(dest, ['/S', '--updated', '--force-run'], { detached: true, stdio: 'ignore', windowsHide: false });
+  child.on('error', function () { /* 交给下方超时退出后的用户手动重开 */ });
+  child.unref();
+  pendingUpdate = null;
+  setTimeout(function () { app.quit(); }, 900);
+  return { ok: true, installing: true };
+}
 
 function createWindow() {
   mainWindow = new BrowserWindow({
@@ -22,6 +239,7 @@ function createWindow() {
     backgroundColor: '#f4f6fb',
     autoHideMenuBar: process.platform !== 'darwin',
     webPreferences: {
+      preload: path.join(__dirname, 'preload.js'),
       contextIsolation: true,
       nodeIntegration: false,
       sandbox: true,
@@ -76,6 +294,14 @@ if (!gotLock) {
 
   app.whenReady().then(() => {
     app.setName(APP_NAME);
+    ipcMain.handle('cet6-update:check', async () => {
+      try { return await checkForUpdate(); }
+      catch (e) { return { ok: false, error: (e && e.message) || String(e) }; }
+    });
+    ipcMain.handle('cet6-update:install', async () => {
+      try { return await downloadAndInstallUpdate(); }
+      catch (e) { return { ok: false, error: (e && e.message) || String(e) }; }
+    });
     buildMenu();
     createWindow();
     app.on('activate', () => {

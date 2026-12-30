@@ -1,10 +1,10 @@
 # 六级学习 · CET-6 全题型
 
-[![Version](https://img.shields.io/badge/version-v2.0.2-3d5af1)](https://github.com/EliasHayes/CET-6/releases/tag/v2.0.2)
+[![Version](https://img.shields.io/badge/version-v2.1.0-3d5af1)](https://github.com/EliasHayes/CET-6/releases/tag/v2.1.0)
 [![Release](https://img.shields.io/github/v/release/EliasHayes/CET-6)](https://github.com/EliasHayes/CET-6/releases/latest)
 [![Platforms](https://img.shields.io/badge/platforms-Windows%20%7C%20Android%20%7C%20macOS%20%7C%20iOS%20%7C%20PWA-1f9d63)](#平台与产物)
 
-**v2.0.0 把原来的「六级精听」升级为覆盖听力、精听、阅读、翻译、写作和整卷模拟的完整六级学习应用；当前 v2.0.2 修复了精听本套导航缺失「对话 2」等目录项的问题，并补全 30 套目录校验。** 手机、平板和桌面共用 `app/` 里的同一份离线题库与交互代码；Windows、Android 已提供现成安装包，macOS / iOS 可使用 PWA，或从源码在 Mac 上构建原生应用。
+**v2.0.0 把原来的「六级精听」升级为覆盖听力、精听、阅读、翻译、写作和整卷模拟的完整六级学习应用；当前 v2.1.0 新增应用内「检查更新」（自动下载、校验并安装新版本），并修复精听本套导航缺失「对话 2」等目录项的问题。** 手机、平板和桌面共用 `app/` 里的同一份离线题库与交互代码；Windows、Android 已提供现成安装包，macOS / iOS 可使用 PWA，或从源码在 Mac 上构建原生应用。
 
 <p align="center">
   <img src="docs/screenshots/desktop-home.png" width="720" alt="Windows 桌面版首页">
@@ -21,8 +21,8 @@
 
 | 平台 | 下载 / 使用方式 | 当前状态 |
 |---|---|---|
-| Windows 10/11 x64 | [Releases](https://github.com/EliasHayes/CET-6/releases/tag/v2.0.2) 中的 `CET6-Study-2.0.2-windows-x64-setup.exe`（NSIS，约 229 MB） | ✅ 已构建；安装、启动、离线音频、卸载均已验证 |
-| Android 7.0+ | Releases 中的 `CET6-Study-2.0.2-android.apk`（Release，已签名，约 142 MB） | ✅ 已构建；Releases 同时提供上架用 `CET6-Study-2.0.2-android.aab` |
+| Windows 10/11 x64 | [Releases](https://github.com/EliasHayes/CET-6/releases/tag/v2.1.0) 中的 `CET6-Study-2.1.0-windows-x64-setup.exe`（NSIS，约 229 MB） | ✅ 已构建；安装、启动、离线音频、卸载均已验证 |
+| Android 7.0+ | Releases 中的 `CET6-Study-2.1.0-android.apk`（Release，已签名，约 142 MB） | ✅ 已构建；Releases 同时提供上架用 `CET6-Study-2.1.0-android.aab` |
 | PWA / 网页 | Releases 中的 `CET6-Web-PWA.zip`（约 115 MB） | ✅ 已构建；可安装到 Windows、macOS、Android、iPhone/iPad |
 | macOS 13+ 原生 | 源码中提供 Electron 配置；`npm run build:mac` 产出 Intel x64 / Apple Silicon arm64 的 `.dmg` 与 `.zip` | ⚠️ 本仓库尚未发布原生 DMG（在 Windows 上无法打包）；Mac 上可用 PWA 或本地构建 |
 | iPhone / iPad 原生 | 源码保留 Capacitor iOS 工程与 Actions 构建模板；需在 Mac + Xcode 用 Apple ID 签名 | ⚠️ 当前不发布 iOS 原生安装包；可直接把 PWA 添加到主屏幕 |
@@ -38,23 +38,24 @@
 - **划词标注**：阅读、听力、翻译参考译文和精听句子可选词划线 / 荧光笔 / 标记生词；桌面、触屏均可使用
 - **手机端布局**：顶部品牌栏、固定底部标签栏、“更多”抽屉、安全区适配、44px 级别触控区域
 - **快速进入练习**：点击套卷卡片弹出确认框，显示模块与套卷信息；取消留在原地，确认后直接进入做题页，无需滚到底部找按钮
+- **应用内更新**：桌面左侧栏 / 手机「更多」面板中的「检查更新」会读取 GitHub 最新 Release 的 `update.json`，显示版本与更新说明；确认后由应用下载更新包、校验 SHA-256 并启动安装（Windows 自动静默安装并重启；Android 交给系统安装器）。PWA 通过 Service Worker / `update.json` 刷新缓存
 - **离线**：所有安装包内置题库和 30 套音频；PWA 首次打开缓存应用壳与题库，音频首次播放后整文件缓存并支持离线拖动
 - **零账号、零联网**：Electron 关闭 Node 集成并启用沙箱；应用运行时不请求任何后端
 
 ## 下载与使用
 
-最新版本下载页：[Releases v2.0.2](https://github.com/EliasHayes/CET-6/releases/tag/v2.0.2)
+最新版本下载页：[Releases v2.1.0](https://github.com/EliasHayes/CET-6/releases/tag/v2.1.0)
 
 ### Windows
 
-下载并双击 `CET6-Study-2.0.2-windows-x64-setup.exe`。可以选择安装目录并创建桌面 / 开始菜单快捷方式。安装包未使用商业代码签名证书，SmartScreen 首次提示“未知发布者”时选择“更多信息 → 仍要运行”。
+下载并双击 `CET6-Study-2.1.0-windows-x64-setup.exe`。可以选择安装目录并创建桌面 / 开始菜单快捷方式。安装包未使用商业代码签名证书，SmartScreen 首次提示“未知发布者”时选择“更多信息 → 仍要运行”。安装 v2.1.0 后，后续版本可在应用内点击「检查更新」自动下载安装，无需重新到 Release 手动下载。
 
 ### Android
 
-下载 `CET6-Study-2.0.2-android.apk`，发送到手机安装；首次需允许文件管理器 / 浏览器“安装未知应用”。
+下载 `CET6-Study-2.1.0-android.apk`，发送到手机安装；首次需允许文件管理器 / 浏览器“安装未知应用”。安装 v2.1.0 后，后续版本可在「更多 → 检查更新」中自动下载并交给系统安装器；首次自动安装需允许「六级学习」安装未知应用。
 
 - APK 使用本项目 Release 密钥签名，未上传到 Google Play。
-- 需要上架时可使用 Releases 中的 `CET6-Study-2.0.2-android.aab`。
+- 需要上架时可使用 Releases 中的 `CET6-Study-2.1.0-android.aab`。
 - 后续升级包必须使用同一把签名密钥，否则无法覆盖安装。
 
 ### macOS
@@ -70,7 +71,7 @@ npm ci
 npm run build:mac
 ```
 
-生成 `dist/desktop/CET6-Study-2.0.2-macos-{x64,arm64}.dmg` 和 `.zip`。当前配置为 ad-hoc 签名，首次打开需右键 App →“打开”，或：
+生成 `dist/desktop/CET6-Study-2.1.0-macos-{x64,arm64}.dmg` 和 `.zip`。当前配置为 ad-hoc 签名，首次打开需右键 App →“打开”，或：
 
 ```bash
 xattr -dr com.apple.quarantine "/Applications/六级学习.app"
@@ -153,13 +154,16 @@ app/                     共享 Web 应用（原生 JS，无构建步骤）
   sw.js                  PWA Service Worker（离线 + 音频 Range 缓存）
   server.js              本地调试 / 自托管静态服务器
 desktop/main.js          Electron 主进程（Windows / macOS / Linux 共用）
+desktop/preload.js       只向页面暴露更新能力（contextBridge），不暴露 Node
 electron-builder.yml     Windows NSIS、macOS DMG/ZIP 等打包配置
 capacitor.config.json    Android / iOS 外壳配置
 android/                 Capacitor Android 工程（Gradle wrapper、原生资源）
+  app/src/main/java/com/cet6/study/AppUpdaterPlugin.java  应用内下载 + SHA-256 校验 + 系统安装
 ios/                     Capacitor iOS 工程（Xcode 工程 + Swift Package Manager）
 assets/                  Capacitor 图标 / 启动图源文件
 build/                   Electron 图标（ico / icns / png）与源 SVG
 scripts/                 图标生成、PWA 打包、Android 构建、UI / 打包验证脚本
+update.json / update-notes.json  应用内更新清单与最近一次更新说明
 tools/                   原有数据抽取、合并、校验与冒烟测试脚本
 data/                    原始试卷文本、答案、听力时间轴、结构化题库和音频副本
 demo/                    最初 2 套题目的 Demo 与本地服务
@@ -172,8 +176,9 @@ signing/                 Android 发布签名说明（密钥文件不入库）
 ## 测试
 
 - `npm run smoke`：Node DOM 桩回归，覆盖首页、阅读三题型、划线 / 荧光笔 / 生词本、听力、精听、翻译、写作、整卷模拟、记录、主题、解析、年份筛选等。
-- `npm run test:ui`：真实 Chrome（桌面 1440、手机 390 / 320、触屏选词标注、PWA 离线与音频 Range）、Electron 源码运行和本地 MP3 元数据读取。
-- `npm run verify:packaged`：启动打包后的 Electron 程序，检查 asar 内页面、题库、本地音频与精听数据。
+- `npm run test:ui`：真实 Chrome（桌面 1440、手机 390 / 320、触屏选词标注、PWA 离线与音频 Range）、Electron 源码运行、本地 MP3 元数据读取，以及应用内更新流程（按钮 / 确认框 / 进度 UI、PWA `update.json`、Electron 主进程从本地测试源下载 1 MB 更新包并校验 SHA-256、哈希不一致时拦截安装）。
+- `npm run verify:packaged`：启动打包后的 Electron 程序，检查 asar 内页面、题库、本地音频、精听数据与 preload 更新 API。
+- `npm run update:manifest`：校验 `app.js` 的 `APP_VERSION` 与 `package.json` 一致，生成含各安装包 SHA-256 的 `dist/update.json` 并同步 `app/update.json` / 根目录 `update.json`。
 
 ## 数据与版权
 
@@ -181,9 +186,16 @@ signing/                 Android 发布签名说明（密钥文件不入库）
 
 ## 版本记录
 
-更完整的发布说明见 [v2.0.2 发布说明](docs/release-v2.0.2.md)。
+更完整的发布说明见 [v2.1.0 发布说明](docs/release-v2.1.0.md)。
 
-### v2.0.2（当前）
+### v2.1.0（当前）
+
+- 应用内新增「检查更新」：桌面左侧栏和手机「更多」面板均可触发；从 GitHub 最新 Release 的 `update.json` 读取版本、更新说明、安装包地址与 SHA-256。
+- Windows 自动下载 `CET6-Study-<version>-windows-x64-setup.exe`，校验后使用 `/S --updated --force-run` 静默升级并自动重启；Android 由原生插件下载 APK、校验后交给系统安装器（首次需允许安装未知应用）。
+- PWA 检查同目录 `update.json` 与 Service Worker 等待状态，确认后清理旧缓存并刷新；`sw.js` 不缓存 `update.json`，缓存版本 `cet6-pwa-v5`。
+- 每次发布需把 `update.json` 作为 Release 资产上传（见构建文档）；应用版本号同时写入 `package.json`、`app/assets/app.js` 的 `APP_VERSION`、Android、iOS 与 `app/sw.js`。
+
+### v2.0.2（历史版本）
 
 - 修复精听“本套导航”缺失目录项：部分套卷的转写文本没有“Conversation 2”标记，旧逻辑只对短文 / 讲座做兜底，导致 10 套缺少「对话 2」；现在用“跳过 Conversation 1 的 Q1–4 题目朗读”定位第二篇对话正文。
 - 修复部分套卷 Section B 标题无法识别（如 2019-06-1 的“hear are two passages”），补全 30 套的 Section A/B/C、对话 1/2、短文 1/2、讲座 1/2/3 共 10 项目录。

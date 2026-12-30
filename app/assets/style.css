@@ -1033,3 +1033,59 @@ body.enter-open { overflow: hidden; }
 @media (prefers-reduced-motion: reduce) {
   .enter-mask.show, .enter-dialog { animation: none; }
 }
+
+/* ================= 应用内更新 ================= */
+.icon-btn.update-entry { color: var(--primary-ink); border-color: var(--border-strong); }
+.icon-btn.update-entry:hover { border-color: var(--primary); }
+.mobile-update-link {
+  width: 100%;
+  margin-top: 10px;
+  font-family: inherit;
+  color: var(--text);
+  text-align: left;
+  cursor: pointer;
+}
+.update-dialog { width: min(480px, 100%); }
+.update-notes {
+  margin: 14px 0 0;
+  padding: 10px 12px 10px 28px;
+  border-radius: 12px;
+  background: var(--surface-2);
+  color: var(--text-2);
+  font-size: 13px;
+  line-height: 1.65;
+  max-height: 170px;
+  overflow-y: auto;
+}
+.update-notes:empty { display: none; }
+.update-notes li { margin: 0 0 4px; }
+.update-notes li:last-child { margin-bottom: 0; }
+.update-progress { display: none; margin-top: 14px; }
+.update-progress.show { display: block; }
+.update-progress-bar {
+  height: 8px;
+  border-radius: 99px;
+  background: var(--surface-2);
+  overflow: hidden;
+}
+.update-progress-bar > i {
+  display: block;
+  width: 0%;
+  height: 100%;
+  border-radius: 99px;
+  background: var(--primary);
+  transition: width .18s ease;
+}
+.update-progress.error .update-progress-bar > i { background: var(--red); }
+.update-progress-text {
+  display: block;
+  margin-top: 8px;
+  color: var(--text-2);
+  font-size: 12.5px;
+  line-height: 1.55;
+  overflow-wrap: anywhere;
+}
+.update-progress.error .update-progress-text { color: var(--red); }
+@media (max-width: 860px) {
+  .update-entry { display: none; }
+}

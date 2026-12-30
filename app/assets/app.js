@@ -371,7 +371,262 @@
         if (e.preventDefault) e.preventDefault();
         closeEnterDialog(false);
       }
+      if (e.key === 'Escape' && !updateBusy) {
+        var um = document.getElementById('updateMask');
+        if (um && um.classList.contains('show')) {
+          if (e.preventDefault) e.preventDefault();
+          hideUpdateDialog();
+        }
+      }
     });
+  }
+
+  /* ================= 应用内更新 ================= */
+  var APP_VERSION = '2.1.0';
+  var currentUpdateInfo = null;
+  var updateBusy = false;
+  var updateListenerBound = false;
+
+  function cmpVersion(a, b) {
+    var pa = String(a || '0').replace(/^v/i, '').split('.'), pb = String(b || '0').replace(/^v/i, '').split('.');
+    var n = Math.max(pa.length, pb.length);
+    for (var i = 0; i < n; i++) {
+      var x = parseInt(pa[i] || '0', 10) || 0, y = parseInt(pb[i] || '0', 10) || 0;
+      if (x !== y) return x > y ? 1 : -1;
+    }
+    return 0;
+  }
+  function fmtMB(bytes) { return (Number(bytes || 0) / 1024 / 1024).toFixed(1); }
+  function androidUpdater() {
+    if (window.Capacitor && typeof window.Capacitor.getPlatform === 'function' && window.Capacitor.getPlatform() === 'android' &&
+        window.Capacitor.Plugins && window.Capacitor.Plugins.AppUpdater) {
+      return window.Capacitor.Plugins.AppUpdater;
+    }
+    return null;
+  }
+
+  function setUpdateEntryText(text) {
+    var btn = document.getElementById('updateBtn');
+    if (btn) btn.textContent = text;
+    var sub = document.getElementById('mobileUpdateSub');
+    if (sub) sub.textContent = text === '⟳ 检查更新' ? ('当前版本 v' + APP_VERSION) : text;
+  }
+
+  function setUpdateProgress(percent, text, isError) {
+    var box = document.getElementById('updateProgress');
+    var bar = document.getElementById('updateProgressBar');
+    var label = document.getElementById('updateProgressText');
+    if (!box) return;
+    box.classList.add('show');
+    box.classList.toggle('error', !!isError);
+    if (bar) bar.style.width = Math.max(0, Math.min(100, Number(percent) || 0)) + '%';
+    if (label) label.textContent = text || '';
+  }
+
+  function hideUpdateDialog() {
+    if (updateBusy) return;
+    var mask = document.getElementById('updateMask');
+    if (!mask) return;
+    mask.classList.remove('show');
+    mask.setAttribute('aria-hidden', 'true');
+    if (document.body) document.body.classList.remove('enter-open');
+  }
+
+  function showUpdateDialog(info) {
+    var mask = document.getElementById('updateMask');
+    if (!mask) { toast('发现新版本 v' + info.latest + '，请前往 Releases 下载'); return; }
+    currentUpdateInfo = info;
+    updateBusy = false;
+    var title = document.getElementById('updateTitle');
+    var desc = document.getElementById('updateDesc');
+    var notes = document.getElementById('updateNotes');
+    var progress = document.getElementById('updateProgress');
+    var cancel = document.getElementById('updateCancel');
+    var go = document.getElementById('updateGo');
+    var icon = document.getElementById('updateIcon');
+    if (title) title.textContent = (info.web ? '发现新版本 v' : '发现新版本 v') + info.latest;
+    if (desc) desc.textContent = '当前版本 v' + (info.current || APP_VERSION) + ' → 最新版本 v' + info.latest + (info.size ? ' · 更新包 ' + fmtMB(info.size) + ' MB' : '');
+    if (notes) {
+      var list = Array.isArray(info.notes) ? info.notes : (info.notes ? String(info.notes).split(/\r?\n/).filter(function (s) { return s.trim(); }) : []);
+      notes.innerHTML = list.slice(0, 8).map(function (x) { return '<li>' + esc(x) + '</li>'; }).join('');
+    }
+    if (icon) icon.textContent = '⬆';
+    if (progress) { progress.classList.remove('show', 'error'); }
+    var bar = document.getElementById('updateProgressBar');
+    if (bar) bar.style.width = '0%';
+    if (cancel) { cancel.disabled = false; cancel.style.display = ''; cancel.textContent = info.web ? '稍后' : '稍后'; }
+    if (go) { go.disabled = false; go.style.display = ''; go.textContent = info.web ? '立即更新' : '下载并安装'; }
+    mask.classList.add('show');
+    mask.setAttribute('aria-hidden', 'false');
+    if (document.body) document.body.classList.add('enter-open');
+    if (go && go.focus) setTimeout(function () { if (mask.classList.contains('show') && !updateBusy) { try { go.focus({ preventScroll: true }); } catch (e) { /* ignore */ } } }, 20);
+  }
+
+  function markUpdateError(message) {
+    updateBusy = false;
+    setUpdateProgress(0, message || '更新失败，请稍后重试', true);
+    var cancel = document.getElementById('updateCancel');
+    var go = document.getElementById('updateGo');
+    if (cancel) { cancel.disabled = false; cancel.textContent = '关闭'; }
+    if (go) { go.disabled = false; go.style.display = ''; go.textContent = '重试'; }
+  }
+
+  function updateProgressFromNative(p) {
+    if (!p) return;
+    if (p.verifying) { setUpdateProgress(100, '下载完成，正在校验安装包…'); return; }
+    var percent = Number(p.percent) || 0;
+    var detail = (p.total ? ('（' + fmtMB(p.received) + ' / ' + fmtMB(p.total) + ' MB）') : '');
+    setUpdateProgress(percent, '正在下载更新包… ' + percent + '%' + detail);
+  }
+
+  function applyWebUpdate() {
+    setUpdateProgress(100, '正在应用更新并刷新页面…');
+    var reload = function () { location.reload(); };
+    var clearCache = (window.caches && caches.keys) ? caches.keys().then(function (keys) {
+      return Promise.all(keys.filter(function (k) { return k.indexOf('cet6-pwa-') === 0; }).map(function (k) { return caches.delete(k); }));
+    }).catch(function () {}) : Promise.resolve();
+    clearCache.then(function () {
+      if (navigator.serviceWorker && navigator.serviceWorker.getRegistration) {
+        return navigator.serviceWorker.getRegistration().then(function (reg) { return reg ? reg.unregister() : null; }).catch(function () {});
+      }
+    }).then(reload, reload);
+  }
+
+  function confirmUpdateDownload() {
+    if (updateBusy || !currentUpdateInfo) return;
+    var info = currentUpdateInfo;
+    updateBusy = true;
+    var cancel = document.getElementById('updateCancel');
+    var go = document.getElementById('updateGo');
+    if (cancel) cancel.disabled = true;
+    if (go) go.disabled = true;
+    setUpdateProgress(0, info.web ? '正在应用更新…' : '准备下载更新包…');
+    if (info.web) { applyWebUpdate(); return; }
+    var done = function (res) {
+      if (!res || !res.ok) { markUpdateError(res && res.error); return; }
+      if (res.dryRun) {
+        updateBusy = false;
+        setUpdateProgress(100, '已完成下载与 SHA-256 校验（测试模式，未启动安装程序）');
+        if (go) go.style.display = 'none';
+        if (cancel) { cancel.disabled = false; cancel.textContent = '关闭'; }
+        return;
+      }
+      if (res.needsPermission) {
+        markUpdateError('需要允许「六级学习」安装未知应用：请在系统设置中打开该权限，返回后再次点击「检查更新」。');
+        if (go) go.style.display = 'none';
+        return;
+      }
+      setUpdateProgress(100, '下载完成，正在' + (androidUpdater() ? '打开系统安装界面，请点击「安装」' : '启动安装程序，应用将自动重启') + '…');
+      if (go) go.style.display = 'none';
+      if (cancel) { cancel.disabled = true; cancel.textContent = '请稍候'; }
+      updateBusy = false;
+    };
+    var fail = function (err) { markUpdateError(err && err.message ? err.message : String(err || '更新失败')); };
+    if (window.CET6_UPDATE && typeof window.CET6_UPDATE.downloadAndInstall === 'function') {
+      window.CET6_UPDATE.downloadAndInstall().then(done, fail);
+      return;
+    }
+    var nativeUpdater = androidUpdater();
+    if (nativeUpdater) {
+      nativeUpdater.downloadAndInstall().then(done, fail);
+      return;
+    }
+    fail(new Error('当前环境不支持自动更新'));
+  }
+
+  function handleUpdateCheckResult(res) {
+    setUpdateEntryText('⟳ 检查更新');
+    if (!res || !res.ok) { toast('检查更新失败：' + ((res && res.error) || '网络异常')); return; }
+    if (!res.available) { toast('当前已是最新版本 v' + (res.current || APP_VERSION)); return; }
+    if (res.unsupportedPlatform) {
+      toast('发现新版本 v' + res.latest + '，当前平台请前往 GitHub Releases 下载');
+      return;
+    }
+    showUpdateDialog(res);
+  }
+
+  function checkWebUpdate() {
+    fetch('update.json?ts=' + Date.now(), { cache: 'no-store' }).then(function (res) {
+      if (!res.ok) throw new Error('HTTP ' + res.status);
+      return res.json();
+    }).then(function (manifest) {
+      var latest = String((manifest && manifest.version) || '').replace(/^v/i, '');
+      if (latest && cmpVersion(latest, APP_VERSION) > 0) {
+        handleUpdateCheckResult({ ok: true, available: true, current: APP_VERSION, latest: latest, notes: manifest.notes, web: true });
+        return;
+      }
+      if (navigator.serviceWorker && navigator.serviceWorker.getRegistration) {
+        return navigator.serviceWorker.getRegistration().then(function (reg) {
+          if (!reg) { toast('当前已是最新版本 v' + APP_VERSION); return; }
+          return reg.update().then(function () {
+            if (reg.waiting) {
+              handleUpdateCheckResult({ ok: true, available: true, current: APP_VERSION, latest: latest || APP_VERSION, notes: ['已从服务器获取到新的页面资源。'], web: true });
+            } else {
+              toast('当前已是最新版本 v' + (latest || APP_VERSION));
+            }
+          });
+        });
+      }
+      toast('当前已是最新版本 v' + (latest || APP_VERSION));
+    }).catch(function () {
+      setUpdateEntryText('⟳ 检查更新');
+      toast('检查更新失败，请检查网络后重试');
+    });
+  }
+
+  function requestUpdateCheck() {
+    if (updateBusy) return;
+    setUpdateEntryText('正在检查…');
+    var nativeUpdater = androidUpdater();
+    if (window.CET6_UPDATE && typeof window.CET6_UPDATE.check === 'function') {
+      window.CET6_UPDATE.check().then(handleUpdateCheckResult, function (err) {
+        setUpdateEntryText('⟳ 检查更新');
+        toast('检查更新失败：' + (err && err.message ? err.message : '网络异常'));
+      });
+      return;
+    }
+    if (nativeUpdater) {
+      nativeUpdater.check().then(handleUpdateCheckResult, function (err) {
+        setUpdateEntryText('⟳ 检查更新');
+        toast('检查更新失败：' + (err && err.message ? err.message : '网络异常'));
+      });
+      return;
+    }
+    checkWebUpdate();
+  }
+
+  function initUpdateUI() {
+    var sub = document.getElementById('mobileUpdateSub');
+    if (sub) sub.textContent = '当前版本 v' + APP_VERSION;
+    var btn = document.getElementById('updateBtn');
+    if (btn) btn.addEventListener('click', requestUpdateCheck);
+    var mobileBtn = document.getElementById('mobileUpdateBtn');
+    if (mobileBtn) mobileBtn.addEventListener('click', function () {
+      if (typeof toggleMoreSheet === 'function') toggleMoreSheet(false);
+      setTimeout(requestUpdateCheck, 60);
+    });
+    var mask = document.getElementById('updateMask');
+    if (mask) {
+      mask.addEventListener('click', function (e) {
+        if (updateBusy) return;
+        if (e.target === mask) { hideUpdateDialog(); return; }
+        var b = e.target && e.target.closest ? e.target.closest('[data-update]') : null;
+        if (!b) return;
+        if (b.dataset.update === 'cancel') hideUpdateDialog();
+        else if (b.dataset.update === 'ok') confirmUpdateDownload();
+      });
+    }
+    if (window.CET6_UPDATE && typeof window.CET6_UPDATE.onProgress === 'function' && !updateListenerBound) {
+      updateListenerBound = true;
+      window.CET6_UPDATE.onProgress(updateProgressFromNative);
+    }
+    var nativeUpdater = androidUpdater();
+    if (nativeUpdater && nativeUpdater.addListener && !updateListenerBound) {
+      updateListenerBound = true;
+      try {
+        nativeUpdater.addListener('downloadProgress', updateProgressFromNative).catch(function () {});
+      } catch (e) { /* ignore */ }
+    }
   }
 
 
@@ -3023,6 +3278,7 @@
     btn.addEventListener('click', toggleTheme);
     initMobileShell();
     initEnterDialog();
+    initUpdateUI();
     document.addEventListener('keydown', function (e) {
       var el = e.target || {};
       var tag = (el.tagName || '').toLowerCase();

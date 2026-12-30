@@ -2,6 +2,8 @@
    默认自动启动 app/server.js；也可用 CET6_URL 指向已运行的服务。
    用法：npm run test:ui */
 import fs from 'node:fs';
+import crypto from 'node:crypto';
+import http from 'node:http';
 import os from 'node:os';
 import path from 'node:path';
 import { spawn } from 'node:child_process';
@@ -350,7 +352,7 @@ try {
     await page.waitForSelector('[data-paper]');
     await page.locator('[data-paper]').first().click();
     await page.waitForSelector('#enterMask.show');
-    const dialogBox = await page.locator('.enter-dialog').boundingBox();
+    const dialogBox = await page.locator('#enterMask .enter-dialog').boundingBox();
     ok(!!dialogBox && dialogBox.x >= 0 && dialogBox.x + dialogBox.width <= 390.5, '手机端确认框完整显示在可视区域内');
     ok(await page.locator('#enterMask [data-enter="cancel"]').isVisible() && await page.locator('#enterMask [data-enter="ok"]').isVisible(), '手机端确认框有取消和确认按钮');
     await page.locator('#enterMask [data-enter="cancel"]').click();
@@ -411,7 +413,7 @@ try {
     await page.locator('[data-paper]').first().click();
     await page.waitForSelector('#enterMask.show');
     await assertNoOverflow(page, '320px 进入确认框');
-    const narrowDialog = await page.locator('.enter-dialog').boundingBox();
+    const narrowDialog = await page.locator('#enterMask .enter-dialog').boundingBox();
     ok(!!narrowDialog && narrowDialog.x >= 0 && narrowDialog.x + narrowDialog.width <= 320.5, '320px 下确认框不超出屏幕');
     await page.locator('#enterMask [data-enter="cancel"]').click();
     await ctx.close();
@@ -471,10 +473,92 @@ try {
     await ctx.close();
   }
 
+  /* ---------------- 应用内更新（页面交互） ---------------- */
+  section('应用内更新：按钮 / 确认框 / 进度');
+  {
+    const ctx = await browser.newContext({ viewport: { width: 1280, height: 800 } });
+    const page = await newPage(ctx);
+    await page.addInitScript(() => {
+      window.__updateMode = 'available';
+      window.__updateResolve = null;
+      window.__updateProgress = null;
+      window.CET6_UPDATE = {
+        check: () => {
+          if (window.__updateMode === 'latest') {
+            return Promise.resolve({ ok: true, current: '2.1.0', latest: '2.1.0', available: false });
+          }
+          if (window.__updateMode === 'error') {
+            return Promise.resolve({ ok: false, error: '模拟网络异常' });
+          }
+          return Promise.resolve({
+            ok: true, current: '2.1.0', latest: '9.9.9', available: true,
+            notes: ['更新说明第一条', '更新说明第二条'], size: 10485760
+          });
+        },
+        downloadAndInstall: () => new Promise((resolve) => { window.__updateResolve = resolve; }),
+        onProgress: (cb) => { window.__updateProgress = cb; return () => {}; }
+      };
+    });
+    await page.goto(baseUrl, { waitUntil: 'load' });
+    await page.waitForSelector('#view .page');
+    ok(await page.locator('#updateBtn').isVisible(), '桌面侧边栏有「检查更新」按钮');
+    await page.locator('#updateBtn').click();
+    await page.waitForSelector('#updateMask.show');
+    ok((await page.locator('#updateTitle').innerText()).includes('v9.9.9'), '检查更新后确认框显示新版本号');
+    ok((await page.locator('#updateDesc').innerText()).includes('v2.1.0') && (await page.locator('#updateDesc').innerText()).includes('10.0 MB'), '确认框显示当前版本与更新包大小');
+    ok(await page.locator('#updateNotes li').count() === 2, '确认框展示更新说明');
+    await page.locator('#updateCancel').click();
+    await page.waitForTimeout(150);
+    ok(!(await page.locator('#updateMask').evaluate((el) => el.classList.contains('show'))), '点「稍后」关闭更新确认框');
+    await page.evaluate(() => { window.__updateMode = 'latest'; });
+    await page.locator('#updateBtn').click();
+    await page.waitForTimeout(200);
+    ok((await page.locator('#toast').innerText()).includes('当前已是最新版本'), '无新版本时提示已是最新');
+    await page.evaluate(() => { window.__updateMode = 'error'; });
+    await page.locator('#updateBtn').click();
+    await page.waitForTimeout(200);
+    ok((await page.locator('#toast').innerText()).includes('检查更新失败'), '检查失败时给出提示');
+    await page.evaluate(() => { window.__updateMode = 'available'; });
+    await page.locator('#updateBtn').click();
+    await page.waitForSelector('#updateMask.show');
+    await page.locator('#updateGo').click();
+    await page.waitForTimeout(120);
+    await page.evaluate(() => { window.__updateProgress({ received: 5242880, total: 10485760, percent: 50 }); });
+    ok((await page.locator('#updateProgressText').innerText()).includes('50%'), '下载进度文本随事件更新到 50%');
+    ok((await page.locator('#updateProgressBar').evaluate((el) => el.style.width)) === '50%', '下载进度条宽度更新到 50%');
+    await page.evaluate(() => { window.__updateResolve({ ok: true, installing: true }); });
+    await page.waitForTimeout(200);
+    ok((await page.locator('#updateProgressText').innerText()).includes('安装程序') && (await page.locator('#updateProgressText').innerText()).includes('重启'), '下载完成后提示正在启动安装程序并重启');
+    ok(!(await page.locator('#updateGo').isVisible()), '安装阶段隐藏「下载并安装」按钮');
+    await ctx.close();
+  }
+  {
+    const ctx = await browser.newContext({ viewport: { width: 390, height: 844 }, isMobile: true, hasTouch: true, serviceWorkers: 'block' });
+    const page = await newPage(ctx);
+    await ctx.route('**/update.json*', (route) => route.fulfill({
+      status: 200,
+      contentType: 'application/json',
+      body: JSON.stringify({ version: '9.9.9', notes: ['网页更新说明'] })
+    }));
+    await page.goto(baseUrl, { waitUntil: 'load' });
+    await page.waitForSelector('#view .page');
+    await page.locator('#mobileTab [data-more-open]').click();
+    await page.waitForTimeout(320);
+    ok(await page.locator('#mobileUpdateBtn').isVisible(), '手机「更多」面板有「检查更新」入口');
+    await page.locator('#mobileUpdateBtn').click();
+    await page.waitForSelector('#updateMask.show');
+    ok((await page.locator('#updateTitle').innerText()).includes('v9.9.9'), 'PWA 模式检查到网页 update.json 的新版本');
+    ok((await page.locator('#updateNotes').innerText()).includes('网页更新说明'), 'PWA 更新确认框展示说明');
+    ok((await page.locator('#updateCancel').innerText()) === '稍后', 'PWA 更新确认框有取消按钮');
+    await page.locator('#updateCancel').click();
+    await ctx.close();
+  }
+
   /* ---------------- Electron 桌面应用（源码运行） ---------------- */
   section('Electron 桌面应用');
   {
     const electronPath = (await import('electron')).default;
+    const pkgVersion = JSON.parse(fs.readFileSync(path.join(ROOT, 'package.json'), 'utf8')).version;
     const electronProfile = fs.mkdtempSync(path.join(os.tmpdir(), 'cet6-electron-test-'));
     const electronApp = await electron.launch({
       executablePath: electronPath,
@@ -501,6 +585,80 @@ try {
     ok(typeof duration === 'number' && duration > 30, 'Electron 能读取本地听力 MP3 元数据（' + Math.round(duration) + 's）');
     await electronApp.close();
     fs.rmSync(electronProfile, { recursive: true, force: true });
+
+    /* 应用内更新：本地 HTTP 测试源 + dry-run，完整走通检查、下载、进度、SHA-256 校验，不启动安装器 */
+    const updateBuf = crypto.randomBytes(1024 * 1024);
+    const updateSha = crypto.createHash('sha256').update(updateBuf).digest('hex');
+    let baseHttp = '';
+    const updateServer = http.createServer((req, res) => {
+      if (req.url === '/update.json' || req.url === '/bad.json') {
+        const manifest = {
+          version: '9.9.9',
+          publishedAt: '2026-12-30',
+          notes: ['测试更新说明'],
+          assets: {
+            'windows-x64': {
+              name: 'test-update.exe',
+              url: baseHttp + '/update.bin',
+              sha256: req.url === '/bad.json' ? '0'.repeat(64) : updateSha,
+              size: updateBuf.length
+            }
+          }
+        };
+        res.writeHead(200, { 'Content-Type': 'application/json' });
+        res.end(JSON.stringify(manifest));
+      } else if (req.url === '/update.bin') {
+        res.writeHead(200, { 'Content-Type': 'application/octet-stream', 'Content-Length': updateBuf.length });
+        res.end(updateBuf);
+      } else {
+        res.writeHead(404);
+        res.end('not found');
+      }
+    });
+    await new Promise((resolve) => updateServer.listen(0, '127.0.0.1', resolve));
+    baseHttp = 'http://127.0.0.1:' + updateServer.address().port;
+    const launchUpdateTest = async (manifestPath) => {
+      const profile = fs.mkdtempSync(path.join(os.tmpdir(), 'cet6-update-test-'));
+      const app = await electron.launch({
+        executablePath: electronPath,
+        args: [ROOT, '--user-data-dir=' + profile],
+        env: {
+          ...process.env,
+          ELECTRON_DISABLE_SECURITY_WARNINGS: 'true',
+          CET6_UPDATE_URL: baseHttp + manifestPath,
+          CET6_UPDATE_DRY_RUN: '1'
+        }
+      });
+      const w = await app.firstWindow();
+      await w.waitForSelector('#view .page', { timeout: 20000 });
+      return { app, w, profile };
+    };
+    const t1 = await launchUpdateTest('/update.json');
+    try {
+      ok(await t1.w.evaluate(() => !!(window.CET6_UPDATE && window.CET6_UPDATE.check && window.CET6_UPDATE.downloadAndInstall)), 'Electron preload 暴露受控更新 API，页面拿不到 Node');
+      const checked = await t1.w.evaluate(() => window.CET6_UPDATE.check());
+      ok(checked && checked.ok && checked.available && checked.latest === '9.9.9' && checked.current === pkgVersion, 'Electron 主进程读取更新清单并判断有新版本');
+      ok(Array.isArray(checked.notes) && checked.notes[0] === '测试更新说明', 'Electron 更新清单返回更新说明');
+      await t1.w.evaluate(() => { window.__updEvents = []; window.CET6_UPDATE.onProgress((p) => window.__updEvents.push(p)); });
+      const installed = await t1.w.evaluate(() => window.CET6_UPDATE.downloadAndInstall());
+      ok(installed && installed.ok && installed.dryRun && installed.bytes === updateBuf.length, 'Electron 下载更新包并完成 SHA-256 校验（dry-run 不启动安装器）');
+      const evs = await t1.w.evaluate(() => window.__updEvents);
+      ok(evs.length > 0 && evs[evs.length - 1].percent === 100, 'Electron 下载过程上报了进度事件');
+    } finally {
+      await t1.app.close();
+      fs.rmSync(t1.profile, { recursive: true, force: true });
+    }
+    const t2 = await launchUpdateTest('/bad.json');
+    try {
+      const checked2 = await t2.w.evaluate(() => window.CET6_UPDATE.check());
+      ok(checked2 && checked2.ok && checked2.available, '哈希错误的清单仍能检测到新版本');
+      const badResult = await t2.w.evaluate(() => window.CET6_UPDATE.downloadAndInstall());
+      ok(badResult && !badResult.ok && /校验失败/.test(badResult.error || ''), 'SHA-256 不一致时拒绝安装并返回错误');
+    } finally {
+      await t2.app.close();
+      fs.rmSync(t2.profile, { recursive: true, force: true });
+    }
+    await new Promise((resolve) => updateServer.close(resolve));
   }
 } finally {
   await browser.close();

@@ -3,7 +3,7 @@
    注意：每次升级发布网页版时请更新 VERSION。 */
 'use strict';
 
-var VERSION = 'cet6-pwa-v4';
+var VERSION = 'cet6-pwa-v5';
 var PRECACHE = [
   './',
   './index.html',
@@ -37,6 +37,10 @@ self.addEventListener('activate', function (event) {
       })
       .then(function () { return self.clients.claim(); })
   );
+});
+
+self.addEventListener('message', function (event) {
+  if (event.data && event.data.type === 'SKIP_WAITING') self.skipWaiting();
 });
 
 function rangeNotSatisfiable(total) {
@@ -121,6 +125,12 @@ self.addEventListener('fetch', function (event) {
 
   if (/\.mp3$/i.test(url.pathname)) {
     event.respondWith(cachedAudio(request));
+    return;
+  }
+
+  /* 更新清单必须实时取网络，不能被旧缓存挡住。 */
+  if (/\/update\.json$/i.test(url.pathname)) {
+    event.respondWith(fetch(request, { cache: 'no-store' }));
     return;
   }
 
