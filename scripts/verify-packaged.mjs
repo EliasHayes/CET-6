@@ -2,6 +2,7 @@
    用法：npm run verify:packaged
    或：node scripts/verify-packaged.mjs "自定义可执行文件路径" */
 import fs from 'node:fs';
+import os from 'node:os';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { _electron as electron } from 'playwright-core';
@@ -21,7 +22,8 @@ function ok(condition, label) {
   if (!condition) failures++;
 }
 
-const app = await electron.launch({ executablePath: exe, args: [] });
+const profileDir = fs.mkdtempSync(path.join(os.tmpdir(), 'cet6-packaged-test-'));
+const app = await electron.launch({ executablePath: exe, args: ['--user-data-dir=' + profileDir] });
 try {
   const win = await app.firstWindow();
   await win.waitForSelector('#view .page', { timeout: 30000 });
@@ -37,8 +39,10 @@ try {
   }));
   ok(typeof duration === 'number' && duration > 30, '能播放 asar 内的本地听力 MP3（' + Math.round(duration) + 's）');
   await win.locator('.nav-item[href="#/jingting"]').click();
-  await win.waitForSelector('[data-action="jt-start"]');
-  await win.locator('[data-action="jt-start"]').click();
+  await win.waitForSelector('[data-jtset]');
+  await win.locator('[data-jtset]').first().click();
+  await win.waitForSelector('#enterMask.show');
+  await win.locator('#enterMask [data-enter="ok"]').click();
   await win.waitForSelector('.jt-layout');
   ok((await win.locator('.jt-sent').count()) > 50, '精听页能读取逐句时间轴数据');
   await win.locator('.nav-item[href="#/reading"]').click();
@@ -46,6 +50,7 @@ try {
   ok((await win.locator('[data-subtype]').count()) === 3, '52 套题库数据完整加载');
 } finally {
   await app.close();
+  fs.rmSync(profileDir, { recursive: true, force: true });
 }
 console.log(failures ? `存在 ${failures} 项失败 ❌` : '打包版验证全部通过 ✅');
 if (failures) process.exitCode = 1;

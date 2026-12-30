@@ -1,10 +1,10 @@
 # 六级学习 · CET-6 全题型
 
-[![Version](https://img.shields.io/badge/version-v2.0.0-3d5af1)](https://github.com/EliasHayes/CET-6/releases/tag/v2.0.0)
+[![Version](https://img.shields.io/badge/version-v2.0.1-3d5af1)](https://github.com/EliasHayes/CET-6/releases/tag/v2.0.1)
 [![Release](https://img.shields.io/github/v/release/EliasHayes/CET-6)](https://github.com/EliasHayes/CET-6/releases/latest)
 [![Platforms](https://img.shields.io/badge/platforms-Windows%20%7C%20Android%20%7C%20macOS%20%7C%20iOS%20%7C%20PWA-1f9d63)](#平台与产物)
 
-**v2.0.0 是把原来的「六级精听」升级为覆盖听力、精听、阅读、翻译、写作和整卷模拟的完整六级学习应用。** 手机、平板和桌面共用 `app/` 里的同一份离线题库与交互代码；Windows、Android 已提供现成安装包，macOS / iOS 可使用 PWA，或从源码在 Mac 上构建原生应用。
+**v2.0.0 把原来的「六级精听」升级为覆盖听力、精听、阅读、翻译、写作和整卷模拟的完整六级学习应用；当前 v2.0.1 优化了开始练习的交互：点击套卷 → 弹窗确认 → 直接进入做题页。** 手机、平板和桌面共用 `app/` 里的同一份离线题库与交互代码；Windows、Android 已提供现成安装包，macOS / iOS 可使用 PWA，或从源码在 Mac 上构建原生应用。
 
 <p align="center">
   <img src="docs/screenshots/desktop-home.png" width="720" alt="Windows 桌面版首页">
@@ -21,39 +21,40 @@
 
 | 平台 | 下载 / 使用方式 | 当前状态 |
 |---|---|---|
-| Windows 10/11 x64 | [Releases](https://github.com/EliasHayes/CET-6/releases/tag/v2.0.0) 中的 `CET6-Study-2.0.0-windows-x64-setup.exe`（NSIS，约 229 MB） | ✅ 已构建；安装、启动、离线音频、卸载均已验证 |
-| Android 7.0+ | Releases 中的 `CET6-Study-2.0.0-android.apk`（Release，已签名，约 142 MB） | ✅ 已构建；Releases 同时提供上架用 `CET6-Study-2.0.0-android.aab` |
+| Windows 10/11 x64 | [Releases](https://github.com/EliasHayes/CET-6/releases/tag/v2.0.1) 中的 `CET6-Study-2.0.1-windows-x64-setup.exe`（NSIS，约 229 MB） | ✅ 已构建；安装、启动、离线音频、卸载均已验证 |
+| Android 7.0+ | Releases 中的 `CET6-Study-2.0.1-android.apk`（Release，已签名，约 142 MB） | ✅ 已构建；Releases 同时提供上架用 `CET6-Study-2.0.1-android.aab` |
 | PWA / 网页 | Releases 中的 `CET6-Web-PWA.zip`（约 115 MB） | ✅ 已构建；可安装到 Windows、macOS、Android、iPhone/iPad |
 | macOS 13+ 原生 | 源码中提供 Electron 配置；`npm run build:mac` 产出 Intel x64 / Apple Silicon arm64 的 `.dmg` 与 `.zip` | ⚠️ 本仓库尚未发布原生 DMG（在 Windows 上无法打包）；Mac 上可用 PWA 或本地构建 |
 | iPhone / iPad 原生 | 源码保留 Capacitor iOS 工程与 Actions 构建模板；需在 Mac + Xcode 用 Apple ID 签名 | ⚠️ 当前不发布 iOS 原生安装包；可直接把 PWA 添加到主屏幕 |
 
 > **为什么没有现成的 macOS / iOS 原生包？** Electron 的 DMG 和 Xcode 工具链只能在 macOS 上运行，Windows 构建机无法可靠产出。仓库保留了完整源码、构建脚本和一份可选的 Actions 模板，后续可在 Mac 或 GitHub Actions 的 macOS runner 上产出原生包。当前不想安装原生应用时，PWA 已经覆盖 Mac、iPhone、Windows 与 Android。
 
-## v2.0.0 功能
+## 功能
 
 - **52 套真题**（2019–2026）：30 套听力音频、46 套阅读、翻译与写作、710 分制整卷模拟
 - **听力精听**：5844 句时间轴、逐句中英对照、单句循环、句末暂停、遮罩原文、倍速、断点续听
 - **完整题型**：听力、选词填空、段落匹配、仔细阅读、翻译、写作、整卷模拟
 - **学习闭环**：自动判分、错题本、生词本、成绩曲线、逐题解析、原文定位
-- **阅读标注**：直线 / 波浪线 / 虚线、荧光笔、生词标记；桌面、触屏均可使用
+- **划词标注**：阅读、听力、翻译参考译文和精听句子可选词划线 / 荧光笔 / 标记生词；桌面、触屏均可使用
 - **手机端布局**：顶部品牌栏、固定底部标签栏、“更多”抽屉、安全区适配、44px 级别触控区域
+- **快速进入练习**：点击套卷卡片弹出确认框，显示模块与套卷信息；取消留在原地，确认后直接进入做题页，无需滚到底部找按钮
 - **离线**：所有安装包内置题库和 30 套音频；PWA 首次打开缓存应用壳与题库，音频首次播放后整文件缓存并支持离线拖动
 - **零账号、零联网**：Electron 关闭 Node 集成并启用沙箱；应用运行时不请求任何后端
 
 ## 下载与使用
 
-最新版本下载页：[Releases v2.0.0](https://github.com/EliasHayes/CET-6/releases/tag/v2.0.0)
+最新版本下载页：[Releases v2.0.1](https://github.com/EliasHayes/CET-6/releases/tag/v2.0.1)
 
 ### Windows
 
-下载并双击 `CET6-Study-2.0.0-windows-x64-setup.exe`。可以选择安装目录并创建桌面 / 开始菜单快捷方式。安装包未使用商业代码签名证书，SmartScreen 首次提示“未知发布者”时选择“更多信息 → 仍要运行”。
+下载并双击 `CET6-Study-2.0.1-windows-x64-setup.exe`。可以选择安装目录并创建桌面 / 开始菜单快捷方式。安装包未使用商业代码签名证书，SmartScreen 首次提示“未知发布者”时选择“更多信息 → 仍要运行”。
 
 ### Android
 
-下载 `CET6-Study-2.0.0-android.apk`，发送到手机安装；首次需允许文件管理器 / 浏览器“安装未知应用”。
+下载 `CET6-Study-2.0.1-android.apk`，发送到手机安装；首次需允许文件管理器 / 浏览器“安装未知应用”。
 
 - APK 使用本项目 Release 密钥签名，未上传到 Google Play。
-- 需要上架时可使用 Releases 中的 `CET6-Study-2.0.0-android.aab`。
+- 需要上架时可使用 Releases 中的 `CET6-Study-2.0.1-android.aab`。
 - 后续升级包必须使用同一把签名密钥，否则无法覆盖安装。
 
 ### macOS
@@ -69,7 +70,7 @@ npm ci
 npm run build:mac
 ```
 
-生成 `dist/desktop/CET6-Study-2.0.0-macos-{x64,arm64}.dmg` 和 `.zip`。当前配置为 ad-hoc 签名，首次打开需右键 App →“打开”，或：
+生成 `dist/desktop/CET6-Study-2.0.1-macos-{x64,arm64}.dmg` 和 `.zip`。当前配置为 ad-hoc 签名，首次打开需右键 App →“打开”，或：
 
 ```bash
 xattr -dr com.apple.quarantine "/Applications/六级学习.app"
@@ -180,9 +181,18 @@ signing/                 Android 发布签名说明（密钥文件不入库）
 
 ## 版本记录
 
-更完整的发布说明见 [v2.0.0 发布说明](docs/release-v2.0.0.md)。
+更完整的发布说明见 [v2.0.1 发布说明](docs/release-v2.0.1.md)。
 
-### v2.0.0（当前）
+### v2.0.1（当前）
+
+- 点击套卷卡片改为弹出确认框：显示所选套卷与模块；点「取消」留在目录页，点「确认进入 / 确认开始」直接进入做题页。
+- 移除听力、阅读、翻译、写作、精听与整卷模拟设置页底部的“开始”主按钮，阅读页保留独立的「随机抽一组」。
+- 新增确认框的键盘 / 焦点处理和手机安全区适配；自动化测试补充桌面、手机、320px 窄屏及各模块的取消与确认路径。
+- 修复精听“单句循环”在 `timeupdate` 跨过句尾后失效的问题；句末暂停同样按当前句锚定边界，拖动进度条会先同步当前句。
+- 翻译原文 / 参考译文与精听英文句子支持划词标注和生词标记，精听标注时不会重渲染播放器；生词本显示“翻译参考译文 / 精听第 N 句”来源。
+- 补齐 Android `versionCode 3` / iOS `CURRENT_PROJECT_VERSION 3`，PWA 缓存版本更新为 `cet6-pwa-v3`。
+
+### v2.0.0（历史版本）
 
 - 从单一听力精听升级为 52 套全题型学习应用：听力、精听、阅读、翻译、写作、整卷模拟、记录、错题、生词、解析。
 - 新增 Electron 45 Windows 安装包与 macOS 构建配置；新增 Capacitor 8 Android 工程、Release APK / AAB 和 iOS 工程。

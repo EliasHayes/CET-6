@@ -57,6 +57,22 @@
     <div class="mobile-sheet-grid" id="mobileMoreLinks"></div>
     <p class="mobile-sheet-note">所有题目、音频与学习记录均保存在本机，可离线使用。</p>
   </section>
+  <div class="enter-mask" id="enterMask" aria-hidden="true">
+    <section class="enter-dialog" role="dialog" aria-modal="true" aria-labelledby="enterTitle" aria-describedby="enterDesc enterHint">
+      <div class="enter-head">
+        <span class="enter-ico" id="enterIcon" aria-hidden="true">▶</span>
+        <div class="enter-copy">
+          <h3 id="enterTitle">进入练习？</h3>
+          <p class="enter-desc" id="enterDesc"></p>
+        </div>
+      </div>
+      <p class="enter-hint" id="enterHint"></p>
+      <div class="enter-actions">
+        <button type="button" class="btn ghost" data-enter="cancel">取消</button>
+        <button type="button" class="btn primary" data-enter="ok" id="enterOk">确认进入</button>
+      </div>
+    </section>
+  </div>
   <div class="toast" id="toast"></div>
 
   <script src="data/papers.js"></script>

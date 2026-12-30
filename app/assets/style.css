@@ -961,3 +961,75 @@ html[data-theme="dark"] .anno.hl.c-purple { background: rgba(160, 122, 255, .28)
   .sel-bar { max-width: calc(100vw - 12px); padding: 7px; }
   .sel-label { width: 38px; }
 }
+
+/* ================= 进入练习确认框 ================= */
+.enter-mask {
+  display: none;
+  position: fixed;
+  inset: 0;
+  z-index: 130;
+  align-items: center;
+  justify-content: center;
+  padding: 16px;
+  padding-top: calc(16px + var(--safe-top));
+  padding-bottom: calc(16px + var(--safe-bottom));
+  background: rgba(8, 12, 24, .52);
+  -webkit-backdrop-filter: blur(4px);
+  backdrop-filter: blur(4px);
+}
+.enter-mask.show { display: flex; animation: enterMaskIn .16s ease-out; }
+.enter-dialog {
+  width: min(440px, 100%);
+  padding: 22px;
+  border: 1px solid var(--border);
+  border-radius: 20px;
+  background: var(--surface);
+  color: var(--text);
+  box-shadow: 0 26px 70px -24px rgba(8, 12, 24, .62);
+  animation: enterDialogIn .22s cubic-bezier(.2, .8, .2, 1);
+}
+.enter-head { display: flex; align-items: flex-start; gap: 14px; }
+.enter-ico {
+  flex: none;
+  width: 46px;
+  height: 46px;
+  display: grid;
+  place-items: center;
+  border-radius: 14px;
+  background: var(--primary-soft);
+  color: var(--primary-ink);
+  font-size: 20px;
+  line-height: 1;
+}
+.enter-copy { min-width: 0; }
+.enter-copy h3 { margin: 2px 0 0; font-size: 18px; letter-spacing: -.2px; }
+.enter-desc { margin: 6px 0 0; color: var(--text-2); font-size: 14px; line-height: 1.55; overflow-wrap: anywhere; }
+.enter-hint {
+  margin: 14px 0 0;
+  padding: 10px 12px;
+  border-radius: 10px;
+  background: var(--surface-2);
+  color: var(--text-3);
+  font-size: 12.5px;
+  line-height: 1.55;
+}
+.enter-actions { display: flex; justify-content: flex-end; gap: 10px; margin-top: 18px; }
+.enter-actions .btn { min-width: 104px; }
+body.enter-open { overflow: hidden; }
+
+@keyframes enterMaskIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+@keyframes enterDialogIn {
+  from { opacity: 0; transform: translateY(8px) scale(.98); }
+  to { opacity: 1; transform: translateY(0) scale(1); }
+}
+@media (max-width: 480px) {
+  .enter-dialog { padding: 18px 16px; border-radius: 18px; }
+  .enter-actions { gap: 8px; }
+  .enter-actions .btn { flex: 1; min-width: 0; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .enter-mask.show, .enter-dialog { animation: none; }
+}

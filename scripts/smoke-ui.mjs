@@ -2,6 +2,7 @@
    默认自动启动 app/server.js；也可用 CET6_URL 指向已运行的服务。
    用法：npm run test:ui */
 import fs from 'node:fs';
+import os from 'node:os';
 import path from 'node:path';
 import { spawn } from 'node:child_process';
 import { fileURLToPath } from 'node:url';
@@ -70,6 +71,39 @@ async function gotoRoute(page, route) {
   await page.waitForSelector('#view .page');
 }
 
+async function enterFirstCard(page, selector = '[data-paper]') {
+  await page.locator(selector).first().click();
+  await page.waitForSelector('#enterMask.show');
+  await page.locator('#enterMask [data-enter="ok"]').click();
+}
+
+async function selectWordInBlock(page, blockSelector, minLen = 6) {
+  return page.evaluate(({ blockSelector, minLen }) => {
+    const block = document.querySelector(blockSelector);
+    if (!block) return '';
+    if (block.scrollIntoView) block.scrollIntoView({ block: 'center', inline: 'nearest' });
+    const walker = document.createTreeWalker(block, NodeFilter.SHOW_TEXT);
+    let node = null, word = '', offset = -1;
+    const re = new RegExp('[A-Za-z]{' + minLen + ',}');
+    while (walker.nextNode()) {
+      const cur = walker.currentNode;
+      const parent = cur.parentElement;
+      if (parent && parent.closest && parent.closest('.anno')) continue;
+      const m = (cur.nodeValue || '').match(re);
+      if (m) { node = cur; word = m[0]; offset = m.index; break; }
+    }
+    if (!node) return '';
+    const range = document.createRange();
+    range.setStart(node, offset);
+    range.setEnd(node, offset + word.length);
+    const sel = window.getSelection();
+    sel.removeAllRanges();
+    sel.addRange(range);
+    node.parentElement.dispatchEvent(new MouseEvent('mouseup', { bubbles: true }));
+    return word;
+  }, { blockSelector, minLen });
+}
+
 async function overflow(page) {
   return page.evaluate(() => ({
     innerWidth: window.innerWidth,
@@ -101,6 +135,100 @@ try {
       await gotoRoute(page, r);
       ok(await page.locator('#view .page-head h1').count() > 0, `路由 ${r} 正常渲染`);
     }
+    await ctx.close();
+  }
+
+  /* ---------------- 套卷卡片确认框 ---------------- */
+  section('套卷卡片 → 确认框 → 进入练习');
+  {
+    const ctx = await browser.newContext({ viewport: { width: 1280, height: 800 } });
+    const page = await newPage(ctx);
+    await page.goto(baseUrl, { waitUntil: 'load' });
+    await page.waitForSelector('#view .page');
+    const cases = [
+      { route: 'listening', card: '[data-paper]', titleText: '进入听力练习', okText: '确认进入', target: '.audio-bar' },
+      { route: 'reading', card: '[data-paper]', titleText: '选词填空', okText: '确认进入', target: '.practice-layout' },
+      { route: 'translation', card: '[data-paper]', titleText: '进入翻译练习', okText: '确认进入', target: 'textarea.answer' },
+      { route: 'writing', card: '[data-paper]', titleText: '进入写作练习', okText: '确认进入', target: 'textarea.answer' },
+      { route: 'jingting', card: '[data-jtset]', titleText: '进入听力精听', okText: '确认进入', target: '.jt-layout' },
+      { route: 'exam', card: '[data-paper]', titleText: '开始整卷模拟', okText: '确认开始', target: '.exam-top' }
+    ];
+    for (const c of cases) {
+      await gotoRoute(page, c.route);
+      await page.waitForSelector(c.card);
+      const card = page.locator(c.card).first();
+      const cardText = (await card.innerText()).split('\n')[0].trim();
+      await card.click();
+      await page.waitForSelector('#enterMask.show');
+      const title = await page.locator('#enterTitle').innerText();
+      const desc = await page.locator('#enterDesc').innerText();
+      const okText = await page.locator('#enterOk').innerText();
+      ok(title.includes(c.titleText), `${c.route} 点击套卷弹出「${title}」确认框`);
+      ok(desc.includes(cardText.slice(0, 8)), `${c.route} 确认框显示所选套卷：${cardText}`);
+      ok(okText === c.okText, `${c.route} 确认按钮文案正确（${okText}）`);
+      ok(await page.locator('#enterMask [data-enter="cancel"]').isVisible(), `${c.route} 确认框有「取消」按钮`);
+
+      await page.locator('#enterMask [data-enter="cancel"]').click();
+      await page.waitForTimeout(120);
+      ok(!(await page.locator('#enterMask').evaluate((el) => el.classList.contains('show'))), `${c.route} 取消后关闭确认框`);
+      ok(await page.locator(c.target).count() === 0, `${c.route} 取消后没有进入练习页`);
+
+      await card.click();
+      await page.waitForSelector('#enterMask.show');
+      await page.locator('#enterMask [data-enter="ok"]').click();
+      await page.waitForSelector(c.target);
+      ok(true, `${c.route} 确认后直接进入练习页`);
+    }
+    await ctx.close();
+  }
+
+  /* ---------------- 翻译参考译文 / 精听划词标注 ---------------- */
+  section('翻译与精听：划词标注和生词');
+  {
+    const ctx = await browser.newContext({ viewport: { width: 1280, height: 900 } });
+    const page = await newPage(ctx);
+    await page.goto(baseUrl + '#/translation', { waitUntil: 'load' });
+    await page.waitForSelector('[data-paper]');
+    await enterFirstCard(page);
+    await page.waitForSelector('textarea.answer');
+    await page.locator('textarea.answer').fill('In recent years, more and more Chinese young people choose to learn traditional crafts with great enthusiasm and patience.');
+    await page.locator('[data-action="tr-submit"]').click();
+    await page.waitForSelector('[data-block="tr:en"]');
+    const trWord1 = await selectWordInBlock(page, '[data-block="tr:en"]', 6);
+    await page.waitForSelector('#selBar.show');
+    ok(!!trWord1, '翻译参考译文可选词：' + trWord1);
+    ok(await page.locator('#selBar .sel-word').isVisible(), '翻译参考译文选词后出现「标记生词」按钮');
+    ok(await page.locator('#selBar .sel-style').count() >= 3 && await page.locator('#selBar .sel-dot.hl').count() >= 5, '翻译参考译文出现划线与荧光笔工具');
+    await page.locator('#selBar .sel-dot.hl.c-yellow').click();
+    await page.waitForTimeout(180);
+    ok(await page.locator('[data-block="tr:en"] .anno.hl').count() > 0, '翻译参考译文可应用荧光笔标注');
+    const trWord2 = await selectWordInBlock(page, '[data-block="tr:en"]', 6);
+    await page.waitForSelector('#selBar.show');
+    await page.locator('#selBar .sel-word').click();
+    await page.waitForTimeout(180);
+    const trVocab = await page.evaluate(() => (JSON.parse(localStorage.getItem('cet6.full.v2')).vocab || []).filter(v => v.block === 'tr:en'));
+    ok(!!trWord2 && trVocab.length === 1 && trVocab[0].word === trWord2.toLowerCase(), '翻译参考译文的生词可加入生词本：' + trWord2);
+    await gotoRoute(page, 'vocab');
+    ok((await page.locator('#view').innerText()).includes('翻译参考译文'), '生词本来源显示「翻译参考译文」');
+    await ctx.close();
+  }
+  {
+    const ctx = await browser.newContext({ viewport: { width: 1280, height: 900 } });
+    const page = await newPage(ctx);
+    await page.goto(baseUrl + '#/jingting', { waitUntil: 'load' });
+    await page.waitForSelector('[data-jtset]');
+    await enterFirstCard(page, '[data-jtset]');
+    await page.waitForSelector('.jt-layout');
+    await page.evaluate(() => { document.querySelector('#jtAudio').dataset.keep = 'yes'; });
+    const jtWord = await selectWordInBlock(page, '[data-block="jt:en:0"]', 6);
+    await page.waitForSelector('#selBar.show');
+    ok(!!jtWord, '精听英文句子可选词：' + jtWord);
+    ok(await page.locator('#selBar .sel-word').isVisible(), '精听选词后出现「标记生词」按钮');
+    await page.locator('#selBar .sel-dot.hl.c-green').click();
+    await page.waitForTimeout(180);
+    ok(await page.locator('[data-block="jt:en:0"] .anno.hl').count() > 0, '精听英文句子可应用荧光笔标注');
+    ok(await page.evaluate(() => document.querySelector('#jtAudio').dataset.keep === 'yes'), '精听标注时保持原播放器不重渲染');
+    ok(await page.evaluate(() => Object.keys(JSON.parse(localStorage.getItem('cet6.full.v2')).notes || {}).some(k => k.indexOf('|jt:en:0') >= 0)), '精听标注写入本机记录');
     await ctx.close();
   }
 
@@ -157,7 +285,7 @@ try {
     await page.goto(baseUrl + '#/reading', { waitUntil: 'load' });
     await page.waitForSelector('h1:has-text("阅读专项")');
     await page.locator('[data-subtype="careful"]').click();
-    await page.locator('[data-action="start-reading"]').click();
+    await enterFirstCard(page);
     await page.waitForSelector('.practice-layout');
     await assertNoOverflow(page, '仔细阅读做题页');
     const tabBox = await page.locator('#mobileTab').boundingBox();
@@ -193,32 +321,44 @@ try {
     }
 
     await page.evaluate(() => { location.hash = '#/listening'; });
-    await page.waitForSelector('[data-action="start-listening"]');
-    await page.locator('[data-action="start-listening"]').click();
+    await page.waitForSelector('[data-paper]');
+    await page.locator('[data-paper]').first().click();
+    await page.waitForSelector('#enterMask.show');
+    const dialogBox = await page.locator('.enter-dialog').boundingBox();
+    ok(!!dialogBox && dialogBox.x >= 0 && dialogBox.x + dialogBox.width <= 390.5, '手机端确认框完整显示在可视区域内');
+    ok(await page.locator('#enterMask [data-enter="cancel"]').isVisible() && await page.locator('#enterMask [data-enter="ok"]').isVisible(), '手机端确认框有取消和确认按钮');
+    await page.locator('#enterMask [data-enter="cancel"]').click();
+    await page.waitForTimeout(160);
+    ok(!(await page.locator('#enterMask').evaluate((el) => el.classList.contains('show'))), '手机端点「取消」后留在套题目录');
+    await enterFirstCard(page);
     await page.waitForSelector('.audio-bar');
     await assertNoOverflow(page, '听力做题页');
 
     await page.evaluate(() => { location.hash = '#/jingting'; });
-    await page.waitForSelector('[data-action="jt-start"]');
-    await page.locator('[data-action="jt-start"]').click();
+    await page.waitForSelector('[data-jtset]');
+    await enterFirstCard(page, '[data-jtset]');
     await page.waitForSelector('.jt-layout');
+    const mobileJtWord = await selectWordInBlock(page, '[data-block="jt:en:0"]', 6);
+    await page.waitForSelector('#selBar.show');
+    ok(!!mobileJtWord && await page.locator('#selBar .sel-word').isVisible(), '手机端精听选词后出现标注工具条');
+    await page.locator('#selBar .sel-close').click();
     await assertNoOverflow(page, '精听做题页');
 
     await page.evaluate(() => { location.hash = '#/translation'; });
-    await page.waitForSelector('[data-action="tr-start"]');
-    await page.locator('[data-action="tr-start"]').click();
+    await page.waitForSelector('[data-paper]');
+    await enterFirstCard(page);
     await page.waitForSelector('textarea.answer');
     await assertNoOverflow(page, '翻译做题页');
 
     await page.evaluate(() => { location.hash = '#/writing'; });
-    await page.waitForSelector('[data-action="wr-start"]');
-    await page.locator('[data-action="wr-start"]').click();
+    await page.waitForSelector('[data-paper]');
+    await enterFirstCard(page);
     await page.waitForSelector('textarea.answer');
     await assertNoOverflow(page, '写作做题页');
 
     await page.evaluate(() => { location.hash = '#/exam'; });
-    await page.waitForSelector('[data-action="exam-start"]');
-    await page.locator('[data-action="exam-start"]').click();
+    await page.waitForSelector('[data-paper]');
+    await enterFirstCard(page);
     await page.waitForSelector('.exam-top');
     await assertNoOverflow(page, '整卷模拟做题页');
 
@@ -241,6 +381,13 @@ try {
     }
     const tabItems = await page.locator('#mobileTab .mobile-tab-item').evaluateAll((els) => els.map((el) => el.getBoundingClientRect().width));
     ok(tabItems.every((w) => w >= 50), '320px 下底部每个标签仍有足够点击宽度');
+    await gotoRoute(page, 'listening');
+    await page.locator('[data-paper]').first().click();
+    await page.waitForSelector('#enterMask.show');
+    await assertNoOverflow(page, '320px 进入确认框');
+    const narrowDialog = await page.locator('.enter-dialog').boundingBox();
+    ok(!!narrowDialog && narrowDialog.x >= 0 && narrowDialog.x + narrowDialog.width <= 320.5, '320px 下确认框不超出屏幕');
+    await page.locator('#enterMask [data-enter="cancel"]').click();
     await ctx.close();
   }
 
@@ -302,9 +449,10 @@ try {
   section('Electron 桌面应用');
   {
     const electronPath = (await import('electron')).default;
+    const electronProfile = fs.mkdtempSync(path.join(os.tmpdir(), 'cet6-electron-test-'));
     const electronApp = await electron.launch({
       executablePath: electronPath,
-      args: [ROOT],
+      args: [ROOT, '--user-data-dir=' + electronProfile],
       env: { ...process.env, ELECTRON_DISABLE_SECURITY_WARNINGS: 'true' }
     });
     const win = await electronApp.firstWindow();
@@ -326,6 +474,7 @@ try {
     }));
     ok(typeof duration === 'number' && duration > 30, 'Electron 能读取本地听力 MP3 元数据（' + Math.round(duration) + 's）');
     await electronApp.close();
+    fs.rmSync(electronProfile, { recursive: true, force: true });
   }
 } finally {
   await browser.close();

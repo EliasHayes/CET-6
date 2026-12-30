@@ -40,6 +40,20 @@ function makeEl(id) {
 }
 
 const els = { view: makeEl('view'), nav: makeEl('nav'), toast: makeEl('toast'), themeBtn: makeEl('themeBtn') };
+function makeModalEl(id) {
+  const el = makeEl(id);
+  el._listeners = {};
+  el.addEventListener = function (type, fn) { (this._listeners[type] = this._listeners[type] || []).push(fn); };
+  el.setAttribute = function (k, v) { this['attr_' + k] = v; };
+  el.focus = function () { document.activeElement = this; };
+  return el;
+}
+els.enterMask = makeModalEl('enterMask');
+els.enterTitle = makeEl('enterTitle');
+els.enterDesc = makeEl('enterDesc');
+els.enterHint = makeEl('enterHint');
+els.enterIcon = makeEl('enterIcon');
+els.enterOk = makeModalEl('enterOk');
 const hashListeners = [];
 const docHandlers = {};
 let hashValue = '#/home';
@@ -91,7 +105,12 @@ const audioStub = {
   play() { this.paused = false; return { catch() {} }; },
   pause() { this.paused = true; }
 };
-const jtList = { classList: cls(), querySelector(sel) { if (String(sel).indexOf('.jt-sent') === 0) return mk({ seg: '0' }); return null; } };
+const jtList = {
+  classList: cls(), _handlers: {},
+  contains() { return true; },
+  addEventListener(t, fn) { (this._handlers[t] = this._handlers[t] || []).push(fn); },
+  querySelector(sel) { if (String(sel).indexOf('.jt-sent') === 0) return mk({ seg: '0' }); return null; }
+};
 const jtCur = { textContent: '' };
 const jtDur = { textContent: '' };
 const jtSeek = { value: '0' };
@@ -127,7 +146,7 @@ global.document = {
   activeElement: null,
   getElementById(id) { return els[id] || null; },
   createElement() { return makeSelBar(); },
-  body: { appendChild(bar) { if (bar && bar.id) els[bar.id] = bar; } },
+  body: { classList: cls(), appendChild(bar) { if (bar && bar.id) els[bar.id] = bar; } },
   createRange() { return { selectNodeContents() {}, setEnd() {}, toString() { return rangePrefix; } }; },
   addEventListener(type, fn) { (docHandlers[type] = docHandlers[type] || []).push(fn); }
 };
@@ -194,6 +213,22 @@ function click(selector, ds) {
   if (typeof view.onclick !== 'function') throw new Error('view.onclick 未绑定，无法点击 ' + selector);
   view.onclick({ target: { closest(s) { return s === selector ? mk(ds) : null; } } });
 }
+function enterAction(action) {
+  const mask = els.enterMask;
+  if (!mask.classList.contains('show')) throw new Error('进入确认框未打开');
+  const target = { closest(sel) { return sel === '[data-enter]' ? { dataset: { enter: action } } : null; } };
+  (mask._listeners.click || []).forEach(fn => fn({ target }));
+}
+function enterFirstPaper() {
+  const m = view.innerHTML.match(/data-paper="([^"]+)"/);
+  if (!m) throw new Error('当前页面没有可点击的套卷卡');
+  click('[data-paper]', { paper: m[1] });
+  enterAction('ok');
+}
+function enterSet(id) {
+  click('[data-jtset]', { jtset: id });
+  enterAction('ok');
+}
 function change(selector, ds, value) {
   if (typeof view.onchange !== 'function') throw new Error('view.onchange 未绑定，无法选择 ' + selector);
   view.onchange({ target: { closest(s) { return s === selector ? mk(ds, { value }) : null; }, value } });
@@ -246,7 +281,7 @@ ok(els.selBar && els.selBar.innerHTML.indexOf('data-note="style-wave"') >= 0 && 
 console.log('[2] 阅读 · 选词填空');
 go('reading');
 ok(has('选词填空') && has('段落匹配') && has('仔细阅读'), '阅读 setup 三个题型卡');
-click('[data-action="start-reading"]');
+enterFirstPaper();
 ok(has('practice-layout') && has('wordbank'), '进入练习布局与词库');
 ok((view.innerHTML.match(/data-blank="/g) || []).length === 10, '文章里有 10 个空格');
 ok((view.innerHTML.match(/data-word="/g) || []).length === 15, '词库有 15 个词');
@@ -264,15 +299,16 @@ ok(has('正确答案') || has('✗'), '错误项有正确答案提示');
 console.log('[3] 阅读 · 段落匹配 / 仔细阅读');
 click('[data-action="reading-new"]');
 click('[data-subtype]', { subtype: 'matching' });
-click('[data-action="start-reading"]');
+enterFirstPaper();
 ok((view.innerHTML.match(/<select data-q="/g) || []).length === 10, '段落匹配 10 个下拉框');
 ok(has('data-block="m:A"'), '段落匹配段落带 data-block（可标注）');
 change('select[data-q]', { q: '36' }, 'C');
 ok(has('已答 1 / 10'), '选择段落计入已答');
 click('[data-action="reading-new"]');
 click('[data-subtype]', { subtype: 'careful' });
-if (has('data-paper')) click('[data-paper]', { paper: '2024-06-1' });
-click('[data-action="start-reading"]');
+click('[data-paper]', { paper: '2024-06-1' });
+ok(els.enterMask.classList.contains('show') && els.enterTitle.textContent.indexOf('仔细阅读') >= 0, '阅读套卷卡弹出当前题型的确认框');
+enterAction('ok');
 ok((view.innerHTML.match(/class="q-card"/g) || []).length === 10, '仔细阅读 10 道选择题');
 ok(has('data-block="c:0"'), '仔细阅读文章带 data-block（可标注）');
 click('.opt[data-q]', { q: '46', v: 'B' });
@@ -356,7 +392,7 @@ ok(!has('class="anno wave c-red"'), '页面不再渲染被清除的标注');
 /* 4.8 段落匹配也能标注 */
 click('[data-action="reading-new"]');
 click('[data-subtype]', { subtype: 'matching' });
-click('[data-action="start-reading"]');
+enterFirstPaper();
 const M_A = PAPER0.reading.paragraph_matching.paragraphs.filter(x => x.label === 'A')[0].text;selectInBlock('m:A', 0, M_A.slice(0, 12));
 barClick('hl-green');
 ok(has('class="anno hl c-green"'), '段落匹配文章同样可荧光笔标注');
@@ -383,8 +419,15 @@ ok(stateNow().vocab.length === 0 && has('还没有生词'), '删除生词后回�
 /* ---------- 6. 听力 ---------- */
 console.log('[6] 听力');
 go('listening');
-ok(has('开始听力练习'), '听力 setup 渲染');
-click('[data-action="start-listening"]');
+ok(has('data-paper') && has('点击套卷开始'), '听力 setup 渲染并提示点击套卷开始');
+const LIS_PID = '2024-06-1';
+click('[data-paper]', { paper: LIS_PID });
+ok(els.enterMask.classList.contains('show') && els.enterTitle.textContent.indexOf('听力') >= 0 && els.enterDesc.textContent.indexOf('2024年6月') >= 0, '点击听力套卷弹出确认框并显示套卷信息');
+enterAction('cancel');
+ok(!els.enterMask.classList.contains('show') && has('data-paper') && has('点击套卷开始'), '取消后留在套卷目录，不进入练习');
+click('[data-paper]', { paper: LIS_PID });
+enterAction('ok');
+ok(has('audio/' + LIS_PID + '.mp3'), '确认后直接进入所选套卷的听力练习');
 ok(has('audio-bar') && has('<audio id="audioEl"'), '听力练习含音频条');
 ok(/audio\/\d{4}-\d{2}-\d\.mp3/.test(view.innerHTML), '音频地址指向 audio/<paper_id>.mp3');
 ok(has('Section A · 长对话') && has('Section C'), '按 Section 分组');
@@ -400,8 +443,8 @@ console.log('[7] 听力精听');
 const sets = win.CET6_JINGTING;
 ok(sets.length === 30, '内置 30 套精听数据（当前 ' + sets.length + '）');
 go('jingting');
-ok(has('class="exam-paper-list"') && has('data-action="jt-start"'), '精听先进入套题目录页，选好套题再进精听页');
-click('[data-action="jt-start"]');
+ok(has('class="exam-paper-list"') && !has('data-action="jt-start"'), '精听先进入套题目录页，点击套题确认后进入');
+enterSet(sets[0].id);
 ok(has('jt-player') && has('class="jt-list card'), '精听页渲染播放器与句列表');
 ok((view.innerHTML.match(/class="jt-sent/g) || []).length === sets[0].segments.length, '句数与数据一致（' + sets[0].segments.length + ' 句）');
 ok(has('<audio id="jtAudio" src="' + sets[0].audio + '"'), '音频地址指向对应 mp3');
@@ -422,17 +465,17 @@ ok(jtCur.textContent.length === 5 && jtCur.textContent !== '00:00', '播放时�
 /* 7.3 单句循环 */
 click('[data-jt]', { jt: 'loop' });
 ok(stateNow() !== null && true, '单句循环开关可点');
-audioStub.currentTime = sets[0].segments[3].e - 0.01;
+audioStub.currentTime = sets[0].segments[3].e + 0.15;
 (audioStub._handlers.timeupdate || []).forEach(fn => fn());
-ok(Math.abs(audioStub.currentTime - (sets[0].segments[3].s + 0.01)) < 0.001, '单句循环：到句末自动回到句首');
+ok(Math.abs(audioStub.currentTime - (sets[0].segments[3].s + 0.01)) < 0.001, '单句循环：timeupdate 越过句末时仍回到当前句句首');
 
 /* 7.4 句末暂停 */
 click('[data-jt]', { jt: 'loop' });      /* 关循环 */
 click('[data-jt]', { jt: 'pauseEnd' });  /* 开句末暂停 */
 audioStub.paused = false;
-audioStub.currentTime = sets[0].segments[3].e - 0.01;
+audioStub.currentTime = sets[0].segments[3].e + 0.15;
 (audioStub._handlers.timeupdate || []).forEach(fn => fn());
-ok(audioStub.paused === true, '句末暂停：到句末自动暂停');
+ok(audioStub.paused === true, '句末暂停：timeupdate 越过句末时仍按当前句暂停');
 
 /* 7.5 遮罩原文 + 中文对照 开关（重渲染后类名生效） */
 click('[data-jt]', { jt: 'mask' });
@@ -447,7 +490,8 @@ ok(has('jt-toggle on'), '打开的开关高亮');
 go('jingting');
 click('[data-action="jt-setup"]');
 click('[data-jtset]', { jtset: sets[1].id });
-click('[data-action="jt-start"]');
+ok(els.enterMask.classList.contains('show') && els.enterTitle.textContent.indexOf('精听') >= 0, '精听目录点击套卷弹出确认框');
+enterAction('ok');
 ok((view.innerHTML.match(/class="jt-sent/g) || []).length === sets[1].segments.length, '目录页切到第 2 套，句数随之变化（' + sets[1].segments.length + ' 句）');
 ok(has(sets[1].audio), '第 2 套音频地址正确');
 
@@ -553,8 +597,8 @@ ok(audioStub.paused === true, '焦点在输入框时空格不触发快捷键');
 /* ---------- 8. 翻译 ---------- */
 console.log('[8] 翻译');
 go('translation');
-ok(has('class="exam-paper-list"') && has('data-action="tr-start"'), '翻译先进入套题目录页，选好套题再进做题页');
-click('[data-action="tr-start"]');
+ok(has('class="exam-paper-list"') && !has('data-action="tr-start"'), '翻译先进入套题目录页，点击套题确认后进入');
+enterFirstPaper();
 ok(has('trText') && has('我的译文'), '翻译编辑态渲染');
 timerEl.textContent = '';
 tickerCb();
@@ -570,8 +614,8 @@ ok(has('level-btn active'), '自评档位高亮');
 /* ---------- 9. 写作 ---------- */
 console.log('[9] 写作');
 go('writing');
-ok(has('class="exam-paper-list"') && has('data-action="wr-start"'), '写作先进入套题目录页，选好套题再进做题页');
-click('[data-action="wr-start"]');
+ok(has('class="exam-paper-list"') && !has('data-action="wr-start"'), '写作先进入套题目录页，点击套题确认后进入');
+enterFirstPaper();
 ok(has('wrText') && has('quote-box'), '写作编辑态含题目与给定句');
 timerEl.textContent = '';
 tickerCb();
@@ -585,8 +629,8 @@ click('[data-level]', { level: 'fair' });
 /* ---------- 10. 整卷模拟 ---------- */
 console.log('[10] 整卷模拟');
 go('exam');
-ok(has('开始整卷模拟'), '整卷 setup 渲染');
-click('[data-action="exam-start"]');
+ok(has('点击套卷确认开始') && has('class="exam-paper-list"'), '整卷 setup 渲染');
+enterFirstPaper();
 ok(has('exam-steps') && has('exam-clock'), '进入写作部分，含步骤条与倒计时');
 ok(has('data-exam-answer="writing"'), '写作 textarea 存在');
 click('[data-action="exam-next"]');
@@ -655,7 +699,7 @@ ok(ANA[AP]['22'] && ANA[AP]['22'].blk.indexOf('l:') === 0 && ANA[AP]['22'].zh, '
 go('reading');
 if (!has('data-subtype')) click('[data-action="reading-new"]');
 click('[data-subtype]', { subtype: 'careful' });
-click('[data-action="start-reading"]');
+enterFirstPaper();
 ok(!has('class="ana-btn"'), '未交卷时不显示「查看解析」');
 click('.opt[data-q]', { q: '46', v: 'A' });
 click('[data-action="reading-submit"]');
@@ -673,8 +717,9 @@ ok(anaAll.textContent === '收起全部解析' && anaAll.dataset.anaall === 'clo
 
 /* 13.2 听力：交卷后查看解析 + 去精听 */
 go('listening');
-if (has('data-action="listening-setup"')) click('[data-action="listening-setup"]');
-if (has('data-action="start-listening"')) { click('[data-paper]', { paper: AP }); click('[data-action="start-listening"]'); }
+if (!has('data-paper')) click('[data-action="listening-setup"]');
+click('[data-paper]', { paper: AP });
+enterAction('ok');
 click('.opt[data-q]', { q: 20, v: 'A' });
 click('[data-action="listening-submit"]');
 ok(has('class="ana-btn"') && has('ana-tag'), '听力交卷后每题可看解析');
@@ -709,7 +754,7 @@ ok(has('result-banner') && has('ana-btn'), '错题回看直接进入解析模式
 go('reading');
 if (!has('data-subtype')) click('[data-action="reading-new"]');
 click('[data-subtype]', { subtype: 'careful' });
-click('[data-action="start-reading"]');
+enterFirstPaper();
 click('.opt[data-q]', { q: 46, v: 'A' });
 click('[data-action="reading-submit"]');
 ok(has('class="anno ev"') && !has('anno ev focus'), '默认不高亮任何一题的原文依据句');
@@ -751,8 +796,8 @@ const SH = sharedClozePaper();
 go('reading');
 click('[data-action="reading-new"]');
 click('[data-subtype]', { subtype: 'cloze' });
-if (SH) click('[data-paper]', { paper: SH.pid });
-click('[data-action="start-reading"]');
+if (SH) { click('[data-paper]', { paper: SH.pid }); enterAction('ok'); }
+else enterFirstPaper();
 click('[data-word]', { word: 'A' });
 click('[data-action="reading-submit"]');
 ok(!!SH && has('data-evno="' + SH.nos[0] + ' ' + SH.nos[1] + '"'), '共用同一句的两道选词填空合并为同一段高亮（data-evno 含两个题号）');
@@ -762,7 +807,7 @@ console.log('[14] 选项划词');
 go('reading');
 if (!has('data-subtype')) click('[data-action="reading-new"]');
 click('[data-subtype]', { subtype: 'careful' });
-click('[data-action="start-reading"]');
+enterFirstPaper();
 const T14 = (view.innerHTML.match(/<strong>([^<]+)<\/strong>/) || [])[1];
 const P14 = win.CET6_PAPERS.filter(x => x.title === T14)[0] || win.CET6_PAPERS[0];
 const p14 = P14.paper_id;
@@ -789,8 +834,10 @@ ok(has('已答 1 / 10'), '普通点击选项仍能作答');
 go('vocab');
 ok(has('第 46 题 · 选项 A'), '生词本来源显示「第 46 题 · 选项 A」');
 go('listening');
-if (has('data-action="start-listening"')) click('[data-action="start-listening"]');
-else if (has('data-action="listening-setup"')) { click('[data-action="listening-setup"]'); click('[data-action="start-listening"]'); }
+if (!has('data-block="o:1:A"')) {
+  if (!has('data-paper')) click('[data-action="listening-setup"]');
+  enterFirstPaper();
+}
 ok(has('data-block="o:1:A"'), '听力选项也带 data-block');
 const redLBefore = (view.innerHTML.match(/class="anno line c-red"/g) || []).length;
 selectOn(qpanelRoot, 'o:1:B', 0, 'the');
@@ -802,8 +849,9 @@ ok(view.innerHTML.indexOf('data-block="o:1:B"><span class="anno dash c-') >= 0, 
 console.log('[15] 题干划词与翻译写作排版');
 go('reading');
 if (!has('data-block="s:46"')) {
+  if (!has('data-subtype')) click('[data-action="reading-new"]');
   click('[data-subtype]', { subtype: 'careful' });
-  click('[data-action="start-reading"]');
+  enterFirstPaper();
 }
 ok(has('data-block="s:46"'), '仔细阅读题干带 data-block，可选中文字');
 selectOn(qpanelRoot, 's:46', 0, 'The');
@@ -818,8 +866,10 @@ ok(has('第 46 题 · 题干'), '生词本来源显示「第 46 题 · 题干」
 
 go('reading');
 if (has('data-action="reading-setup"')) click('[data-action="reading-setup"]');
-if (has('data-subtype')) click('[data-subtype]', { subtype: 'matching' });
-if (has('data-action="start-reading"')) click('[data-action="start-reading"]');
+if (has('data-subtype')) {
+  click('[data-subtype]', { subtype: 'matching' });
+  enterFirstPaper();
+}
 ok(has('data-block="s:36"'), '段落匹配题干也带 data-block');
 selectOn(qpanelRoot, 's:36', 0, 'According');
 ok(els.selBar.classList.contains('show'), '段落匹配题干里选中文字，悬浮条出现');
@@ -830,20 +880,20 @@ go('translation');
 if (has('data-action="tr-redo"')) click('[data-action="tr-redo"]');
 ok(has('data-action="tr-setup"') && !has('class="paper-bar"'), '翻译做题页右上角只留「换一套」，不再挤试卷列表');
 click('[data-action="tr-setup"]');
-ok(has('class="exam-paper-list"') && has('data-action="tr-start"'), '翻译点「换一套」回到套题目录页');
+ok(has('class="exam-paper-list"') && !has('data-action="tr-start"'), '翻译点「换一套」回到套题目录页');
 go('writing');
 if (has('data-action="wr-redo"')) click('[data-action="wr-redo"]');
 ok(has('data-action="wr-setup"') && !has('class="paper-bar"'), '写作做题页右上角只留「换一套」，不再挤试卷列表');
 click('[data-action="wr-setup"]');
-ok(has('class="exam-paper-list"') && has('data-action="wr-start"'), '写作点「换一套」回到套题目录页');
+ok(has('class="exam-paper-list"') && !has('data-action="wr-start"'), '写作点「换一套」回到套题目录页');
 go('jingting');
 ok(has('data-action="jt-setup"'), '精听页右上角有「套题目录」返回入口');
 click('[data-action="jt-setup"]');
-ok(has('class="exam-paper-list"') && has('data-action="jt-start"'), '精听返回套题目录页');
+ok(has('class="exam-paper-list"') && !has('data-action="jt-start"'), '精听返回套题目录页');
 click('[data-jtset]', { jtset: sets[0].id });
-ok(has('class="exam-paper active"'), '精听目录页可点选套题');
-click('[data-action="jt-start"]');
-ok(has('jt-player'), '精听从目录页再次进入精听页');
+ok(els.enterMask.classList.contains('show') && els.enterTitle.textContent.indexOf('精听') >= 0, '精听目录点击套题弹出确认框');
+enterAction('ok');
+ok(has('jt-player'), '精听从目录页确认后再次进入精听页');
 go('reading');
 if (has('data-action="reading-setup"')) click('[data-action="reading-setup"]');
 ok(has('class="exam-paper-list"') && has('data-paper="'), '阅读 setup 的套卷也改成卡片列表');
