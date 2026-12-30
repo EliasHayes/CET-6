@@ -111,6 +111,16 @@ python tools/build.py
 
 - `apply_zh.py` 只检查索引是否覆盖完整，**行数相同但整体错位**也能通过，所以务必先跑 `check_zh.py`。
 
+## 章节篇目导航（outline）
+
+`tools/outline.py` 从逐句时间轴推导每套的结构：Section A（Q1–4、Q5–8 两段长对话）、Section B（Q9–11、Q12–15 两篇短文）、Section C（Q16–18、Q19–21、Q22–25 三篇讲座/讲话）。
+
+- 题号块按 `Question(s)` 开头的连续 cue 切分（间隔 ≤3 句合并，兼容题号拼写/缺失），每块按题量（4/4/3/4/3/3/4）结束；
+- 篇首取上一题块之后第一个 Conversation/Passage/Recording 标记，没有标记则取 Section 指令之后的第一句；
+- `tools/build.py` 把结果写进 `bundle.js` 的 `outline` 字段，播放器据此渲染导航条（`renderSecNav`）。
+
+改动时间轴后重新 `python tools/build.py` 即可；`python tools/outline.py` 可单独检查 30 套是否都能解析。
+
 ## 打包
 
 ```bash

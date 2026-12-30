@@ -13,6 +13,9 @@ ROOT = pathlib.Path(__file__).resolve().parent.parent
 DATA = ROOT / "data"
 AUDIO = ROOT / "audio"
 
+sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
+from outline import build_outline  # noqa: E402
+
 
 def human(sec: float) -> str:
     sec = int(round(sec))
@@ -59,6 +62,10 @@ def main() -> int:
         pdf_rel = f"papers/{sid}.pdf"
         ans_rel = f"papers/{sid}-ans.pdf"
 
+        outline = build_outline(segs)
+        if outline is None:
+            problems.append(f"{path.name}: outline not found (7 question blocks expected)")
+
         sets.append(
             {
                 "id": d.get("id", path.stem),
@@ -72,6 +79,7 @@ def main() -> int:
                 "pdf": pdf_rel if (ROOT / pdf_rel).exists() else "",
                 "ansPdf": ans_rel if (ROOT / ans_rel).exists() else "",
                 "paper": paper,
+                "outline": outline or [],
                 "segments": [
                     {
                         "s": round(float(s["s"]), 2),

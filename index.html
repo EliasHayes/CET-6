@@ -148,12 +148,29 @@ body.mask .now{display:none}
 .toolbar{display:flex;gap:6px;flex-wrap:wrap;margin-top:10px;padding-top:10px;border-top:1px dashed var(--line)}
 
 /* ============ transcript ============ */
-.transcript{overflow:hidden}
+.transcript{overflow:hidden;overflow:clip}
 .tr-head{
   display:flex;align-items:center;justify-content:space-between;gap:12px;padding:13px 18px;border-bottom:1px solid var(--line);
   font-size:12px;letter-spacing:.1em;color:var(--muted);font-weight:600;background:var(--panel-2);
 }
 .tr-head .hint{letter-spacing:0;font-weight:400;font-size:11.5px;text-align:right}
+/* section / passage quick nav above the transcript */
+.sec-nav{position:sticky;top:var(--nav-top,56px);z-index:14;display:flex;flex-wrap:wrap;align-items:center;gap:6px 16px;padding:9px 16px;border-bottom:1px solid var(--line);background:var(--panel)}
+.sec-nav:empty{display:none}
+.sec-group{display:flex;align-items:center;gap:5px;flex-wrap:wrap}
+.sec-title{
+  font-size:12px;font-weight:600;letter-spacing:0;color:var(--text);background:var(--panel-2);
+  border:1px solid var(--line);border-radius:8px;padding:3px 9px;white-space:nowrap;transition:.15s;
+}
+.sec-title:hover{border-color:var(--line-2);background:var(--panel)}
+.sec-title.cur{color:var(--accent-ink);background:var(--accent-soft);border-color:transparent}
+.sec-chip{
+  font-size:12px;color:var(--muted);background:transparent;border:1px solid var(--line);
+  border-radius:8px;padding:3px 9px;white-space:nowrap;transition:.15s;
+}
+.sec-chip:hover{color:var(--text);border-color:var(--line-2);background:var(--panel-2)}
+.sec-chip.cur{color:var(--accent-ink);background:var(--accent-soft);border-color:transparent;font-weight:600}
+.seg.flash{background:var(--accent-soft);transition:background .5s}
 .tabs{display:flex;gap:4px}
 .tab{padding:5px 11px;border-radius:9px;font-size:12.5px;font-weight:600;letter-spacing:0;color:var(--muted);border:1px solid transparent;display:inline-flex;align-items:center;gap:6px;transition:.15s}
 .tab:hover{color:var(--text);background:var(--panel)}
@@ -313,6 +330,12 @@ body.mini #miniBar{display:block}
   .ctrl.primary{width:44px;height:44px}
 }
 @media (max-width:640px){
+  .sec-nav{flex-wrap:nowrap;overflow-x:auto;gap:12px;padding:7px 12px;scrollbar-width:none}
+  .sec-nav::-webkit-scrollbar{display:none}
+  .sec-group{flex-wrap:nowrap;flex:none}
+  .sec-title,.sec-chip{padding:3px 8px}
+}
+@media (max-width:640px){
   /* phones: drop the ±5s buttons and the now-reading text; a 当前句 chip replaces the tap-to-follow */
   #miniBar #mBack,#miniBar #mFwd,#miniBar .m-text{display:none}
   #miniBar .inner{padding:6px 8px 8px}
@@ -424,6 +447,7 @@ body.mini #miniBar{display:block}
           </div>
           <span class="hint" id="trHint">点击句子定位播放</span>
         </div>
+        <div class="sec-nav" id="secNav" aria-label="章节与篇目导航"></div>
         <div id="segs"></div>
         <div id="paperPane" hidden>
           <div class="paper-bar">
@@ -511,6 +535,7 @@ body.mini #miniBar{display:block}
     mIcoPlay: $("#mIcoPlay"), mIcoPause: $("#mIcoPause"), mText: $("#mText"), mSpk: $("#mSpk"),
     mMask: $("#mMask"), mZh: $("#mZh"), mTime: $("#mTime"), mProg: $("#mProg"), mPlayed: $("#mPlayed"),
     mInner: $("#miniBar .inner"), player: $("#stage .player"),
+    secNav: $("#secNav"),
     tabText: $("#tabText"), tabPaper: $("#tabPaper"), paperPane: $("#paperPane"), paperList: $("#paperList"),
     paperCount: $("#paperCount"), btnAns: $("#btnAns")
   };
@@ -657,6 +682,71 @@ body.mini #miniBar{display:block}
     if (st.cur >= 0) { var curRow = rowOf(st.cur); if (curRow) curRow.classList.add("active"); }
   }
   function rowOf(i) { return els.segs.querySelector('.seg[data-i="' + i + '"]'); }
+
+  /* ---------- section / passage nav (Section A/B/C -> 篇) ---------- */
+  var navRefs = { sec: {}, item: [] };
+  function renderSecNav() {
+    els.secNav.innerHTML = "";
+    navRefs = { sec: {}, item: [] };
+    var ol = (st.set && st.set.outline) || [];
+    if (!ol.length) return;
+    ol.forEach(function (sec) {
+      var grp = document.createElement("div");
+      grp.className = "sec-group";
+      var sb = document.createElement("button");
+      sb.type = "button";
+      sb.className = "sec-title";
+      sb.title = "跳到 " + sec.title + " 开头";
+      sb.textContent = sec.title;
+      sb.onclick = function () { navTo(sec.start, sec.title); };
+      grp.appendChild(sb);
+      navRefs.sec[sec.sec] = sb;
+      (sec.items || []).forEach(function (it) {
+        var b = document.createElement("button");
+        b.type = "button";
+        b.className = "sec-chip";
+        b.title = "跳到" + it.label + "（第 " + it.q[0] + "–" + it.q[1] + " 题）";
+        b.textContent = it.label;
+        b.onclick = function () { navTo(it.seg, it.label); };
+        grp.appendChild(b);
+        navRefs.item.push({ sec: sec.sec, seg: it.seg, btn: b });
+      });
+      els.secNav.appendChild(grp);
+    });
+    updateSecNav();
+  }
+  function updateSecNav() {
+    if (!navRefs.item.length) return;
+    var cur = st.cur, actItem = -1, actSec = null;
+    for (var i = 0; i < navRefs.item.length; i++) {
+      var a = navRefs.item[i].seg;
+      var b = (i + 1 < navRefs.item.length ? navRefs.item[i + 1].seg : st.segs.length) - 1;
+      if (cur >= a && cur <= b) { actItem = i; actSec = navRefs.item[i].sec; break; }
+    }
+    navRefs.item.forEach(function (it, k) { it.btn.classList.toggle("cur", k === actItem); });
+    Object.keys(navRefs.sec).forEach(function (k) { navRefs.sec[k].classList.toggle("cur", k === actSec); });
+  }
+  // 定位到某句：滚动 + 高亮，并把播放位置移过去；正在播放就继续播，暂停时只定位（按空格开播）
+  function navTo(i, label) {
+    if (!st.set || i == null || i < 0 || i >= st.segs.length) return;
+    if (st.tab !== "text") switchTab("text");
+    var wasPlaying = !audio.paused;
+    st.pendingNext = null; st.autoPausedAt = -1;
+    if (st.set.hasAudio) {
+      audio.currentTime = st.segs[i].s + 0.01;
+      if (wasPlaying) { var p = audio.play(); if (p && p.catch) p.catch(function () {}); }
+    }
+    setActive(i, false);
+    var row = rowOf(i);
+    if (row) {
+      scrollRowIntoView(row, true);
+      row.classList.add("flash");
+      setTimeout(function () { row.classList.remove("flash"); }, 1400);
+    }
+    updateSecNav();
+    toast(wasPlaying ? "▶ " + label : "已定位到 " + label + (st.set.hasAudio ? "（按空格播放）" : ""));
+  }
+
   function resetNow() {
     els.nowNo.textContent = "";
     els.nowEn.classList.add("placeholder");
@@ -699,6 +789,7 @@ body.mini #miniBar{display:block}
       resetNow();
     }
     if (row && scroll !== false) scrollRowIntoView(row);
+    updateSecNav();
   }
 
   // keep the active sentence visible below the top bar / mini bar, without hiding under them
@@ -707,8 +798,9 @@ body.mini #miniBar{display:block}
     if (!force && Date.now() - st.lastUserScroll < 2500) return;   // let a manual scroll settle, then resume following
     var r = row.getBoundingClientRect();
     var vh = window.innerHeight || document.documentElement.clientHeight;
-    var top = 70;
-    if (document.body.classList.contains("mini")) top = 56 + els.mInner.getBoundingClientRect().height + 10;
+    var navH = (els.secNav && !els.secNav.hidden) ? els.secNav.getBoundingClientRect().height : 0;
+    var top = 56 + navH + 8;
+    if (document.body.classList.contains("mini")) top = 56 + 5 + els.mInner.getBoundingClientRect().height + 1 + navH + 8;
     if (!force && r.top >= top + 24 && r.bottom <= vh - 64) return;
     var target = top + Math.max(90, (vh - top - 64) * 0.38);
     var delta = r.top + r.height / 2 - target;
@@ -831,6 +923,7 @@ body.mini #miniBar{display:block}
     els.tabText.classList.toggle("on", !isPaper);
     els.tabPaper.classList.toggle("on", isPaper);
     els.segs.hidden = isPaper;
+    els.secNav.hidden = isPaper;
     els.paperPane.hidden = !isPaper;
     updateHint();
   }
@@ -843,7 +936,7 @@ body.mini #miniBar{display:block}
     var p = st.set && st.set.paper;
     st.tab = "text";
     els.tabText.classList.add("on"); els.tabPaper.classList.remove("on");
-    els.segs.hidden = false; els.paperPane.hidden = true;
+    els.segs.hidden = false; els.secNav.hidden = false; els.paperPane.hidden = true;
     if (!p || !p.questions || !p.questions.length) {
       els.paperList.innerHTML = '<div class="p-empty">本套暂无结构化题目数据。<br>运行 <code>python tools/parse_paper.py</code> 可从试卷 PDF 解析出 1–25 题，<br>或直接点击标题下的「试卷 PDF」查看原件。</div>';
       els.paperCount.textContent = "";
@@ -955,6 +1048,8 @@ body.mini #miniBar{display:block}
       document.body.classList.toggle("mini", show);
       els.mBar.setAttribute("aria-hidden", show ? "false" : "true");
     }
+    var navTop = show ? Math.round(56 + 5 + els.mInner.getBoundingClientRect().height + 1) : 56;
+    document.documentElement.style.setProperty("--nav-top", navTop + "px");
   }
   window.addEventListener("scroll", function () { if (!miniRaf) miniRaf = requestAnimationFrame(updateMini); }, { passive: true });
   window.addEventListener("resize", updateMini);
@@ -1099,6 +1194,7 @@ body.mini #miniBar{display:block}
     resetNow();
     renderPaper();
     renderSegs();
+    renderSecNav();
     renderSetList();
     syncChips();
     setPlayingUI(false);
@@ -1128,12 +1224,10 @@ body.mini #miniBar{display:block}
     applyMask(st.mask);
     if (!sets.length) {
       els.empty.style.display = "block"; els.stage.style.display = "none";
-      els.sideFoot.innerHTML = "尚未生成数据。<br>放入音频后运行 <code>tools/transcribe.py</code> 与 <code>tools/build.py</code>。";
       renderSetList();
       return;
     }
     els.empty.style.display = "none"; els.stage.style.display = "block";
-    els.sideFoot.innerHTML = "数据生成于 " + esc((DATA.generated || "").replace("T", " ").slice(0, 16)) + "<br>音频与文本均在本机，不联网、不上传。";
     loadSet(0);
     // touch devices: no hover keyboard hints
     if (window.matchMedia && matchMedia("(hover:none)").matches) els.kbd.style.display = "none";
