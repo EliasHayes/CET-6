@@ -99,6 +99,14 @@ async function selectWordInBlock(page, blockSelector, minLen = 6) {
     const range = document.createRange();
     range.setStart(node, offset);
     range.setEnd(node, offset + word.length);
+    const box = range.getBoundingClientRect();
+    const vh = window.innerHeight || 800;
+    if (box.top < 80 || box.bottom > vh - 160) {
+      const card = node.parentElement && node.parentElement.closest ? node.parentElement.closest('.passage-card, .qpanel') : null;
+      const cardScrollable = card && /(auto|scroll)/.test(getComputedStyle(card).overflowY) && card.scrollHeight > card.clientHeight;
+      if (cardScrollable) card.scrollTop += box.top - vh / 2;
+      else window.scrollBy(0, box.top - vh / 3);
+    }
     const sel = window.getSelection();
     sel.removeAllRanges();
     sel.addRange(range);
@@ -182,6 +190,158 @@ try {
       await page.waitForSelector(c.target);
       ok(true, `${c.route} 确认后直接进入练习页`);
     }
+    await ctx.close();
+  }
+
+  /* ---------------- 选词填空：原文 / 词库 / 整卷模拟划词 ---------------- */
+  section('选词填空：原文、词库与整卷模拟划词标注');
+  {
+    const ctx = await browser.newContext({ viewport: { width: 1280, height: 900 } });
+    const page = await newPage(ctx);
+    await page.goto(baseUrl + '#/reading', { waitUntil: 'load' });
+    await page.waitForSelector('#view .page');
+    await page.locator('[data-subtype="cloze"]').click();
+    await page.waitForSelector('[data-paper]');
+    await enterFirstCard(page);
+    await page.waitForSelector('.practice-layout');
+    ok(await page.locator('.passage-card [data-block="z"]').count() === 1, '选词填空原文带 data-block（可划词标注）');
+    ok(await page.locator('.wordbank [data-block^="w:"]').count() === 15, '词库 15 个选项都带 data-block（可划词标注）');
+
+    /* 跨空位选一段：起点在空位前的文本，终点在空位后的文本 */
+    const spanInfo = await page.evaluate(() => {
+      const block = document.querySelector('.passage-card [data-block="z"]');
+      const btn = block.querySelector('[data-blank="26"]');
+      if (!btn) return { error: 'no blank' };
+      const nodes = [];
+      const walker = document.createTreeWalker(block, NodeFilter.SHOW_TEXT);
+      while (walker.nextNode()) {
+        const cur = walker.currentNode;
+        const parent = cur.parentElement;
+        if (parent && parent.closest && (parent.closest('[data-blank]') || parent.closest('.anno'))) continue;
+        nodes.push({ node: cur, before: !!(cur.compareDocumentPosition(btn) & Node.DOCUMENT_POSITION_FOLLOWING) });
+      }
+      const before = nodes.filter((x) => x.before).pop();
+      const after = nodes.find((x) => !x.before);
+      if (!before || !after) return { error: 'no surrounding text' };
+      const startOff = Math.max(0, before.node.nodeValue.length - 12);
+      const endOff = Math.min(after.node.nodeValue.length, 24);
+      const range = document.createRange();
+      range.setStart(before.node, startOff);
+      range.setEnd(after.node, endOff);
+      const sel = window.getSelection();
+      sel.removeAllRanges();
+      sel.addRange(range);
+      const common = range.commonAncestorContainer;
+      const el = common.nodeType === 3 ? common.parentNode : common;
+      el.dispatchEvent(new MouseEvent('mouseup', { bubbles: true }));
+      return { selected: sel.toString(), hasBlankContext: !!btn };
+    });
+    await page.waitForSelector('#selBar.show', { timeout: 3000 }).catch(() => {});
+    ok(!spanInfo.error && spanInfo.selected.length > 10, '选词填空原文跨空位选中文字后可弹出标注工具条');
+    if (await page.locator('#selBar').evaluate((el) => el.classList.contains('show'))) {
+      await page.locator('#selBar [data-note="hl-yellow"]').click();
+      await page.waitForSelector('.passage-card [data-block="z"] .anno.hl.c-yellow');
+    }
+    const noteCheck = await page.evaluate(() => {
+      const s = JSON.parse(localStorage.getItem('cet6.full.v2') || '{}');
+      const key = Object.keys(s.notes || {}).find((k) => k.endsWith('|z'));
+      const note = key ? s.notes[key][0] : null;
+      const paper = key ? window.CET6_PAPERS.find((p) => p.paper_id === key.split('|')[0]) : null;
+      const raw = paper && paper.reading && paper.reading.banked_cloze ? paper.reading.banked_cloze.passage : '';
+      const rawSlice = note ? raw.slice(note.start, note.end) : '';
+      const block = document.querySelector('.passage-card [data-block="z"]');
+      const anno = block ? block.querySelector('.anno') : null;
+      return {
+        hasNote: !!note,
+        matchesRaw: !!note && rawSlice === note.text,
+        containsPlaceholder: rawSlice.includes('___26___'),
+        blanks: block ? block.querySelectorAll('[data-blank]').length : 0,
+        annoHasBlankButton: anno ? !!anno.querySelector('[data-blank]') : false
+      };
+    });
+    ok(noteCheck.hasNote && noteCheck.matchesRaw && noteCheck.containsPlaceholder, '跨空位划线的偏移按原文占位符换算，标注落在正确原文位置');
+    ok(noteCheck.blanks === 10 && noteCheck.annoHasBlankButton, '划线后 10 个空位仍可点击，标注内的空位按钮保留');
+
+    await page.locator('.passage-card [data-blank="26"]').click();
+    await page.waitForTimeout(150);
+    ok(await page.locator('.passage-card .blank.active').count() === 1, '划线后点击空位仍可选中');
+
+    /* 词库选项（button）里的文字可选中并单独保存标注 */
+    const bankWord = await selectWordInBlock(page, '.wordbank [data-block="w:A"]', 6);
+    await page.waitForSelector('#selBar.show', { timeout: 3000 }).catch(() => {});
+    ok(!!bankWord, '词库选项 A 的文字可被选中');
+    if (await page.locator('#selBar').evaluate((el) => el.classList.contains('show'))) {
+      await page.locator('#selBar [data-note="style-wave"]').click();
+      await page.waitForTimeout(150);
+    }
+    const bankNote = await page.evaluate(() => {
+      const s = JSON.parse(localStorage.getItem('cet6.full.v2') || '{}');
+      const key = Object.keys(s.notes || {}).find((k) => k.endsWith('|w:A'));
+      return { key: !!key, style: key ? s.notes[key][0].style : '', answered: (document.querySelector('.progress-text') || {}).textContent || '' };
+    });
+    ok(bankNote.key && bankNote.style === 'wave', '词库选项可划线并按 w:A 单独保存');
+    ok(bankNote.answered.includes('已答 0 / 10'), '拖选词库选项文字不会误触填空');
+
+    await page.locator('.wordbank [data-word="C"]').click();
+    await page.waitForTimeout(150);
+    ok((await page.locator('.progress-text').innerText()).includes('已答 1 / 10'), '普通点击词库仍能填入空格');
+
+    /* 原文与词库里的单词都能标记进生词本 */
+    const passageWord = await selectWordInBlock(page, '.passage-card [data-block="z"]', 8);
+    await page.waitForSelector('#selBar.show', { timeout: 3000 }).catch(() => {});
+    if (await page.locator('#selBar').evaluate((el) => el.classList.contains('show'))) {
+      await page.locator('#selBar .sel-word').click();
+      await page.waitForTimeout(150);
+    }
+    const passageVocab = await page.evaluate(() => {
+      const s = JSON.parse(localStorage.getItem('cet6.full.v2') || '{}');
+      return (s.vocab || []).find((v) => v.block === 'z') || null;
+    });
+    ok(!!passageWord && !!passageVocab && passageVocab.word === passageWord.toLowerCase()
+      && passageVocab.sentence.toLowerCase().includes(passageVocab.word),
+      '选词填空原文可标记生词并记录所在句子');
+
+    const bankVocabWord = await selectWordInBlock(page, '.wordbank [data-block="w:B"]', 6);
+    await page.waitForSelector('#selBar.show', { timeout: 3000 }).catch(() => {});
+    if (await page.locator('#selBar').evaluate((el) => el.classList.contains('show'))) {
+      await page.locator('#selBar .sel-word').click();
+      await page.waitForTimeout(150);
+    }
+    const bankVocab = await page.evaluate(() => {
+      const s = JSON.parse(localStorage.getItem('cet6.full.v2') || '{}');
+      return (s.vocab || []).find((v) => v.block === 'w:B') || null;
+    });
+    ok(!!bankVocabWord && !!bankVocab && bankVocab.word === bankVocabWord.toLowerCase(), '词库选项可标记生词');
+    await gotoRoute(page, 'vocab');
+    ok((await page.locator('#view').innerText()).includes('选词填空词库 B'), '生词本来源显示选词填空词库 B');
+
+    /* 整卷模拟里的选词填空同样可划词 */
+    await gotoRoute(page, 'exam');
+    await page.waitForSelector('[data-paper]');
+    await enterFirstCard(page);
+    await page.waitForSelector('.exam-top');
+    await page.locator('[data-action="exam-next"]').click();
+    await page.waitForTimeout(200);
+    await page.locator('[data-action="exam-next"]').click();
+    await page.waitForSelector('.subtabs');
+    ok(await page.locator('.passage-card [data-block="z"]').count() === 1
+      && await page.locator('.wordbank [data-block^="w:"]').count() === 15,
+      '整卷模拟的选词填空原文与词库也可划词标注');
+    const examWord = await selectWordInBlock(page, '.passage-card [data-block="z"]', 6);
+    await page.waitForSelector('#selBar.show', { timeout: 3000 }).catch(() => {});
+    ok(!!examWord, '整卷模拟的选词填空原文可选中文字');
+    if (await page.locator('#selBar').evaluate((el) => el.classList.contains('show'))) {
+      await page.locator('#selBar [data-note="style-line"]').click();
+      await page.waitForTimeout(200);
+    }
+    const examState = await page.evaluate(() => {
+      const s = JSON.parse(localStorage.getItem('cet6.full.v2') || '{}');
+      const active = s.exam && s.exam.active;
+      const key = active ? Object.keys(s.notes || {}).find((k) => k === active.paperId + '|z') : null;
+      const list = key ? s.notes[key] : [];
+      return { active: !!active, lineNotes: list.filter((n) => n.style === 'line').length };
+    });
+    ok(examState.active && examState.lineNotes > 0, '整卷模拟的选词填空划线可保存且模拟保持进行中');
     await ctx.close();
   }
 
@@ -348,6 +508,30 @@ try {
       await page.waitForTimeout(150);
       ok(await page.locator('.passage-card .anno.wave').count() > 0, '触屏工具条可应用波浪线标注');
     }
+
+    /* 手机端选词填空：原文与词库都要能划词 */
+    await page.locator('[data-action="reading-setup"]').click();
+    await page.waitForSelector('[data-subtype="cloze"]');
+    await page.locator('[data-subtype="cloze"]').click();
+    await enterFirstCard(page);
+    await page.waitForSelector('.practice-layout');
+    const mobilePassageWord = await selectWordInBlock(page, '.passage-card [data-block="z"]', 8);
+    await page.waitForSelector('#selBar.show', { timeout: 3000 }).catch(() => {});
+    ok(!!mobilePassageWord, '手机端选词填空原文可选中文字');
+    if (await page.locator('#selBar').evaluate((el) => el.classList.contains('show'))) {
+      await page.locator('#selBar [data-note="style-line"]').click();
+      await page.waitForTimeout(150);
+    }
+    ok(await page.locator('.passage-card [data-block="z"] .anno.line').count() > 0, '手机端选词填空原文可划线');
+    const mobileBankWord = await selectWordInBlock(page, '.wordbank [data-block="w:A"]', 6);
+    await page.waitForSelector('#selBar.show', { timeout: 3000 }).catch(() => {});
+    ok(!!mobileBankWord, '手机端词库选项可选中文字');
+    if (await page.locator('#selBar').evaluate((el) => el.classList.contains('show'))) {
+      await page.locator('#selBar [data-note="style-wave"]').click();
+      await page.waitForTimeout(150);
+    }
+    ok(await page.locator('.wordbank [data-block="w:A"] .anno.wave').count() > 0, '手机端词库选项可划线');
+    ok((await page.locator('.progress-text').innerText()).includes('已答 0 / 10'), '手机端拖选词库选项不会误触填空');
 
     await page.evaluate(() => { location.hash = '#/listening'; });
     await page.waitForSelector('[data-paper]');
@@ -563,6 +747,7 @@ try {
     const page = await newPage(ctx);
     await page.addInitScript(() => {
       window.__davStore = {};
+      window.__davDirs = {};
       window.__davRequests = [];
       window.__davAuth = null;
       window.CET6_SYNC = {
@@ -573,13 +758,20 @@ try {
           if (window.__davAuth.user !== 'tester@example.com' || window.__davAuth.pass !== 'app-secret') {
             return Promise.resolve({ ok: true, status: 401, body: 'unauthorized' });
           }
-          if (opts.method === 'MKCOL') return Promise.resolve({ ok: true, status: 201, body: '' });
+          const parentDir = pathname.slice(0, pathname.lastIndexOf('/') + 1);
+          if (opts.method === 'MKCOL') {
+            window.__davDirs[pathname] = true;
+            return Promise.resolve({ ok: true, status: 201, body: '' });
+          }
           if (opts.method === 'GET') {
-            return Promise.resolve(Object.prototype.hasOwnProperty.call(window.__davStore, pathname)
-              ? { ok: true, status: 200, body: window.__davStore[pathname] }
-              : { ok: true, status: 404, body: '' });
+            if (Object.prototype.hasOwnProperty.call(window.__davStore, pathname)) {
+              return Promise.resolve({ ok: true, status: 200, body: window.__davStore[pathname] });
+            }
+            /* 坚果云在父目录尚未创建时对文件 GET 返回 409，而不是 404 */
+            return Promise.resolve({ ok: true, status: window.__davDirs[parentDir] || pathname === '/dav/' ? 404 : 409, body: '' });
           }
           if (opts.method === 'PUT') {
+            if (!window.__davDirs[parentDir]) return Promise.resolve({ ok: true, status: 409, body: '' });
             window.__davStore[pathname] = opts.body;
             return Promise.resolve({ ok: true, status: 201, body: '' });
           }
@@ -604,6 +796,8 @@ try {
     await page.waitForSelector('#syncMask.show');
     ok((await page.locator('#syncUrl').inputValue()).includes('dav.jianguoyun.com/dav/'), '同步对话框默认填入坚果云 WebDAV 地址');
     ok((await page.locator('#syncPath').inputValue()) === 'CET6-Study/sync.json', '同步对话框默认云端路径为 CET6-Study/sync.json');
+    const passHelp = await page.locator('#syncPassHelp').innerText();
+    ok(passHelp.includes('下载并安装坚果云客户端') && passHelp.includes('设置') && passHelp.includes('第三方应用管理') && passHelp.includes('关联'), '应用密码下方补充客户端安装与第三方应用管理关联步骤');
     await page.fill('#syncUser', 'tester@example.com');
     await page.fill('#syncPass', 'wrong-pass');
     await page.locator('#syncTestBtn').click();
@@ -612,7 +806,8 @@ try {
     await page.fill('#syncPass', 'app-secret');
     await page.locator('#syncTestBtn').click();
     await page.waitForTimeout(250);
-    ok((await page.locator('#syncStatus').innerText()).includes('连接成功') && (await page.locator('#syncStatus').innerText()).includes('首次同步时创建'), '测试连接成功并提示云端文件尚未创建');
+    ok((await page.locator('#syncStatus').innerText()).includes('连接成功') && (await page.locator('#syncStatus').innerText()).includes('首次同步时自动创建'), '云端目录尚未创建（HTTP 409）时测试连接仍判定成功，并提示首次同步会自动创建');
+    ok(await page.evaluate(() => Object.keys(window.__davDirs).length === 0), '测试连接只读，不会提前在云端创建目录');
     await page.locator('#syncGo').click();
     await page.waitForFunction(() => document.getElementById('syncStatus').textContent.indexOf('上次同步') >= 0, null, { timeout: 8000 });
     const auth = await page.evaluate(() => window.__davAuth);

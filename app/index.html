@@ -118,10 +118,18 @@
         <label><span>WebDAV 地址</span><input id="syncUrl" type="url" autocomplete="off" spellcheck="false" placeholder="https://dav.jianguoyun.com/dav/"></label>
         <label><span>坚果云账号（邮箱）</span><input id="syncUser" type="text" autocomplete="username" spellcheck="false"></label>
         <label><span>应用密码（不是登录密码）</span><input id="syncPass" type="password" autocomplete="current-password"></label>
+        <div class="sync-pass-help" id="syncPassHelp">
+          <p>还没有应用密码？</p>
+          <ol>
+            <li>下载并安装坚果云客户端；</li>
+            <li>登录后前往「设置」→「第三方应用管理」进行关联，生成应用密码。</li>
+          </ol>
+          <p class="sync-pass-help-note">网页端也可在「账户信息 → 安全选项 → 第三方应用管理」添加。应用密码不是坚果云登录密码。</p>
+        </div>
         <label><span>云端同步文件</span><input id="syncPath" type="text" spellcheck="false" placeholder="CET6-Study/sync.json"></label>
         <label class="sync-auto"><input id="syncAuto" type="checkbox" checked><span>自动同步（启动时、保存记录后）</span></label>
       </div>
-      <p class="sync-help">坚果云获取应用密码：网页端 → 账户信息 → 安全选项 → 第三方应用管理 → 添加应用密码。应用密码只保存在本机，不会上传到其他位置。网页版可能受浏览器跨域限制，建议在 Windows / Android 客户端使用。</p>
+      <p class="sync-help">应用密码只保存在本机，不会上传到其他位置。网页版可能受浏览器跨域限制，建议在 Windows / Android 客户端使用。</p>
       <p class="sync-status" id="syncStatus">尚未同步</p>
       <div class="enter-actions sync-actions">
         <button type="button" class="btn ghost" id="syncTestBtn">测试连接</button>

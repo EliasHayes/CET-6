@@ -10,24 +10,40 @@ import com.getcapacitor.annotation.CapacitorPlugin;
 
 import java.io.ByteArrayOutputStream;
 import java.io.InputStream;
-import java.io.OutputStream;
-import java.net.HttpURLConnection;
-import java.net.URL;
 import java.nio.charset.StandardCharsets;
 import java.util.Arrays;
 import java.util.List;
 import java.util.Locale;
 import java.util.concurrent.ExecutorService;
 import java.util.concurrent.Executors;
+import java.util.concurrent.TimeUnit;
+
+import okhttp3.MediaType;
+import okhttp3.OkHttpClient;
+import okhttp3.Request;
+import okhttp3.RequestBody;
+import okhttp3.Response;
+import okhttp3.ResponseBody;
 
 /**
  * 为网页层提供 WebDAV 请求能力（坚果云同步），避免 WebView 的跨域限制。
  * 只允许 https 与本机测试地址，支持 GET / PUT / MKCOL / PROPFIND / HEAD。
+ *
+ * 使用 OkHttp 而不是 HttpURLConnection：Android 自带的 HttpURLConnection
+ * 会拒绝 MKCOL 等自定义 WebDAV 方法（稳定复现为 "but was MKCOL"）。
  */
 @CapacitorPlugin(name = "WebDavSync")
 public class WebDavPlugin extends Plugin {
     private static final int MAX_RESPONSE = 30 * 1024 * 1024;
+    private static final MediaType JSON = MediaType.parse("application/json; charset=utf-8");
     private final ExecutorService executor = Executors.newSingleThreadExecutor();
+    private final OkHttpClient httpClient = new OkHttpClient.Builder()
+            .followRedirects(false)
+            .followSslRedirects(false)
+            .connectTimeout(20, TimeUnit.SECONDS)
+            .readTimeout(30, TimeUnit.SECONDS)
+            .writeTimeout(30, TimeUnit.SECONDS)
+            .build();
 
     private static boolean trusted(String url) {
         if (url == null) return false;
@@ -58,49 +74,44 @@ public class WebDavPlugin extends Plugin {
         executor.execute(new Runnable() {
             @Override
             public void run() {
-                HttpURLConnection conn = null;
                 try {
                     String currentUrl = url;
                     int status = 0;
-                    InputStream is = null;
+                    String responseBody = "";
                     for (int redirects = 0; redirects <= 5; redirects++) {
-                        conn = (HttpURLConnection) new URL(currentUrl).openConnection();
-                        conn.setInstanceFollowRedirects(false);
-                        conn.setConnectTimeout(20000);
-                        conn.setReadTimeout(30000);
-                        conn.setRequestMethod(method);
-                        conn.setRequestProperty("User-Agent", "CET6-Study-Sync");
-                        conn.setRequestProperty("Accept", "application/json, */*");
-                        conn.setRequestProperty("Content-Type", "application/json; charset=utf-8");
+                        Request.Builder builder = new Request.Builder()
+                                .url(currentUrl)
+                                .header("User-Agent", "CET6-Study-Sync")
+                                .header("Accept", "application/json, */*")
+                                .header("Content-Type", "application/json; charset=utf-8");
                         if (!username.isEmpty() || !password.isEmpty()) {
                             String auth = username + ":" + password;
-                            conn.setRequestProperty("Authorization", "Basic " + Base64.encodeToString(
+                            builder.header("Authorization", "Basic " + Base64.encodeToString(
                                     auth.getBytes(StandardCharsets.UTF_8), Base64.NO_WRAP));
                         }
-                        if ("PUT".equals(method) && body != null) {
-                            byte[] bytes = body.getBytes(StandardCharsets.UTF_8);
-                            conn.setDoOutput(true);
-                            conn.setFixedLengthStreamingMode(bytes.length);
-                            try (OutputStream os = conn.getOutputStream()) {
-                                os.write(bytes);
+                        RequestBody requestBody = "PUT".equals(method)
+                                ? RequestBody.create(body == null ? "" : body, JSON)
+                                : null;
+                        builder.method(method, requestBody);
+                        try (Response response = httpClient.newCall(builder.build()).execute()) {
+                            status = response.code();
+                            if ((status == 301 || status == 302 || status == 303 || status == 307 || status == 308)
+                                    && redirects < 5) {
+                                String location = response.header("Location");
+                                if (location != null && !location.isEmpty()) {
+                                    okhttp3.HttpUrl resolved = response.request().url().resolve(location);
+                                    if (resolved == null) throw new IllegalStateException("WebDAV 重定向地址无效");
+                                    String next = resolved.toString();
+                                    if (!trusted(next)) throw new IllegalStateException("WebDAV 重定向到不受信任的地址");
+                                    currentUrl = next;
+                                    continue;
+                                }
                             }
+                            ResponseBody responseBodyObj = response.body();
+                            if (responseBodyObj != null) responseBody = readLimited(responseBodyObj.byteStream());
+                            break;
                         }
-                        status = conn.getResponseCode();
-                        if (status == 301 || status == 302 || status == 303 || status == 307 || status == 308) {
-                            String location = conn.getHeaderField("Location");
-                            if (location != null && !location.isEmpty() && redirects < 5) {
-                                String next = new URL(new URL(currentUrl), location).toString();
-                                conn.disconnect();
-                                conn = null;
-                                if (!trusted(next)) throw new IllegalStateException("WebDAV 重定向到不受信任的地址");
-                                currentUrl = next;
-                                continue;
-                            }
-                        }
-                        is = status >= 400 ? conn.getErrorStream() : conn.getInputStream();
-                        break;
                     }
-                    String responseBody = readLimited(is);
                     JSObject result = new JSObject();
                     result.put("ok", true);
                     result.put("status", status);
@@ -108,8 +119,6 @@ public class WebDavPlugin extends Plugin {
                     call.resolve(result);
                 } catch (Exception e) {
                     call.reject("WebDAV 请求失败: " + (e.getMessage() == null ? e.toString() : e.getMessage()), e);
-                } finally {
-                    if (conn != null) conn.disconnect();
                 }
             }
         });
@@ -132,6 +141,8 @@ public class WebDavPlugin extends Plugin {
     @Override
     protected void handleOnDestroy() {
         executor.shutdownNow();
+        httpClient.dispatcher().executorService().shutdown();
+        httpClient.connectionPool().evictAll();
         super.handleOnDestroy();
     }
 }

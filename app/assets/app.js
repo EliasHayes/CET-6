@@ -390,7 +390,7 @@
   }
 
   /* ================= 应用内更新 ================= */
-  var APP_VERSION = '2.2.0';
+  var APP_VERSION = '2.2.1';
   var currentUpdateInfo = null;
   var updateBusy = false;
   var updateListenerBound = false;
@@ -941,6 +941,7 @@
       if (r && !r.ok) { setSyncStatus(r.error || '连接失败', true); return; }
       if (r.status === 200 || r.status === 204) setSyncStatus('连接成功：账号可用，云端同步文件已存在');
       else if (r.status === 404) setSyncStatus('连接成功：账号可用，云端文件将在首次同步时创建');
+      else if (r.status === 409) setSyncStatus('连接成功：账号可用，云端目录将在首次同步时自动创建');
       else if (r.status === 401 || r.status === 403) setSyncStatus('连接失败：账号或应用密码不正确', true);
       else setSyncStatus('连接失败：HTTP ' + r.status, true);
     }).catch(function (err) {
@@ -1226,20 +1227,22 @@
       if (my) cls += ' filled';
       if (u.submitted) cls += (my && my === ans[no]) ? ' ok' : ' bad';
       if (String(u.activeBlank) === String(no)) cls += ' active';
-      return '<button type="button" class="' + cls + '" data-blank="' + no + '">' + (my || no) + '</button>';
+      return '<button type="button" class="' + cls + '" data-blank="' + no + '" data-raw="___' + no + '___">' + (my || no) + '</button>';
     });
 
     var passage = '<h2 class="passage-title">Section A · 选词填空</h2>' +
-      '<p class="passage-note">从右侧词库中为第 26–35 空各选一个词，每个词只能用一次。点击空格再点词库，或直接点词库自动填入下一个空。</p>' +
-      '<div class="passage en">' + html + '</div>';
+      '<p class="passage-note">从右侧词库中为第 26–35 空各选一个词，每个词只能用一次。点击空格再点词库，或直接点词库自动填入下一个空。<b>选中文字</b>可划线、加荧光笔或标记生词。</p>' +
+      '<div class="passage en" data-block="z">' + html + '</div>';
 
     var used = {};
     Object.keys(u.answers).forEach(function (no) { used[u.answers[no]] = no; });
 
     var chips = bank.map(function (w) {
       var by = used[w.key];
-      return '<button type="button" class="word-chip' + (by ? ' used' : '') + '" data-word="' + w.key + '">' +
-        '<b>' + w.key + '</b>' + esc(w.word) + (by ? '<i>' + by + '</i>' : '') + '</button>';
+      var wblk = 'w:' + w.key;
+      return '<div class="word-chip' + (by ? ' used' : '') + '" role="button" tabindex="0" data-word="' + w.key + '">' +
+        '<b>' + w.key + '</b><span class="word-chip-text" data-block="' + wblk + '">' +
+        annotateText(w.word, notesFor(p.paper_id, wblk)) + '</span>' + (by ? '<i>' + by + '</i>' : '') + '</div>';
     }).join('');
 
     var rows = '';
@@ -1395,7 +1398,7 @@
     var nq = view.querySelector('.qpanel');
     if (np) np.scrollTop = sp;
     if (nq) nq.scrollTop = sq;
-    if (u.subtype !== 'cloze') bindPassageSelection(view.querySelector('.passage-card'), u.paperId);
+    bindPassageSelection(view.querySelector('.passage-card'), u.paperId);
     bindPassageSelection(view.querySelector('.qpanel'), u.paperId);
 
     if (!u.submitted) {
@@ -1430,6 +1433,7 @@
       }
 
       if (u.subtype === 'cloze') {
+        if (hasTextSelection()) return;
         if ((t = e.target.closest('[data-blank]'))) {
           var no = t.dataset.blank;
           u.activeBlank = (String(u.activeBlank) === String(no)) ? null : no;
@@ -2249,7 +2253,7 @@
     '</div>';
 
     if (s.part === 'listening') bindAudio(view);
-    if (s.part === 'reading' && UI.exam.tab !== 'cloze') bindPassageSelection(view.querySelector('.passage-card'), s.paperId);
+    if (s.part === 'reading') bindPassageSelection(view.querySelector('.passage-card'), s.paperId);
     if (s.part === 'reading') bindPassageSelection(view.querySelector('.qpanel'), s.paperId);
     if (s.part === 'listening') bindPassageSelection(view.querySelector('.q-list'), s.paperId);
 
@@ -2289,6 +2293,7 @@
       } else if (s.part === 'reading') {
         var ansObj = s.answers[UI.exam.tab];
         if (UI.exam.tab === 'cloze') {
+          if (hasTextSelection()) return;
           if ((t = e.target.closest('[data-blank]'))) {
             UI.exam.activeBlank = (UI.exam.activeBlank === t.dataset.blank) ? null : t.dataset.blank;
             render(true); return;
@@ -2936,6 +2941,13 @@
     if (block === 'tr:zh') return (p && p.translation) ? p.translation.source_zh : '';
     if (block === 'tr:en') return (p && p.translation) ? (p.translation.reference_en || '') : '';
     if (!p) return '';
+    if (block === 'z') return (p.reading && p.reading.banked_cloze) ? (p.reading.banked_cloze.passage || '') : '';
+    if (block.indexOf('w:') === 0) {
+      var wkey = block.slice(2);
+      var bank = (p.reading && p.reading.banked_cloze && p.reading.banked_cloze.word_bank) || [];
+      for (var wi = 0; wi < bank.length; wi++) if (bank[wi].key === wkey) return bank[wi].word;
+      return '';
+    }
     if (block.indexOf('m:') === 0) {
       var label = block.slice(2);
       var paras = p.reading.paragraph_matching.paragraphs;
@@ -3086,6 +3098,23 @@
     }
   }
 
+  /* 选词填空原文里的 ___26___ 在页面上是按钮，DOM 文本长度与原文不一致。
+     计算选区偏移时按 data-raw 还原占位符长度，保证标注仍落在原文正确位置。 */
+  function clozeRawLength(fragment) {
+    var len = 0;
+    (function walk(node) {
+      if (node.nodeType === 3) { len += (node.nodeValue || '').length; return; }
+      if (node.nodeType !== 1 && node.nodeType !== 11) return;
+      if (node.nodeType === 1 && node.getAttribute && node.getAttribute('data-blank') != null) {
+        len += String(node.getAttribute('data-raw') || ('___' + node.getAttribute('data-blank') + '___')).length;
+        return;
+      }
+      var child = node.firstChild;
+      while (child) { walk(child); child = child.nextSibling; }
+    })(fragment);
+    return len;
+  }
+
   function handlePassageSelection(root, paperId) {
     var sel = window.getSelection ? window.getSelection() : null;
     if (!sel || sel.isCollapsed || !sel.rangeCount) { hideSelBar(); return; }
@@ -3097,12 +3126,27 @@
     if (!blockEl || !root.contains(blockEl)) { hideSelBar(); return; }
     var txt = sel.toString();
     if (!txt || !txt.trim()) { hideSelBar(); return; }
-    var pre = document.createRange();
-    pre.selectNodeContents(blockEl);
-    pre.setEnd(range.startContainer, range.startOffset);
-    var start = pre.toString().length;
-    var end = start + txt.length;
     var block = blockEl.dataset.block;
+    var start, end;
+    if (blockEl.querySelector && blockEl.querySelector('[data-blank]')) {
+      var preC = document.createRange();
+      preC.selectNodeContents(blockEl);
+      preC.setEnd(range.startContainer, range.startOffset);
+      start = clozeRawLength(preC.cloneContents());
+      var upToEnd = document.createRange();
+      upToEnd.selectNodeContents(blockEl);
+      upToEnd.setEnd(range.endContainer, range.endOffset);
+      end = clozeRawLength(upToEnd.cloneContents());
+      if (!(end > start)) { hideSelBar(); return; }
+      var rawPassage = blockSourceText(paperId, block);
+      if (rawPassage) txt = rawPassage.slice(start, end);
+    } else {
+      var pre = document.createRange();
+      pre.selectNodeContents(blockEl);
+      pre.setEnd(range.startContainer, range.startOffset);
+      start = pre.toString().length;
+      end = start + txt.length;
+    }
     selCtx = {
       paperId: paperId, block: block, start: start, end: end, text: txt,
       overlap: overlaps(notesFor(paperId, block), start, end)
@@ -3124,7 +3168,7 @@
     var v = document.getElementById('view');
     var r = route();
     /* 选项文字：只重绘该选项，避免整页重渲染打断听力音频 */
-    if (block && (block.indexOf('o:') === 0 || block.indexOf('s:') === 0 || block.indexOf('jt:') === 0 || block.indexOf('tr:') === 0) && v && v.querySelector) {
+    if (block && (block.indexOf('o:') === 0 || block.indexOf('s:') === 0 || block.indexOf('jt:') === 0 || block.indexOf('tr:') === 0 || block.indexOf('w:') === 0) && v && v.querySelector) {
       var el = v.querySelector('[data-block="' + block + '"]');
       var src = blockSourceText(paperId, block);
       if (el && src) { el.innerHTML = annotateText(src, notesFor(paperId, block)); return; }
@@ -3197,6 +3241,7 @@
       else if (v.block.indexOf('o:') === 0) { var ob = v.block.split(':'); blockLabel = '第 ' + ob[1] + ' 题 · 选项 ' + ob[2]; }
       else if (v.block.indexOf('s:') === 0) blockLabel = '第 ' + v.block.slice(2) + ' 题 · 题干';
       else if (v.block.indexOf('z') === 0) blockLabel = '选词填空原文';
+      else if (v.block.indexOf('w:') === 0) blockLabel = '选词填空词库 ' + v.block.slice(2);
       else if (v.block.indexOf('l:') === 0) blockLabel = '听力原文';
       else if (v.block.indexOf('jt:en:') === 0) blockLabel = '精听第 ' + (parseInt(v.block.split(':')[2], 10) + 1) + ' 句';
       else if (v.block === 'tr:en') blockLabel = '翻译参考译文';
@@ -3646,6 +3691,12 @@
       if (tag === 'input' || tag === 'textarea' || tag === 'select' || el.isContentEditable) return;
       if (e.ctrlKey || e.metaKey || e.altKey) return;
       var k = e.key;
+      var chip = el.closest ? el.closest('[data-word][role="button"]') : null;
+      if (chip && (k === 'Enter' || k === ' ' || k === 'Spacebar')) {
+        e.preventDefault();
+        chip.click();
+        return;
+      }
       if (k === 't' || k === 'T') { toggleTheme(); return; }
       if (jtKeyHandler && jtKeyHandler(k)) {
         if (k === ' ' || k === 'Spacebar' || k.indexOf('Arrow') === 0) e.preventDefault();
