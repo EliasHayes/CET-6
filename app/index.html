@@ -39,6 +39,7 @@
       <nav class="nav" id="nav"></nav>
       <div class="sidebar-foot">
         <button class="icon-btn" id="themeBtn" type="button">◐ 深色模式</button>
+        <button class="icon-btn cloud-entry" id="syncBtn" type="button">☁ 云同步</button>
         <button class="icon-btn update-entry" id="updateBtn" type="button">⟳ 检查更新</button>
       </div>
     </aside>
@@ -59,6 +60,11 @@
     <button type="button" class="mobile-sheet-link mobile-update-link" id="mobileUpdateBtn">
       <span class="mobile-sheet-ico">⟳</span>
       <span class="mobile-sheet-text"><strong>检查更新</strong><small id="mobileUpdateSub">当前版本</small></span>
+      <span class="mobile-sheet-arrow">›</span>
+    </button>
+    <button type="button" class="mobile-sheet-link mobile-update-link" id="mobileSyncBtn">
+      <span class="mobile-sheet-ico">☁</span>
+      <span class="mobile-sheet-text"><strong>云同步</strong><small id="mobileSyncSub">坚果云 / WebDAV</small></span>
       <span class="mobile-sheet-arrow">›</span>
     </button>
     <p class="mobile-sheet-note">所有题目、音频与学习记录均保存在本机，可离线使用。</p>
@@ -96,6 +102,31 @@
       <div class="enter-actions">
         <button type="button" class="btn ghost" data-update="cancel" id="updateCancel">稍后</button>
         <button type="button" class="btn primary" data-update="ok" id="updateGo">下载并安装</button>
+      </div>
+    </section>
+  </div>
+  <div class="enter-mask" id="syncMask" aria-hidden="true">
+    <section class="enter-dialog sync-dialog" role="dialog" aria-modal="true" aria-labelledby="syncTitle" aria-describedby="syncDesc">
+      <div class="enter-head">
+        <span class="enter-ico" aria-hidden="true">☁</span>
+        <div class="enter-copy">
+          <h3 id="syncTitle">坚果云 / WebDAV 自动同步</h3>
+          <p class="enter-desc" id="syncDesc">在 Windows 和 Android 上填写同一个坚果云账号与同一个云端文件，学习记录会自动合并。</p>
+        </div>
+      </div>
+      <div class="sync-form">
+        <label><span>WebDAV 地址</span><input id="syncUrl" type="url" autocomplete="off" spellcheck="false" placeholder="https://dav.jianguoyun.com/dav/"></label>
+        <label><span>坚果云账号（邮箱）</span><input id="syncUser" type="text" autocomplete="username" spellcheck="false"></label>
+        <label><span>应用密码（不是登录密码）</span><input id="syncPass" type="password" autocomplete="current-password"></label>
+        <label><span>云端同步文件</span><input id="syncPath" type="text" spellcheck="false" placeholder="CET6-Study/sync.json"></label>
+        <label class="sync-auto"><input id="syncAuto" type="checkbox" checked><span>自动同步（启动时、保存记录后）</span></label>
+      </div>
+      <p class="sync-help">坚果云获取应用密码：网页端 → 账户信息 → 安全选项 → 第三方应用管理 → 添加应用密码。应用密码只保存在本机，不会上传到其他位置。网页版可能受浏览器跨域限制，建议在 Windows / Android 客户端使用。</p>
+      <p class="sync-status" id="syncStatus">尚未同步</p>
+      <div class="enter-actions sync-actions">
+        <button type="button" class="btn ghost" id="syncTestBtn">测试连接</button>
+        <button type="button" class="btn ghost" id="syncCancel">取消</button>
+        <button type="button" class="btn primary" id="syncGo">立即同步</button>
       </div>
     </section>
   </div>

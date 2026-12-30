@@ -1,10 +1,10 @@
 # 六级学习 · CET-6 全题型
 
-[![Version](https://img.shields.io/badge/version-v2.1.0-3d5af1)](https://github.com/EliasHayes/CET-6/releases/tag/v2.1.0)
+[![Version](https://img.shields.io/badge/version-v2.2.0-3d5af1)](https://github.com/EliasHayes/CET-6/releases/tag/v2.2.0)
 [![Release](https://img.shields.io/github/v/release/EliasHayes/CET-6)](https://github.com/EliasHayes/CET-6/releases/latest)
 [![Platforms](https://img.shields.io/badge/platforms-Windows%20%7C%20Android%20%7C%20macOS%20%7C%20iOS%20%7C%20PWA-1f9d63)](#平台与产物)
 
-**v2.0.0 把原来的「六级精听」升级为覆盖听力、精听、阅读、翻译、写作和整卷模拟的完整六级学习应用；当前 v2.1.0 新增应用内「检查更新」（自动下载、校验并安装新版本），并修复精听本套导航缺失「对话 2」等目录项的问题。** 手机、平板和桌面共用 `app/` 里的同一份离线题库与交互代码；Windows、Android 已提供现成安装包，macOS / iOS 可使用 PWA，或从源码在 Mac 上构建原生应用。
+**v2.0.0 把原来的「六级精听」升级为覆盖听力、精听、阅读、翻译、写作和整卷模拟的完整六级学习应用；当前 v2.2.0 新增坚果云 / WebDAV 自动同步，Windows 与 Android 的学习记录会自动合并；同时保留应用内「检查更新」与精听本套导航修复。** 手机、平板和桌面共用 `app/` 里的同一份离线题库与交互代码；Windows、Android 已提供现成安装包，macOS / iOS 可使用 PWA，或从源码在 Mac 上构建原生应用。
 
 <p align="center">
   <img src="docs/screenshots/desktop-home.png" width="720" alt="Windows 桌面版首页">
@@ -21,8 +21,8 @@
 
 | 平台 | 下载 / 使用方式 | 当前状态 |
 |---|---|---|
-| Windows 10/11 x64 | [Releases](https://github.com/EliasHayes/CET-6/releases/tag/v2.1.0) 中的 `CET6-Study-2.1.0-windows-x64-setup.exe`（NSIS，约 229 MB） | ✅ 已构建；安装、启动、离线音频、卸载均已验证 |
-| Android 7.0+ | Releases 中的 `CET6-Study-2.1.0-android.apk`（Release，已签名，约 142 MB） | ✅ 已构建；Releases 同时提供上架用 `CET6-Study-2.1.0-android.aab` |
+| Windows 10/11 x64 | [Releases](https://github.com/EliasHayes/CET-6/releases/tag/v2.2.0) 中的 `CET6-Study-2.2.0-windows-x64-setup.exe`（NSIS，约 229 MB） | ✅ 已构建；安装、启动、离线音频、卸载均已验证 |
+| Android 7.0+ | Releases 中的 `CET6-Study-2.2.0-android.apk`（Release，已签名，约 142 MB） | ✅ 已构建；Releases 同时提供上架用 `CET6-Study-2.2.0-android.aab` |
 | PWA / 网页 | Releases 中的 `CET6-Web-PWA.zip`（约 115 MB） | ✅ 已构建；可安装到 Windows、macOS、Android、iPhone/iPad |
 | macOS 13+ 原生 | 源码中提供 Electron 配置；`npm run build:mac` 产出 Intel x64 / Apple Silicon arm64 的 `.dmg` 与 `.zip` | ⚠️ 本仓库尚未发布原生 DMG（在 Windows 上无法打包）；Mac 上可用 PWA 或本地构建 |
 | iPhone / iPad 原生 | 源码保留 Capacitor iOS 工程与 Actions 构建模板；需在 Mac + Xcode 用 Apple ID 签名 | ⚠️ 当前不发布 iOS 原生安装包；可直接把 PWA 添加到主屏幕 |
@@ -39,23 +39,24 @@
 - **手机端布局**：顶部品牌栏、固定底部标签栏、“更多”抽屉、安全区适配、44px 级别触控区域
 - **快速进入练习**：点击套卷卡片弹出确认框，显示模块与套卷信息；取消留在原地，确认后直接进入做题页，无需滚到底部找按钮
 - **应用内更新**：桌面左侧栏 / 手机「更多」面板中的「检查更新」会读取 GitHub 最新 Release 的 `update.json`，显示版本与更新说明；确认后由应用下载更新包、校验 SHA-256 并启动安装（Windows 自动静默安装并重启；Android 交给系统安装器）。PWA 通过 Service Worker / `update.json` 刷新缓存
+- **坚果云 / WebDAV 自动同步**：桌面左侧栏「☁ 云同步」/ 手机「更多 → 云同步」中填写坚果云账号、应用密码与云端文件路径；启动时、保存记录后自动同步，也可手动立即同步。合并练习记录、错题、自评、模考报告、标注、生词与精听进度，不经过自建服务器
 - **离线**：所有安装包内置题库和 30 套音频；PWA 首次打开缓存应用壳与题库，音频首次播放后整文件缓存并支持离线拖动
 - **零账号、零联网**：Electron 关闭 Node 集成并启用沙箱；应用运行时不请求任何后端
 
 ## 下载与使用
 
-最新版本下载页：[Releases v2.1.0](https://github.com/EliasHayes/CET-6/releases/tag/v2.1.0)
+最新版本下载页：[Releases v2.2.0](https://github.com/EliasHayes/CET-6/releases/tag/v2.2.0)
 
 ### Windows
 
-下载并双击 `CET6-Study-2.1.0-windows-x64-setup.exe`。可以选择安装目录并创建桌面 / 开始菜单快捷方式。安装包未使用商业代码签名证书，SmartScreen 首次提示“未知发布者”时选择“更多信息 → 仍要运行”。安装 v2.1.0 后，后续版本可在应用内点击「检查更新」自动下载安装，无需重新到 Release 手动下载。
+下载并双击 `CET6-Study-2.2.0-windows-x64-setup.exe`。可以选择安装目录并创建桌面 / 开始菜单快捷方式。安装包未使用商业代码签名证书，SmartScreen 首次提示“未知发布者”时选择“更多信息 → 仍要运行”。安装后，后续版本可在应用内点击「检查更新」自动下载安装，无需重新到 Release 手动下载。
 
 ### Android
 
-下载 `CET6-Study-2.1.0-android.apk`，发送到手机安装；首次需允许文件管理器 / 浏览器“安装未知应用”。安装 v2.1.0 后，后续版本可在「更多 → 检查更新」中自动下载并交给系统安装器；首次自动安装需允许「六级学习」安装未知应用。
+下载 `CET6-Study-2.2.0-android.apk`，发送到手机安装；首次需允许文件管理器 / 浏览器“安装未知应用”。安装后，后续版本可在「更多 → 检查更新」中自动下载并交给系统安装器；首次自动安装需允许「六级学习」安装未知应用。
 
 - APK 使用本项目 Release 密钥签名，未上传到 Google Play。
-- 需要上架时可使用 Releases 中的 `CET6-Study-2.1.0-android.aab`。
+- 需要上架时可使用 Releases 中的 `CET6-Study-2.2.0-android.aab`。
 - 后续升级包必须使用同一把签名密钥，否则无法覆盖安装。
 
 ### macOS
@@ -71,7 +72,7 @@ npm ci
 npm run build:mac
 ```
 
-生成 `dist/desktop/CET6-Study-2.1.0-macos-{x64,arm64}.dmg` 和 `.zip`。当前配置为 ad-hoc 签名，首次打开需右键 App →“打开”，或：
+生成 `dist/desktop/CET6-Study-2.2.0-macos-{x64,arm64}.dmg` 和 `.zip`。当前配置为 ad-hoc 签名，首次打开需右键 App →“打开”，或：
 
 ```bash
 xattr -dr com.apple.quarantine "/Applications/六级学习.app"
@@ -95,11 +96,26 @@ npm run web
 # http://127.0.0.1:8080
 ```
 
-> 直接双击 `index.html`（`file://`）不能安装 PWA；PWA 首次联网打开后会缓存题库，音频在首次播放后才会缓存。发布新版时请更新 `app/sw.js` 的 `VERSION`（当前为 `cet6-pwa-v2`）。
+> 直接双击 `index.html`（`file://`）不能安装 PWA；PWA 首次联网打开后会缓存题库，音频在首次播放后才会缓存。发布新版时请更新 `app/sw.js` 的 `VERSION`（当前为 `cet6-pwa-v6`）。
 
 ## 学习记录
 
-当前没有账号和云端同步：每个设备 / 浏览器站点使用各自的 `localStorage`，Windows、Android、Mac 之间不会自动互通。卸载应用或清除站点数据会丢失该设备的记录。需要跨设备同步时需要增加后端账号或云盘同步，当前版本保持零联网设计。
+学习记录默认保存在本机 `localStorage`；不配置云同步时各设备互不相通。卸载应用或清除站点数据会丢失该设备的记录。
+
+### 坚果云 / WebDAV 同步（v2.2.0+）
+
+Windows 与 Android 客户端均支持把学习记录同步到自己的坚果云（或任何标准 WebDAV 服务），只需配置一次：
+
+1. 登录坚果云网页端 → **账户信息 → 安全选项 → 第三方应用管理 → 添加应用密码**，复制生成的应用密码（**不是坚果云登录密码**）。
+2. **Windows**：左侧栏底部点「☁ 云同步」；**Android**：底部「更多 → 云同步」。
+3. 填写：
+   - WebDAV 地址：`https://dav.jianguoyun.com/dav/`（默认已填）
+   - 账号：坚果云注册邮箱
+   - 应用密码：上一步生成的应用密码
+   - 云端同步文件：`CET6-Study/sync.json`（两端保持相同即可；首次同步自动创建目录和文件）
+4. 点「测试连接」确认账号可用，再点「立即同步」。两台设备都这样配置后，应用会在**启动时**和**保存记录后（约 2.5 秒防抖）**自动同步。
+
+合并规则：练习记录与模考报告按记录 ID 去重，错题按「试卷 + 题型 + 题号」保留较新一条，生词按单词去重（任一设备已掌握则保留已掌握），标注按 ID 合并，精听进度取较大值；正在进行的整卷模拟只保留本机进度。坚果云账号与应用密码只保存在本机配置中（`cet6.sync.v1`），不会上传到其他地方。PWA 版浏览器可能受跨域限制，建议在 Windows / Android 客户端使用云同步。
 
 ## 开发与构建
 
@@ -186,9 +202,17 @@ signing/                 Android 发布签名说明（密钥文件不入库）
 
 ## 版本记录
 
-更完整的发布说明见 [v2.1.0 发布说明](docs/release-v2.1.0.md)。
+更完整的发布说明见 [v2.2.0 发布说明](docs/release-v2.2.0.md)。
 
-### v2.1.0（当前）
+### v2.2.0（当前）
+
+- 新增坚果云 / WebDAV 自动同步：Windows 通过 Electron 主进程、Android 通过原生 `WebDavSync` 插件发起 GET / PUT / MKCOL 请求；默认地址 `https://dav.jianguoyun.com/dav/`，默认云端文件 `CET6-Study/sync.json`。
+- 配置一次后，应用在启动时与保存记录后自动合并同步；合并范围包括练习记录、错题、自评、模考报告、划线/荧光笔标注、生词本、精听进度；保留本机正在进行的模考进度。
+- 支持「测试连接」「立即同步」，错误的应用密码会被识别；WebDAV 地址仅允许 HTTPS（本机测试地址除外）。
+- 自动化测试增至 **180 项**：覆盖同步配置、连接测试、首次上传、跨设备合并、写回云端与防抖自动同步；Electron 主进程通过本地模拟 WebDAV 实测 PUT/GET/401/拒绝不安全 HTTP。
+- 版本升级到 2.2.0：Android `versionCode 6`、iOS `CURRENT_PROJECT_VERSION 6`、PWA 缓存 `cet6-pwa-v6`。
+
+### v2.1.0（历史版本）
 
 - 应用内新增「检查更新」：桌面左侧栏和手机「更多」面板均可触发；从 GitHub 最新 Release 的 `update.json` 读取版本、更新说明、安装包地址与 SHA-256。
 - Windows 自动下载 `CET6-Study-<version>-windows-x64-setup.exe`，校验后使用 `/S --updated --force-run` 静默升级并自动重启；Android 由原生插件下载 APK、校验后交给系统安装器（首次需允许安装未知应用）。

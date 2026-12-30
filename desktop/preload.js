@@ -15,3 +15,7 @@ contextBridge.exposeInMainWorld('CET6_UPDATE', {
     return () => ipcRenderer.removeListener('cet6-update:progress', listener);
   }
 });
+
+contextBridge.exposeInMainWorld('CET6_SYNC', {
+  request: (opts) => ipcRenderer.invoke('cet6-sync:request', opts || {})
+});

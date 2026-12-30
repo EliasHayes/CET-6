@@ -228,6 +228,61 @@ async function downloadAndInstallUpdate() {
   return { ok: true, installing: true };
 }
 
+/* ------------------------- 坚果云 / WebDAV 同步 ------------------------- */
+
+function isTrustedDavUrl(url) {
+  return /^https:\/\//i.test(url) || /^http:\/\/(127\.0\.0\.1|localhost)(:\d+)?(\/|$)/i.test(url);
+}
+
+function webdavRequest(opts, redirects) {
+  redirects = redirects || 0;
+  return new Promise(function (resolve) {
+    try {
+      opts = opts || {};
+      const method = String(opts.method || 'GET').toUpperCase();
+      const url = String(opts.url || '');
+      if (['GET', 'PUT', 'MKCOL', 'PROPFIND', 'HEAD'].indexOf(method) < 0) throw new Error('不支持的请求方法');
+      if (!isTrustedDavUrl(url)) throw new Error('WebDAV 地址必须是 https（本机测试地址除外）');
+      const body = opts.body == null ? '' : String(opts.body);
+      if (body.length > 30 * 1024 * 1024) throw new Error('同步数据过大');
+      const u = new URL(url);
+      const headers = {
+        'User-Agent': 'CET6-Study-Sync',
+        'Accept': 'application/json, */*',
+        'Content-Type': 'application/json; charset=utf-8'
+      };
+      if (opts.username || opts.password) {
+        headers.Authorization = 'Basic ' + Buffer.from(String(opts.username || '') + ':' + String(opts.password || ''), 'utf8').toString('base64');
+      }
+      if (body && method !== 'GET' && method !== 'HEAD') headers['Content-Length'] = Buffer.byteLength(body);
+      const mod = u.protocol === 'https:' ? https : http;
+      const req = mod.request(u, { method: method, headers: headers, timeout: 30000 }, function (res) {
+        const status = res.statusCode || 0;
+        if ([301, 302, 303, 307, 308].indexOf(status) >= 0 && res.headers.location) {
+          res.resume();
+          if (redirects >= 5) return resolve({ ok: false, error: 'WebDAV 重定向过多' });
+          const next = new URL(res.headers.location, url).toString();
+          return webdavRequest(Object.assign({}, opts, { url: next }), redirects + 1).then(function (r) { resolve(r); }, function (e) { resolve({ ok: false, error: (e && e.message) || String(e) }); });
+        }
+        const chunks = [];
+        let size = 0;
+        res.on('data', function (c) { size += c.length; if (size <= 30 * 1024 * 1024) chunks.push(c); });
+        res.on('end', function () {
+          if (size > 30 * 1024 * 1024) return resolve({ ok: false, error: '云端返回数据过大' });
+          resolve({ ok: true, status: status, body: Buffer.concat(chunks).toString('utf8') });
+        });
+        res.on('error', function (e) { resolve({ ok: false, error: (e && e.message) || String(e) }); });
+      });
+      req.on('timeout', function () { req.destroy(new Error('连接 WebDAV 超时')); });
+      req.on('error', function (e) { resolve({ ok: false, error: (e && e.message) || String(e) }); });
+      if (body && method !== 'GET' && method !== 'HEAD') req.write(body);
+      req.end();
+    } catch (e) {
+      resolve({ ok: false, error: (e && e.message) || String(e) });
+    }
+  });
+}
+
 function createWindow() {
   mainWindow = new BrowserWindow({
     width: 1360,
@@ -302,6 +357,7 @@ if (!gotLock) {
       try { return await downloadAndInstallUpdate(); }
       catch (e) { return { ok: false, error: (e && e.message) || String(e) }; }
     });
+    ipcMain.handle('cet6-sync:request', async (_event, opts) => webdavRequest(opts || {}));
     buildMenu();
     createWindow();
     app.on('activate', () => {

@@ -110,6 +110,7 @@
 
   function save() {
     try { localStorage.setItem(STORE_KEY, JSON.stringify(state)); } catch (e) { /* ignore */ }
+    if (!syncApplying) scheduleAutoSync();
   }
 
   var UI = {
@@ -378,11 +379,18 @@
           hideUpdateDialog();
         }
       }
+      if (e.key === 'Escape' && !syncBusy) {
+        var sm = document.getElementById('syncMask');
+        if (sm && sm.classList.contains('show')) {
+          if (e.preventDefault) e.preventDefault();
+          closeSyncDialog();
+        }
+      }
     });
   }
 
   /* ================= 应用内更新 ================= */
-  var APP_VERSION = '2.1.0';
+  var APP_VERSION = '2.2.0';
   var currentUpdateInfo = null;
   var updateBusy = false;
   var updateListenerBound = false;
@@ -626,6 +634,358 @@
       try {
         nativeUpdater.addListener('downloadProgress', updateProgressFromNative).catch(function () {});
       } catch (e) { /* ignore */ }
+    }
+  }
+
+  /* ================= 坚果云 / WebDAV 自动同步 ================= */
+  var SYNC_KEY = 'cet6.sync.v1';
+  var syncConfig = loadSyncConfig();
+  var syncBusy = false;
+  var syncTimer = null;
+  var syncApplying = false;
+
+  function loadSyncConfig() {
+    try {
+      var raw = localStorage.getItem('cet6.sync.v1');
+      if (!raw) return { enabled: true, url: 'https://dav.jianguoyun.com/dav/', username: '', password: '', path: 'CET6-Study/sync.json', lastSync: 0 };
+      var c = JSON.parse(raw) || {};
+      c.url = c.url || 'https://dav.jianguoyun.com/dav/';
+      c.path = c.path || 'CET6-Study/sync.json';
+      c.username = c.username || '';
+      c.password = c.password || '';
+      c.enabled = c.enabled !== false;
+      c.lastSync = Number(c.lastSync) || 0;
+      return c;
+    } catch (e) {
+      return { enabled: true, url: 'https://dav.jianguoyun.com/dav/', username: '', password: '', path: 'CET6-Study/sync.json', lastSync: 0 };
+    }
+  }
+  function saveSyncConfig(c) {
+    syncConfig = c;
+    try { localStorage.setItem(SYNC_KEY, JSON.stringify(c)); } catch (e) { /* ignore */ }
+  }
+  function syncNativePlugin() {
+    if (window.Capacitor && typeof window.Capacitor.getPlatform === 'function' && window.Capacitor.getPlatform() === 'android' &&
+        window.Capacitor.Plugins && window.Capacitor.Plugins.WebDavSync) {
+      return window.Capacitor.Plugins.WebDavSync;
+    }
+    return null;
+  }
+  function webDavFetch(cfg, method, url, body) {
+    var raw = String(cfg.username || '') + ':' + String(cfg.password || '');
+    var headers = {
+      'Authorization': 'Basic ' + btoa(unescape(encodeURIComponent(raw))),
+      'Content-Type': 'application/json; charset=utf-8',
+      'Accept': 'application/json, */*'
+    };
+    var opts = { method: method, headers: headers, cache: 'no-store' };
+    if (method === 'PUT') opts.body = body || '';
+    return fetch(url, opts).then(function (res) {
+      return res.text().then(function (text) { return { ok: true, status: res.status, body: text }; });
+    }).catch(function (err) {
+      throw new Error('无法连接 WebDAV（网页版可能受浏览器跨域限制，请在 Windows / Android 客户端使用云同步）：' + (err && err.message ? err.message : err));
+    });
+  }
+  function davRequest(cfg, method, url, body) {
+    if (window.CET6_SYNC && typeof window.CET6_SYNC.request === 'function') {
+      return window.CET6_SYNC.request({ method: method, url: url, username: cfg.username, password: cfg.password, body: body || '' });
+    }
+    var nativePlugin = syncNativePlugin();
+    if (nativePlugin) {
+      return nativePlugin.request({ method: method, url: url, username: cfg.username, password: cfg.password, body: body || '' });
+    }
+    return webDavFetch(cfg, method, url, body);
+  }
+  function normalizeDavBase(url) {
+    var u = String(url || '').trim();
+    var isHttps = /^https:\/\//i.test(u);
+    var isLocal = /^http:\/\/(127\.0\.0\.1|localhost)(:\d+)?(\/|$)/i.test(u);
+    if (!isHttps && !isLocal) throw new Error('WebDAV 地址必须是 https:// 开头（本机测试地址除外）');
+    if (u.charAt(u.length - 1) !== '/') u += '/';
+    return u;
+  }
+  function davPathParts(filePath) {
+    var parts = String(filePath || '').split('/').filter(function (x) { return x && x !== '.'; });
+    if (!parts.length || parts.some(function (x) { return x === '..'; })) throw new Error('云端同步文件路径不合法');
+    return parts;
+  }
+  function ensureDavDirs(base, parts, cfg) {
+    var chain = Promise.resolve();
+    var prefix = '';
+    for (var i = 0; i < parts.length - 1; i++) {
+      (function (seg) {
+        chain = chain.then(function () {
+          prefix += (prefix ? '/' : '') + encodeURIComponent(seg);
+          return davRequest(cfg, 'MKCOL', base + prefix + '/', '').then(function (r) {
+            if (r && r.ok && (r.status === 401 || r.status === 403)) throw new Error('坚果云账号或应用密码不正确');
+            /* 已存在（405/301）或成功（201）都继续；目录是否创建成功由后面的 PUT 状态最终判断 */
+          });
+        });
+      })(parts[i]);
+    }
+    return chain;
+  }
+  function syncSnapshot() {
+    return JSON.parse(JSON.stringify({
+      attempts: state.attempts || [],
+      wrong: state.wrong || {},
+      selfEval: state.selfEval || {},
+      exam: { reports: (state.exam && state.exam.reports) || [] },
+      notes: state.notes || {},
+      vocab: state.vocab || [],
+      jtPos: state.jtPos || {}
+    }));
+  }
+  function mergeSyncState(remote) {
+    if (!remote || typeof remote !== 'object') return 0;
+    var changed = 0;
+    if (Array.isArray(remote.attempts)) {
+      var seenAttempt = {};
+      state.attempts.forEach(function (a) { if (a && a.id) seenAttempt[a.id] = 1; });
+      remote.attempts.forEach(function (a) {
+        if (!a) return;
+        if (!a.id) a.id = 'a' + (a.ts || Date.now()) + Math.floor(Math.random() * 1000);
+        if (!seenAttempt[a.id]) { state.attempts.push(a); seenAttempt[a.id] = 1; changed++; }
+      });
+      state.attempts.sort(function (x, y) { return (x.ts || 0) - (y.ts || 0); });
+      if (state.attempts.length > 300) state.attempts = state.attempts.slice(-300);
+    }
+    if (remote.wrong && typeof remote.wrong === 'object') {
+      Object.keys(remote.wrong).forEach(function (k) {
+        var r = remote.wrong[k], l = state.wrong[k];
+        if (r && (!l || (r.ts || 0) > (l.ts || 0))) { state.wrong[k] = r; changed++; }
+      });
+    }
+    if (remote.selfEval && typeof remote.selfEval === 'object') {
+      Object.keys(remote.selfEval).forEach(function (k) {
+        if (state.selfEval[k] === undefined && remote.selfEval[k]) { state.selfEval[k] = remote.selfEval[k]; changed++; }
+      });
+    }
+    if (remote.exam && Array.isArray(remote.exam.reports)) {
+      if (!state.exam) state.exam = { active: null, reports: [] };
+      if (!Array.isArray(state.exam.reports)) state.exam.reports = [];
+      var seenReport = {};
+      state.exam.reports.forEach(function (r) { if (r && r.id) seenReport[r.id] = 1; });
+      remote.exam.reports.forEach(function (r) { if (r && r.id && !seenReport[r.id]) { state.exam.reports.push(r); seenReport[r.id] = 1; changed++; } });
+      state.exam.reports.sort(function (a, b) { return (a.ts || a.date || 0) - (b.ts || b.date || 0); });
+    }
+    if (remote.notes && typeof remote.notes === 'object') {
+      Object.keys(remote.notes).forEach(function (k) {
+        var list = remote.notes[k];
+        if (!Array.isArray(list)) return;
+        if (!Array.isArray(state.notes[k])) state.notes[k] = [];
+        var cur = state.notes[k], ids = {}, added = false;
+        cur.forEach(function (n) { if (n && n.id) ids[n.id] = 1; });
+        list.forEach(function (n) {
+          if (!n) return;
+          var dup = n.id ? !!ids[n.id] : cur.some(function (x) { return x.start === n.start && x.end === n.end && x.style === n.style && x.color === n.color; });
+          if (!dup) {
+            if (!n.id) n.id = 'n' + (n.ts || Date.now()) + Math.floor(Math.random() * 1000);
+            cur.push(n); ids[n.id] = 1; added = true;
+          }
+        });
+        if (added) { cur.sort(function (a, b) { return (a.start || 0) - (b.start || 0); }); changed++; }
+      });
+    }
+    if (Array.isArray(remote.vocab)) {
+      var wordMap = {};
+      state.vocab.forEach(function (v) { if (v && v.word) wordMap[v.word.toLowerCase()] = v; });
+      remote.vocab.forEach(function (v) {
+        if (!v || !v.word) return;
+        var key = v.word.toLowerCase(), localV = wordMap[key];
+        if (localV) {
+          if (v.mastered && !localV.mastered) { localV.mastered = true; changed++; }
+        } else {
+          var copy = JSON.parse(JSON.stringify(v));
+          if (!copy.id) copy.id = 'v' + (copy.ts || Date.now()) + Math.floor(Math.random() * 1000);
+          state.vocab.push(copy); wordMap[key] = copy; changed++;
+        }
+      });
+      state.vocab.sort(function (a, b) { return (b.ts || 0) - (a.ts || 0); });
+    }
+    if (remote.jtPos && typeof remote.jtPos === 'object') {
+      if (!state.jtPos) state.jtPos = {};
+      Object.keys(remote.jtPos).forEach(function (k) {
+        var v = Number(remote.jtPos[k]) || 0;
+        if (!(state.jtPos[k] >= v)) { if (state.jtPos[k] !== v) changed++; state.jtPos[k] = v; }
+      });
+    }
+    return changed;
+  }
+  function syncConfigured() {
+    return !!(syncConfig && syncConfig.enabled && syncConfig.url && syncConfig.username && syncConfig.password);
+  }
+  function scheduleAutoSync() {
+    if (syncApplying || !syncConfigured()) return;
+    if (syncTimer) clearTimeout(syncTimer);
+    syncTimer = setTimeout(function () {
+      syncTimer = null;
+      if (syncConfigured() && !syncBusy) syncNow({ silent: true });
+    }, 2500);
+  }
+  function setSyncStatus(text, isError) {
+    var el = document.getElementById('syncStatus');
+    if (el) { el.textContent = text; el.classList.toggle('error', !!isError); }
+    var sub = document.getElementById('mobileSyncSub');
+    if (sub) sub.textContent = text;
+  }
+  function syncNow(opts) {
+    opts = opts || {};
+    var cfg = loadSyncConfig();
+    if (!cfg.username || !cfg.password || !cfg.url) {
+      if (!opts.silent) toast('请先填写坚果云账号和应用密码');
+      return Promise.resolve({ ok: false, error: '未配置' });
+    }
+    if (syncBusy) return Promise.resolve({ ok: false, busy: true });
+    syncBusy = true;
+    setSyncStatus('正在同步…');
+    var base, parts, fileUrl;
+    try {
+      base = normalizeDavBase(cfg.url);
+      parts = davPathParts(cfg.path);
+      fileUrl = base + parts.map(encodeURIComponent).join('/');
+    } catch (e) {
+      syncBusy = false;
+      setSyncStatus(e.message, true);
+      if (!opts.silent) toast('同步失败：' + e.message);
+      return Promise.resolve({ ok: false, error: e.message });
+    }
+    return ensureDavDirs(base, parts, cfg).then(function () {
+      return davRequest(cfg, 'GET', fileUrl, '');
+    }).then(function (r) {
+      if (r && !r.ok) throw new Error(r.error || '无法连接 WebDAV');
+      var remotePayload = null;
+      if (r.status >= 200 && r.status < 300) {
+        if (r.body) {
+          try { remotePayload = JSON.parse(r.body); }
+          catch (e) { throw new Error('云端同步文件格式错误，未覆盖本地记录'); }
+        }
+      } else if (r.status === 401 || r.status === 403) {
+        throw new Error('坚果云账号或应用密码不正确');
+      } else if (r.status !== 404) {
+        throw new Error('读取云端记录失败：HTTP ' + r.status);
+      }
+      var mergedCount = 0;
+      if (remotePayload && remotePayload.state) {
+        syncApplying = true;
+        try { mergedCount = mergeSyncState(remotePayload.state); save(); } finally { syncApplying = false; }
+      }
+      var payload = { app: 'cet6-study', schema: 1, version: APP_VERSION, exportedAt: Date.now(), state: syncSnapshot() };
+      return davRequest(cfg, 'PUT', fileUrl, JSON.stringify(payload)).then(function (w) {
+        if (w && !w.ok) throw new Error(w.error || '无法连接 WebDAV');
+        if (w.status < 200 || w.status >= 300) {
+          if (w.status === 401 || w.status === 403) throw new Error('坚果云账号或应用密码不正确');
+          throw new Error('写入云端记录失败：HTTP ' + w.status);
+        }
+        cfg.lastSync = Date.now();
+        saveSyncConfig(cfg);
+        syncBusy = false;
+        setSyncStatus('上次同步：' + fmtDate(cfg.lastSync) + (mergedCount ? ' · 合并 ' + mergedCount + ' 项' : ''));
+        if (!opts.silent) toast('云同步完成' + (mergedCount ? '，合并了 ' + mergedCount + ' 项新记录' : ''));
+        return { ok: true, merged: mergedCount };
+      });
+    }).catch(function (err) {
+      syncBusy = false;
+      var msg = err && err.message ? err.message : String(err || '同步失败');
+      setSyncStatus(msg, true);
+      if (!opts.silent) toast('同步失败：' + msg);
+      return { ok: false, error: msg };
+    });
+  }
+  function readSyncForm() {
+    return {
+      enabled: !!(document.getElementById('syncAuto') && document.getElementById('syncAuto').checked),
+      url: String((document.getElementById('syncUrl') || {}).value || '').trim(),
+      username: String((document.getElementById('syncUser') || {}).value || '').trim(),
+      password: String((document.getElementById('syncPass') || {}).value || ''),
+      path: String((document.getElementById('syncPath') || {}).value || '').trim() || 'CET6-Study/sync.json',
+      lastSync: (syncConfig && syncConfig.lastSync) || 0
+    };
+  }
+  function openSyncDialog() {
+    var mask = document.getElementById('syncMask');
+    if (!mask) return;
+    var c = loadSyncConfig();
+    var ids = { syncUrl: c.url, syncUser: c.username, syncPass: c.password, syncPath: c.path };
+    Object.keys(ids).forEach(function (id) { var el = document.getElementById(id); if (el) el.value = ids[id] || ''; });
+    var auto = document.getElementById('syncAuto'); if (auto) auto.checked = c.enabled !== false;
+    setSyncStatus(c.lastSync ? ('上次同步：' + fmtDate(c.lastSync)) : '尚未同步');
+    mask.classList.add('show');
+    mask.setAttribute('aria-hidden', 'false');
+    if (document.body) document.body.classList.add('enter-open');
+  }
+  function closeSyncDialog() {
+    if (syncBusy) return;
+    var mask = document.getElementById('syncMask');
+    if (!mask) return;
+    mask.classList.remove('show');
+    mask.setAttribute('aria-hidden', 'true');
+    if (document.body) document.body.classList.remove('enter-open');
+  }
+  function saveSyncForm() {
+    var cfg = readSyncForm();
+    saveSyncConfig(cfg);
+    return cfg;
+  }
+  function testDavConnection() {
+    if (syncBusy) return;
+    var cfg = saveSyncForm();
+    if (!cfg.url || !cfg.username || !cfg.password) { setSyncStatus('请完整填写地址、账号和应用密码', true); return; }
+    var base, parts, fileUrl;
+    try { base = normalizeDavBase(cfg.url); parts = davPathParts(cfg.path); fileUrl = base + parts.map(encodeURIComponent).join('/'); }
+    catch (e) { setSyncStatus(e.message, true); return; }
+    syncBusy = true;
+    setSyncStatus('正在测试连接…');
+    davRequest(cfg, 'GET', fileUrl, '').then(function (r) {
+      syncBusy = false;
+      if (r && !r.ok) { setSyncStatus(r.error || '连接失败', true); return; }
+      if (r.status === 200 || r.status === 204) setSyncStatus('连接成功：账号可用，云端同步文件已存在');
+      else if (r.status === 404) setSyncStatus('连接成功：账号可用，云端文件将在首次同步时创建');
+      else if (r.status === 401 || r.status === 403) setSyncStatus('连接失败：账号或应用密码不正确', true);
+      else setSyncStatus('连接失败：HTTP ' + r.status, true);
+    }).catch(function (err) {
+      syncBusy = false;
+      setSyncStatus(err && err.message ? err.message : '连接失败', true);
+    });
+  }
+  function manualSyncFromDialog() {
+    if (syncBusy) return;
+    var cfg = saveSyncForm();
+    if (!cfg.url || !cfg.username || !cfg.password) { setSyncStatus('请完整填写地址、账号和应用密码', true); return; }
+    syncNow({ silent: false }).then(function (res) {
+      var el = document.getElementById('syncStatus');
+      if (res && res.ok) {
+        if (el) { el.classList.remove('error'); }
+      }
+    });
+  }
+  function initSyncUI() {
+    if (!syncConfig) syncConfig = loadSyncConfig();
+    var sub = document.getElementById('mobileSyncSub');
+    if (sub) sub.textContent = syncConfig.lastSync ? ('上次同步 ' + fmtDate(syncConfig.lastSync)) : '坚果云 / WebDAV';
+    var btn = document.getElementById('syncBtn');
+    if (btn) btn.addEventListener('click', openSyncDialog);
+    var mobileBtn = document.getElementById('mobileSyncBtn');
+    if (mobileBtn) mobileBtn.addEventListener('click', function () {
+      if (typeof toggleMoreSheet === 'function') toggleMoreSheet(false);
+      setTimeout(openSyncDialog, 60);
+    });
+    var mask = document.getElementById('syncMask');
+    if (mask) {
+      mask.addEventListener('click', function (e) {
+        if (e.target === mask) { closeSyncDialog(); return; }
+        var b = e.target && e.target.closest ? e.target.closest('[data-sync]') : null;
+        if (b) { if (b.dataset.sync === 'cancel') closeSyncDialog(); else if (b.dataset.sync === 'ok') manualSyncFromDialog(); }
+      });
+    }
+    var testBtn = document.getElementById('syncTestBtn');
+    if (testBtn) testBtn.addEventListener('click', testDavConnection);
+    var cancelBtn = document.getElementById('syncCancel');
+    if (cancelBtn) cancelBtn.addEventListener('click', closeSyncDialog);
+    var goBtn = document.getElementById('syncGo');
+    if (goBtn) goBtn.addEventListener('click', manualSyncFromDialog);
+    if (syncConfigured()) {
+      setTimeout(function () { if (syncConfigured() && !syncBusy) syncNow({ silent: true }); }, 1800);
     }
   }
 
@@ -3279,6 +3639,7 @@
     initMobileShell();
     initEnterDialog();
     initUpdateUI();
+    initSyncUI();
     document.addEventListener('keydown', function (e) {
       var el = e.target || {};
       var tag = (el.tagName || '').toLowerCase();

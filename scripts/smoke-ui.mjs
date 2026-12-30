@@ -11,6 +11,7 @@ import { fileURLToPath } from 'node:url';
 import { chromium, _electron as electron } from 'playwright-core';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
+const APP_PKG_VERSION = JSON.parse(fs.readFileSync(path.join(ROOT, 'package.json'), 'utf8')).version;
 const CHROME_CANDIDATES = [
   process.env.CHROME_PATH,
   'C:/Program Files/Google/Chrome/Application/chrome.exe',
@@ -545,12 +546,121 @@ try {
     await page.locator('#mobileTab [data-more-open]').click();
     await page.waitForTimeout(320);
     ok(await page.locator('#mobileUpdateBtn').isVisible(), '手机「更多」面板有「检查更新」入口');
+    ok(await page.locator('#mobileSyncBtn').isVisible(), '手机「更多」面板有「云同步」入口');
     await page.locator('#mobileUpdateBtn').click();
     await page.waitForSelector('#updateMask.show');
     ok((await page.locator('#updateTitle').innerText()).includes('v9.9.9'), 'PWA 模式检查到网页 update.json 的新版本');
     ok((await page.locator('#updateNotes').innerText()).includes('网页更新说明'), 'PWA 更新确认框展示说明');
     ok((await page.locator('#updateCancel').innerText()) === '稍后', 'PWA 更新确认框有取消按钮');
     await page.locator('#updateCancel').click();
+    await ctx.close();
+  }
+
+  /* ---------------- 坚果云 / WebDAV 云同步 ---------------- */
+  section('WebDAV 云同步：配置 / 合并 / 自动上传');
+  {
+    const ctx = await browser.newContext({ viewport: { width: 1280, height: 900 } });
+    const page = await newPage(ctx);
+    await page.addInitScript(() => {
+      window.__davStore = {};
+      window.__davRequests = [];
+      window.__davAuth = null;
+      window.CET6_SYNC = {
+        request: (opts) => {
+          window.__davRequests.push({ method: opts.method, url: opts.url });
+          window.__davAuth = { user: opts.username, pass: opts.password };
+          const pathname = new URL(opts.url).pathname;
+          if (window.__davAuth.user !== 'tester@example.com' || window.__davAuth.pass !== 'app-secret') {
+            return Promise.resolve({ ok: true, status: 401, body: 'unauthorized' });
+          }
+          if (opts.method === 'MKCOL') return Promise.resolve({ ok: true, status: 201, body: '' });
+          if (opts.method === 'GET') {
+            return Promise.resolve(Object.prototype.hasOwnProperty.call(window.__davStore, pathname)
+              ? { ok: true, status: 200, body: window.__davStore[pathname] }
+              : { ok: true, status: 404, body: '' });
+          }
+          if (opts.method === 'PUT') {
+            window.__davStore[pathname] = opts.body;
+            return Promise.resolve({ ok: true, status: 201, body: '' });
+          }
+          return Promise.resolve({ ok: false, error: 'unsupported method' });
+        }
+      };
+    });
+    await page.goto(baseUrl, { waitUntil: 'load' });
+    await page.waitForSelector('#view .page');
+    ok(await page.locator('#syncBtn').isVisible(), '桌面侧边栏有「云同步」按钮');
+
+    /* 先在本地产生一条练习记录（同步后应被上传到云端） */
+    await page.evaluate(() => { location.hash = '#/reading'; });
+    await page.waitForSelector('[data-paper]');
+    await enterFirstCard(page);
+    await page.waitForSelector('.practice-layout');
+    await page.locator('[data-word]').first().click();
+    await page.locator('[data-action="reading-submit"]').click();
+    await page.waitForSelector('.result-banner');
+
+    await page.locator('#syncBtn').click();
+    await page.waitForSelector('#syncMask.show');
+    ok((await page.locator('#syncUrl').inputValue()).includes('dav.jianguoyun.com/dav/'), '同步对话框默认填入坚果云 WebDAV 地址');
+    ok((await page.locator('#syncPath').inputValue()) === 'CET6-Study/sync.json', '同步对话框默认云端路径为 CET6-Study/sync.json');
+    await page.fill('#syncUser', 'tester@example.com');
+    await page.fill('#syncPass', 'wrong-pass');
+    await page.locator('#syncTestBtn').click();
+    await page.waitForTimeout(250);
+    ok((await page.locator('#syncStatus').innerText()).includes('账号或应用密码不正确'), '错误的应用密码会被识别并提示');
+    await page.fill('#syncPass', 'app-secret');
+    await page.locator('#syncTestBtn').click();
+    await page.waitForTimeout(250);
+    ok((await page.locator('#syncStatus').innerText()).includes('连接成功') && (await page.locator('#syncStatus').innerText()).includes('首次同步时创建'), '测试连接成功并提示云端文件尚未创建');
+    await page.locator('#syncGo').click();
+    await page.waitForFunction(() => document.getElementById('syncStatus').textContent.indexOf('上次同步') >= 0, null, { timeout: 8000 });
+    const auth = await page.evaluate(() => window.__davAuth);
+    ok(auth.user === 'tester@example.com' && auth.pass === 'app-secret', '同步请求携带坚果云账号与应用密码');
+    const firstRemote = await page.evaluate(() => JSON.parse(window.__davStore['/dav/CET6-Study/sync.json']));
+    ok(firstRemote.app === 'cet6-study' && firstRemote.schema === 1 && firstRemote.version === APP_PKG_VERSION, '云端写入带版本信息的同步文件');
+    ok(firstRemote.state.attempts.length >= 1 && Object.keys(firstRemote.state.wrong).length >= 1, '本地练习记录与错题已上传到云端');
+    const localAttemptId = firstRemote.state.attempts[0].id;
+
+    /* 模拟另一台设备写入云端：合并后本地应出现远端记录，同时保留本地记录 */
+    await page.evaluate((localId) => {
+      const key = '/dav/CET6-Study/sync.json';
+      const payload = JSON.parse(window.__davStore[key]);
+      payload.state.attempts.push({ id: 'remote-attempt-1', type: 'listening', paperId: '2024-06-1', correct: 20, total: 25, ts: Date.now() + 1000 });
+      payload.state.wrong['2024-06-1|listening|1'] = { paperId: '2024-06-1', module: 'listening', no: 1, my: 'A', answer: 'B', ts: Date.now() + 1000 };
+      payload.state.selfEval['2024-06-1|translation'] = 'good';
+      payload.state.vocab.push({ id: 'remote-vocab-1', word: 'serendipity', paperId: '2024-06-1', block: 'c:0', sentence: 'A moment of serendipity changed everything.', ts: Date.now() + 1000, mastered: false });
+      payload.state.notes['2024-06-1|c:0'] = [{ id: 'remote-note-1', start: 1, end: 6, style: 'line', color: 'red', text: 'remote', ts: Date.now() + 1000 }];
+      payload.state.jtPos['2024-06-1'] = 123.4;
+      payload.state.jtPos['2019-06-1'] = 55.5;
+      payload.state.exam.reports.push({ id: 'remote-report-1', paperId: '2024-06-1', score: 500, ts: Date.now() + 1000 });
+      window.__davStore[key] = JSON.stringify(payload);
+    }, localAttemptId);
+    await page.locator('#syncGo').click();
+    await page.waitForFunction(() => document.getElementById('syncStatus').textContent.indexOf('上次同步') >= 0, null, { timeout: 8000 });
+    await page.waitForTimeout(250);
+    const merged = await page.evaluate(() => JSON.parse(localStorage.getItem('cet6.full.v2')));
+    ok(merged.attempts.some((a) => a.id === localAttemptId) && merged.attempts.some((a) => a.id === 'remote-attempt-1'), '同步后本地同时保留本地与另一台设备的练习记录');
+    ok(merged.wrong['2024-06-1|listening|1'] && merged.selfEval['2024-06-1|translation'] === 'good', '错题与自评已合并');
+    ok(merged.vocab.some((v) => v.word === 'serendipity') && (merged.notes['2024-06-1|c:0'] || []).some((n) => n.id === 'remote-note-1'), '生词本与划线标注已合并');
+    ok(merged.jtPos['2024-06-1'] === 123.4 && merged.jtPos['2019-06-1'] === 55.5, '精听进度已合并');
+    ok(merged.exam.reports.some((r) => r.id === 'remote-report-1'), '模考报告已合并');
+    const mergedRemote = await page.evaluate(() => JSON.parse(window.__davStore['/dav/CET6-Study/sync.json']));
+    ok(mergedRemote.state.attempts.some((a) => a.id === 'remote-attempt-1') && mergedRemote.state.attempts.some((a) => a.id === localAttemptId), '合并后的记录已写回云端，两端一致');
+
+    /* 自动同步：本地再次保存后，防抖结束会自动上传 */
+    await page.locator('#syncCancel').click();
+    await page.waitForTimeout(150);
+    if (await page.locator('[data-action="reading-new"]').count()) await page.locator('[data-action="reading-new"]').click();
+    await page.waitForSelector('[data-paper]');
+    await enterFirstCard(page);
+    await page.waitForSelector('.practice-layout');
+    await page.locator('[data-word]').first().click();
+    await page.locator('[data-action="reading-submit"]').click();
+    await page.waitForSelector('.result-banner');
+    await page.waitForTimeout(3600);
+    const autoRemote = await page.evaluate(() => JSON.parse(window.__davStore['/dav/CET6-Study/sync.json']));
+    ok(autoRemote.state.attempts.length > mergedRemote.state.attempts.length, '保存记录后无需手动点击，自动同步会上传新记录');
     await ctx.close();
   }
 
@@ -659,6 +769,69 @@ try {
       fs.rmSync(t2.profile, { recursive: true, force: true });
     }
     await new Promise((resolve) => updateServer.close(resolve));
+
+    /* Electron 主进程真实 WebDAV 请求（本地模拟坚果云） */
+    const davStore = {};
+    const davServer = http.createServer((req, res) => {
+      if (!req.url.startsWith('/dav/')) { res.writeHead(404); res.end(); return; }
+      const expected = 'Basic ' + Buffer.from('tester@example.com:app-secret').toString('base64');
+      if (req.headers.authorization !== expected) { res.writeHead(401); res.end('unauthorized'); return; }
+      if (req.method === 'MKCOL') { res.writeHead(201); res.end(); return; }
+      if (req.method === 'GET') {
+        const val = davStore[req.url];
+        if (val === undefined) { res.writeHead(404); res.end(); } else { res.writeHead(200, { 'Content-Type': 'application/json' }); res.end(val); }
+        return;
+      }
+      if (req.method === 'PUT') {
+        const chunks = [];
+        req.on('data', (c) => chunks.push(c));
+        req.on('end', () => {
+          davStore[req.url] = Buffer.concat(chunks).toString('utf8');
+          res.writeHead(201);
+          res.end();
+        });
+        return;
+      }
+      res.writeHead(405);
+      res.end();
+    });
+    await new Promise((resolve) => davServer.listen(0, '127.0.0.1', resolve));
+    const davBase = 'http://127.0.0.1:' + davServer.address().port + '/dav/';
+    const davProfile = fs.mkdtempSync(path.join(os.tmpdir(), 'cet6-dav-test-'));
+    const davApp = await electron.launch({
+      executablePath: electronPath,
+      args: [ROOT, '--user-data-dir=' + davProfile],
+      env: { ...process.env, ELECTRON_DISABLE_SECURITY_WARNINGS: 'true' }
+    });
+    try {
+      const w = await davApp.firstWindow();
+      await w.waitForSelector('#view .page', { timeout: 20000 });
+      ok(await w.evaluate(() => !!(window.CET6_SYNC && typeof window.CET6_SYNC.request === 'function')), 'Electron preload 暴露云同步 WebDAV API');
+      const putRes = await w.evaluate((base) => window.CET6_SYNC.request({ method: 'PUT', url: base + 'CET6-Test/sync.json', username: 'tester@example.com', password: 'app-secret', body: JSON.stringify({ hello: 'world' }) }), davBase);
+      ok(putRes.ok && putRes.status === 201, 'Electron 主进程通过 WebDAV 上传同步文件');
+      const getRes = await w.evaluate((base) => window.CET6_SYNC.request({ method: 'GET', url: base + 'CET6-Test/sync.json', username: 'tester@example.com', password: 'app-secret', body: '' }), davBase);
+      ok(getRes.ok && getRes.status === 200 && JSON.parse(getRes.body).hello === 'world', 'Electron 主进程通过 WebDAV 读取同步文件');
+      const badAuth = await w.evaluate((base) => window.CET6_SYNC.request({ method: 'GET', url: base + 'CET6-Test/sync.json', username: 'tester@example.com', password: 'wrong', body: '' }), davBase);
+      ok(badAuth.ok && badAuth.status === 401, 'WebDAV 错误密码返回 401');
+      const badUrl = await w.evaluate(() => window.CET6_SYNC.request({ method: 'GET', url: 'http://example.com/x', username: 'a', password: 'b', body: '' }));
+      ok(badUrl.ok === false && /https/.test(badUrl.error || ''), '非本机的 http WebDAV 地址会被拒绝');
+      await w.locator('#syncBtn').click();
+      await w.waitForSelector('#syncMask.show');
+      await w.fill('#syncUrl', davBase);
+      await w.fill('#syncUser', 'tester@example.com');
+      await w.fill('#syncPass', 'app-secret');
+      await w.fill('#syncPath', 'CET6-Desktop/sync.json');
+      await w.locator('#syncTestBtn').click();
+      await w.waitForFunction(() => document.getElementById('syncStatus').textContent.indexOf('连接成功') >= 0, null, { timeout: 8000 });
+      await w.locator('#syncGo').click();
+      await w.waitForFunction(() => document.getElementById('syncStatus').textContent.indexOf('上次同步') >= 0, null, { timeout: 8000 });
+      const stored = davStore['/dav/CET6-Desktop/sync.json'];
+      ok(!!stored && JSON.parse(stored).app === 'cet6-study' && Array.isArray(JSON.parse(stored).state.attempts), 'Electron 界面配置 WebDAV 后可完成测试连接与立即同步');
+    } finally {
+      await davApp.close();
+      fs.rmSync(davProfile, { recursive: true, force: true });
+      await new Promise((resolve) => davServer.close(resolve));
+    }
   }
 } finally {
   await browser.close();
