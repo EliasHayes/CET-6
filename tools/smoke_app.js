@@ -113,7 +113,9 @@ const jtList = {
   classList: cls(), _handlers: {},
   contains() { return true; },
   addEventListener(t, fn) { (this._handlers[t] = this._handlers[t] || []).push(fn); },
-  querySelector(sel) { if (String(sel).indexOf('.jt-sent') === 0) return mk({ seg: '0' }); return null; }
+  querySelector(sel) { if (String(sel).indexOf('.jt-sent') === 0) return mk({ seg: '0' }); return null; },
+  _revealed: [],
+  querySelectorAll(sel) { if (sel === '.jt-sent.revealed') return this._revealed; return []; }
 };
 const jtCur = { textContent: '' };
 const jtDur = { textContent: '' };
@@ -684,8 +686,12 @@ if (pinIdx >= 0) {
 }
 
 /* 7.5 遮罩原文 + 中文对照 开关（重渲染后类名生效） */
+const revRow = { classList: cls() };
+revRow.classList.add('revealed');
+jtList._revealed = [revRow];
 click('[data-jt]', { jt: 'mask' });
 ok(jtList.classList.contains('mask'), '遮罩原文：列表加上 mask 类');
+ok(!revRow.classList.contains('revealed'), '重新打开遮罩原文：之前揭开的句子恢复遮罩');
 click('[data-jt]', { jt: 'zh' });
 ok(jtList.classList.contains('no-zh'), '中文对照：关闭后列表加上 no-zh 类');
 go('jingting');

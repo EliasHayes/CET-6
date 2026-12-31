@@ -1256,6 +1256,52 @@ try {
     await ctx.close();
   }
 
+  /* ---------------- 听力精听：遮罩原文与中文对照 ---------------- */
+  section('听力精听：遮罩原文与中文对照');
+  {
+    const ctx = await browser.newContext({ viewport: { width: 1280, height: 850 } });
+    const page = await newPage(ctx);
+    await page.goto(baseUrl + '#/jingting', { waitUntil: 'load' });
+    await page.waitForSelector('[data-jtset]');
+    await page.locator('[data-jtset]').first().click();
+    await page.waitForSelector('#enterMask.show');
+    await page.locator('#enterMask [data-enter="ok"]').click();
+    await page.waitForSelector('.jt-layout');
+    await page.waitForTimeout(500);
+    const rowStyle = (idx) => page.evaluate((i) => {
+      const row = document.querySelector(`.jt-sent[data-seg="${i}"]`);
+      if (!row) return null;
+      const en = row.querySelector('.jt-en'), zh = row.querySelector('.jt-zh');
+      return { revealed: row.classList.contains('revealed'), blur: getComputedStyle(en).filter, zhDisplay: getComputedStyle(zh).display };
+    }, idx);
+    const idxA = 11, idxB = 12;
+    await page.locator('[data-jt="mask"]').click();
+    await page.waitForTimeout(150);
+    let a = await rowStyle(idxA);
+    ok(a.blur.indexOf('blur') >= 0, '遮罩原文：未揭开的句子英文模糊');
+    ok(a.zhDisplay !== 'none', '遮罩原文不再隐藏中文对照');
+    await page.locator(`.jt-sent[data-seg="${idxB}"]`).click();
+    await page.waitForTimeout(250);
+    let b = await rowStyle(idxB);
+    ok(b.revealed && b.blur === 'none', '遮罩中点击句子：该句去除遮罩');
+    ok(b.zhDisplay !== 'none', '揭开的句子保留中文释义');
+    await page.locator('[data-jt="zh"]').click();
+    await page.waitForTimeout(150);
+    b = await rowStyle(idxB); a = await rowStyle(idxA);
+    ok(b.zhDisplay === 'none' && a.zhDisplay === 'none', '遮罩模式下关闭中文对照：中文全部隐藏（含已揭开句子）');
+    await page.locator('[data-jt="zh"]').click();
+    await page.waitForTimeout(150);
+    b = await rowStyle(idxB);
+    ok(b.zhDisplay !== 'none', '重新打开中文对照：中文恢复显示');
+    await page.locator('[data-jt="mask"]').click();
+    await page.waitForTimeout(150);
+    await page.locator('[data-jt="mask"]').click();
+    await page.waitForTimeout(150);
+    b = await rowStyle(idxB);
+    ok(!b.revealed && b.blur.indexOf('blur') >= 0, '关闭再打开遮罩原文：之前揭开的句子重新被遮住');
+    await ctx.close();
+  }
+
 } finally {
   await browser.close();
   if (server) server.kill();

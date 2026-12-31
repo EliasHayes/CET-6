@@ -395,7 +395,7 @@
   }
 
   /* ================= 应用内更新 ================= */
-  var APP_VERSION = '2.3.2';
+  var APP_VERSION = '2.3.3';
   var currentUpdateInfo = null;
   var updateBusy = false;
   var updateReady = false;
@@ -4154,6 +4154,12 @@
     function setFlag(name) {
       UI.jt[name] = !UI.jt[name];
       if (name === 'loop' && !UI.jt[name] && loopWaiting) clearLoopTimer();
+      /* 重新打开遮罩原文时重置已揭开的句子：全部重新遮住，点哪句再单独揭开哪句 */
+      if (name === 'mask' && UI.jt[name]) {
+        UI.jt.revealed = {};
+        var rev = (listEl && listEl.querySelectorAll) ? listEl.querySelectorAll('.jt-sent.revealed') : [];
+        for (var ri = 0; ri < rev.length; ri++) rev[ri].classList.remove('revealed');
+      }
       syncToggles();
     }
     function prevSeg() { jumpSeg(Math.max(0, (curIdx < 0 ? Math.max(0, segAt(audio.currentTime)) : curIdx) - 1)); }

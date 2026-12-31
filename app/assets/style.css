@@ -850,9 +850,7 @@ html[data-theme="dark"] .anno.hl.c-purple { background: rgba(160, 122, 255, .28)
 .jt-zh { margin: 4px 0 0; font-size: 14.5px; line-height: 1.6; color: var(--text-3); }
 .jt-list.no-zh .jt-zh { display: none; }
 .jt-list.mask .jt-en { filter: blur(5px); }
-.jt-list.mask .jt-zh { display: none; }
 .jt-list.mask .jt-sent.revealed .jt-en { filter: none; }
-.jt-list.mask .jt-sent.revealed .jt-zh { display: block; }
 
 @media (max-width: 860px) {
   .jt-layout { grid-template-columns: 1fr; }
