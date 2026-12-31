@@ -868,9 +868,18 @@ html[data-theme="dark"] .anno.hl.c-purple { background: rgba(160, 122, 255, .28)
 @media (max-width: 860px) {
   .jt-layout { grid-template-columns: 1fr; }
   .jt-side { position: static; max-height: none; }
-  .jt-player { position: static; }
+  /* 手机上精听控制栏吸顶跟随滚动，滚动句子时也能随时切句、循环、遮罩 */
+  .jt-player {
+    position: sticky; top: calc(55px + var(--safe-top)); z-index: 40;
+    box-shadow: 0 10px 22px -16px rgba(16, 24, 40, .55);
+  }
+  /* 手机/触屏没有键盘快捷键，隐藏快捷键提醒省空间 */
+  .jt-keys, .jt-tip { display: none; }
   .jt-list { max-height: none; }
   .vocab-item { flex-direction: column; }
+}
+@media (hover: none) {
+  .jt-keys { display: none; }
 }
 .spacer { flex: 1; }
 /* 年份筛选条 */
@@ -1039,7 +1048,15 @@ html[data-theme="dark"] .anno.hl.c-purple { background: rgba(160, 122, 255, .28)
   .wrong-sub { white-space: normal; }
   .vocab-item { padding: 14px; }
   .vocab-actions { width: 100%; }
-  .sel-bar { max-width: calc(100vw - 12px); padding: 7px; }
+  /* 手机端标注工具条改为底部固定面板：避开系统选词浮条（复制/分享/全选/朗读）与选区手柄 */
+  .sel-bar {
+    position: fixed; left: 8px !important; right: 8px; top: auto !important;
+    bottom: calc(70px + var(--safe-bottom)) !important;
+    transform: none !important;
+    width: auto; max-width: none; min-width: 0; padding: 9px 10px;
+    border-radius: 16px; max-height: 55vh; overflow-y: auto;
+  }
+  .sel-bar .sel-row { flex-wrap: wrap; row-gap: 5px; }
   .sel-label { width: 38px; }
 }
 

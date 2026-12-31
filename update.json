@@ -1,44 +1,45 @@
 {
-  "version": "2.3.4",
+  "version": "2.3.5",
   "publishedAt": "2026-12-31",
   "notes": [
-    "品牌焕新：应用更名为「六级真题通」，启用全新图标——圆角蓝底 + 立体翻开的书，左页 CE / 右页 T6，与蓝白界面配色一致",
-    "Windows 快捷方式与安装/卸载项、Android 应用名与桌面图标/启动图、iOS 主屏名称与图标、PWA 名称图标、网页标题与侧栏品牌标全部同步更新",
-    "精听遮罩模式优化：点击句子只从该句回听、保持遮罩，不再一点就揭开原文，方便反复盲听",
-    "遮罩模式下每句右侧新增「看原文 / 遮原文」小按钮：需要看某句原文时点它单独揭开该句，再点一下重新遮住该句",
-    "点句子回听与看原文分开操作；关闭再打开「遮罩原文」仍会重置所有揭开状态，「中文对照」开关保持独立",
-    "包含 v2.3.3 遮罩修复、v2.3.2 单句循环切换与约 0.5 秒停顿、v2.3.1 生词本音标发音前置与分类收纳、v2.3.0 离线查词与导出"
+    "补齐 2800 多个单词缺失的音标：用 CMU 公开注音词典（CMUdict）与词形规则自动补全（如 choices / identified / employees / air-conditioned），词条音标覆盖率提升到 98%",
+    "单词发音升级：优先在线真人词典发音（美音），电脑与手机都能听到自然发音，不再只有机械的系统合成音",
+    "无网络时自动回退：Android 新增原生系统 TTS 插件，桌面回退浏览器语音合成；发音按钮在手机端始终显示",
+    "手机端长按选词：标注工具条改为底部固定面板停靠在标签栏上方，不再被系统「复制 / 分享 / 全选 / 朗读」浮条挡住",
+    "手机端听力精听：播放控制与循环、遮罩、中文对照等功能键吸顶跟随滚动，滚动句子时也能随时操作，不用拉回顶部",
+    "手机 / 触屏端隐藏精听快捷键提醒（桌面保留），节省空间",
+    "包含 v2.3.4 新品牌「六级真题通」与新图标、精听遮罩逐句看原文，以及离线查词与生词本导出"
   ],
   "assets": {
     "windows-x64": {
-      "name": "CET6-Study-2.3.4-windows-x64-setup.exe",
-      "url": "https://github.com/EliasHayes/CET-6/releases/download/v2.3.4/CET6-Study-2.3.4-windows-x64-setup.exe",
+      "name": "CET6-Study-2.3.5-windows-x64-setup.exe",
+      "url": "https://github.com/EliasHayes/CET-6/releases/download/v2.3.5/CET6-Study-2.3.5-windows-x64-setup.exe",
       "mirrors": [
-        "https://gh-proxy.com/https://github.com/EliasHayes/CET-6/releases/download/v2.3.4/CET6-Study-2.3.4-windows-x64-setup.exe",
-        "https://ghproxy.net/https://github.com/EliasHayes/CET-6/releases/download/v2.3.4/CET6-Study-2.3.4-windows-x64-setup.exe"
+        "https://gh-proxy.com/https://github.com/EliasHayes/CET-6/releases/download/v2.3.5/CET6-Study-2.3.5-windows-x64-setup.exe",
+        "https://ghproxy.net/https://github.com/EliasHayes/CET-6/releases/download/v2.3.5/CET6-Study-2.3.5-windows-x64-setup.exe"
       ],
-      "sha256": "ee3d587bd17e428ed524884808814229c5da8c2c60d192fadd4f7f9d24ac905f",
-      "size": 241378277
+      "sha256": "1092d731500e3aed48169470c6812f759522f995a655e785019fc0e4c1955367",
+      "size": 241394496
     },
     "android": {
-      "name": "CET6-Study-2.3.4-android.apk",
-      "url": "https://github.com/EliasHayes/CET-6/releases/download/v2.3.4/CET6-Study-2.3.4-android.apk",
+      "name": "CET6-Study-2.3.5-android.apk",
+      "url": "https://github.com/EliasHayes/CET-6/releases/download/v2.3.5/CET6-Study-2.3.5-android.apk",
       "mirrors": [
-        "https://gh-proxy.com/https://github.com/EliasHayes/CET-6/releases/download/v2.3.4/CET6-Study-2.3.4-android.apk",
-        "https://ghproxy.net/https://github.com/EliasHayes/CET-6/releases/download/v2.3.4/CET6-Study-2.3.4-android.apk"
+        "https://gh-proxy.com/https://github.com/EliasHayes/CET-6/releases/download/v2.3.5/CET6-Study-2.3.5-android.apk",
+        "https://ghproxy.net/https://github.com/EliasHayes/CET-6/releases/download/v2.3.5/CET6-Study-2.3.5-android.apk"
       ],
-      "sha256": "aade4b0d9dd8af9c31165ee489b84d0e28d6aafc36e5c48bbe5841f0d1afbe2b",
-      "size": 149916595
+      "sha256": "ecf5ac0ef67a3d392a49c7f75fbef6d8bdf5c2121c68b053c065ff7f823745da",
+      "size": 149935611
     },
     "pwa": {
       "name": "CET6-Web-PWA.zip",
-      "url": "https://github.com/EliasHayes/CET-6/releases/download/v2.3.4/CET6-Web-PWA.zip",
+      "url": "https://github.com/EliasHayes/CET-6/releases/download/v2.3.5/CET6-Web-PWA.zip",
       "mirrors": [
-        "https://gh-proxy.com/https://github.com/EliasHayes/CET-6/releases/download/v2.3.4/CET6-Web-PWA.zip",
-        "https://ghproxy.net/https://github.com/EliasHayes/CET-6/releases/download/v2.3.4/CET6-Web-PWA.zip"
+        "https://gh-proxy.com/https://github.com/EliasHayes/CET-6/releases/download/v2.3.5/CET6-Web-PWA.zip",
+        "https://ghproxy.net/https://github.com/EliasHayes/CET-6/releases/download/v2.3.5/CET6-Web-PWA.zip"
       ],
-      "sha256": "b607d83d5f416ca056eee752ba8d5e0ef641222c1f36d24c6a1230e627f43c80",
-      "size": 121989444
+      "sha256": "63f5e084b9e7dff629901ef8e778381631de432d423d56896e01273f6a58b29d",
+      "size": 122006914
     }
   }
 }

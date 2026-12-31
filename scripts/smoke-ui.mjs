@@ -59,9 +59,24 @@ function section(title) { console.log('\n[' + title + ']'); }
 
 const browser = await chromium.launch({ executablePath: chromePath, headless: true });
 const browserErrors = [];
+const wordAudioRequests = [];
+/* 50ms 静音 WAV：拦截在线单词发音请求，避免测试依赖外网且可断言请求地址 */
+const SILENT_WAV = (() => {
+  const dataLen = 400;
+  const buf = Buffer.alloc(44 + dataLen);
+  buf.write('RIFF', 0); buf.writeUInt32LE(36 + dataLen, 4); buf.write('WAVE', 8);
+  buf.write('fmt ', 12); buf.writeUInt32LE(16, 16); buf.writeUInt16LE(1, 20); buf.writeUInt16LE(1, 22);
+  buf.writeUInt32LE(8000, 24); buf.writeUInt32LE(8000, 28); buf.writeUInt16LE(1, 32); buf.writeUInt16LE(8, 34);
+  buf.write('data', 36); buf.writeUInt32LE(dataLen, 40); buf.fill(128, 44);
+  return buf;
+})();
 
 async function newPage(context) {
   const page = await context.newPage();
+  await page.route(/dictvoice/, async (route) => {
+    wordAudioRequests.push(route.request().url());
+    await route.fulfill({ status: 200, contentType: 'audio/wav', body: SILENT_WAV });
+  });
   page.on('pageerror', (err) => browserErrors.push('pageerror: ' + err.message));
   page.on('console', (msg) => { if (msg.type() === 'error') browserErrors.push('console: ' + msg.text()); });
   page.on('dialog', (dialog) => dialog.accept());
@@ -503,6 +518,10 @@ try {
     ok(created, '可在文章中建立文字选区');
     await page.waitForSelector('#selBar.show', { timeout: 3000 }).catch(() => {});
     ok(await page.locator('#selBar').evaluate((el) => el.classList.contains('show')), '触屏选择文字后自动出现标注工具条');
+    const mobileBar = await page.locator('#selBar').boundingBox();
+    ok(await page.locator('#selBar').evaluate((el) => getComputedStyle(el).position === 'fixed'), '手机端标注工具条改为底部固定面板');
+    ok(!!mobileBar && !!tabBox && mobileBar.y + mobileBar.height <= tabBox.y + 1 && mobileBar.x >= 0 && mobileBar.x + mobileBar.width <= 390.5,
+      '手机端标注工具条停靠在底部标签栏上方，避开系统选词浮条与选区手柄');
     if (await page.locator('#selBar').evaluate((el) => el.classList.contains('show'))) {
       await page.locator('#selBar [data-note="style-wave"]').click();
       await page.waitForTimeout(150);
@@ -556,6 +575,16 @@ try {
     ok(!!mobileJtWord && await page.locator('#selBar [data-note="word"]').isVisible(), '手机端精听选词后出现标注工具条');
     await page.locator('#selBar .sel-close').click();
     await assertNoOverflow(page, '精听做题页');
+    ok(!(await page.locator('.jt-keys').isVisible()), '手机端精听不显示快捷键提醒');
+    ok(await page.locator('.jt-player').evaluate((el) => getComputedStyle(el).position === 'sticky'), '手机端精听控制栏启用吸顶跟随');
+    await page.evaluate(() => window.scrollTo(0, 760));
+    await page.waitForTimeout(250);
+    const stickyBox = await page.locator('.jt-player').boundingBox();
+    ok(!!stickyBox && stickyBox.y >= 40 && stickyBox.y <= 110 && stickyBox.y + stickyBox.height <= 844, '向下滚动句子时精听控制栏停在顶部可见位置：y=' + (stickyBox ? Math.round(stickyBox.y) : 'null'));
+    await page.locator('[data-jt="loop"]').click();
+    ok(await page.locator('[data-jt="loop"]').evaluate((el) => el.classList.contains('on')), '滚动到句子列表后仍可直接点击功能键（单句循环）');
+    await page.locator('[data-jt="loop"]').click();
+    await page.evaluate(() => window.scrollTo(0, 0));
 
     await page.evaluate(() => { location.hash = '#/translation'; });
     await page.waitForSelector('[data-paper]');
@@ -1136,7 +1165,8 @@ try {
     ok(pop.senses > 0, '释义弹层显示词性释义');
     ok(pop.speak && pop.add, '释义弹层带发音按钮与「加入生词本」');
     await page.locator('#wordPop [data-speak]').click();
-    ok(true, '点击发音按钮不报错');
+    await page.waitForTimeout(400);
+    ok(wordAudioRequests.some((u) => u.indexOf('dictvoice') >= 0 && u.indexOf('audio=' + encodeURIComponent(picked.toLowerCase())) >= 0), '点击发音按钮优先请求在线真人发音（有道 dictvoice）');
     await page.locator('#wordPop [data-pop-add]').click();
     await page.waitForFunction(() => !document.getElementById('wordPop').classList.contains('show'));
     ok(true, '加入生词本后释义弹层收起');
@@ -1312,6 +1342,55 @@ try {
     await page.waitForTimeout(150);
     b = await rowStyle(idxB);
     ok(!b.revealed && b.blur.indexOf('blur') >= 0, '关闭再打开遮罩原文：之前揭开的句子重新被遮住');
+    await ctx.close();
+  }
+
+  /* ---------------- 手机端：底部标注条 / 精听吸顶控制栏 / 单词发音 ---------------- */
+  section('手机端：精听控制栏、快捷键提醒与单词发音');
+  {
+    const ctx = await browser.newContext({ viewport: { width: 390, height: 844 }, isMobile: true, hasTouch: true, serviceWorkers: 'block' });
+    const page = await newPage(ctx);
+    await page.goto(baseUrl + '#/reading', { waitUntil: 'load' });
+    await page.waitForSelector('#view .page');
+    await page.locator('[data-subtype="cloze"]').click();
+    await enterFirstCard(page);
+    await page.waitForSelector('.practice-layout');
+    const picked = await page.evaluate(() => {
+      const block = document.querySelector('.passage-card [data-block="z"]');
+      const D = window.CET6_DICT || { w: {}, f: {} };
+      const walker = document.createTreeWalker(block, NodeFilter.SHOW_TEXT);
+      while (walker.nextNode()) {
+        const cur = walker.currentNode;
+        const parent = cur.parentElement;
+        if (parent && parent.closest && parent.closest('.anno, [data-blank]')) continue;
+        const re = /[A-Za-z]{5,}/g;
+        let m;
+        while ((m = re.exec(cur.nodeValue || ''))) {
+          const lw = m[0].toLowerCase();
+          if (!D.w[lw] || !D.w[lw][0] || D.f[lw]) continue;
+          const range = document.createRange();
+          range.setStart(cur, m.index);
+          range.setEnd(cur, m.index + m[0].length);
+          const sel = window.getSelection();
+          sel.removeAllRanges();
+          sel.addRange(range);
+          parent.dispatchEvent(new MouseEvent('mouseup', { bubbles: true }));
+          return m[0];
+        }
+      }
+      return '';
+    });
+    await page.waitForSelector('#selBar.show', { timeout: 3000 });
+    ok(await page.locator('#selBar [data-note="tr"]').isVisible(), '手机端选词后出现「释义」按钮');
+    await page.locator('#selBar [data-note="tr"]').click();
+    await page.waitForSelector('#wordPop.show');
+    const speakBtn = page.locator('#wordPop [data-speak]');
+    ok(await speakBtn.isVisible(), '手机端没有系统 TTS 也显示单词发音按钮');
+    const before = wordAudioRequests.length;
+    await speakBtn.click();
+    await page.waitForTimeout(500);
+    ok(wordAudioRequests.length > before && wordAudioRequests[wordAudioRequests.length - 1].indexOf('audio=' + encodeURIComponent(picked.toLowerCase())) >= 0,
+      '手机端点击发音播放网络真人发音：' + picked);
     await ctx.close();
   }
 

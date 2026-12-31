@@ -395,7 +395,7 @@
   }
 
   /* ================= 应用内更新 ================= */
-  var APP_VERSION = '2.3.4';
+  var APP_VERSION = '2.3.5';
   var currentUpdateInfo = null;
   var updateBusy = false;
   var updateReady = false;
@@ -3304,9 +3304,69 @@
   function speechAvailable() {
     return !!(window.speechSynthesis && typeof window.SpeechSynthesisUtterance === 'function');
   }
-  function speakWord(word) {
-    if (!word) return;
-    if (!speechAvailable()) { toast('当前设备不支持系统朗读'); return; }
+  function nativeSpeechPlugin() {
+    var cap = window.Capacitor;
+    var plugin = cap && cap.Plugins && cap.Plugins.WordSpeech;
+    return (plugin && typeof plugin.speak === 'function') ? plugin : null;
+  }
+  /* 单词发音：优先在线真人词典发音（有道公开发音接口），拿不到音频时回退 Android 原生 TTS / 浏览器语音合成 */
+  var wordAudioEl = null;
+  var wordAudioTimer = null;
+  function stopWordAudio() {
+    if (wordAudioTimer) { clearTimeout(wordAudioTimer); wordAudioTimer = null; }
+    if (wordAudioEl) {
+      try { wordAudioEl.pause(); } catch (e) { /* ignore */ }
+      wordAudioEl = null;
+    }
+  }
+  function playOnlineWordAudio(word, done) {
+    var AudioCtor = window.Audio;
+    if (typeof AudioCtor !== 'function') { done(false); return; }
+    var url = 'https://dict.youdao.com/dictvoice?audio=' + encodeURIComponent(word) + '&type=2';
+    var finished = false;
+    function finish(ok) {
+      if (finished) return;
+      finished = true;
+      if (wordAudioTimer) { clearTimeout(wordAudioTimer); wordAudioTimer = null; }
+      done(ok);
+    }
+    try {
+      stopWordAudio();
+      var a = new AudioCtor(url);
+      wordAudioEl = a;
+      a.preload = 'auto';
+      if (typeof a.addEventListener === 'function') {
+        a.addEventListener('error', function () {
+          if (wordAudioEl === a) wordAudioEl = null;
+          finish(false);
+        });
+      }
+      wordAudioTimer = setTimeout(function () {
+        try { a.pause(); } catch (e) { /* ignore */ }
+        if (wordAudioEl === a) wordAudioEl = null;
+        finish(false);
+      }, 3000);
+      var pr = a.play();
+      if (pr && typeof pr.then === 'function') {
+        pr.then(function () { finish(true); }, function () {
+          if (wordAudioEl === a) wordAudioEl = null;
+          finish(false);
+        });
+      } else {
+        finish(true);
+      }
+    } catch (e) { finish(false); }
+  }
+  function speakFallback(word) {
+    var plugin = nativeSpeechPlugin();
+    if (plugin) {
+      try {
+        var ret = plugin.speak({ text: word, lang: 'en-US' });
+        if (ret && typeof ret.catch === 'function') ret.catch(function () { /* ignore */ });
+        return;
+      } catch (e) { /* ignore */ }
+    }
+    if (!speechAvailable()) { toast('暂无网络发音，且当前设备不支持离线朗读'); return; }
     try {
       if (window.speechSynthesis.cancel) window.speechSynthesis.cancel();
       var u = new window.SpeechSynthesisUtterance(word);
@@ -3314,6 +3374,13 @@
       u.rate = 0.9;
       window.speechSynthesis.speak(u);
     } catch (e) { toast('朗读失败'); }
+  }
+  function speakWord(word) {
+    if (!word) return;
+    var w = cleanWord(word) || String(word).trim();
+    playOnlineWordAudio(w, function (ok) {
+      if (!ok) speakFallback(w);
+    });
   }
 
   function defHtml(entry, opt) {
@@ -3330,7 +3397,7 @@
     var body = (entry.note ? '<div class="def-note">' + esc(entry.note) + '</div>' : '') +
       '<ul class="def-senses">' + list + '</ul>';
     if (o.sensesOnly) return body;
-    var speak = (o.noSpeak || !speechAvailable()) ? '' :
+    var speak = o.noSpeak ? '' :
       '<button type="button" class="def-speak" data-speak="' + esc(entry.word) + '" aria-label="朗读 ' + esc(entry.word) + '" title="朗读">🔊</button>';
     var head = '<div class="def-head"><span class="def-word">' + esc(entry.word) + '</span>' +
       (entry.phonetic ? '<span class="def-ph">/' + esc(entry.phonetic) + '/</span>' : '') + speak + '</div>';
@@ -3718,8 +3785,7 @@
     var open = !!UI.vocab.open[v.id];
     var entry = dictLookup(v.word);
     var ph = entry.ok && entry.phonetic ? '<span class="vocab-ph">/' + esc(entry.phonetic) + '/</span>' : '';
-    var speak = speechAvailable() ?
-      '<button type="button" class="def-speak vocab-speak" data-speak="' + esc(v.word) + '" aria-label="朗读 ' + esc(v.word) + '" title="朗读 ' + esc(v.word) + '">🔊</button>' : '';
+    var speak = '<button type="button" class="def-speak vocab-speak" data-speak="' + esc(v.word) + '" aria-label="朗读 ' + esc(v.word) + '" title="朗读 ' + esc(v.word) + '">🔊</button>';
     return '<div class="vocab-item card' + (v.mastered ? ' done' : '') + (open ? ' def-on' : '') + '">' +
       '<div class="vocab-main">' +
         '<div class="vocab-word"><span class="vocab-term"><span class="vocab-term-text">' + esc(v.word) + '</span>' + ph + speak + '</span><span class="vocab-src">' + esc(src) + '</span></div>' +

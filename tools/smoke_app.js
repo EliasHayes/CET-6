@@ -510,6 +510,12 @@ ok(stateNow().vocab.length === expectedVocab && has('vocab-item'), '生词本列
 ok(has('data-vocab-def') && has('🔍 释义'), '生词本条目带「释义」按钮');
 ok(!has('def-senses'), '生词本默认不显示释义');
 ok(has('class="vocab-ph">/' + DICT_W[dw.toLowerCase()][0] + '/<') && has('class="def-speak vocab-speak" data-speak="' + dw.toLowerCase() + '"'), '音标与发音按钮直接跟在生词单词后');
+/* 没有系统 TTS 的设备（如手机 WebView）也保留发音按钮，改走在线真人发音 */
+const savedSS = win.speechSynthesis, savedUt = win.SpeechSynthesisUtterance;
+delete win.speechSynthesis; delete win.SpeechSynthesisUtterance;
+go('vocab');
+ok(has('class="def-speak vocab-speak" data-speak="' + dw.toLowerCase() + '"'), '无系统 TTS 的设备也显示发音按钮');
+win.speechSynthesis = savedSS; win.SpeechSynthesisUtterance = savedUt;
 const dwEntry = stateNow().vocab.filter(v => v.word === dw.toLowerCase())[0];
 click('[data-vocab-def]', { vocabDef: dwEntry.id });
 ok(has('def-senses') && !has('def-head') && !has('def-word'), '点击「释义」只展开词性释义，不重复显示音标与发音');
@@ -517,7 +523,13 @@ ok(has('/' + DICT_W[dw.toLowerCase()][0] + '/'), '音标始终显示在单词后
 ok(has('收起释义'), '展开后按钮变为「收起释义」');
 const spokenBefore = spoken.length;
 click('[data-speak]', { speak: dw.toLowerCase() });
-ok(spoken.length === spokenBefore + 1, '生词本释义内点击朗读生效');
+ok(spoken.length === spokenBefore + 1, '系统 TTS 回退：点击朗读调用系统语音');
+/* 在线真人发音优先：有 Audio 时请求有道 dictvoice */
+const audioPlayed = [];
+win.Audio = function (src) { this.src = src; this.pause = function () {}; this.play = function () { audioPlayed.push(src); return { then: function () {} }; }; };
+click('[data-speak]', { speak: dw.toLowerCase() });
+delete win.Audio;
+ok(audioPlayed.length === 1 && audioPlayed[0] === 'https://dict.youdao.com/dictvoice?audio=' + dw.toLowerCase() + '&type=2', '单词发音优先请求在线真人发音（有道 dictvoice，美音）');
 let fwEntry = null;
 if (fw) {
   fwEntry = stateNow().vocab.filter(v => v.word === fw.toLowerCase())[0];
