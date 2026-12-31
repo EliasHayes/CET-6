@@ -125,7 +125,7 @@
     writing: { paperId: FIRST_PAPER, phase: 'setup', text: '', submitted: false, startedAt: 0, elapsed: 0 },
     exam: { phase: 'setup', tab: 'cloze', reportId: null, pending: null, paperId: FIRST_PAPER },
     records: { tab: 'history', filter: 'all' },
-    jt: { phase: 'setup', paperId: (window.CET6_JINGTING && window.CET6_JINGTING[0] ? window.CET6_JINGTING[0].id : ''), mask: false, zh: true, loop: false, pauseEnd: false, speed: 1, follow: true, revealed: {}, openYears: {} },
+    jt: { phase: 'setup', paperId: (window.CET6_JINGTING && window.CET6_JINGTING[0] ? window.CET6_JINGTING[0].id : ''), mask: false, zh: true, loop: false, pauseEnd: false, speed: 1, follow: true, revealed: {}, openYears: {}, panelOpen: false },
     vocab: { filter: 'all', open: {}, group: 'all', openGroups: {} },
     anaOpen: {},
     selStyle: 'line',
@@ -395,7 +395,7 @@
   }
 
   /* ================= 应用内更新 ================= */
-  var APP_VERSION = '2.3.5';
+  var APP_VERSION = '2.3.6';
   var currentUpdateInfo = null;
   var updateBusy = false;
   var updateReady = false;
@@ -404,6 +404,62 @@
   var updateLastMessage = '';
   var updateLastProgress = { percent: 0, received: 0, total: 0, speed: 0, threads: 0 };
   var updateListenerBound = false;
+  var UPDATE_PREFS_KEY = 'cet6.update.v1';
+  var AUTO_CHECK_FIRST_DELAY = 2500;             /* 启动后 2.5 秒自动检查一次 */
+  var AUTO_CHECK_INTERVAL = 3 * 60 * 60 * 1000;  /* 之后每 3 小时自动检查 */
+  var AUTO_CHECK_RETRY = 15 * 60 * 1000;         /* 自动检查失败后 15 分钟重试 */
+  var AUTO_CHECK_RESUME_GAP = 30 * 60 * 1000;    /* 切回前台且距上次检查超过 30 分钟时补查 */
+  var autoCheckTimer = null;
+
+  function loadUpdatePrefs() {
+    try { return JSON.parse(localStorage.getItem(UPDATE_PREFS_KEY) || '{}') || {}; } catch (e) { return {}; }
+  }
+  function patchUpdatePrefs(patch) {
+    var p = loadUpdatePrefs();
+    Object.keys(patch || {}).forEach(function (k) { p[k] = patch[k]; });
+    try { localStorage.setItem(UPDATE_PREFS_KEY, JSON.stringify(p)); } catch (e) { /* ignore */ }
+    return p;
+  }
+  function autoUpdateSupported() {
+    if (window.__CET6_NO_AUTO_UPDATE) return false;
+    if (window.CET6_UPDATE && typeof window.CET6_UPDATE.check === 'function') return true;
+    if (androidUpdater()) return true;
+    return !!(window.location && /^https?:$/i.test(window.location.protocol || ''));
+  }
+  function clearAutoCheck() { if (autoCheckTimer) { clearTimeout(autoCheckTimer); autoCheckTimer = null; } }
+  function scheduleAutoCheck(delay) {
+    if (!autoUpdateSupported()) return;
+    clearAutoCheck();
+    autoCheckTimer = setTimeout(function () {
+      autoCheckTimer = null;
+      autoCheckTick();
+    }, Math.max(0, Number(delay) || 0));
+  }
+  function autoCheckTick() {
+    if (!autoUpdateSupported()) return;
+    if (updateBusy || updateReady || updateChecking) { scheduleAutoCheck(AUTO_CHECK_RETRY); return; }
+    var hidden = false;
+    try { hidden = !!(typeof document !== 'undefined' && document.hidden); } catch (e) { /* ignore */ }
+    if (hidden) { scheduleAutoCheck(AUTO_CHECK_RETRY); return; }
+    requestUpdateCheck({ auto: true });
+  }
+  function initAutoUpdate() {
+    if (!autoUpdateSupported()) return;
+    scheduleAutoCheck(AUTO_CHECK_FIRST_DELAY);
+    if (document.addEventListener) {
+      document.addEventListener('visibilitychange', function () {
+        if (document.hidden || updateBusy || updateReady || updateChecking) return;
+        var last = Number(loadUpdatePrefs().lastCheck) || 0;
+        if (Date.now() - last >= AUTO_CHECK_RESUME_GAP) scheduleAutoCheck(800);
+      });
+    }
+    window.addEventListener('online', function () {
+      if (updateBusy || updateReady || updateChecking) return;
+      if (currentUpdateInfo && currentUpdateInfo.available) return;
+      var last = Number(loadUpdatePrefs().lastCheck) || 0;
+      if (Date.now() - last >= AUTO_CHECK_RETRY) scheduleAutoCheck(1000);
+    });
+  }
 
   function cmpVersion(a, b) {
     var pa = String(a || '0').replace(/^v/i, '').split('.'), pb = String(b || '0').replace(/^v/i, '').split('.');
@@ -445,6 +501,11 @@
     if (updateBusy && updatePhase === 'installing') return;
     var mask = document.getElementById('updateMask');
     if (!mask) return;
+    /* 用户在「有新版本」弹窗点了稍后 / 关闭：记住这个版本，自动检查不再反复弹窗，手动检查仍可打开 */
+    if (updatePhase === 'available' && currentUpdateInfo && currentUpdateInfo.available) {
+      patchUpdatePrefs({ dismissedVersion: String(currentUpdateInfo.latest || '').replace(/^v/i, '') });
+      refreshUpdateEntry();
+    }
     mask.classList.remove('show');
     mask.setAttribute('aria-hidden', 'true');
     if (document.body) document.body.classList.remove('enter-open');
@@ -462,7 +523,9 @@
   function refreshUpdateEntry() {
     if (updateBusy) setUpdateEntryText(updatePhase === 'installing' ? '正在安装更新…' : ('⬇ 下载中 ' + (updateLastProgress.percent || 0) + '%'));
     else if (updateReady) setUpdateEntryText('⬆ 安装更新');
-    else setUpdateEntryText('⟳ 检查更新');
+    else if (currentUpdateInfo && currentUpdateInfo.available && currentUpdateInfo.latest) {
+      setUpdateEntryText('⬆ 新版本 v' + String(currentUpdateInfo.latest).replace(/^v/i, ''));
+    } else setUpdateEntryText('⟳ 检查更新');
   }
 
   function renderUpdateDialog() {
@@ -730,77 +793,187 @@
     fail(new Error('当前环境不支持后台安装，请重新检查更新'));
   }
 
-  function handleUpdateCheckResult(res) {
+  function handleUpdateCheckResult(res, opts) {
+    var auto = !!(opts && opts.auto);
     updateChecking = false;
-    if (updateBusy || updateReady) return;
-    setUpdateEntryText('⟳ 检查更新');
-    if (!res || !res.ok) { toast('检查更新失败：' + ((res && res.error) || '网络异常')); return; }
-    if (!res.available) { toast('当前已是最新版本 v' + (res.current || APP_VERSION)); return; }
+    if (updateBusy || updateReady) {
+      if (auto) scheduleAutoCheck(AUTO_CHECK_INTERVAL);
+      return;
+    }
+    if (!res || !res.ok) {
+      var errMsg = (res && res.error) || '网络异常';
+      if (auto) {
+        patchUpdatePrefs({ lastCheck: Date.now(), lastError: errMsg });
+        refreshUpdateEntry();
+        scheduleAutoCheck(AUTO_CHECK_RETRY);
+        return;
+      }
+      setUpdateEntryText('⟳ 检查更新');
+      toast('检查更新失败：' + errMsg);
+      return;
+    }
+    var latest = String(res.latest || '').replace(/^v/i, '');
+    patchUpdatePrefs({ lastCheck: Date.now(), lastError: '' });
+    if (!res.available) {
+      currentUpdateInfo = null;
+      refreshUpdateEntry();
+      if (!auto) toast('当前已是最新版本 v' + (res.current || APP_VERSION));
+      scheduleAutoCheck(AUTO_CHECK_INTERVAL);
+      return;
+    }
     if (res.unsupportedPlatform) {
-      toast('发现新版本 v' + res.latest + '，当前平台请前往 GitHub Releases 下载');
+      if (!auto) toast('发现新版本 v' + res.latest + '，当前平台请前往 GitHub Releases 下载');
+      scheduleAutoCheck(AUTO_CHECK_INTERVAL);
+      return;
+    }
+    if (auto && loadUpdatePrefs().dismissedVersion === latest) {
+      /* 该版本已点过「稍后」：不重复弹窗，入口保持「⬆ 新版本」提示，点一下即可重新打开 */
+      currentUpdateInfo = res;
+      updatePhase = 'available';
+      refreshUpdateEntry();
+      scheduleAutoCheck(AUTO_CHECK_INTERVAL);
       return;
     }
     showUpdateDialog(res);
+    scheduleAutoCheck(AUTO_CHECK_INTERVAL);
   }
 
-  function checkWebUpdate() {
-    fetch('update.json?ts=' + Date.now(), { cache: 'no-store' }).then(function (res) {
-      if (!res.ok) throw new Error('HTTP ' + res.status);
+  /* 页面（PWA / 网页）更新清单：同源 update.json 优先，失败时走国内可达的镜像多源兜底 */
+  var WEB_MANIFEST_MIRRORS = [
+    'https://cdn.jsdelivr.net/gh/EliasHayes/CET-6@main/update.json',
+    'https://fastly.jsdelivr.net/gh/EliasHayes/CET-6@main/update.json',
+    'https://gcore.jsdelivr.net/gh/EliasHayes/CET-6@main/update.json',
+    'https://gh-proxy.com/https://raw.githubusercontent.com/EliasHayes/CET-6/main/update.json',
+    'https://raw.githubusercontent.com/EliasHayes/CET-6/main/update.json'
+  ];
+  function fetchJsonTimeout(url, timeoutMs) {
+    var ctrl = (typeof AbortController === 'function') ? new AbortController() : null;
+    var timer = setTimeout(function () { if (ctrl) { try { ctrl.abort(); } catch (e) { /* ignore */ } } }, timeoutMs || 7000);
+    var opts = { cache: 'no-store' };
+    if (ctrl) opts.signal = ctrl.signal;
+    var full = url + (url.indexOf('?') >= 0 ? '&' : '?') + 'ts=' + Date.now();
+    var req;
+    try { req = fetch(full, opts); } catch (e) { clearTimeout(timer); return Promise.reject(e); }
+    return req.then(function (res) {
+      clearTimeout(timer);
+      if (!res || !res.ok) throw new Error('HTTP ' + (res && res.status));
       return res.json();
-    }).then(function (manifest) {
-      var latest = String((manifest && manifest.version) || '').replace(/^v/i, '');
-      if (latest && cmpVersion(latest, APP_VERSION) > 0) {
-        handleUpdateCheckResult({ ok: true, available: true, current: APP_VERSION, latest: latest, notes: manifest.notes, web: true });
+    }, function (err) {
+      clearTimeout(timer);
+      throw err;
+    });
+  }
+  function fetchWebManifest() {
+    return fetchJsonTimeout('update.json', 5000).catch(function () {
+      return new Promise(function (resolve, reject) {
+        var pending = WEB_MANIFEST_MIRRORS.length;
+        var lastErr = null;
+        if (!pending) { reject(new Error('网络异常')); return; }
+        WEB_MANIFEST_MIRRORS.forEach(function (u) {
+          fetchJsonTimeout(u, 6000).then(resolve, function (err) {
+            lastErr = err;
+            if (--pending === 0) reject(lastErr || new Error('网络异常'));
+          });
+        });
+      });
+    });
+  }
+
+  function checkWebUpdate(opts) {
+    var auto = !!(opts && opts.auto);
+    var done = function (res) { handleUpdateCheckResult(res, { auto: auto }); };
+    var fail = function () {
+      updateChecking = false;
+      if (auto) {
+        patchUpdatePrefs({ lastCheck: Date.now(), lastError: '网络异常' });
+        scheduleAutoCheck(AUTO_CHECK_RETRY);
         return;
       }
+      setUpdateEntryText('⟳ 检查更新');
+      toast('检查更新失败，请检查网络后重试');
+    };
+    fetchWebManifest().then(function (manifest) {
+      var latest = String((manifest && manifest.version) || '').replace(/^v/i, '');
+      if (latest && cmpVersion(latest, APP_VERSION) > 0) {
+        done({ ok: true, available: true, current: APP_VERSION, latest: latest, notes: manifest.notes, web: true });
+        return;
+      }
+      /* 清单没有新版本时，再看 Service Worker 是否已缓存到新的页面资源 */
       if (navigator.serviceWorker && navigator.serviceWorker.getRegistration) {
         return navigator.serviceWorker.getRegistration().then(function (reg) {
-          if (!reg) { updateChecking = false; toast('当前已是最新版本 v' + APP_VERSION); return; }
+          if (!reg) { done({ ok: true, available: false, current: APP_VERSION, latest: latest || APP_VERSION }); return; }
           return reg.update().then(function () {
             if (reg.waiting) {
-              handleUpdateCheckResult({ ok: true, available: true, current: APP_VERSION, latest: latest || APP_VERSION, notes: ['已从服务器获取到新的页面资源。'], web: true });
+              done({ ok: true, available: true, current: APP_VERSION, latest: latest || APP_VERSION, notes: ['已从服务器获取到新的页面资源。'], web: true });
             } else {
-              updateChecking = false;
-              toast('当前已是最新版本 v' + (latest || APP_VERSION));
+              done({ ok: true, available: false, current: APP_VERSION, latest: latest || APP_VERSION });
             }
           });
         });
       }
-      updateChecking = false;
-      toast('当前已是最新版本 v' + (latest || APP_VERSION));
-    }).catch(function () {
-      updateChecking = false;
-      setUpdateEntryText('⟳ 检查更新');
-      toast('检查更新失败，请检查网络后重试');
+      done({ ok: true, available: false, current: APP_VERSION, latest: latest || APP_VERSION });
+    }).catch(fail);
+  }
+
+  function updateCallTimeout(promise, ms) {
+    return new Promise(function (resolve, reject) {
+      var settled = false;
+      var timer = setTimeout(function () {
+        if (settled) return;
+        settled = true;
+        reject(new Error('连接更新服务器超时，请检查网络后重试'));
+      }, ms || 20000);
+      promise.then(function (v) {
+        if (settled) return;
+        settled = true;
+        clearTimeout(timer);
+        resolve(v);
+      }, function (err) {
+        if (settled) return;
+        settled = true;
+        clearTimeout(timer);
+        reject(err);
+      });
     });
   }
 
-  function requestUpdateCheck() {
-    if (updateBusy || updateReady) {
-      if (currentUpdateInfo) renderUpdateDialog();
+  function requestUpdateCheck(opts) {
+    var auto = !!(opts && opts.auto === true);
+    if (!auto) {
+      if (updateBusy || updateReady) {
+        if (currentUpdateInfo) renderUpdateDialog();
+        return;
+      }
+    } else if (updateBusy || updateReady) {
+      scheduleAutoCheck(AUTO_CHECK_INTERVAL);
       return;
     }
     if (updateChecking) return;
     updateChecking = true;
-    setUpdateEntryText('正在检查…');
+    if (!auto) setUpdateEntryText('正在检查…');
     var nativeUpdater = androidUpdater();
+    var ok = function (res) { handleUpdateCheckResult(res, { auto: auto }); };
+    var err = function (e) {
+      updateChecking = false;
+      var msg = e && e.message ? e.message : '网络异常';
+      if (auto) {
+        patchUpdatePrefs({ lastCheck: Date.now(), lastError: msg });
+        refreshUpdateEntry();
+        scheduleAutoCheck(AUTO_CHECK_RETRY);
+        return;
+      }
+      setUpdateEntryText('⟳ 检查更新');
+      toast('检查更新失败：' + msg);
+    };
     if (window.CET6_UPDATE && typeof window.CET6_UPDATE.check === 'function') {
-      window.CET6_UPDATE.check().then(handleUpdateCheckResult, function (err) {
-        updateChecking = false;
-        setUpdateEntryText('⟳ 检查更新');
-        toast('检查更新失败：' + (err && err.message ? err.message : '网络异常'));
-      });
+      updateCallTimeout(window.CET6_UPDATE.check(), 20000).then(ok, err);
       return;
     }
     if (nativeUpdater) {
-      nativeUpdater.check().then(handleUpdateCheckResult, function (err) {
-        updateChecking = false;
-        setUpdateEntryText('⟳ 检查更新');
-        toast('检查更新失败：' + (err && err.message ? err.message : '网络异常'));
-      });
+      updateCallTimeout(nativeUpdater.check(), 20000).then(ok, err);
       return;
     }
-    checkWebUpdate();
+    checkWebUpdate({ auto: auto });
   }
 
   function initUpdateUI() {
@@ -4049,6 +4222,18 @@
     var navHtml = (set.sections || []).map(function (c) {
       return '<button type="button" class="jt-sec' + (c.kind === 'sec' ? ' jt-sec-group' : '') + '" data-jtsec="' + c.start + '">' + esc(c.label) + '</button>';
     }).join('');
+    /* 手机端导航下拉：按 Section 分组列出各篇目，吸顶在控制栏里，随时直接跳到某一篇 */
+    var navSelHtml = '', navSelOpen = false;
+    (set.sections || []).forEach(function (c) {
+      if (c.kind === 'sec') {
+        if (navSelOpen) navSelHtml += '</optgroup>';
+        navSelHtml += '<optgroup label="' + esc(c.label) + '">';
+        navSelOpen = true;
+      } else {
+        navSelHtml += '<option value="' + c.start + '">' + esc(c.label) + '</option>';
+      }
+    });
+    if (navSelOpen) navSelHtml += '</optgroup>';
 
     var rows = set.segments.map(function (g, i) {
       return '<div class="jt-sent' + (u.revealed[i] ? ' revealed' : '') + '" data-seg="' + i + '">' +
@@ -4091,12 +4276,17 @@
           '</div>' +
         '</aside>' +
         '<div class="jt-main">' +
-          '<div class="jt-player card">' +
-            '<div class="jt-setname"><span class="jt-dot"></span>' + esc(set.title) + '</div>' +
+          '<div class="jt-player card' + (UI.jt.panelOpen ? '' : ' collapsed') + '">' +
+            '<div class="jt-setname"><span class="jt-dot"></span><span class="jt-set-title">' + esc(set.title) + '</span></div>' +
+            '<div class="jt-navrow">' +
+              '<select class="jt-navsel" data-jt="navsel" aria-label="选择 Section 或篇目">' + navSelHtml + '</select>' +
+              '<button type="button" class="jt-collapse" data-jt="collapse" aria-label="收起控制栏" title="收起控制栏">收起 ▴</button>' +
+              '<button type="button" class="jt-expand" data-jt="collapse" aria-label="展开控制栏" title="展开控制栏">展开 ▾</button>' +
+            '</div>' +
             '<div class="jt-ctrl">' +
-              '<button type="button" class="btn sm" data-jt="prev">⏮ 上一句</button>' +
+              '<button type="button" class="btn sm jt-step" data-jt="prev">⏮<span class="jt-btn-text"> 上一句</span></button>' +
               '<button type="button" class="btn primary jt-play" data-jt="toggle">▶</button>' +
-              '<button type="button" class="btn sm" data-jt="next">下一句 ⏭</button>' +
+              '<button type="button" class="btn sm jt-step" data-jt="next"><span class="jt-btn-text">下一句 </span>⏭</button>' +
               '<span class="jt-time"><b data-jt="cur">00:00</b> / <span data-jt="dur">' + fmtClock(set.duration || 0) + '</span></span>' +
               '<input type="range" class="jt-seek" data-jt="seek" min="0" max="1000" value="0" step="1">' +
               '<select class="jt-speed" data-jt="speed">' +
@@ -4130,6 +4320,8 @@
     var playBtn = view.querySelector('.jt-play');
     var sideProgEl = view.querySelector('[data-jt="sideProg"]');
     var sideBarEl = view.querySelector('[data-jt="sideBar"]');
+    var navSelEl = view.querySelector('.jt-navsel');
+    var navSelStarts = (set.sections || []).filter(function (c) { return c.kind !== 'sec'; }).map(function (c) { return c.start; });
     var curIdx = -1;
     var pausedAtEnd = false;
     var lastSave = 0;
@@ -4158,6 +4350,11 @@
       row.classList.add('active');
       if (sideProgEl) sideProgEl.textContent = '第 ' + (i + 1) + ' / ' + set.segments.length + ' 句';
       if (sideBarEl) sideBarEl.style.width = Math.round((i + 1) / set.segments.length * 100) + '%';
+      if (navSelEl) {
+        var bestStart = -1;
+        for (var nk = 0; nk < navSelStarts.length; nk++) if (navSelStarts[nk] <= i) bestStart = navSelStarts[nk];
+        if (bestStart >= 0) { try { navSelEl.value = String(bestStart); } catch (e) { /* ignore */ } }
+      }
       if (UI.jt.follow && row.scrollIntoView) {
         try { row.scrollIntoView({ block: 'center', behavior: 'smooth' }); } catch (e) { /* ignore */ }
       }
@@ -4218,6 +4415,12 @@
         listEl.classList.toggle('mask', !!UI.jt.mask);
         listEl.classList.toggle('no-zh', !UI.jt.zh);
       }
+    }
+    /* 手机端控制栏可收起成一行迷你条（收起状态不影响播放）；桌面端始终展开 */
+    function setJtPanel(open) {
+      UI.jt.panelOpen = !!open;
+      var player = view.querySelector('.jt-player');
+      if (player) player.classList.toggle('collapsed', !UI.jt.panelOpen);
     }
     function setFlag(name) {
       UI.jt[name] = !UI.jt[name];
@@ -4324,6 +4527,7 @@
         if (act === 'toggle') { togglePlay(); return; }
         if (act === 'prev') { prevSeg(); return; }
         if (act === 'next') { nextSeg(); return; }
+        if (act === 'collapse') { setJtPanel(!UI.jt.panelOpen); return; }
         if (act === 'loop' || act === 'pauseEnd' || act === 'mask' || act === 'zh' || act === 'follow') {
           setFlag(act);
           return;
@@ -4351,6 +4555,13 @@
     view.onchange = function (e) {
       if (e.target.matches && e.target.matches('[data-jt="speed"]')) {
         setSpeed(parseFloat(e.target.value) || 1);
+        return;
+      }
+      if (e.target.matches && e.target.matches('[data-jt="navsel"]')) {
+        var nsi = parseInt(e.target.value, 10);
+        if (isNaN(nsi)) return;
+        UI.jt.follow = true;
+        jumpSeg(nsi);
       }
     };
 
@@ -4433,6 +4644,7 @@
     initMobileShell();
     initEnterDialog();
     initUpdateUI();
+    initAutoUpdate();
     initSyncUI();
     document.addEventListener('keydown', function (e) {
       var el = e.target || {};

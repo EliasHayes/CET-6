@@ -822,6 +822,9 @@ html[data-theme="dark"] .anno.hl.c-purple { background: rgba(160, 122, 255, .28)
 .jt-main { min-width: 0; }
 .jt-player { position: sticky; top: 10px; z-index: 30; padding: 10px 14px; margin-bottom: 10px; }
 .jt-setname { display: flex; align-items: center; gap: 7px; font-size: 14px; color: var(--text-2); margin-bottom: 8px; }
+.jt-set-title { flex: 1; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.jt-collapse, .jt-expand, .jt-navrow { display: none; }
+.jt-btn-text { white-space: nowrap; }
 .jt-dot { width: 7px; height: 7px; border-radius: 50%; background: var(--primary); }
 .jt-ctrl { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
 .jt-play { width: 46px; padding-left: 0; padding-right: 0; }
@@ -1016,9 +1019,50 @@ html[data-theme="dark"] .anno.hl.c-purple { background: rgba(160, 122, 255, .28)
   .audio-bar { top: calc(55px + var(--safe-top)); padding: 9px 10px; gap: 8px; }
   .audio-seek { min-width: 100px; }
   .audio-time { min-width: 34px; font-size: 11.5px; }
-  .jt-player { top: calc(55px + var(--safe-top)); padding: 9px 10px; }
-  .jt-ctrl { gap: 7px; }
-  .jt-seek { min-width: 100px; }
+  /* 手机端精听控制栏：紧凑 + 可折叠，默认收起成一行迷你控制条，不再占据半个屏幕或挡住句子 */
+  .jt-player { top: calc(55px + var(--safe-top)); padding: 7px 9px; margin-bottom: 8px; border-radius: 14px; }
+  .jt-setname { margin-bottom: 5px; font-size: 12.5px; gap: 6px; }
+  .jt-navrow { display: flex; align-items: center; gap: 6px; margin-bottom: 6px; }
+  .jt-player.collapsed .jt-navrow { margin-bottom: 5px; }
+  .jt-navsel {
+    flex: 1; min-width: 0; height: 32px; padding: 2px 8px;
+    border: 1px solid var(--border); border-radius: 9px;
+    background: var(--surface-2); color: var(--text); font-size: 13px; font-family: inherit;
+  }
+  .jt-collapse, .jt-expand {
+    display: inline-flex; align-items: center; justify-content: center; flex: none; gap: 2px;
+    height: 30px; padding: 0 10px; border: 1px solid var(--border); border-radius: 999px;
+    background: var(--surface-2); color: var(--text-2); font-size: 12px; font-family: inherit;
+    cursor: pointer; white-space: nowrap;
+  }
+  .jt-collapse:hover, .jt-expand:hover { border-color: var(--primary); color: var(--primary-ink); background: var(--primary-soft); }
+  .jt-player:not(.collapsed) .jt-expand { display: none; }
+  .jt-player.collapsed .jt-collapse { display: none; }
+  .jt-ctrl { gap: 5px; }
+  .jt-ctrl .btn.jt-step { min-height: 32px; padding: 0 8px; font-size: 12.5px; }
+  .jt-ctrl .jt-play { width: 38px; min-width: 38px; height: 36px; min-height: 36px; padding: 0; font-size: 15px; }
+  .jt-time { font-size: 12px; }
+  .jt-seek { order: 5; flex: 0 0 100%; width: 100%; min-width: 0; height: 20px; margin: 0; }
+  .jt-speed { min-height: 30px; padding: 2px 6px; font-size: 12.5px; }
+  .jt-toggles {
+    flex-wrap: nowrap; overflow-x: auto; gap: 6px; margin-top: 6px; padding-bottom: 2px;
+    scrollbar-width: none; -webkit-overflow-scrolling: touch;
+  }
+  .jt-toggles::-webkit-scrollbar { display: none; }
+  .jt-toggles .spacer, .jt-toggles .jt-tip { display: none; }
+  .jt-toggle { flex: none; min-height: 30px; padding: 3px 10px; font-size: 12.5px; white-space: nowrap; }
+  /* 收起态：只留 上一句 / 播放 / 下一句 / 时间 / 展开 */
+  .jt-player.collapsed { padding: 5px 8px; }
+  .jt-player.collapsed .jt-setname,
+  .jt-player.collapsed .jt-toggles,
+  .jt-player.collapsed .jt-seek,
+  .jt-player.collapsed .jt-speed,
+  .jt-player.collapsed .jt-btn-text { display: none; }
+  .jt-player.collapsed .jt-ctrl { flex-wrap: nowrap; gap: 5px; }
+  .jt-player.collapsed .jt-ctrl .btn.jt-step { min-width: 34px; padding: 0 6px; font-size: 14px; }
+  .jt-player.collapsed .jt-ctrl .jt-play { width: 36px; min-width: 36px; height: 34px; min-height: 34px; }
+  .jt-player.collapsed .jt-time { margin-left: auto; font-size: 12px; }
+  .jt-player.collapsed .jt-expand { display: inline-flex; }
   .jt-layout { gap: 10px; }
   .jt-sent { padding: 10px; gap: 8px; }
   .jt-t { width: 42px; }

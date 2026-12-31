@@ -577,13 +577,45 @@ try {
     await assertNoOverflow(page, '精听做题页');
     ok(!(await page.locator('.jt-keys').isVisible()), '手机端精听不显示快捷键提醒');
     ok(await page.locator('.jt-player').evaluate((el) => getComputedStyle(el).position === 'sticky'), '手机端精听控制栏启用吸顶跟随');
+    ok(await page.locator('.jt-player').evaluate((el) => el.classList.contains('collapsed')), '手机端精听控制栏默认收起为迷你条');
+    const collapsedBox = await page.locator('.jt-player').boundingBox();
+    ok(!!collapsedBox && collapsedBox.height <= 100, '收起态控制栏高度紧凑（≤100px）：' + (collapsedBox ? Math.round(collapsedBox.height) : 'null') + 'px');
+    ok(!(await page.locator('[data-jt="loop"]').isVisible()), '收起态隐藏循环/遮罩等功能键，把屏幕留给句子');
+    ok(await page.locator('.jt-navsel').isVisible(), '手机端精听控制栏带 Section / 篇目 选择器');
     await page.evaluate(() => window.scrollTo(0, 760));
     await page.waitForTimeout(250);
     const stickyBox = await page.locator('.jt-player').boundingBox();
-    ok(!!stickyBox && stickyBox.y >= 40 && stickyBox.y <= 110 && stickyBox.y + stickyBox.height <= 844, '向下滚动句子时精听控制栏停在顶部可见位置：y=' + (stickyBox ? Math.round(stickyBox.y) : 'null'));
+    ok(!!stickyBox && stickyBox.y >= 40 && stickyBox.y <= 110 && stickyBox.height <= 100, '向下滚动时迷你控制栏停在顶部且不挡句子：y=' + (stickyBox ? Math.round(stickyBox.y) : 'null') + ' h=' + (stickyBox ? Math.round(stickyBox.height) : 'null'));
+    await page.locator('.jt-expand').click();
+    await page.waitForTimeout(200);
+    ok(await page.locator('[data-jt="loop"]').isVisible(), '点「展开」后显示完整功能键（含单句循环）');
+    const expandedBox = await page.locator('.jt-player').boundingBox();
+    ok(!!expandedBox && expandedBox.height <= 200, '展开态控制栏保持紧凑（≤200px）：' + (expandedBox ? Math.round(expandedBox.height) : 'null') + 'px');
     await page.locator('[data-jt="loop"]').click();
-    ok(await page.locator('[data-jt="loop"]').evaluate((el) => el.classList.contains('on')), '滚动到句子列表后仍可直接点击功能键（单句循环）');
+    ok(await page.locator('[data-jt="loop"]').evaluate((el) => el.classList.contains('on')), '点「展开」后可直接点击功能键（单句循环）');
     await page.locator('[data-jt="loop"]').click();
+    /* 手机端导航下拉：滚动到句子后直接跳到指定篇目 */
+    const navOpt = await page.evaluate(() => {
+      const sel = document.querySelector('.jt-navsel');
+      if (!sel) return null;
+      const opts = Array.from(sel.options).map((o) => ({ v: o.value, t: o.textContent }));
+      const target = opts.find((o) => /讲座 2/.test(o.t)) || opts[opts.length - 1];
+      return { count: opts.length, target };
+    });
+    ok(!!navOpt && navOpt.count >= 5, '导航下拉列出套内全部篇目：' + (navOpt ? navOpt.count : 0) + ' 项');
+    await page.locator('.jt-navsel').selectOption(navOpt.target.v);
+    await page.waitForTimeout(600);
+    const afterNav = await page.evaluate(() => {
+      const row = document.querySelector('.jt-sent.active');
+      return { seg: row ? row.dataset.seg : '', sel: document.querySelector('.jt-navsel').value };
+    });
+    ok(afterNav.seg === navOpt.target.v && afterNav.sel === navOpt.target.v, '选择篇目后直接跳到该篇开头（第 ' + (parseInt(navOpt.target.v, 10) + 1) + ' 句）');
+    await page.evaluate(() => window.scrollTo(0, 760));
+    await page.waitForTimeout(200);
+    await page.locator('.jt-collapse').click();
+    await page.waitForTimeout(200);
+    const collapsedAgain = await page.locator('.jt-player').boundingBox();
+    ok(!!collapsedAgain && collapsedAgain.height <= 100, '点「收起」恢复迷你条，不挡句子');
     await page.evaluate(() => window.scrollTo(0, 0));
 
     await page.evaluate(() => { location.hash = '#/translation'; });
@@ -693,6 +725,7 @@ try {
     const ctx = await browser.newContext({ viewport: { width: 1280, height: 800 } });
     const page = await newPage(ctx);
     await page.addInitScript(() => {
+      window.__CET6_NO_AUTO_UPDATE = true;
       window.__updateMode = 'available';
       window.__updateResolve = null;
       window.__updateInstallResolve = null;
@@ -777,6 +810,7 @@ try {
   {
     const ctx = await browser.newContext({ viewport: { width: 390, height: 844 }, isMobile: true, hasTouch: true, serviceWorkers: 'block' });
     const page = await newPage(ctx);
+    await page.addInitScript(() => { window.__CET6_NO_AUTO_UPDATE = true; });
     await ctx.route('**/update.json*', (route) => route.fulfill({
       status: 200,
       contentType: 'application/json',
@@ -1391,6 +1425,75 @@ try {
     await page.waitForTimeout(500);
     ok(wordAudioRequests.length > before && wordAudioRequests[wordAudioRequests.length - 1].indexOf('audio=' + encodeURIComponent(picked.toLowerCase())) >= 0,
       '手机端点击发音播放网络真人发音：' + picked);
+    await ctx.close();
+  }
+
+  /* ---------------- 主动推送更新（启动自动检查 + 多源兜底） ---------------- */
+  section('自动检查更新：启动后主动推送、稍后不重复弹窗');
+  {
+    const ctx = await browser.newContext({ viewport: { width: 1280, height: 800 } });
+    const page = await newPage(ctx);
+    await page.addInitScript(() => {
+      window.__autoChecks = 0;
+      window.CET6_UPDATE = {
+        check: () => {
+          window.__autoChecks++;
+          return Promise.resolve({ ok: true, current: '2.0.0', latest: '9.9.9', available: true, notes: ['自动推送更新说明'], size: 10485760 });
+        },
+        downloadAndInstall: () => Promise.resolve({ ok: true, downloaded: true, installReady: true }),
+        installReady: () => Promise.resolve({ ok: true, installing: true }),
+        onProgress: () => () => {}
+      };
+    });
+    await page.goto(baseUrl, { waitUntil: 'load' });
+    await page.waitForSelector('#view .page');
+    ok(await page.evaluate(() => window.__autoChecks) === 0, '刚打开页面时不会立刻弹出更新打扰用户');
+    await page.waitForSelector('#updateMask.show', { timeout: 6000 });
+    ok((await page.locator('#updateTitle').innerText()).includes('v9.9.9'), '启动约 2.5 秒后自动检查并主动弹出新版本');
+    ok((await page.locator('#updateNotes').innerText()).includes('自动推送更新说明'), '自动弹出的确认框展示更新说明');
+    await page.locator('#updateCancel').click();
+    await page.waitForTimeout(200);
+    ok(!(await page.locator('#updateMask').evaluate((el) => el.classList.contains('show'))), '点「稍后」关闭自动弹窗');
+    ok((await page.locator('#updateBtn').innerText()).includes('新版本'), '关闭后侧栏入口继续提示有新版本：' + (await page.locator('#updateBtn').innerText()));
+    const prefs = await page.evaluate(() => JSON.parse(localStorage.getItem('cet6.update.v1') || '{}'));
+    ok(prefs.dismissedVersion === '9.9.9' && !!prefs.lastCheck, '记住已稍后的版本与检查时间，避免反复弹窗');
+    await ctx.close();
+  }
+  {
+    const ctx = await browser.newContext({ viewport: { width: 1280, height: 800 } });
+    const page = await newPage(ctx);
+    await page.addInitScript(() => {
+      window.CET6_UPDATE = { check: () => Promise.resolve({ ok: false, error: '无法连接更新服务器' }), onProgress: () => () => {} };
+    });
+    await page.goto(baseUrl, { waitUntil: 'load' });
+    await page.waitForSelector('#view .page');
+    await page.waitForTimeout(3200);
+    const toastText = await page.locator('#toast').innerText().catch(() => '');
+    ok(toastText.indexOf('检查更新失败') < 0, '后台自动检查失败保持安静，不弹错误提示打扰用户');
+    await page.locator('#updateBtn').click();
+    await page.waitForTimeout(300);
+    ok((await page.locator('#toast').innerText()).includes('检查更新失败') && (await page.locator('#toast').innerText()).includes('无法连接更新服务器'), '手动检查失败时明确提示具体原因');
+    await ctx.close();
+  }
+  {
+    /* 网页/PWA：同源 update.json 不可用时自动回退国内镜像，新版本照样主动弹窗 */
+    const ctx = await browser.newContext({ viewport: { width: 1280, height: 800 }, serviceWorkers: 'block' });
+    const page = await newPage(ctx);
+    await page.route(/update\.json/, (route) => {
+      const url = route.request().url();
+      /* 同源清单返回不可解析内容（模拟被劫持 / 损坏），应触发镜像回退且不产生控制台报错 */
+      if (url.indexOf('127.0.0.1') >= 0) return route.fulfill({ status: 200, contentType: 'text/plain', body: 'not-json' });
+      return route.fulfill({
+        status: 200, contentType: 'application/json',
+        headers: { 'access-control-allow-origin': '*' },
+        body: JSON.stringify({ version: '9.9.9', notes: ['镜像清单'] })
+      });
+    });
+    await page.goto(baseUrl, { waitUntil: 'load' });
+    await page.waitForSelector('#view .page');
+    await page.waitForSelector('#updateMask.show', { timeout: 9000 });
+    ok((await page.locator('#updateTitle').innerText()).includes('v9.9.9'), '同源清单不可用时自动回退国内镜像并发现新版本');
+    ok((await page.locator('#updateNotes').innerText()).includes('镜像清单'), '镜像清单的更新说明正常展示');
     await ctx.close();
   }
 

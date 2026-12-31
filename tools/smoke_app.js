@@ -752,7 +752,8 @@ ok(jtSideBar.style.width === Math.round((secTarget.start + 1) / sets[1].segments
 
 /* 7.9 倍速档位 */
 ok(['0.3', '0.5', '0.75', '1', '1.25', '1.5'].every(v => has('<option value="' + v + '"')), '倍速档位含 0.3 / 0.5 / 0.75 / 1 / 1.25 / 1.5');
-ok((view.innerHTML.match(/<option value=/g) || []).length === 6, '倍速共 6 档');
+const speedSelHtml = (view.innerHTML.match(/<select class="jt-speed"[\s\S]*?<\/select>/) || [''])[0];
+ok((speedSelHtml.match(/<option value=/g) || []).length === 6, '倍速共 6 档');
 
 /* 7.10 快捷键 */
 go('jingting');

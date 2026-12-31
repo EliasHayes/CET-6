@@ -35,6 +35,10 @@ import java.util.Collections;
 import java.util.Comparator;
 import java.util.List;
 import java.util.Locale;
+import java.util.concurrent.Callable;
+import java.util.concurrent.CompletionService;
+import java.util.concurrent.ExecutionException;
+import java.util.concurrent.ExecutorCompletionService;
 import java.util.concurrent.ExecutorService;
 import java.util.concurrent.Executors;
 import java.util.concurrent.Future;
@@ -57,12 +61,34 @@ import okhttp3.ResponseBody;
 @CapacitorPlugin(name = "AppUpdater")
 public class AppUpdaterPlugin extends Plugin {
     private static final String DEFAULT_MANIFEST = "https://github.com/EliasHayes/CET-6/releases/latest/download/update.json";
+    private static final String GH_LATEST_MANIFEST = "https://github.com/EliasHayes/CET-6/releases/latest/download/update.json";
+    private static final String GH_RAW_MANIFEST = "https://raw.githubusercontent.com/EliasHayes/CET-6/main/update.json";
+    /* 国内网络直连 GitHub 经常超时：主源 + 国内可达镜像并发竞速，全部失败再用 jsDelivr 兜底 */
+    private static final String[] MANIFEST_PRIMARY = {
+            GH_LATEST_MANIFEST,
+            "https://gh-proxy.com/" + GH_LATEST_MANIFEST,
+            "https://ghproxy.net/" + GH_LATEST_MANIFEST,
+            "https://gh-proxy.com/" + GH_RAW_MANIFEST,
+            GH_RAW_MANIFEST
+    };
+    private static final String[] MANIFEST_FALLBACK = {
+            "https://cdn.jsdelivr.net/gh/EliasHayes/CET-6@main/update.json",
+            "https://fastly.jsdelivr.net/gh/EliasHayes/CET-6@main/update.json",
+            "https://gcore.jsdelivr.net/gh/EliasHayes/CET-6@main/update.json"
+    };
     private static final String USER_AGENT = "CET6-Study-Updater";
     private static final int PROBE_BYTES = 64 * 1024;
     private static final long CHUNK_SIZE = 512 * 1024;
     private static final int DOWNLOAD_THREADS = 6;
     private static final int MAX_ATTEMPTS = 2;
     private final ExecutorService executor = Executors.newSingleThreadExecutor();
+    private final OkHttpClient manifestClient = new OkHttpClient.Builder()
+            .followRedirects(true)
+            .followSslRedirects(true)
+            .connectTimeout(5, TimeUnit.SECONDS)
+            .readTimeout(6, TimeUnit.SECONDS)
+            .callTimeout(8, TimeUnit.SECONDS)
+            .build();
     private final OkHttpClient probeClient = new OkHttpClient.Builder()
             .followRedirects(true)
             .followSslRedirects(true)
@@ -167,6 +193,69 @@ public class AppUpdaterPlugin extends Plugin {
         return conn;
     }
 
+    private String fetchManifestText(String url, boolean allowHttp) throws Exception {
+        if (!allowedUrl(url, allowHttp)) throw new IllegalArgumentException("更新地址不受信任");
+        Request request = new Request.Builder()
+                .url(url)
+                .header("User-Agent", USER_AGENT)
+                .header("Accept", "application/json, */*")
+                .header("Cache-Control", "no-cache")
+                .build();
+        try (Response response = manifestClient.newCall(request).execute()) {
+            if (!response.isSuccessful()) throw new IllegalStateException("更新服务器返回 HTTP " + response.code());
+            ResponseBody body = response.body();
+            if (body == null) throw new IllegalStateException("更新服务器没有返回内容");
+            return body.string();
+        }
+    }
+
+    /* 并发请求一组清单地址：谁先成功用谁；全部失败或超时抛出原因 */
+    private String firstManifest(String[] urls, boolean allowHttp, long timeoutMs) throws Exception {
+        ExecutorService pool = Executors.newFixedThreadPool(urls.length);
+        try {
+            CompletionService<String> cs = new ExecutorCompletionService<>(pool);
+            for (final String url : urls) {
+                cs.submit(new Callable<String>() {
+                    @Override
+                    public String call() throws Exception {
+                        return fetchManifestText(url, allowHttp);
+                    }
+                });
+            }
+            long deadline = System.currentTimeMillis() + timeoutMs;
+            Exception last = null;
+            for (int i = 0; i < urls.length; i++) {
+                long left = deadline - System.currentTimeMillis();
+                if (left <= 0) break;
+                Future<String> f = cs.poll(left, TimeUnit.MILLISECONDS);
+                if (f == null) break;
+                try {
+                    String text = f.get();
+                    if (text != null && !text.trim().isEmpty()) return text;
+                } catch (ExecutionException ee) {
+                    Throwable cause = ee.getCause();
+                    last = cause instanceof Exception ? (Exception) cause : ee;
+                }
+            }
+            throw last != null ? last : new IllegalStateException("连接更新服务器超时");
+        } finally {
+            pool.shutdownNow();
+        }
+    }
+
+    private String fetchManifestJson(String explicitUrl, boolean allowHttp) throws Exception {
+        if (explicitUrl != null && !explicitUrl.isEmpty()) return fetchText(explicitUrl);
+        try {
+            return firstManifest(MANIFEST_PRIMARY, allowHttp, 7000);
+        } catch (Exception primary) {
+            try {
+                return firstManifest(MANIFEST_FALLBACK, allowHttp, 7000);
+            } catch (Exception fallback) {
+                throw new IllegalStateException("无法连接更新服务器，请检查网络后重试");
+            }
+        }
+    }
+
     private String fetchText(String urlString) throws Exception {
         Exception last = null;
         for (int attempt = 1; attempt <= 3; attempt++) {
@@ -230,9 +319,9 @@ public class AppUpdaterPlugin extends Plugin {
 
     @PluginMethod
     public void check(final PluginCall call) {
-        final String manifestUrl = call.getString("manifestUrl", DEFAULT_MANIFEST);
+        final String manifestUrl = call.getString("manifestUrl", null);
         final boolean allowHttp = Boolean.TRUE.equals(call.getBoolean("allowHttp", false));
-        if (!allowedUrl(manifestUrl, allowHttp)) {
+        if (manifestUrl != null && !manifestUrl.isEmpty() && !allowedUrl(manifestUrl, allowHttp)) {
             call.reject("更新地址不受信任");
             return;
         }
@@ -240,7 +329,7 @@ public class AppUpdaterPlugin extends Plugin {
             @Override
             public void run() {
                 try {
-                    JSONObject manifest = new JSONObject(fetchText(manifestUrl));
+                    JSONObject manifest = new JSONObject(fetchManifestJson(manifestUrl, allowHttp));
                     String latest = manifest.optString("version", "").replaceFirst("^v", "");
                     if (latest.isEmpty()) throw new IllegalStateException("更新清单缺少版本号");
                     String current = currentVersion();

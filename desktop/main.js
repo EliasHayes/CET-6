@@ -13,8 +13,23 @@ const { downloadUpdate } = require('./update-downloader');
 
 const APP_ID = 'com.cet6.study';
 const APP_NAME = '六级真题通';
-/* 正式版从 GitHub 最新 Release 的 update.json 读取版本与安装包；本地测试可通过环境变量指向测试源。 */
+/* 正式版从 GitHub 最新 Release 的 update.json 读取版本与安装包；本地测试可通过环境变量指向测试源。
+   国内网络直连 GitHub 经常超时或失败，清单采用「GitHub 主源 + 国内可达镜像」并发竞速，任一成功即用。 */
 const UPDATE_MANIFEST_URL = process.env.CET6_UPDATE_URL || 'https://github.com/EliasHayes/CET-6/releases/latest/download/update.json';
+const GH_LATEST_MANIFEST = 'https://github.com/EliasHayes/CET-6/releases/latest/download/update.json';
+const GH_RAW_MANIFEST = 'https://raw.githubusercontent.com/EliasHayes/CET-6/main/update.json';
+const UPDATE_MANIFEST_PRIMARY = [
+  GH_LATEST_MANIFEST,
+  'https://gh-proxy.com/' + GH_LATEST_MANIFEST,
+  'https://ghproxy.net/' + GH_LATEST_MANIFEST,
+  'https://gh-proxy.com/' + GH_RAW_MANIFEST,
+  GH_RAW_MANIFEST
+];
+const UPDATE_MANIFEST_FALLBACK = [
+  'https://cdn.jsdelivr.net/gh/EliasHayes/CET-6@main/update.json',
+  'https://fastly.jsdelivr.net/gh/EliasHayes/CET-6@main/update.json',
+  'https://gcore.jsdelivr.net/gh/EliasHayes/CET-6@main/update.json'
+];
 const UPDATE_ALLOW_HTTP = !!process.env.CET6_UPDATE_URL;
 const UPDATE_DRY_RUN = process.env.CET6_UPDATE_DRY_RUN === '1';
 let mainWindow = null;
@@ -43,7 +58,8 @@ function allowedUpdateUrl(url) {
   return UPDATE_ALLOW_HTTP && /^http:\/\//i.test(url);
 }
 
-function httpGetBuffer(url, redirects, onResponse) {
+function httpGetBuffer(url, redirects, onResponse, timeoutMs) {
+  const timeout = Number(timeoutMs) > 0 ? Number(timeoutMs) : 45000;
   return new Promise(function (resolve, reject) {
     let settled = false;
     function fail(err) {
@@ -55,14 +71,14 @@ function httpGetBuffer(url, redirects, onResponse) {
     if (redirects > 8) return fail(new Error('更新地址重定向过多'));
     const mod = /^https:/i.test(url) ? https : http;
     const req = mod.get(url, {
-      headers: { 'User-Agent': 'CET6-Study-Updater', 'Accept': '*/*' },
-      timeout: 45000
+      headers: { 'User-Agent': 'CET6-Study-Updater', 'Accept': '*/*', 'Cache-Control': 'no-cache' },
+      timeout: timeout
     }, function (res) {
       const status = res.statusCode || 0;
       if (status >= 300 && status < 400 && res.headers.location) {
         res.resume();
         const next = new URL(res.headers.location, url).toString();
-        httpGetBuffer(next, redirects + 1, onResponse).then(resolve, fail);
+        httpGetBuffer(next, redirects + 1, onResponse, timeout).then(resolve, fail);
         return;
       }
       if (status !== 200) {
@@ -85,19 +101,58 @@ function httpGetBuffer(url, redirects, onResponse) {
   });
 }
 
-function fetchUpdateManifest() {
-  let lastError = null;
-  function attempt(n) {
-    return httpGetBuffer(UPDATE_MANIFEST_URL, 0).then(function (buf) {
-      try { return JSON.parse(buf.toString('utf8')); }
-      catch (e) { throw new Error('更新清单格式错误'); }
-    }).catch(function (err) {
-      lastError = err;
-      if (n >= 3) throw lastError;
-      return new Promise(function (resolve) { setTimeout(resolve, 700 * n); }).then(function () { return attempt(n + 1); });
+function fetchManifestFrom(url, timeoutMs) {
+  return httpGetBuffer(url, 0, null, timeoutMs || 7000).then(function (buf) {
+    let data;
+    try { data = JSON.parse(buf.toString('utf8')); }
+    catch (e) { throw new Error('更新清单格式错误'); }
+    if (!data || typeof data !== 'object' || !String(data.version || '').trim()) throw new Error('更新清单缺少版本号');
+    return data;
+  });
+}
+
+/* 并发请求同一组清单地址，谁先成功用谁；全部失败时抛出最后一个错误 */
+function raceUpdateManifest(urls, timeoutMs) {
+  return new Promise(function (resolve, reject) {
+    let pending = urls.length;
+    let settled = false;
+    let lastError = null;
+    if (!pending) { reject(new Error('没有可用的更新源')); return; }
+    urls.forEach(function (url) {
+      fetchManifestFrom(url, timeoutMs).then(function (manifest) {
+        if (settled) return;
+        settled = true;
+        resolve(manifest);
+      }, function (err) {
+        lastError = err;
+        pending -= 1;
+        if (!settled && pending === 0) reject(lastError || new Error('无法连接更新服务器'));
+      });
     });
+  });
+}
+
+function fetchUpdateManifest() {
+  if (process.env.CET6_UPDATE_URL) {
+    /* 本地测试：单源重试（允许 http） */
+    let lastError = null;
+    function attempt(n) {
+      return fetchManifestFrom(UPDATE_MANIFEST_URL, 45000).catch(function (err) {
+        lastError = err;
+        if (n >= 3) throw lastError;
+        return new Promise(function (resolve) { setTimeout(resolve, 700 * n); }).then(function () { return attempt(n + 1); });
+      });
+    }
+    return attempt(1);
   }
-  return attempt(1);
+  const primary = raceUpdateManifest(UPDATE_MANIFEST_PRIMARY, 6000);
+  const fallback = raceUpdateManifest(UPDATE_MANIFEST_FALLBACK, 7000);
+  fallback.catch(function () { /* 主源失败时再取结果 */ });
+  return primary.catch(function () {
+    return fallback.catch(function () {
+      throw new Error('无法连接更新服务器，请检查网络后重试（国内网络可稍后再试）');
+    });
+  });
 }
 
 function normalizeNotes(notes) {
