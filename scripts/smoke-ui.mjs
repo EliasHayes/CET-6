@@ -139,7 +139,7 @@ try {
     const page = await newPage(ctx);
     await page.goto(baseUrl, { waitUntil: 'load' });
     await page.waitForSelector('#view .page');
-    ok((await page.title()).includes('CET-6'), '页面标题正确');
+    ok((await page.title()).includes('六级真题通') || (await page.title()).includes('CET-6'), '页面标题正确');
     ok(await page.locator('.sidebar').isVisible(), '桌面端显示侧边栏');
     ok(!(await page.locator('#mobileTab').isVisible()), '桌面端隐藏手机底部栏');
     for (const r of ROUTES) {
@@ -900,7 +900,7 @@ try {
     });
     const win = await electronApp.firstWindow();
     await win.waitForSelector('#view .page', { timeout: 20000 });
-    ok((await win.title()).includes('六级学习') || (await win.title()).includes('CET-6'), 'Electron 窗口标题正确');
+    ok((await win.title()).includes('六级真题通') || (await win.title()).includes('CET-6'), 'Electron 窗口标题正确');
     ok((await win.url()).startsWith('file:'), 'Electron 通过本地 file 协议加载，无本地端口占用');
     ok(await win.locator('.sidebar').isVisible() || (await win.evaluate(() => innerWidth)) <= 860, 'Electron 页面渲染成功');
     ok(await win.locator('#nav .nav-item').count() === 9, 'Electron 中 9 个模块入口齐全');
@@ -1192,7 +1192,7 @@ try {
     const dlPath = await download.path();
     const dlText = fs.readFileSync(dlPath, 'utf8');
     ok(/^CET6-生词本-.*\.txt$/.test(download.suggestedFilename()), '导出 TXT 下载文件名正确：' + download.suggestedFilename());
-    ok(dlText.indexOf('六级学习 · 生词本') >= 0 && dlText.indexOf(picked.toLowerCase()) >= 0 && dlText.indexOf('释义：') >= 0, '导出的 TXT 含标题、单词与释义');
+    ok(dlText.indexOf('六级真题通 · 生词本') >= 0 && dlText.indexOf(picked.toLowerCase()) >= 0 && dlText.indexOf('释义：') >= 0, '导出的 TXT 含标题、单词与释义');
     ok(dlText.indexOf('====================') >= 0 && dlText.indexOf('来源：') >= 0, '按当前分类导出带分组标题与来源');
     await ctx.close();
   }
@@ -1281,9 +1281,16 @@ try {
     ok(a.blur.indexOf('blur') >= 0, '遮罩原文：未揭开的句子英文模糊');
     ok(a.zhDisplay !== 'none', '遮罩原文不再隐藏中文对照');
     await page.locator(`.jt-sent[data-seg="${idxB}"]`).click();
-    await page.waitForTimeout(250);
+    await page.waitForTimeout(300);
     let b = await rowStyle(idxB);
-    ok(b.revealed && b.blur === 'none', '遮罩中点击句子：该句去除遮罩');
+    ok(!b.revealed && b.blur.indexOf('blur') >= 0, '遮罩下点击句子只回听：该句保持遮罩');
+    ok(await page.locator('.jt-sent.active').getAttribute('data-seg') === String(idxB), '点击遮罩句子仍正常切到该句播放');
+    ok(await page.locator(`.jt-sent[data-seg="${idxB}"] .jt-reveal`).isVisible(), '遮罩模式下每句显示「看原文」按钮');
+    await page.locator(`.jt-reveal[data-jt-reveal="${idxB}"]`).click();
+    await page.waitForTimeout(150);
+    b = await rowStyle(idxB);
+    ok(b.revealed && b.blur === 'none', '点「看原文」按钮单独揭开该句');
+    ok((await page.locator(`.jt-sent[data-seg="${idxB}"] .jt-reveal`).innerText()).indexOf('遮原文') >= 0, '揭开后按钮变为「遮原文」');
     ok(b.zhDisplay !== 'none', '揭开的句子保留中文释义');
     await page.locator('[data-jt="zh"]').click();
     await page.waitForTimeout(150);
@@ -1293,6 +1300,12 @@ try {
     await page.waitForTimeout(150);
     b = await rowStyle(idxB);
     ok(b.zhDisplay !== 'none', '重新打开中文对照：中文恢复显示');
+    await page.locator(`.jt-reveal[data-jt-reveal="${idxB}"]`).click();
+    await page.waitForTimeout(150);
+    b = await rowStyle(idxB);
+    ok(!b.revealed && b.blur.indexOf('blur') >= 0, '再点「遮原文」按钮可重新遮住该句');
+    await page.locator(`.jt-reveal[data-jt-reveal="${idxB}"]`).click();
+    await page.waitForTimeout(150);
     await page.locator('[data-jt="mask"]').click();
     await page.waitForTimeout(150);
     await page.locator('[data-jt="mask"]').click();

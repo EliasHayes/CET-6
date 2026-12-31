@@ -549,7 +549,7 @@ global.__dlHook = (n) => { dlName = n; };
 click('[data-vocab-export]', { vocabExport: '1' });
 const exportText = __dlBlob && __dlBlob.parts ? __dlBlob.parts.join('') : '';
 ok(dlName.indexOf('CET6-生词本-') === 0 && /\.txt$/.test(dlName), '点击导出生成 TXT 文件名');
-ok(exportText.indexOf('六级学习 · 生词本') >= 0 && exportText.indexOf('按题型分类') >= 0, 'TXT 含标题与导出范围');
+ok(exportText.indexOf('六级真题通 · 生词本') >= 0 && exportText.indexOf('按题型分类') >= 0, 'TXT 含标题与导出范围');
 ok(exportText.indexOf('释义：') >= 0 && exportText.indexOf('来源：') >= 0 && exportText.indexOf('例句：') >= 0, 'TXT 每个单词含释义、来源与例句');
 if (mw) ok(exportText.indexOf('==================== 段落匹配') >= 0 && exportText.indexOf('==================== 仔细阅读') >= 0, 'TXT 按当前分类输出分组标题');
 /* Android 原生导出插件：存在 Capacitor.Plugins.TextExport 时优先走原生保存 */
@@ -557,7 +557,7 @@ let nativeSaved = null;
 win.Capacitor = { Plugins: { TextExport: { save(o) { nativeSaved = o; return { then() {} }; } } } };
 click('[data-vocab-export]', { vocabExport: '1' });
 delete win.Capacitor;
-ok(nativeSaved && nativeSaved.filename.indexOf('CET6-生词本-') === 0 && nativeSaved.content.indexOf('六级学习 · 生词本') >= 0, 'Android 原生插件接收导出文件名与内容');
+ok(nativeSaved && nativeSaved.filename.indexOf('CET6-生词本-') === 0 && nativeSaved.content.indexOf('六级真题通 · 生词本') >= 0, 'Android 原生插件接收导出文件名与内容');
 click('[data-vgroup]', { vgroup: 'paper' });
 const paperTitles = Array.from(new Set(stateNow().vocab.map(v => {
   const pp = win.CET6_PAPERS.filter(x => x.paper_id === v.paperId)[0];
@@ -697,6 +697,18 @@ ok(jtList.classList.contains('no-zh'), '中文对照：关闭后列表加上 no-
 go('jingting');
 ok(has('class="jt-list card mask no-zh"'), '开关状态在重渲染后保持');
 ok(has('jt-toggle on'), '打开的开关高亮');
+
+/* 7.5b 遮罩下点句子只回听、不揭原文；点「看原文」按钮才单独揭开/再遮住 */
+audioStub.paused = false;
+click('.jt-sent', { seg: '2' });
+go('jingting');
+ok(!has('jt-sent revealed') && has('data-jt-reveal="2"'), '遮罩下点击句子只回听，不揭开该句原文');
+click('[data-jt-reveal]', { jtReveal: '2' });
+go('jingting');
+ok(has('class="jt-sent revealed" data-seg="2"'), '点「看原文」按钮单独揭开指定句子');
+click('[data-jt-reveal]', { jtReveal: '2' });
+go('jingting');
+ok(!has('jt-sent revealed'), '再次点按钮可重新遮住该句');
 
 /* 7.6 切套：走独立的套题目录页 */
 go('jingting');

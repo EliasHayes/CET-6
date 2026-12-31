@@ -1,6 +1,6 @@
 appId: com.cet6.study
-productName: 六级学习
-copyright: Copyright © 2026 CET-6 Study
+productName: 六级真题通
+copyright: Copyright © 2026 六级真题通
 
 directories:
   output: dist/desktop
@@ -35,8 +35,8 @@ nsis:
   allowToChangeInstallationDirectory: true
   createDesktopShortcut: true
   createStartMenuShortcut: true
-  shortcutName: 六级学习
-  uninstallDisplayName: 六级学习
+  shortcutName: 六级真题通
+  uninstallDisplayName: 六级真题通
   deleteAppDataOnUninstall: false
   artifactName: CET6-Study-${version}-windows-${arch}-setup.${ext}
 
@@ -62,7 +62,7 @@ mac:
   artifactName: CET6-Study-${version}-macos-${arch}.${ext}
 
 dmg:
-  title: 六级学习
+  title: 六级真题通
 
 linux:
   icon: build/icon.png

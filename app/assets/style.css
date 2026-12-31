@@ -91,12 +91,11 @@ p { margin: 0; }
 
 .brand { display: flex; align-items: center; gap: 10px; padding: 2px 8px 18px; }
 .brand-mark {
-  width: 40px; height: 40px; border-radius: 12px;
-  background: linear-gradient(135deg, #3d5af1, #7c8cff);
-  color: #fff; font-weight: 800; font-size: 14px; letter-spacing: .3px;
+  width: 40px; height: 40px; flex: none; border-radius: 12px;
   display: grid; place-items: center;
-  box-shadow: 0 6px 14px -6px rgba(61, 90, 241, .6);
+  box-shadow: 0 8px 16px -8px rgba(61, 90, 241, .55);
 }
+.brand-mark svg { width: 100%; height: 100%; display: block; }
 .brand-text { display: flex; flex-direction: column; line-height: 1.25; }
 .brand-text strong { font-size: 15px; }
 .brand-text small { color: var(--text-3); font-size: 11.5px; }
@@ -851,6 +850,20 @@ html[data-theme="dark"] .anno.hl.c-purple { background: rgba(160, 122, 255, .28)
 .jt-list.no-zh .jt-zh { display: none; }
 .jt-list.mask .jt-en { filter: blur(5px); }
 .jt-list.mask .jt-sent.revealed .jt-en { filter: none; }
+/* 遮罩模式下的逐句「看原文 / 遮原文」按钮：点句子只回听，点按钮才揭开本句 */
+.jt-reveal {
+  display: none; flex: none; align-self: flex-start; align-items: center; justify-content: center;
+  min-width: 54px; padding: 4px 9px; margin: 6px 8px 0 0;
+  font-size: 12px; line-height: 1.4; font-family: inherit; color: var(--primary-ink);
+  border: 1px solid var(--border-strong); border-radius: 999px; background: var(--surface);
+  cursor: pointer; white-space: nowrap;
+}
+.jt-reveal:hover { border-color: var(--primary); background: var(--primary-soft); }
+.jt-list.mask .jt-reveal { display: inline-flex; }
+.jt-reveal .jt-reveal-off { display: none; }
+.jt-sent.revealed .jt-reveal .jt-reveal-on { display: none; }
+.jt-sent.revealed .jt-reveal .jt-reveal-off { display: inline; }
+.jt-sent.revealed .jt-reveal { color: var(--text-2); }
 
 @media (max-width: 860px) {
   .jt-layout { grid-template-columns: 1fr; }
@@ -889,7 +902,7 @@ html[data-theme="dark"] .anno.hl.c-purple { background: rgba(160, 122, 255, .28)
     box-shadow: 0 2px 14px -12px rgba(16, 24, 40, .5);
   }
   .mobile-brand { display: flex; align-items: center; gap: 10px; min-width: 0; }
-  .mobile-brand .brand-mark { width: 34px; height: 34px; border-radius: 10px; font-size: 12px; flex: none; }
+  .mobile-brand .brand-mark { width: 34px; height: 34px; border-radius: 10px; }
   .mobile-brand-text { display: flex; flex-direction: column; line-height: 1.25; min-width: 0; }
   .mobile-brand-text strong { font-size: 15px; letter-spacing: .2px; }
   .mobile-brand-text small { color: var(--text-3); font-size: 11px; white-space: nowrap; }

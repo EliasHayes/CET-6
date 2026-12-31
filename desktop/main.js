@@ -1,4 +1,4 @@
-/* 六级学习 Electron 主进程
+/* 六级真题通 Electron 主进程
    Windows / macOS / Linux 共用；网页资源与手机端来自同一个 app/ 目录。 */
 'use strict';
 
@@ -12,7 +12,7 @@ const { spawn } = require('child_process');
 const { downloadUpdate } = require('./update-downloader');
 
 const APP_ID = 'com.cet6.study';
-const APP_NAME = '六级学习';
+const APP_NAME = '六级真题通';
 /* 正式版从 GitHub 最新 Release 的 update.json 读取版本与安装包；本地测试可通过环境变量指向测试源。 */
 const UPDATE_MANIFEST_URL = process.env.CET6_UPDATE_URL || 'https://github.com/EliasHayes/CET-6/releases/latest/download/update.json';
 const UPDATE_ALLOW_HTTP = !!process.env.CET6_UPDATE_URL;

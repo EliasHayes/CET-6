@@ -1,8 +1,8 @@
 {
   "id": "./",
-  "name": "六级学习 · CET-6 全题型",
-  "short_name": "六级学习",
-  "description": "52 套六级真题：听力、精听、阅读、翻译、写作、整卷模拟与错题记录。",
+  "name": "六级真题通 · 大学英语六级全题型",
+  "short_name": "六级真题通",
+  "description": "六级真题通：大学英语六级（CET-6）52 套真题，听力精听、阅读、翻译、写作、整卷模拟与错题记录。",
   "lang": "zh-CN",
   "dir": "ltr",
   "start_url": "./index.html#/home",

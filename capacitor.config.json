@@ -1,6 +1,6 @@
 {
   "appId": "com.cet6.study",
-  "appName": "六级学习",
+  "appName": "六级真题通",
   "webDir": "app",
   "server": {
     "androidScheme": "https",

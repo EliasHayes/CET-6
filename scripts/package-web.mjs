@@ -27,7 +27,7 @@ archive.glob('**/*', {
   ignore: ['server.js', '**/.DS_Store', '**/Thumbs.db']
 });
 archive.append([
-  'CET-6 全题型学习 · 网页版 PWA',
+  '六级真题通 · 网页版 PWA',
   '',
   '部署方法：把本压缩包解压后的全部文件上传到任意 HTTPS 静态网站（Cloudflare Pages、Netlify、Vercel、对象存储静态站点等）。',
   '不要只上传 index.html：assets/、data/、audio/、icons/、sw.js 和 manifest.webmanifest 必须保持相对位置。',

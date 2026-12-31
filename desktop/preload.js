@@ -1,4 +1,4 @@
-/* 六级学习预加载脚本：只向页面暴露更新能力，不暴露 Node。 */
+/* 六级真题通 预加载脚本：只向页面暴露更新能力，不暴露 Node。 */
 'use strict';
 
 const { contextBridge, ipcRenderer } = require('electron');

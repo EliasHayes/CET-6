@@ -10,7 +10,7 @@ import { _electron as electron } from 'playwright-core';
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 function defaultExecutable() {
   if (process.platform === 'win32') return path.join(ROOT, 'dist', 'desktop', 'win-unpacked', 'CET6 Study.exe');
-  if (process.platform === 'darwin') return path.join(ROOT, 'dist', 'desktop', 'mac', '六级学习.app', 'Contents', 'MacOS', '六级学习');
+  if (process.platform === 'darwin') return path.join(ROOT, 'dist', 'desktop', 'mac', '六级真题通.app', 'Contents', 'MacOS', '六级真题通');
   return path.join(ROOT, 'dist', 'desktop', 'linux-unpacked', 'cet6-study');
 }
 const exe = path.resolve(process.argv[2] || defaultExecutable());

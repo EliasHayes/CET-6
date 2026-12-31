@@ -1,9 +1,9 @@
-/* 六级学习 · PWA Service Worker
+/* 六级真题通 · PWA Service Worker
    应用壳与题库预缓存；音频首次播放时整文件缓存，之后离线也能拖动播放。
    注意：每次升级发布网页版时请更新 VERSION。 */
 'use strict';
 
-var VERSION = 'cet6-pwa-v13';
+var VERSION = 'cet6-pwa-v14';
 var PRECACHE = [
   './',
   './index.html',

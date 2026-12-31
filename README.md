@@ -1,10 +1,12 @@
-# 六级学习 · CET-6 全题型
+# 六级真题通 · 大学英语六级全题型
 
-[![Version](https://img.shields.io/badge/version-v2.3.3-3d5af1)](https://github.com/EliasHayes/CET-6/releases/tag/v2.3.3)
+> 品牌标识：**六级真题通**——蓝白配色与界面 `#3d5af1` 一致。图标是一本立体翻开的书：左页 **CE**、右页 **T6**（蓝色字随书页倾斜），中间留书脊分割线，页顶小蓝条代表题库内容，页底渐变阴影与页厚叠层做出翻页立体感。图标源文件与生成脚本见 `build/icon.svg`、`scripts/generate-icons.mjs`（`npm run icons` 一键同步 Windows、macOS、PWA、Android 与 iOS）。
+
+[![Version](https://img.shields.io/badge/version-v2.3.4-3d5af1)](https://github.com/EliasHayes/CET-6/releases/tag/v2.3.4)
 [![Release](https://img.shields.io/github/v/release/EliasHayes/CET-6)](https://github.com/EliasHayes/CET-6/releases/latest)
 [![Platforms](https://img.shields.io/badge/platforms-Windows%20%7C%20Android%20%7C%20macOS%20%7C%20iOS%20%7C%20PWA-1f9d63)](#平台与产物)
 
-**v2.0.0 把原来的「六级精听」升级为覆盖听力、精听、阅读、翻译、写作和整卷模拟的完整六级学习应用；当前 v2.3.3 修复精听「遮罩原文」与「中文对照」相互干扰的问题，并包含 v2.3.2 的单句循环切换修复与约 0.5 秒循环停顿、v2.3.1 的离线查词释义与生词本分类导出：文章里选中单词即可查看音标、词性释义并朗读；生词本每条单词后直接显示音标与发音按钮，「按套题 / 按题型分类」默认收纳折叠，点标题展开，并支持导出 TXT；同时保留后台下载更新、多连接断点续传、划词标注与云同步等能力。** 手机、平板和桌面共用 `app/` 里的同一份离线题库与交互代码；Windows、Android 已提供现成安装包，macOS / iOS 可使用 PWA，或从源码在 Mac 上构建原生应用。
+**v2.0.0 把原来的「六级精听」升级为覆盖听力、精听、阅读、翻译、写作和整卷模拟的完整大学英语六级学习应用；当前 v2.3.4 品牌焕新为「六级真题通」并启用全新书本图标（CE / T6），同时优化精听遮罩模式：点句子只回听、点每句右侧「看原文 / 遮原文」按钮单独揭开或重新遮住该句；并包含 v2.3.3 遮罩与中文对照独立、v2.3.2 单句循环切换修复与约 0.5 秒循环停顿、v2.3.1 生词本音标发音前置与分类默认收纳、v2.3.0 离线查词释义与生词本导出 TXT 等能力。** 手机、平板和桌面共用 `app/` 里的同一份离线题库与交互代码；Windows、Android 已提供现成安装包，macOS / iOS 可使用 PWA，或从源码在 Mac 上构建原生应用。
 
 <p align="center">
   <img src="docs/screenshots/desktop-home.png" width="720" alt="Windows 桌面版首页">
@@ -21,8 +23,8 @@
 
 | 平台 | 下载 / 使用方式 | 当前状态 |
 |---|---|---|
-| Windows 10/11 x64 | [Releases](https://github.com/EliasHayes/CET-6/releases/tag/v2.3.3) 中的 `CET6-Study-2.3.3-windows-x64-setup.exe`（NSIS，约 230 MB） | ✅ 已构建；`win-unpacked` 启动、离线音频验证通过（未用真实安装器测试） |
-| Android 7.0+ | Releases 中的 `CET6-Study-2.3.3-android.apk`（Release，已签名，约 143 MB） | ✅ 已构建；Releases 同时提供上架用 `CET6-Study-2.3.3-android.aab` |
+| Windows 10/11 x64 | [Releases](https://github.com/EliasHayes/CET-6/releases/tag/v2.3.4) 中的 `CET6-Study-2.3.4-windows-x64-setup.exe`（NSIS，约 230 MB） | ✅ 已构建；`win-unpacked` 启动、离线音频验证通过（未用真实安装器测试） |
+| Android 7.0+ | Releases 中的 `CET6-Study-2.3.4-android.apk`（Release，已签名，约 143 MB） | ✅ 已构建；Releases 同时提供上架用 `CET6-Study-2.3.4-android.aab` |
 | PWA / 网页 | Releases 中的 `CET6-Web-PWA.zip`（约 116 MB） | ✅ 已构建；可安装到 Windows、macOS、Android、iPhone/iPad |
 | macOS 13+ 原生 | 源码中提供 Electron 配置；`npm run build:mac` 产出 Intel x64 / Apple Silicon arm64 的 `.dmg` 与 `.zip` | ⚠️ 本仓库尚未发布原生 DMG（在 Windows 上无法打包）；Mac 上可用 PWA 或本地构建 |
 | iPhone / iPad 原生 | 源码保留 Capacitor iOS 工程与 Actions 构建模板；需在 Mac + Xcode 用 Apple ID 签名 | ⚠️ 当前不发布 iOS 原生安装包；可直接把 PWA 添加到主屏幕 |
@@ -32,7 +34,7 @@
 ## 功能
 
 - **52 套真题**（2019–2026）：30 套听力音频、46 套阅读、翻译与写作、710 分制整卷模拟
-- **听力精听**：5844 句时间轴、逐句中英对照、单句循环（两遍之间约 0.5 秒停顿，循环中点击其他句立即切换）、句末暂停、遮罩原文（只模糊英文，点句子单独揭开；中文由「中文对照」独立开关）、倍速、断点续听
+- **听力精听**：5844 句时间轴、逐句中英对照、单句循环（两遍之间约 0.5 秒停顿，循环中点击其他句立即切换）、句末暂停、遮罩原文（只模糊英文；点句子只回听不揭原文，点每句右侧「看原文 / 遮原文」单独揭开或遮住；中文由「中文对照」独立开关）、倍速、断点续听
 - **完整题型**：听力、选词填空、段落匹配、仔细阅读、翻译、写作、整卷模拟
 - **学习闭环**：自动判分、错题本、生词本、成绩曲线、逐题解析、原文定位
 - **划词标注**：阅读、听力、翻译参考译文和精听句子可选词划线 / 荧光笔 / 标记生词；桌面、触屏均可使用
@@ -47,18 +49,18 @@
 
 ## 下载与使用
 
-最新版本下载页：[Releases v2.3.3](https://github.com/EliasHayes/CET-6/releases/tag/v2.3.3)
+最新版本下载页：[Releases v2.3.4](https://github.com/EliasHayes/CET-6/releases/tag/v2.3.4)
 
 ### Windows
 
-下载并双击 `CET6-Study-2.3.3-windows-x64-setup.exe`。可以选择安装目录并创建桌面 / 开始菜单快捷方式。安装包未使用商业代码签名证书，SmartScreen 首次提示“未知发布者”时选择“更多信息 → 仍要运行”。安装后，后续版本可在应用内点击「检查更新」后台下载，下载完成后再点「安装并重启」。
+下载并双击 `CET6-Study-2.3.4-windows-x64-setup.exe`。可以选择安装目录并创建桌面 / 开始菜单快捷方式。安装包未使用商业代码签名证书，SmartScreen 首次提示“未知发布者”时选择“更多信息 → 仍要运行”。安装后，后续版本可在应用内点击「检查更新」后台下载，下载完成后再点「安装并重启」。
 
 ### Android
 
-下载 `CET6-Study-2.3.3-android.apk`，发送到手机安装；首次需允许文件管理器 / 浏览器“安装未知应用”。安装后，后续版本可在「更多 → 检查更新」中后台下载，下载完成后再点「安装并重启」交给系统安装器；首次自动安装需允许「六级学习」安装未知应用。
+下载 `CET6-Study-2.3.4-android.apk`，发送到手机安装；首次需允许文件管理器 / 浏览器“安装未知应用”。安装后，后续版本可在「更多 → 检查更新」中后台下载，下载完成后再点「安装并重启」交给系统安装器；首次自动安装需允许「六级真题通」安装未知应用。
 
 - APK 使用本项目 Release 密钥签名，未上传到 Google Play。
-- 需要上架时可使用 Releases 中的 `CET6-Study-2.3.3-android.aab`。
+- 需要上架时可使用 Releases 中的 `CET6-Study-2.3.4-android.aab`。
 - 后续升级包必须使用同一把签名密钥，否则无法覆盖安装。
 
 ### macOS
@@ -77,7 +79,7 @@ npm run build:mac
 生成 `dist/desktop/CET6-Study-2.2.3-macos-{x64,arm64}.dmg` 和 `.zip`。当前配置为 ad-hoc 签名，首次打开需右键 App →“打开”，或：
 
 ```bash
-xattr -dr com.apple.quarantine "/Applications/六级学习.app"
+xattr -dr com.apple.quarantine "/Applications/六级真题通.app"
 ```
 
 正式对外分发时请改成 Developer ID 证书并公证，步骤见 [跨平台构建与发布](docs/跨平台构建与发布.md#4-macos)。
@@ -98,7 +100,7 @@ npm run web
 # http://127.0.0.1:8080
 ```
 
-> 直接双击 `index.html`（`file://`）不能安装 PWA；PWA 首次联网打开后会缓存题库，音频在首次播放后才会缓存。发布新版时请更新 `app/sw.js` 的 `VERSION`（当前为 `cet6-pwa-v13`）。
+> 直接双击 `index.html`（`file://`）不能安装 PWA；PWA 首次联网打开后会缓存题库，音频在首次播放后才会缓存。发布新版时请更新 `app/sw.js` 的 `VERSION`（当前为 `cet6-pwa-v14`）。
 
 ## 学习记录
 
@@ -207,7 +209,14 @@ signing/                 Android 发布签名说明（密钥文件不入库）
 
 更完整的发布说明见 [v2.2.3 发布说明](docs/release-v2.2.3.md)。
 
-### v2.3.3（当前）
+### v2.3.4（当前）
+
+- 品牌焕新：应用更名为「六级真题通」，图标改为圆角蓝底 + 立体翻开的书（左页 CE / 右页 T6）；Windows 快捷方式/安装项、Android 应用名/图标/启动图、iOS 主屏名/图标、PWA 清单与网页标题/侧栏品牌标同步更新（`npm run icons` 一次生成全平台图标）。
+- 精听遮罩模式：点击句子只从该句回听、保持遮罩，不再自动揭开原文；遮罩时每句右侧显示「看原文 / 遮原文」按钮，点按钮单独揭开或重新遮住该句。
+- PWA 缓存 `cet6-pwa-v14`；版本升级到 2.3.4：Android `versionCode 14` / `versionName 2.3.4`、iOS `CURRENT_PROJECT_VERSION 14` / `MARKETING_VERSION 2.3.4`。
+- 自动化测试：`npm run smoke` 277 项、`npm run test:ui` 260 项全部通过。
+
+### v2.3.3（历史版本）
 
 - 修复「遮罩原文」开启后中文对照被一起隐藏：遮罩只模糊英文，中文改由「中文对照」开关独立控制；遮罩模式下关闭中文后，已揭开的句子也会隐藏中文，重新打开恢复。
 - 修复关闭再打开「遮罩原文」时之前揭开的句子仍未遮住：重新开启遮罩会重置揭开状态，点哪句再单独揭开哪句。

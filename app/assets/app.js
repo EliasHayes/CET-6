@@ -1,4 +1,4 @@
-/* CET-6 全题型学习 App · 正式版交互逻辑（52 套真题）
+/* 六级真题通 · 大学英语六级全题型交互逻辑（52 套真题）
    原生 JS，无依赖，无构建；数据来自 data/papers.js（window.CET6_PAPERS），
    个人记录保存在 localStorage。 */
 (function () {
@@ -395,7 +395,7 @@
   }
 
   /* ================= 应用内更新 ================= */
-  var APP_VERSION = '2.3.3';
+  var APP_VERSION = '2.3.4';
   var currentUpdateInfo = null;
   var updateBusy = false;
   var updateReady = false;
@@ -619,7 +619,7 @@
         updateBusy = false;
         updateReady = true;
         updatePhase = 'ready';
-        updateLastMessage = '需要允许「六级学习」安装未知应用：请在系统设置中打开该权限，返回后再次点击「安装并重启」。';
+        updateLastMessage = '需要允许「六级真题通」安装未知应用：请在系统设置中打开该权限，返回后再次点击「安装并重启」。';
         refreshUpdateEntry();
         var mask1 = document.getElementById('updateMask');
         if (mask1 && mask1.classList.contains('show')) renderUpdateDialog();
@@ -684,7 +684,7 @@
         updatePhase = 'ready';
         updateReady = true;
         if (res && res.needsPermission) {
-          updateLastMessage = '需要允许「六级学习」安装未知应用：请在系统设置中打开该权限，返回后再次点击「安装并重启」。';
+          updateLastMessage = '需要允许「六级真题通」安装未知应用：请在系统设置中打开该权限，返回后再次点击「安装并重启」。';
         } else {
           updateLastMessage = (res && res.error) || '启动安装程序失败，请重试';
         }
@@ -3743,7 +3743,7 @@
     var d = new Date();
     var stamp = d.getFullYear() + '-' + pad2(d.getMonth() + 1) + '-' + pad2(d.getDate()) + ' ' + pad2(d.getHours()) + ':' + pad2(d.getMinutes());
     var lines = [];
-    lines.push('六级学习 · 生词本');
+    lines.push('六级真题通 · 生词本');
     lines.push('导出时间：' + stamp);
     lines.push('范围：' + filterName + ' · ' + modeName + ' · 共 ' + list.length + ' 个单词');
     vocabGroups(list).forEach(function (g) {
@@ -3991,7 +3991,9 @@
         '<div class="jt-text">' +
           '<p class="jt-en" data-block="jt:en:' + i + '">' + annotateText(g.en, notesFor(set.id, 'jt:en:' + i)) + '</p>' +
           '<p class="jt-zh" data-block="jt:zh:' + i + '">' + annotateText(g.zh, notesFor(set.id, 'jt:zh:' + i)) + '</p>' +
-        '</div></div>';
+        '</div>' +
+        '<button type="button" class="jt-reveal" data-jt-reveal="' + i + '" aria-label="显示或隐藏本句原文"><span class="jt-reveal-on">看原文</span><span class="jt-reveal-off">遮原文</span></button>' +
+      '</div>';
     }).join('');
 
     /* 侧栏进度：按上次断点算出已听到的句序 */
@@ -4044,7 +4046,7 @@
               jtToggleBtn('zh', '🇨🇳 中文对照', u.zh) +
               jtToggleBtn('follow', '🎯 跟随当前句', u.follow) +
               '<span class="spacer"></span>' +
-              '<span class="jt-tip">点句子即从该句播放 · 共 ' + set.segments.length + ' 句</span>' +
+              '<span class="jt-tip">点句子即从该句播放 · 遮罩时点「看原文」单独揭开 · 共 ' + set.segments.length + ' 句</span>' +
             '</div>' +
           '</div>' +
           '<div class="jt-list card' + (u.mask ? ' mask' : '') + (u.zh ? '' : ' no-zh') + '">' + rows + '</div>' +
@@ -4262,13 +4264,20 @@
         }
         return;
       }
+      if ((t = e.target.closest('[data-jt-reveal]'))) {
+        /* 逐句显示/重新遮住原文：只有点这个小按钮才揭开，点句子本身只负责回听 */
+        var rIdx = parseInt(t.dataset.jtReveal, 10);
+        if (isNaN(rIdx)) return;
+        var rRow = t.closest('.jt-sent');
+        var show = !UI.jt.revealed[rIdx];
+        if (show) UI.jt.revealed[rIdx] = true;
+        else delete UI.jt.revealed[rIdx];
+        if (rRow) rRow.classList.toggle('revealed', show);
+        return;
+      }
       if ((t = e.target.closest('.jt-sent'))) {
         if (hasTextSelection()) return;
         var idx = parseInt(t.dataset.seg, 10);
-        if (UI.jt.mask && !t.classList.contains('revealed')) {
-          t.classList.add('revealed');
-          UI.jt.revealed[idx] = true;
-        }
         jumpSeg(idx);
       }
     };
