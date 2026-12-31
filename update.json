@@ -1,43 +1,42 @@
 {
-  "version": "2.3.1",
+  "version": "2.3.2",
   "publishedAt": "2026-12-31",
   "notes": [
-    "生词本每条单词后直接显示音标与发音按钮，不用展开释义就能听发音；「释义」只展开词性释义，不再重复显示音标",
-    "「按套题分类 / 按题型分类」默认收纳折叠，分组标题显示数量与关键词预览，点标题即可展开或收起，并新增「全部展开 / 全部收起」",
-    "展开后的释义面板更紧凑，生词本一屏能看到的单词更多",
-    "生词本数据结构、云同步合并与 TXT 导出口径保持不变，旧生词与导出文件继续可用",
-    "包含 v2.3.0 的离线查词释义与词典、生词本分类与导出 TXT、后台下载更新与云同步"
+    "修复听力精听单句循环无法切换：循环某句时点击另一句，循环目标会正确切到新句，不再被上一句拉回去",
+    "修复循环句与下一句时间轴重叠时提前跳到下一句的问题；单句循环开启后锁定当前句",
+    "单句循环两遍之间新增约 0.5 秒的短暂停顿，不再无缝紧接；间隔期间点击其他句或按播放可立即响应",
+    "包含 v2.3.1 的生词本音标与发音前置、分类默认收纳折叠，以及 v2.3.0 离线查词、生词本导出与后台更新"
   ],
   "assets": {
     "windows-x64": {
-      "name": "CET6-Study-2.3.1-windows-x64-setup.exe",
-      "url": "https://github.com/EliasHayes/CET-6/releases/download/v2.3.1/CET6-Study-2.3.1-windows-x64-setup.exe",
+      "name": "CET6-Study-2.3.2-windows-x64-setup.exe",
+      "url": "https://github.com/EliasHayes/CET-6/releases/download/v2.3.2/CET6-Study-2.3.2-windows-x64-setup.exe",
       "mirrors": [
-        "https://gh-proxy.com/https://github.com/EliasHayes/CET-6/releases/download/v2.3.1/CET6-Study-2.3.1-windows-x64-setup.exe",
-        "https://ghproxy.net/https://github.com/EliasHayes/CET-6/releases/download/v2.3.1/CET6-Study-2.3.1-windows-x64-setup.exe"
+        "https://gh-proxy.com/https://github.com/EliasHayes/CET-6/releases/download/v2.3.2/CET6-Study-2.3.2-windows-x64-setup.exe",
+        "https://ghproxy.net/https://github.com/EliasHayes/CET-6/releases/download/v2.3.2/CET6-Study-2.3.2-windows-x64-setup.exe"
       ],
-      "sha256": "19184eaabf8519481867ddc9244fd3b3f8f9274e6660a710c359a263ea04798e",
-      "size": 241371552
+      "sha256": "c5c46d017a8b7d585a8bb84dfa224918ad40db2bc1ebe3f53b9ecda6b4ed0769",
+      "size": 241377262
     },
     "android": {
-      "name": "CET6-Study-2.3.1-android.apk",
-      "url": "https://github.com/EliasHayes/CET-6/releases/download/v2.3.1/CET6-Study-2.3.1-android.apk",
+      "name": "CET6-Study-2.3.2-android.apk",
+      "url": "https://github.com/EliasHayes/CET-6/releases/download/v2.3.2/CET6-Study-2.3.2-android.apk",
       "mirrors": [
-        "https://gh-proxy.com/https://github.com/EliasHayes/CET-6/releases/download/v2.3.1/CET6-Study-2.3.1-android.apk",
-        "https://ghproxy.net/https://github.com/EliasHayes/CET-6/releases/download/v2.3.1/CET6-Study-2.3.1-android.apk"
+        "https://gh-proxy.com/https://github.com/EliasHayes/CET-6/releases/download/v2.3.2/CET6-Study-2.3.2-android.apk",
+        "https://ghproxy.net/https://github.com/EliasHayes/CET-6/releases/download/v2.3.2/CET6-Study-2.3.2-android.apk"
       ],
-      "sha256": "84bf67833cf4f96eea4a201e56be04f9a42535be53312f78d85fd3ad57c1d78e",
-      "size": 150108239
+      "sha256": "2bc6793c5de88058c95cb6b4391f6982ab7d3f1f5a258b0219f0cbf1f076d900",
+      "size": 150108595
     },
     "pwa": {
       "name": "CET6-Web-PWA.zip",
-      "url": "https://github.com/EliasHayes/CET-6/releases/download/v2.3.1/CET6-Web-PWA.zip",
+      "url": "https://github.com/EliasHayes/CET-6/releases/download/v2.3.2/CET6-Web-PWA.zip",
       "mirrors": [
-        "https://gh-proxy.com/https://github.com/EliasHayes/CET-6/releases/download/v2.3.1/CET6-Web-PWA.zip",
-        "https://ghproxy.net/https://github.com/EliasHayes/CET-6/releases/download/v2.3.1/CET6-Web-PWA.zip"
+        "https://gh-proxy.com/https://github.com/EliasHayes/CET-6/releases/download/v2.3.2/CET6-Web-PWA.zip",
+        "https://ghproxy.net/https://github.com/EliasHayes/CET-6/releases/download/v2.3.2/CET6-Web-PWA.zip"
       ],
-      "sha256": "16a5b29200be71e331e93a7cc2e67e3f84f9f9ad3930140e02b0bae6ab14bcf1",
-      "size": 121987101
+      "sha256": "727616f34684230f7891c0aec930dd3ed5ac98f883be5fe44a43134fc6a81cb1",
+      "size": 121987730
     }
   }
 }

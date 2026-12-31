@@ -395,7 +395,7 @@
   }
 
   /* ================= 应用内更新 ================= */
-  var APP_VERSION = '2.3.1';
+  var APP_VERSION = '2.3.2';
   var currentUpdateInfo = null;
   var updateBusy = false;
   var updateReady = false;
@@ -4066,10 +4066,20 @@
     var pausedAtEnd = false;
     var lastSave = 0;
     var saved = state.jtPos ? state.jtPos[set.id] : 0;
+    var JT_LOOP_GAP = 500;   /* 单句循环每两遍之间的短暂停顿（毫秒） */
+    var loopTimer = null;
+    var loopWaiting = false;  /* 循环间隔停顿中 */
+    function clearLoopTimer() { if (loopTimer) { clearTimeout(loopTimer); loopTimer = null; } loopWaiting = false; }
 
+    /* 相邻字幕的时间轴可能首尾重叠（上一句 e > 下一句 s）。此时取开始时间最晚的那句，
+       避免跳到下一句开头时被误判成上一句，导致单句循环又拉回上一句。 */
     function segAt(t) {
-      for (var i = 0; i < set.segments.length; i++) if (t >= set.segments[i].s && t < set.segments[i].e) return i;
-      return -1;
+      var hit = -1;
+      for (var i = 0; i < set.segments.length; i++) {
+        var g = set.segments[i];
+        if (t >= g.s && t < g.e) hit = i;
+      }
+      return hit;
     }
     function setActive(i) {
       var prev = listEl.querySelector('.jt-sent.active');
@@ -4092,15 +4102,20 @@
     function jumpSeg(i) {
       var seg = set.segments[i];
       if (!seg) return;
+      clearLoopTimer();
       pausedAtEnd = false;
-      try { audio.currentTime = seg.s + 0.01; } catch (e) { /* ignore */ }
       curIdx = i;
       setActive(i);
+      try { audio.currentTime = seg.s + 0.01; } catch (e) { /* ignore */ }
       var pr = audio.play();
       if (pr && pr.catch) pr.catch(function () { /* ignore */ });
     }
     function togglePlay() {
       if (audio.paused) {
+        if (loopWaiting && curIdx >= 0) {   /* 循环间隔中按播放：立即重播当前句 */
+          jumpSeg(curIdx);
+          return;
+        }
         if (pausedAtEnd) {
           var base = curIdx >= 0 ? curIdx : Math.max(0, segAt(audio.currentTime));
           jumpSeg(Math.min(set.segments.length - 1, base + 1));
@@ -4136,7 +4151,11 @@
         listEl.classList.toggle('no-zh', !UI.jt.zh);
       }
     }
-    function setFlag(name) { UI.jt[name] = !UI.jt[name]; syncToggles(); }
+    function setFlag(name) {
+      UI.jt[name] = !UI.jt[name];
+      if (name === 'loop' && !UI.jt[name] && loopWaiting) clearLoopTimer();
+      syncToggles();
+    }
     function prevSeg() { jumpSeg(Math.max(0, (curIdx < 0 ? Math.max(0, segAt(audio.currentTime)) : curIdx) - 1)); }
     function nextSeg() { jumpSeg(Math.min(set.segments.length - 1, (curIdx < 0 ? Math.max(0, segAt(audio.currentTime)) : curIdx) + 1)); }
 
@@ -4181,12 +4200,35 @@
       if (seekEl && document.activeElement !== seekEl) seekEl.value = String(Math.round(t / dur * 1000));
       /* 先按“当前句”判断循环 / 句末暂停，再切句。
          timeupdate 的间隔可能让 t 直接越过当前句 e，若先 segAt(t) 会切到下一句，导致循环失效。 */
+      if (audio.seeking || loopWaiting) return;   /* seek 未完成 / 循环间隔中：不参与循环与切句判断 */
       if (!audio.paused && curIdx >= 0) {
         var curSeg = set.segments[curIdx];
         if (curSeg) {
-          if (UI.jt.loop && t >= curSeg.e - 0.05) { audio.currentTime = curSeg.s + 0.01; return; }
+          if (UI.jt.loop && t >= curSeg.e - 0.05) {
+            /* 循环回跳前先短暂停顿（约 0.5 秒），不立即接上下一遍 */
+            var loopIdx = curIdx;
+            clearLoopTimer();
+            loopWaiting = true;
+            audio.pause();
+            loopTimer = setTimeout(function () {
+              loopTimer = null;
+              loopWaiting = false;
+              if (!UI.jt.loop || curIdx !== loopIdx) return;
+              if (audio.isConnected === false) return;
+              try { audio.currentTime = curSeg.s + 0.01; } catch (e) { /* ignore */ }
+              var pr = audio.play();
+              if (pr && pr.catch) pr.catch(function () { /* ignore */ });
+            }, JT_LOOP_GAP);
+            return;
+          }
           if (UI.jt.pauseEnd && t >= curSeg.e - 0.05) { audio.pause(); pausedAtEnd = true; return; }
         }
+      }
+      /* 单句循环开启时锁定当前句：相邻字幕时间轴重叠（下一句 s 早于当前句 e）时，
+         也不能因为 segAt(t) 命中下一句而把循环目标换掉。 */
+      if (UI.jt.loop && curIdx >= 0) {
+        if (t - lastSave > 5) { lastSave = t; savePos(); }
+        return;
       }
       var i = segAt(t);
       if (i !== curIdx) { curIdx = i; setActive(i); }

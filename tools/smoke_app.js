@@ -125,7 +125,8 @@ const jtSideBar = { style: {} };
 const jtToggles = { loop: null, pauseEnd: null, mask: null, zh: null, follow: null };
 
 const realSetTimeout = global.setTimeout;
-global.setTimeout = function (fn) { fn(); return 0; };
+global.__timers = [];
+global.setTimeout = function (fn, ms) { global.__timers.push(ms || 0); fn(); return 0; };
 /* 计时器桩：捕获 startTicker 的回调，用于断言页面右上角计时显示 */
 let tickerCb = null;
 const timerEl = { textContent: '' };
@@ -633,6 +634,7 @@ ok(stateNow() !== null && true, '单句循环开关可点');
 audioStub.currentTime = sets[0].segments[3].e + 0.15;
 (audioStub._handlers.timeupdate || []).forEach(fn => fn());
 ok(Math.abs(audioStub.currentTime - (sets[0].segments[3].s + 0.01)) < 0.001, '单句循环：timeupdate 越过句末时仍回到当前句句首');
+ok(global.__timers.indexOf(500) >= 0, '单句循环回跳前有约 0.5 秒的短暂停顿');
 
 /* 7.4 句末暂停 */
 click('[data-jt]', { jt: 'loop' });      /* 关循环 */
@@ -641,6 +643,45 @@ audioStub.paused = false;
 audioStub.currentTime = sets[0].segments[3].e + 0.15;
 (audioStub._handlers.timeupdate || []).forEach(fn => fn());
 ok(audioStub.paused === true, '句末暂停：timeupdate 越过句末时仍按当前句暂停');
+
+/* 7.4b 相邻句时间轴首尾重叠：跳到下一句时仍应切换为下一句的单句循环 */
+click('[data-jt]', { jt: 'loop' });      /* 开循环，验证循环优先于句末暂停 */
+const ovIdx = sets[0].segments.findIndex((g, i, arr) => arr[i + 1] && g.e > arr[i + 1].s + 0.05);
+ok(ovIdx >= 0, '精听数据中存在首尾重叠的相邻句（用于回归）');
+if (ovIdx >= 0) {
+  const segA = sets[0].segments[ovIdx];
+  const segB = sets[0].segments[ovIdx + 1];
+  audioStub.paused = false;
+  click('.jt-sent', { seg: String(ovIdx + 1) });
+  ok(Math.abs(audioStub.currentTime - (segB.s + 0.01)) < 0.001 && audioStub.paused === false, '点击与上一句时间重叠的句子：跳到新句起点并播放');
+  audioStub.currentTime = segB.e + 0.1;
+  (audioStub._handlers.timeupdate || []).forEach(fn => fn());
+  ok(Math.abs(audioStub.currentTime - (segB.s + 0.01)) < 0.001, '重叠句的单句循环回到被点击的句子，而不是上一句');
+  ok(Math.abs(audioStub.currentTime - (segA.s + 0.01)) > 0.5, '不会被上一句的循环起点拉回去');
+}
+click('[data-jt]', { jt: 'loop' });      /* 关循环，恢复后续用例状态 */
+
+/* 7.4c 循环句的下一句提前开始（时间轴重叠）：连续 timeupdate 也不能把循环目标换成下一句 */
+const pinIdx = sets[0].segments.findIndex((g, i, arr) => arr[i + 1] && g.e > arr[i + 1].s + 0.1);
+ok(pinIdx >= 0, '精听数据中存在下一句提前开始的重叠句（用于回归）');
+if (pinIdx >= 0) {
+  const pinA = sets[0].segments[pinIdx];
+  const pinC = sets[0].segments[pinIdx + 1];
+  click('[data-jt]', { jt: 'loop' });      /* 开循环 */
+  audioStub.paused = false;
+  click('.jt-sent', { seg: String(pinIdx) });
+  click('[data-jt]', { jt: 'loop' });
+  click('[data-jt]', { jt: 'loop' });      /* 重新开启循环（jumpSeg 后 UI 状态保持同步） */
+  audioStub.paused = false;
+  audioStub.currentTime = pinC.s + 0.02;
+  (audioStub._handlers.timeupdate || []).forEach(fn => fn());
+  const midT = audioStub.currentTime;
+  audioStub.currentTime = pinA.e + 0.02;
+  (audioStub._handlers.timeupdate || []).forEach(fn => fn());
+  ok(Math.abs(midT - (pinC.s + 0.02)) < 0.001, '重叠窗口内不提前切到下一句');
+  ok(Math.abs(audioStub.currentTime - (pinA.s + 0.01)) < 0.001, '跨越句末后仍循环回原句，而不是被下一句接管');
+  click('[data-jt]', { jt: 'loop' });      /* 关循环 */
+}
 
 /* 7.5 遮罩原文 + 中文对照 开关（重渲染后类名生效） */
 click('[data-jt]', { jt: 'mask' });

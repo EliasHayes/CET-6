@@ -1197,6 +1197,65 @@ try {
     await ctx.close();
   }
 
+  /* ---------------- 听力精听：单句循环切换与循环间隔 ---------------- */
+  section('听力精听：单句循环切换与间隔');
+  {
+    const ctx = await browser.newContext({ viewport: { width: 1280, height: 850 } });
+    const page = await newPage(ctx);
+    await page.goto(baseUrl + '#/jingting', { waitUntil: 'load' });
+    await page.waitForSelector('[data-jtset]');
+    await page.locator('[data-jtset]').first().click();
+    await page.waitForSelector('#enterMask.show');
+    await page.locator('#enterMask [data-enter="ok"]').click();
+    await page.waitForSelector('.jt-layout');
+    await page.waitForTimeout(900);
+    const jt = await page.evaluate(() => {
+      const a = document.querySelector('#jtAudio');
+      const s = window.CET6_JINGTING.find((x) => a.src.endsWith(x.audio));
+      const segs = s.segments;
+      let ov = -1;
+      for (let i = 0; i < segs.length - 2; i++) {
+        if (segs[i].e > segs[i + 1].s + 0.1 && segs[i + 1].e - segs[i + 1].s >= 0.6 && segs[i + 1].e - segs[i + 1].s <= 2.5) { ov = i; break; }
+      }
+      return { ov, segs: segs.map((x) => ({ s: x.s, e: x.e })), n: segs.length };
+    });
+    ok(jt.ov >= 0, '找到与上一句时间重叠的句子用于回归');
+    const bi = jt.ov + 1;
+    await page.locator('[data-jt="loop"]').click();
+    await page.evaluate(() => {
+      const a = document.querySelector('#jtAudio');
+      window.__lp = [];
+      ['pause', 'play'].forEach((n) => a.addEventListener(n, () => window.__lp.push({ n, ms: performance.now() })));
+    });
+    await page.locator(`.jt-sent[data-seg="${bi}"]`).click();
+    await page.waitForTimeout(2600);
+    const st = await page.evaluate(() => {
+      const a = document.querySelector('#jtAudio');
+      return { t: a.currentTime, active: (document.querySelector('.jt-sent.active') || {}).dataset?.seg, paused: a.paused };
+    });
+    ok(st.active === String(bi), '单句循环时点击与上一句重叠的句子：循环目标切到被点击的句子（第 ' + (bi + 1) + ' 句）');
+    ok(st.t >= jt.segs[bi].s - 0.4 && st.t <= jt.segs[bi].e + 0.4, '循环始终在被点击句子的时间范围内反复播放');
+    const gaps = await page.evaluate(() => {
+      const ev = window.__lp; const res = [];
+      for (let i = 0; i < ev.length; i++) {
+        if (ev[i].n !== 'pause') continue;
+        const pl = ev.slice(i + 1).find((x) => x.n === 'play');
+        if (pl) res.push(Math.round(pl.ms - ev[i].ms));
+      }
+      return res;
+    });
+    ok(gaps.length >= 1 && gaps.every((g) => g >= 400 && g <= 700), '单句循环每遍之间有约 0.5 秒短暂停顿：' + gaps.join(' / ') + ' ms');
+    const di = Math.min(jt.n - 1, bi + 25);
+    await page.locator(`.jt-sent[data-seg="${di}"]`).click();
+    await page.waitForTimeout(1000);
+    const st2 = await page.evaluate(() => {
+      const a = document.querySelector('#jtAudio');
+      return { t: a.currentTime, active: (document.querySelector('.jt-sent.active') || {}).dataset?.seg, paused: a.paused };
+    });
+    ok(st2.active === String(di) && st2.t >= jt.segs[di].s - 0.5 && st2.t <= jt.segs[di].e + 0.5 && !st2.paused, '循环中点击另一句：立即切换到新句继续单句循环');
+    await ctx.close();
+  }
+
 } finally {
   await browser.close();
   if (server) server.kill();
