@@ -126,7 +126,7 @@
     exam: { phase: 'setup', tab: 'cloze', reportId: null, pending: null, paperId: FIRST_PAPER },
     records: { tab: 'history', filter: 'all' },
     jt: { phase: 'setup', paperId: (window.CET6_JINGTING && window.CET6_JINGTING[0] ? window.CET6_JINGTING[0].id : ''), mask: false, zh: true, loop: false, pauseEnd: false, speed: 1, follow: true, revealed: {}, openYears: {} },
-    vocab: { filter: 'all' },
+    vocab: { filter: 'all', open: {}, group: 'all' },
     anaOpen: {},
     selStyle: 'line',
     selColor: 'red'
@@ -395,7 +395,7 @@
   }
 
   /* ================= 应用内更新 ================= */
-  var APP_VERSION = '2.2.3';
+  var APP_VERSION = '2.3.0';
   var currentUpdateInfo = null;
   var updateBusy = false;
   var updateReady = false;
@@ -3203,6 +3203,211 @@
     return text.slice(s, e).trim();
   }
 
+  /* ================= 词典 / 释义 ================= */
+  var DICT = (window.CET6_DICT && window.CET6_DICT.w) ? window.CET6_DICT : { w: {}, f: {} };
+  var FORM_LABELS = { p: '过去式', d: '过去分词', i: '现在分词', '3': '第三人称单数', s: '复数', r: '比较级', t: '最高级' };
+  var FORM_ONLY_RE = /^[A-Za-z][A-Za-z'’\-]*的(过去式|过去分词|复数|第三人称单数|现在分词|比较级|最高级)([和，,、].*)?$/;
+
+  function cleanWord(w) {
+    return String(w == null ? '' : w).trim().toLowerCase().replace(/[’]/g, "'").replace(/^[^a-z]+|[^a-z]+$/g, '');
+  }
+  function sensesOf(entry) {
+    return String(entry[1] || '').split('\n').map(function (x) { return x.trim(); }).filter(Boolean);
+  }
+  function formInfo(w) {
+    var v = DICT.f && DICT.f[w];
+    if (!v) return null;
+    var i = v.indexOf(':');
+    var lemma = i < 0 ? v : v.slice(0, i);
+    var types = i < 0 ? '' : v.slice(i + 1).split(',');
+    var labels = types.map(function (t) { return FORM_LABELS[t] || ''; }).filter(Boolean);
+    return { lemma: lemma, labels: labels };
+  }
+  function formNote(q, info) {
+    if (!info) return '';
+    return q + ' 是 ' + info.lemma + ' 的' + (info.labels.length ? info.labels.join(' / ') : '变化形式');
+  }
+  function makeEntry(word, note) {
+    var e = DICT.w[word];
+    if (!e) return null;
+    return { ok: true, word: word, phonetic: e[0] || '', senses: sensesOf(e), note: note || '' };
+  }
+  /* 部分词形在 ECDICT 里有独立词条，但释义只是「take的过去式」这种提示 */
+  function isFormOnlyWord(w) {
+    var e = DICT.w[w];
+    if (!e) return false;
+    var lines = sensesOf(e);
+    return lines.length > 0 && lines.every(function (l) { return FORM_ONLY_RE.test(l); });
+  }
+  function dictDirect(w) {
+    var info = formInfo(w);
+    var exact = DICT.w[w];
+    if (exact && !isFormOnlyWord(w)) return makeEntry(w, info ? formNote(w, info) : '');
+    if (info && DICT.w[info.lemma]) return makeEntry(info.lemma, formNote(w, info));
+    if (exact) return makeEntry(w, '');
+    return null;
+  }
+  /* 词形索引没覆盖时按常见词尾规则反推原形 */
+  function inflectionCandidates(w) {
+    var out = [];
+    function add(x) { if (x && x.length >= 2 && x !== w && out.indexOf(x) < 0) out.push(x); }
+    if (/ies$/.test(w)) add(w.slice(0, -3) + 'y');
+    if (/ied$/.test(w)) add(w.slice(0, -3) + 'y');
+    if (/es$/.test(w)) add(w.slice(0, -2));
+    if (/s$/.test(w)) add(w.slice(0, -1));
+    if (/ed$/.test(w)) {
+      var b = w.slice(0, -2); add(b); add(b + 'e');
+      if (/([bcdfgklmnprstvz])\1$/.test(b)) add(b.slice(0, -1));
+    }
+    if (/ing$/.test(w)) {
+      var g = w.slice(0, -3); add(g); add(g + 'e');
+      if (/([bcdfgklmnprstvz])\1$/.test(g)) add(g.slice(0, -1));
+    }
+    if (/er$/.test(w)) { var r = w.slice(0, -2); add(r); add(r + 'e'); if (/i$/.test(r)) add(r.slice(0, -1) + 'y'); }
+    if (/est$/.test(w)) { var t = w.slice(0, -3); add(t); add(t + 'e'); if (/i$/.test(t)) add(t.slice(0, -1) + 'y'); }
+    if (/ily$/.test(w)) add(w.slice(0, -3) + 'y');
+    if (/ly$/.test(w)) add(w.slice(0, -2));
+    return out;
+  }
+  function dictLookup(raw) {
+    var query = cleanWord(raw);
+    if (!query) return { ok: false, query: String(raw == null ? '' : raw), word: '' };
+    function finish(entry, alias) {
+      if (!entry) return null;
+      entry.query = query;
+      if (alias) entry.note = (entry.note ? entry.note + '；' : '') + query + ' 是 ' + alias + ' 的变形';
+      return entry;
+    }
+    var tries = [];
+    if (/'s$/.test(query)) tries.push(query.slice(0, -2));
+    tries.push(query);
+    for (var i = 0; i < tries.length; i++) {
+      var hit = dictDirect(tries[i]);
+      if (hit) return finish(hit);
+    }
+    if (query.indexOf('-') > 0) {
+      var parts = query.split('-');
+      for (var p = 0; p < parts.length; p++) {
+        if (parts[p].length < 2) continue;
+        var ph = dictDirect(parts[p]);
+        if (ph) return finish(ph, parts[p]);
+      }
+    }
+    var cands = inflectionCandidates(query);
+    for (var k = 0; k < cands.length; k++) {
+      var fh = dictDirect(cands[k]) || makeEntry(cands[k], '');
+      if (fh) return finish(fh, cands[k]);
+    }
+    return { ok: false, query: query, word: query };
+  }
+
+  function speechAvailable() {
+    return !!(window.speechSynthesis && typeof window.SpeechSynthesisUtterance === 'function');
+  }
+  function speakWord(word) {
+    if (!word) return;
+    if (!speechAvailable()) { toast('当前设备不支持系统朗读'); return; }
+    try {
+      if (window.speechSynthesis.cancel) window.speechSynthesis.cancel();
+      var u = new window.SpeechSynthesisUtterance(word);
+      u.lang = 'en-US';
+      u.rate = 0.9;
+      window.speechSynthesis.speak(u);
+    } catch (e) { toast('朗读失败'); }
+  }
+
+  function defHtml(entry, opt) {
+    var o = opt || {};
+    if (!entry || !entry.ok) {
+      return '<div class="def-empty"><b>' + esc((entry && entry.query) || '') + '</b> 未收录' +
+        '<span>可能是专有名词、超纲词或拼写有误</span></div>';
+    }
+    var speak = (o.noSpeak || !speechAvailable()) ? '' :
+      '<button type="button" class="def-speak" data-speak="' + esc(entry.word) + '" aria-label="朗读 ' + esc(entry.word) + '" title="朗读">🔊</button>';
+    var head = '<div class="def-head"><span class="def-word">' + esc(entry.word) + '</span>' +
+      (entry.phonetic ? '<span class="def-ph">/' + esc(entry.phonetic) + '/</span>' : '') + speak + '</div>' +
+      (entry.note ? '<div class="def-note">' + esc(entry.note) + '</div>' : '');
+    var list = entry.senses.map(function (s) {
+      var m = /^([a-z]+\.(?:\s*[a-z]+\.)*)\s*(.*)$/i.exec(s);
+      if (m && m[2]) return '<li><span class="def-pos">' + esc(m[1]) + '</span><span class="def-zh">' + esc(m[2]) + '</span></li>';
+      return '<li><span class="def-zh">' + esc(s) + '</span></li>';
+    }).join('');
+    return '<div class="def-card">' + head + '<ul class="def-senses">' + list + '</ul></div>';
+  }
+
+  /* 划词释义弹层：点悬浮条「🔍 释义」时出现 */
+  var wordPopCtx = null;
+  function initWordPop() {
+    if (document.getElementById('wordPop')) return;
+    var pop = document.createElement('div');
+    pop.id = 'wordPop';
+    pop.className = 'word-pop';
+    if (pop.setAttribute) pop.setAttribute('role', 'dialog');
+    document.body.appendChild(pop);
+    pop.addEventListener('click', function (e) {
+      var t;
+      if ((t = e.target.closest('[data-speak]'))) { speakWord(t.dataset.speak); return; }
+      if ((t = e.target.closest('[data-pop-close]'))) { hideWordPop(); return; }
+      if ((t = e.target.closest('[data-pop-add]'))) {
+        if (!wordPopCtx) return;
+        var w = wordPopCtx.word;
+        if (addVocabEntry(w, wordPopCtx.paperId, wordPopCtx.block, wordPopCtx.start, wordPopCtx.end)) {
+          toast('已加入生词本：' + w);
+        } else {
+          toast('「' + w + '」已在生词本里');
+        }
+        hideWordPop();
+      }
+    });
+  }
+  function hideWordPop() {
+    var pop = document.getElementById('wordPop');
+    if (pop) { pop.classList.remove('show'); pop.innerHTML = ''; }
+    wordPopCtx = null;
+  }
+  function showWordPop(entry, rect, ctx) {
+    initWordPop();
+    var pop = document.getElementById('wordPop');
+    if (!pop) return;
+    wordPopCtx = ctx || null;
+    var addBtn = '';
+    if (ctx && ctx.canAdd) {
+      addBtn = vocabHas(ctx.word)
+        ? '<span class="pop-added">✓ 已在生词本</span>'
+        : '<button type="button" class="btn sm primary" data-pop-add="1">🔖 加入生词本</button>';
+    }
+    pop.innerHTML = defHtml(entry) +
+      '<div class="pop-actions">' + addBtn +
+      '<button type="button" class="btn sm ghost" data-pop-close="1">关闭</button></div>';
+    pop.classList.add('show');
+    if (!rect || !(window.innerWidth > 640)) return;
+    var vw = window.innerWidth || 1024;
+    var pw = pop.offsetWidth || 320, ph = pop.offsetHeight || 220;
+    var left = rect.left + rect.width / 2;
+    left = Math.max(pw / 2 + 8, Math.min(vw - pw / 2 - 8, left));
+    pop.style.left = left + 'px';
+    if (rect.top - ph - 14 < 8) {
+      pop.style.top = (rect.bottom + 12) + 'px';
+      pop.style.transform = 'translate(-50%, 0)';
+    } else {
+      pop.style.top = (rect.top - 12) + 'px';
+      pop.style.transform = 'translate(-50%, -100%)';
+    }
+  }
+  function showSelectedWordDef() {
+    if (!selCtx) return;
+    var raw = selCtx.text.trim();
+    if (!/^[A-Za-z][A-Za-z'’\-]*$/.test(raw)) { toast('请只选中一个英文单词'); return; }
+    var entry = dictLookup(raw);
+    var ctx = {
+      word: raw.toLowerCase(), canAdd: true,
+      paperId: selCtx.paperId, block: selCtx.block, start: selCtx.start, end: selCtx.end
+    };
+    var rect = selCtx.rect || null;
+    hideSelBar();
+    showWordPop(entry, rect, ctx);
+  }
+
   function initSelBar() {
     if (document.getElementById('selBar')) return;
     var bar = document.createElement('div');
@@ -3220,6 +3425,7 @@
         HL_COLORS.map(function (c) { return '<button type="button" class="sel-dot hl c-' + c + '" data-note="hl-' + c + '" title="' + c + '"></button>'; }).join('') +
       '</div>' +
       '<div class="sel-row sel-row-act">' +
+        '<button type="button" class="sel-word sel-tr" data-note="tr">🔍 释义</button>' +
         '<button type="button" class="sel-word" data-note="word">🔖 标记生词</button>' +
         '<button type="button" class="sel-clear" data-note="clear">🧽 清除</button>' +
         '<span class="spacer"></span>' +
@@ -3232,6 +3438,7 @@
       if (!t) return;
       var act = t.dataset.note;
       if (act === 'close') { hideSelBar(); return; }
+      if (act === 'tr') { showSelectedWordDef(); return; }
       if (act === 'word') { markSelectedWord(); return; }
       if (act === 'clear') { clearSelNotes(); return; }
       if (act.indexOf('style-') === 0) { UI.selStyle = act.slice(6); applySelNote(UI.selStyle, UI.selColor); return; }
@@ -3249,6 +3456,8 @@
     var bar = document.getElementById('selBar');
     if (!bar) return;
     var isWord = /^[A-Za-z][A-Za-z'’\-]*$/.test(ctx.text.trim());
+    var trBtn = bar.querySelector('.sel-tr');
+    if (trBtn) trBtn.style.display = isWord ? '' : 'none';
     bar.querySelector('.sel-word').style.display = isWord ? '' : 'none';
     bar.querySelector('.sel-clear').style.display = ctx.overlap ? '' : 'none';
     Array.prototype.forEach.call(bar.querySelectorAll('.sel-style'), function (b) {
@@ -3349,9 +3558,10 @@
     }
     selCtx = {
       paperId: paperId, block: block, start: start, end: end, text: txt,
+      rect: range.getBoundingClientRect ? range.getBoundingClientRect() : null,
       overlap: overlaps(notesFor(paperId, block), start, end)
     };
-    showSelBar(range.getBoundingClientRect(), selCtx);
+    showSelBar(selCtx.rect || range.getBoundingClientRect(), selCtx);
   }
 
   function hasTextSelection() {
@@ -3397,34 +3607,207 @@
     refreshAfterNote(selCtx.paperId, selCtx.block);
   }
 
+  function vocabHas(word) {
+    word = String(word == null ? '' : word).toLowerCase();
+    return state.vocab.some(function (v) { return v.word === word; });
+  }
+  function addVocabEntry(word, paperId, block, start, end) {
+    word = String(word == null ? '' : word).trim().toLowerCase();
+    if (!word || vocabHas(word)) return false;
+    var src = blockSourceText(paperId, block);
+    var sentence = src && typeof start === 'number' ? sentenceAround(src, start, end) : word;
+    state.vocab.unshift({
+      id: 'v' + Date.now() + Math.floor(Math.random() * 1000), word: word, paperId: paperId, block: block,
+      sentence: sentence, ts: Date.now(), mastered: false
+    });
+    save();
+    return true;
+  }
+
   function markSelectedWord() {
     if (!selCtx) return;
     var raw = selCtx.text.trim();
     if (!/^[A-Za-z][A-Za-z'’\-]*$/.test(raw)) { toast('请只选中一个英文单词'); return; }
     var word = raw.toLowerCase();
-    var dup = state.vocab.some(function (v) { return v.word === word; });
-    if (dup) { toast('「' + word + '」已在生词本里'); hideSelBar(); return; }
-    var src = blockSourceText(selCtx.paperId, selCtx.block);
-    var sentence = src ? sentenceAround(src, selCtx.start, selCtx.end) : raw;
-    state.vocab.unshift({
-      id: 'v' + Date.now(), word: word, paperId: selCtx.paperId, block: selCtx.block,
-      sentence: sentence, ts: Date.now(), mastered: false
-    });
-    save();
+    if (!addVocabEntry(word, selCtx.paperId, selCtx.block, selCtx.start, selCtx.end)) {
+      toast('「' + word + '」已在生词本里'); hideSelBar(); return;
+    }
     hideSelBar();
     clearNativeSelection();
     toast('已加入生词本：' + word);
   }
 
   /* ================= 生词本 ================= */
-  function renderVocab(view) {
+  function vocabSourceLabel(v) {
+    var p = PAPER_MAP[v.paperId];
+    var block = v.block || '';
+    var blockLabel;
+    if (block.indexOf('m:') === 0) blockLabel = '段落匹配 ' + block.slice(2) + ' 段';
+    else if (block.indexOf('o:') === 0) { var ob = block.split(':'); blockLabel = '第 ' + ob[1] + ' 题 · 选项 ' + ob[2]; }
+    else if (block.indexOf('s:') === 0) blockLabel = '第 ' + block.slice(2) + ' 题 · 题干';
+    else if (block.indexOf('z') === 0) blockLabel = '选词填空原文';
+    else if (block.indexOf('w:') === 0) blockLabel = '选词填空词库 ' + block.slice(2);
+    else if (block.indexOf('l:') === 0) blockLabel = '听力原文';
+    else if (block.indexOf('jt:en:') === 0) blockLabel = '精听第 ' + (parseInt(block.split(':')[2], 10) + 1) + ' 句';
+    else if (block === 'tr:en') blockLabel = '翻译参考译文';
+    else blockLabel = '仔细阅读 Passage ' + (parseInt(block.slice(2), 10) + 1);
+    return (p ? p.title : v.paperId) + ' · ' + blockLabel;
+  }
+
+  var VOCAB_TOPIC_ORDER = ['选词填空', '段落匹配', '仔细阅读', '听力', '听力精听', '翻译参考译文', '其他'];
+  function vocabTopic(v) {
+    var b = String(v.block || '');
+    if (b === 'z' || b.indexOf('w:') === 0) return '选词填空';
+    if (b.indexOf('m:') === 0) return '段落匹配';
+    if (b.indexOf('c:') === 0) return '仔细阅读';
+    if (b.indexOf('jt:') === 0) return '听力精听';
+    if (b.indexOf('l:') === 0) return '听力';
+    if (b.indexOf('tr:') === 0) return '翻译参考译文';
+    if (b.indexOf('o:') === 0) return parseInt(b.split(':')[1], 10) >= 46 ? '仔细阅读' : '听力';
+    if (b.indexOf('s:') === 0) {
+      var no = parseInt(b.slice(2), 10);
+      if (no >= 26 && no <= 35) return '选词填空';
+      if (no >= 36 && no <= 45) return '段落匹配';
+      return '仔细阅读';
+    }
+    return '其他';
+  }
+  function vocabFiltered() {
     var f = UI.vocab.filter;
-    var all = state.vocab.slice();
-    var list = all.filter(function (v) {
+    return state.vocab.filter(function (v) {
       if (f === 'todo') return !v.mastered;
       if (f === 'done') return v.mastered;
       return true;
     });
+  }
+  function paperRank(pid) {
+    for (var i = 0; i < PAPERS.length; i++) if (PAPERS[i].paper_id === pid) return i;
+    return 9999;
+  }
+  function vocabGroups(list) {
+    var mode = UI.vocab.group || 'all';
+    if (mode === 'topic') {
+      var tmap = {};
+      list.forEach(function (v) { var t = vocabTopic(v); (tmap[t] = tmap[t] || []).push(v); });
+      return VOCAB_TOPIC_ORDER.filter(function (t) { return tmap[t] && tmap[t].length; }).map(function (t) {
+        return { key: t, title: t, items: tmap[t] };
+      });
+    }
+    if (mode === 'paper') {
+      var pmap = {}, keys = [];
+      list.forEach(function (v) {
+        var k = v.paperId || '';
+        if (!pmap[k]) { pmap[k] = []; keys.push(k); }
+        pmap[k].push(v);
+      });
+      keys.sort(function (a, b) { return paperRank(a) - paperRank(b); });
+      return keys.map(function (k) {
+        return { key: k, title: PAPER_MAP[k] ? PAPER_MAP[k].title : k, items: pmap[k] };
+      });
+    }
+    return [{ key: 'all', title: '', items: list }];
+  }
+
+  function vocabItemHtml(v) {
+    var src = vocabSourceLabel(v);
+    var sent = esc(v.sentence || '');
+    var safe = String(v.word || '').replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+    sent = sent.replace(new RegExp('\\b' + safe + '\\b', 'i'), function (m) { return '<mark>' + m + '</mark>'; });
+    var open = !!UI.vocab.open[v.id];
+    return '<div class="vocab-item card' + (v.mastered ? ' done' : '') + (open ? ' def-on' : '') + '">' +
+      '<div class="vocab-main">' +
+        '<div class="vocab-word">' + esc(v.word) + '<span class="vocab-src">' + esc(src) + '</span></div>' +
+        '<div class="vocab-sent">' + sent + '</div>' +
+        '<div class="vocab-def"' + (open ? '' : ' hidden') + '>' + (open ? defHtml(dictLookup(v.word)) : '') + '</div>' +
+      '</div>' +
+      '<div class="vocab-actions">' +
+        '<button type="button" class="btn sm ghost vocab-def-btn' + (open ? ' active' : '') + '" data-vocab-def="' + v.id + '" aria-expanded="' + (open ? 'true' : 'false') + '">' + (open ? '收起释义' : '🔍 释义') + '</button>' +
+        '<button class="btn sm ghost" data-vocab-master="' + v.id + '">' + (v.mastered ? '↩ 恢复未掌握' : '✓ 标记已掌握') + '</button>' +
+        '<button class="btn sm ghost danger" data-vocab-del="' + v.id + '">删除</button>' +
+      '</div>' +
+    '</div>';
+  }
+
+  function vocabExportText() {
+    var list = vocabFiltered();
+    var mode = UI.vocab.group || 'all';
+    var f = UI.vocab.filter || 'all';
+    var modeName = { all: '全部生词', paper: '按套题分类', topic: '按题型分类' }[mode] || '全部生词';
+    var filterName = { all: '全部', todo: '未掌握', done: '已掌握' }[f] || '全部';
+    var d = new Date();
+    var stamp = d.getFullYear() + '-' + pad2(d.getMonth() + 1) + '-' + pad2(d.getDate()) + ' ' + pad2(d.getHours()) + ':' + pad2(d.getMinutes());
+    var lines = [];
+    lines.push('六级学习 · 生词本');
+    lines.push('导出时间：' + stamp);
+    lines.push('范围：' + filterName + ' · ' + modeName + ' · 共 ' + list.length + ' 个单词');
+    vocabGroups(list).forEach(function (g) {
+      if (!g.items.length) return;
+      lines.push('');
+      if (g.title) {
+        lines.push('==================== ' + g.title + '（' + g.items.length + '） ====================');
+        lines.push('');
+      }
+      g.items.forEach(function (v, i) {
+        var entry = dictLookup(v.word);
+        var head = (i + 1) + '. ' + v.word;
+        if (entry.ok && entry.phonetic) head += '  /' + entry.phonetic + '/';
+        lines.push(head);
+        lines.push('   释义：' + (entry.ok && entry.senses.length ? entry.senses.join('；') : '（词典未收录）'));
+        if (entry.ok && entry.note) lines.push('   说明：' + entry.note);
+        lines.push('   来源：' + vocabSourceLabel(v));
+        if (v.sentence) lines.push('   例句：' + String(v.sentence).replace(/\s+/g, ' ').trim());
+        lines.push('');
+      });
+    });
+    return { text: lines.join('\r\n'), count: list.length };
+  }
+
+  function downloadTextFile(filename, text) {
+    try {
+      var blob = new Blob(['\ufeff' + text], { type: 'text/plain;charset=utf-8' });
+      var url = URL.createObjectURL(blob);
+      var a = document.createElement('a');
+      a.href = url;
+      a.download = filename;
+      a.style.display = 'none';
+      document.body.appendChild(a);
+      a.click();
+      if (a.parentNode) a.parentNode.removeChild(a);
+      setTimeout(function () { try { URL.revokeObjectURL(url); } catch (e) { /* ignore */ } }, 1500);
+      return true;
+    } catch (e) { return false; }
+  }
+
+  function exportVocabTxt() {
+    var out = vocabExportText();
+    if (!out.count) { toast('生词本里还没有可导出的单词'); return false; }
+    var d = new Date();
+    var filename = 'CET6-生词本-' + d.getFullYear() + pad2(d.getMonth() + 1) + pad2(d.getDate()) + '-' + pad2(d.getHours()) + pad2(d.getMinutes()) + '.txt';
+    var cap = window.Capacitor;
+    var nativePlugin = cap && cap.Plugins && cap.Plugins.TextExport;
+    if (nativePlugin && typeof nativePlugin.save === 'function') {
+      nativePlugin.save({ filename: filename, content: '\ufeff' + out.text }).then(function (res) {
+        var where = res && res.path ? res.path : '系统下载目录';
+        toast('已导出 TXT：' + where);
+      }, function (err) {
+        if (!downloadTextFile(filename, out.text)) {
+          toast('导出失败：' + ((err && err.message) || '无法写入文件'));
+          return;
+        }
+        toast('已导出 TXT：' + filename);
+      });
+      return true;
+    }
+    if (!downloadTextFile(filename, out.text)) { toast('当前环境不支持导出文件'); return false; }
+    toast('已导出 TXT：' + filename + '（' + out.count + ' 个单词）');
+    return true;
+  }
+
+  function renderVocab(view) {
+    var f = UI.vocab.filter;
+    var gmode = UI.vocab.group || 'all';
+    var all = state.vocab.slice();
+    var list = vocabFiltered();
     var todo = all.filter(function (v) { return !v.mastered; }).length;
     var chips = [
       { id: 'all', name: '全部 ' + all.length },
@@ -3433,47 +3816,52 @@
     ].map(function (c) {
       return '<button type="button" class="filter-chip' + (f === c.id ? ' active' : '') + '" data-vfilter="' + c.id + '">' + c.name + '</button>';
     }).join('');
-
-    var items = list.map(function (v) {
-      var p = PAPER_MAP[v.paperId];
-      var blockLabel;
-      if (v.block.indexOf('m:') === 0) blockLabel = '段落匹配 ' + v.block.slice(2) + ' 段';
-      else if (v.block.indexOf('o:') === 0) { var ob = v.block.split(':'); blockLabel = '第 ' + ob[1] + ' 题 · 选项 ' + ob[2]; }
-      else if (v.block.indexOf('s:') === 0) blockLabel = '第 ' + v.block.slice(2) + ' 题 · 题干';
-      else if (v.block.indexOf('z') === 0) blockLabel = '选词填空原文';
-      else if (v.block.indexOf('w:') === 0) blockLabel = '选词填空词库 ' + v.block.slice(2);
-      else if (v.block.indexOf('l:') === 0) blockLabel = '听力原文';
-      else if (v.block.indexOf('jt:en:') === 0) blockLabel = '精听第 ' + (parseInt(v.block.split(':')[2], 10) + 1) + ' 句';
-      else if (v.block === 'tr:en') blockLabel = '翻译参考译文';
-      else blockLabel = '仔细阅读 Passage ' + (parseInt(v.block.slice(2), 10) + 1);
-      var src = (p ? p.title : v.paperId) + ' · ' + blockLabel;
-      var sent = esc(v.sentence || '');
-      var safe = v.word.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
-      sent = sent.replace(new RegExp('\\b' + safe + '\\b', 'i'), function (m) { return '<mark>' + m + '</mark>'; });
-      return '<div class="vocab-item card' + (v.mastered ? ' done' : '') + '">' +
-        '<div class="vocab-main">' +
-          '<div class="vocab-word">' + esc(v.word) + '<span class="vocab-src">' + esc(src) + '</span></div>' +
-          '<div class="vocab-sent">' + sent + '</div>' +
-        '</div>' +
-        '<div class="vocab-actions">' +
-          '<button class="btn sm ghost" data-vocab-master="' + v.id + '">' + (v.mastered ? '↩ 恢复未掌握' : '✓ 标记已掌握') + '</button>' +
-          '<button class="btn sm ghost danger" data-vocab-del="' + v.id + '">删除</button>' +
-        '</div>' +
-      '</div>';
+    var modeTabs = [
+      { id: 'all', name: '全部生词' },
+      { id: 'paper', name: '按套题分类' },
+      { id: 'topic', name: '按题型分类' }
+    ].map(function (m) {
+      return '<button type="button" class="tab' + (gmode === m.id ? ' active' : '') + '" data-vgroup="' + m.id + '">' + m.name + '</button>';
     }).join('');
+
+    var body;
+    if (!list.length) {
+      body = '<div class="card empty">' + (all.length ? '这个筛选下没有单词' : '还没有生词。去文章、精听或翻译里划一划、选中单词标记一下吧') + '</div>';
+    } else if (gmode === 'all') {
+      body = '<div class="vocab-list">' + list.map(vocabItemHtml).join('') + '</div>';
+    } else {
+      body = vocabGroups(list).map(function (g) {
+        return '<section class="vocab-group">' +
+          '<div class="vocab-group-head"><h3>' + esc(g.title) + '</h3><span class="vocab-group-count">' + g.items.length + ' 个</span></div>' +
+          '<div class="vocab-list">' + g.items.map(vocabItemHtml).join('') + '</div>' +
+        '</section>';
+      }).join('');
+    }
 
     view.innerHTML = '<div class="page">' +
       '<header class="page-head">' +
-        '<div><h1>生词本</h1><p class="sub">在文章、精听或翻译参考译文中选中单词 → 悬浮条「🔖 标记生词」，就会收进这里</p></div>' +
+        '<div><h1>生词本</h1><p class="sub">在文章、精听或翻译参考译文中选中单词 → 悬浮条「🔍 释义」直接查词，或「🔖 标记生词」收进这里；点「释义」查看音标与词性释义</p></div>' +
         '<div class="head-side">' + chips + '</div>' +
       '</header>' +
-      (list.length ? '<div class="vocab-list">' + items + '</div>'
-        : '<div class="card empty">' + (all.length ? '这个筛选下没有单词' : '还没有生词。去文章、精听或翻译里划一划、选中单词标记一下吧') + '</div>') +
+      '<div class="vocab-toolbar">' +
+        '<div class="tabs vocab-tabs">' + modeTabs + '</div>' +
+        '<button type="button" class="btn sm vocab-export" data-vocab-export="1">⬇ 导出 TXT</button>' +
+      '</div>' +
+      body +
     '</div>';
 
     view.onclick = function (e) {
       var t;
       if ((t = e.target.closest('[data-vfilter]'))) { UI.vocab.filter = t.dataset.vfilter; render(); return; }
+      if ((t = e.target.closest('[data-vgroup]'))) { UI.vocab.group = t.dataset.vgroup; render(true); return; }
+      if ((t = e.target.closest('[data-vocab-export]'))) { exportVocabTxt(); return; }
+      if ((t = e.target.closest('[data-speak]'))) { speakWord(t.dataset.speak); return; }
+      if ((t = e.target.closest('[data-vocab-def]'))) {
+        var dvid = t.dataset.vocabDef;
+        if (UI.vocab.open[dvid]) delete UI.vocab.open[dvid];
+        else UI.vocab.open[dvid] = true;
+        render(true); return;
+      }
       if ((t = e.target.closest('[data-vocab-master]'))) {
         var id = t.dataset.vocabMaster;
         state.vocab.forEach(function (v) { if (v.id === id) v.mastered = !v.mastered; });
@@ -3898,18 +4286,23 @@
         return;
       }
       if (k === 't' || k === 'T') { toggleTheme(); return; }
+      if (k === 'Escape') { hideWordPop(); return; }
       if (jtKeyHandler && jtKeyHandler(k)) {
         if (k === ' ' || k === 'Spacebar' || k.indexOf('Arrow') === 0) e.preventDefault();
       }
     });
-    window.addEventListener('hashchange', function () { closeEnterDialog(false); hideSelBar(); render(); });
+    window.addEventListener('hashchange', function () { closeEnterDialog(false); hideSelBar(); hideWordPop(); render(); });
     initSelBar();
+    initWordPop();
     document.addEventListener('mousedown', function (e) {
-    var bar = document.getElementById('selBar');
-      if (!bar || !bar.classList.contains('show')) return;
-      if (e.target && e.target.closest && e.target.closest('#selBar')) return;
-      hideSelBar();
+      var inBar = e.target && e.target.closest && e.target.closest('#selBar');
+      var inPop = e.target && e.target.closest && e.target.closest('#wordPop');
+      var bar = document.getElementById('selBar');
+      if (bar && bar.classList.contains('show') && !inBar) hideSelBar();
+      var pop = document.getElementById('wordPop');
+      if (pop && pop.classList.contains('show') && !inPop) hideWordPop();
     });
+    window.addEventListener('scroll', hideWordPop, { passive: true });
     /* 手机/平板长按选择文字时鼠标事件不可靠，用 selectionchange 弹出标注条 */
     var coarse = false;
     try { coarse = !!(window.matchMedia && window.matchMedia('(pointer: coarse)').matches); } catch (e) { /* ignore */ }

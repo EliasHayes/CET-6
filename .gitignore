@@ -47,3 +47,6 @@ __pycache__/
 /check_reading_analysis.py
 /work/
 /shots/
+
+# WorkBuddy workspace memory / local metadata
+.workbuddy/

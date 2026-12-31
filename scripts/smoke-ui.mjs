@@ -290,7 +290,7 @@ try {
     const passageWord = await selectWordInBlock(page, '.passage-card [data-block="z"]', 8);
     await page.waitForSelector('#selBar.show', { timeout: 3000 }).catch(() => {});
     if (await page.locator('#selBar').evaluate((el) => el.classList.contains('show'))) {
-      await page.locator('#selBar .sel-word').click();
+      await page.locator('#selBar [data-note="word"]').click();
       await page.waitForTimeout(150);
     }
     const passageVocab = await page.evaluate(() => {
@@ -304,7 +304,7 @@ try {
     const bankVocabWord = await selectWordInBlock(page, '.wordbank [data-block="w:B"]', 6);
     await page.waitForSelector('#selBar.show', { timeout: 3000 }).catch(() => {});
     if (await page.locator('#selBar').evaluate((el) => el.classList.contains('show'))) {
-      await page.locator('#selBar .sel-word').click();
+      await page.locator('#selBar [data-note="word"]').click();
       await page.waitForTimeout(150);
     }
     const bankVocab = await page.evaluate(() => {
@@ -360,14 +360,14 @@ try {
     const trWord1 = await selectWordInBlock(page, '[data-block="tr:en"]', 6);
     await page.waitForSelector('#selBar.show');
     ok(!!trWord1, '翻译参考译文可选词：' + trWord1);
-    ok(await page.locator('#selBar .sel-word').isVisible(), '翻译参考译文选词后出现「标记生词」按钮');
+    ok(await page.locator('#selBar [data-note="word"]').isVisible(), '翻译参考译文选词后出现「标记生词」按钮');
     ok(await page.locator('#selBar .sel-style').count() >= 3 && await page.locator('#selBar .sel-dot.hl').count() >= 5, '翻译参考译文出现划线与荧光笔工具');
     await page.locator('#selBar .sel-dot.hl.c-yellow').click();
     await page.waitForTimeout(180);
     ok(await page.locator('[data-block="tr:en"] .anno.hl').count() > 0, '翻译参考译文可应用荧光笔标注');
     const trWord2 = await selectWordInBlock(page, '[data-block="tr:en"]', 6);
     await page.waitForSelector('#selBar.show');
-    await page.locator('#selBar .sel-word').click();
+    await page.locator('#selBar [data-note="word"]').click();
     await page.waitForTimeout(180);
     const trVocab = await page.evaluate(() => (JSON.parse(localStorage.getItem('cet6.full.v2')).vocab || []).filter(v => v.block === 'tr:en'));
     ok(!!trWord2 && trVocab.length === 1 && trVocab[0].word === trWord2.toLowerCase(), '翻译参考译文的生词可加入生词本：' + trWord2);
@@ -386,7 +386,7 @@ try {
     const jtWord = await selectWordInBlock(page, '[data-block="jt:en:0"]', 6);
     await page.waitForSelector('#selBar.show');
     ok(!!jtWord, '精听英文句子可选词：' + jtWord);
-    ok(await page.locator('#selBar .sel-word').isVisible(), '精听选词后出现「标记生词」按钮');
+    ok(await page.locator('#selBar [data-note="word"]').isVisible(), '精听选词后出现「标记生词」按钮');
     await page.locator('#selBar .sel-dot.hl.c-green').click();
     await page.waitForTimeout(180);
     ok(await page.locator('[data-block="jt:en:0"] .anno.hl').count() > 0, '精听英文句子可应用荧光笔标注');
@@ -553,7 +553,7 @@ try {
     await page.waitForSelector('.jt-layout');
     const mobileJtWord = await selectWordInBlock(page, '[data-block="jt:en:0"]', 6);
     await page.waitForSelector('#selBar.show');
-    ok(!!mobileJtWord && await page.locator('#selBar .sel-word').isVisible(), '手机端精听选词后出现标注工具条');
+    ok(!!mobileJtWord && await page.locator('#selBar [data-note="word"]').isVisible(), '手机端精听选词后出现标注工具条');
     await page.locator('#selBar .sel-close').click();
     await assertNoOverflow(page, '精听做题页');
 
@@ -1081,6 +1081,107 @@ try {
       await new Promise((resolve) => davServer.close(resolve));
     }
   }
+  /* ---------------- 划词释义与生词本「释义」 ---------------- */
+  section('划词释义 / 生词本「释义」');
+  {
+    const ctx = await browser.newContext({ viewport: { width: 1280, height: 900 } });
+    const page = await newPage(ctx);
+    await page.goto(baseUrl + '#/reading', { waitUntil: 'load' });
+    await page.waitForSelector('#view .page');
+    await page.locator('[data-subtype="cloze"]').click();
+    await page.waitForSelector('[data-paper]');
+    await enterFirstCard(page);
+    await page.waitForSelector('.practice-layout');
+    const picked = await page.evaluate(() => {
+      const block = document.querySelector('.passage-card [data-block="z"]');
+      const D = window.CET6_DICT || { w: {}, f: {} };
+      const walker = document.createTreeWalker(block, NodeFilter.SHOW_TEXT);
+      while (walker.nextNode()) {
+        const cur = walker.currentNode;
+        const parent = cur.parentElement;
+        if (parent && parent.closest && parent.closest('.anno, [data-blank]')) continue;
+        const re = /[A-Za-z]{5,}/g;
+        let m;
+        while ((m = re.exec(cur.nodeValue || ''))) {
+          const lw = m[0].toLowerCase();
+          if (!D.w[lw] || !D.w[lw][0] || D.f[lw]) continue;
+          const range = document.createRange();
+          range.setStart(cur, m.index);
+          range.setEnd(cur, m.index + m[0].length);
+          const sel = window.getSelection();
+          sel.removeAllRanges();
+          sel.addRange(range);
+          parent.dispatchEvent(new MouseEvent('mouseup', { bubbles: true }));
+          return m[0];
+        }
+      }
+      return '';
+    });
+    ok(!!picked, '在原文中选中可查词典的单词：' + picked);
+    await page.waitForSelector('#selBar.show', { timeout: 3000 });
+    ok(await page.locator('#selBar [data-note="tr"]').isVisible(), '选中单词后悬浮条出现「释义」按钮');
+    await page.locator('#selBar [data-note="tr"]').click();
+    await page.waitForSelector('#wordPop.show');
+    const pop = await page.evaluate(() => {
+      const el = document.getElementById('wordPop');
+      return {
+        word: (el.querySelector('.def-word') || {}).textContent || '',
+        ph: (el.querySelector('.def-ph') || {}).textContent || '',
+        senses: el.querySelectorAll('.def-senses li').length,
+        speak: !!el.querySelector('[data-speak]'),
+        add: !!el.querySelector('[data-pop-add]')
+      };
+    });
+    ok(pop.word === picked.toLowerCase() && pop.ph.length > 2, '释义弹层显示单词与音标');
+    ok(pop.senses > 0, '释义弹层显示词性释义');
+    ok(pop.speak && pop.add, '释义弹层带发音按钮与「加入生词本」');
+    await page.locator('#wordPop [data-speak]').click();
+    ok(true, '点击发音按钮不报错');
+    await page.locator('#wordPop [data-pop-add]').click();
+    await page.waitForFunction(() => !document.getElementById('wordPop').classList.contains('show'));
+    ok(true, '加入生词本后释义弹层收起');
+    await gotoRoute(page, 'vocab');
+    ok(await page.locator('.vocab-item').count() === 1, '生词本出现刚加入的单词');
+    ok(!(await page.locator('.vocab-def').isVisible()) && await page.locator('.vocab-def .def-senses').count() === 0, '生词本默认不显示释义');
+    await page.locator('[data-vocab-def]').click();
+    await page.waitForSelector('.vocab-def .def-senses');
+    const expanded = await page.evaluate(() => {
+      const item = document.querySelector('.vocab-item');
+      return {
+        word: (item.querySelector('.def-word') || {}).textContent || '',
+        ph: !!item.querySelector('.def-ph'),
+        senses: item.querySelectorAll('.def-senses li').length,
+        speak: !!item.querySelector('.def-speak'),
+        btn: (item.querySelector('[data-vocab-def]') || {}).textContent || ''
+      };
+    });
+    ok(expanded.word === picked.toLowerCase() && expanded.ph && expanded.senses !== 0, '点击「释义」展开音标与词性释义');
+    ok(expanded.speak && expanded.btn.indexOf('收起') >= 0, '展开后可用发音按钮，按钮变为收起');
+    await page.locator('[data-vocab-def]').click();
+    await page.waitForTimeout(120);
+    ok(!(await page.locator('.vocab-def').isVisible()), '再次点击收起释义');
+
+    /* 分类视图与 TXT 导出 */
+    ok(await page.locator('[data-vgroup]').count() === 3, '生词本提供全部 / 按套题 / 按题型三种视图');
+    await page.locator('[data-vgroup="topic"]').click();
+    await page.waitForSelector('.vocab-group');
+    ok((await page.locator('.vocab-group-head h3').first().innerText()).includes('选词填空'), '按题型分类显示「选词填空」分组');
+    await page.locator('[data-vgroup="paper"]').click();
+    await page.waitForSelector('.vocab-group');
+    const groupTitle = await page.locator('.vocab-group-head h3').first().innerText();
+    ok(groupTitle.length > 3 && /年/.test(groupTitle), '按套题分类显示套卷标题：' + groupTitle);
+    const [download] = await Promise.all([
+      page.waitForEvent('download'),
+      page.locator('[data-vocab-export]').click()
+    ]);
+    const dlPath = await download.path();
+    const dlText = fs.readFileSync(dlPath, 'utf8');
+    ok(/^CET6-生词本-.*\.txt$/.test(download.suggestedFilename()), '导出 TXT 下载文件名正确：' + download.suggestedFilename());
+    ok(dlText.indexOf('六级学习 · 生词本') >= 0 && dlText.indexOf(picked.toLowerCase()) >= 0 && dlText.indexOf('释义：') >= 0, '导出的 TXT 含标题、单词与释义');
+    ok(dlText.indexOf('====================') >= 0 && dlText.indexOf('来源：') >= 0, '按当前分类导出带分组标题与来源');
+    await ctx.close();
+  }
+
 } finally {
   await browser.close();
   if (server) server.kill();

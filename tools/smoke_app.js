@@ -1,5 +1,5 @@
 /* 无浏览器 DOM 桩冒烟测试：在 Node 里用最小 DOM 桩跑一遍 app/assets/app.js 的渲染与主要交互路径。
-   覆盖：首页 / 阅读三题型 / 划线·荧光笔·生词标记 / 生词本 / 听力 / 听力精听 / 翻译 / 写作 / 整卷模拟 / 记录中心 / 主题
+   覆盖：首页 / 阅读三题型 / 划线·荧光笔·生词标记 / 划词释义 / 生词本 / 听力 / 听力精听 / 翻译 / 写作 / 整卷模拟 / 记录中心 / 主题
    用法：node tools/smoke_demo.js */
 const fs = require('fs');
 const path = require('path');
@@ -8,6 +8,7 @@ const root = path.resolve(__dirname, '..');
 const papersSrc = fs.readFileSync(path.join(root, 'app/data/papers.js'), 'utf8');
 const jingtingSrc = fs.readFileSync(path.join(root, 'app/data/jingting.js'), 'utf8');
 const analysisSrc = fs.readFileSync(path.join(root, 'app/data/analysis.js'), 'utf8');
+const dictSrc = fs.readFileSync(path.join(root, 'app/data/dict.js'), 'utf8');
 const appSrc = fs.readFileSync(path.join(root, 'app/assets/app.js'), 'utf8');
 
 /* ---------- 最小 DOM 桩 ---------- */
@@ -64,14 +65,17 @@ function makeSelBar() {
   const styleBtns = ['style-line', 'style-wave', 'style-dash'].map(n => ({ dataset: { note: n }, classList: cls() }));
   const dotBtns = ['line-red', 'line-blue', 'line-green', 'line-amber', 'line-purple'].map(n => ({ dataset: { note: n }, classList: cls() }));
   const wordBtn = { style: {}, dataset: { note: 'word' } };
+  const trBtn = { style: {}, dataset: { note: 'tr' } };
   const clearBtn = { style: {}, dataset: { note: 'clear' } };
   const bar = {
     id: '', className: '', innerHTML: '', style: {}, dataset: {},
     offsetWidth: 320, offsetHeight: 108,
     classList: cls(), _listeners: {},
+    click() { if (this.download && global.__dlHook) global.__dlHook(this.download); },
     addEventListener(t, fn) { (this._listeners[t] = this._listeners[t] || []).push(fn); },
     querySelector(sel) {
       if (sel === '.sel-word') return wordBtn;
+      if (sel === '.sel-tr') return trBtn;
       if (sel === '.sel-clear') return clearBtn;
       return null;
     },
@@ -81,7 +85,7 @@ function makeSelBar() {
       return [];
     }
   };
-  bar._wordBtn = wordBtn; bar._clearBtn = clearBtn;
+  bar._wordBtn = wordBtn; bar._clearBtn = clearBtn; bar._trBtn = trBtn;
   return bar;
 }
 
@@ -128,9 +132,17 @@ const timerEl = { textContent: '' };
 global.setInterval = function (fn) { tickerCb = fn; return 1; };
 global.clearInterval = function () {};
 
+const spoken = [];
+let __dlBlob = null;
+global.Blob = function (parts, opts) { this.parts = parts || []; this.type = opts && opts.type; };
+global.URL.createObjectURL = function (blob) { __dlBlob = blob; return 'blob:cet6-test'; };
+global.URL.revokeObjectURL = function () {};
 global.window = {
   scrollY: 0,
   innerWidth: 1200,
+  innerHeight: 800,
+  speechSynthesis: { cancel() {}, speak(u) { spoken.push(u); } },
+  SpeechSynthesisUtterance: function (t) { this.text = t; },
   scrollTo() {},
   confirm() { return true; },
   getSelection() { return sel; },
@@ -161,6 +173,7 @@ const win = global.window;
 new Function('window', papersSrc.replace(/^\uFEFF/, ''))(win);
 new Function('window', jingtingSrc.replace(/^\uFEFF/, ''))(win);
 new Function('window', analysisSrc.replace(/^\uFEFF/, ''))(win);
+new Function('window', dictSrc.replace(/^\uFEFF/, ''))(win);
 new Function('window', appSrc)(win);
 
 const view = els.view;
@@ -268,6 +281,12 @@ function barClick(note) {
   (bar._listeners.click || []).forEach(fn => fn({ target: { closest(s) { return s === '[data-note]' ? { dataset: { note } } : null; } } }));
 }
 
+function popClick(selector, ds) {
+  const pop = els.wordPop;
+  if (!pop) throw new Error('释义弹层未创建');
+  (pop._listeners.click || []).forEach(fn => fn({ target: { closest(s) { return s === selector ? { dataset: ds } : null; } } }));
+}
+
 /* ---------- 1. 首页 ---------- */
 console.log('[1] 首页');
 ok(has('欢迎回来'), '首页渲染出欢迎语');
@@ -276,6 +295,7 @@ ok(has('整卷模拟') && has('记录中心'), '入口文案完整');
 ok(has('听力精听') && has('生词本'), '首页有「听力精听」「生词本」入口');
 ok(has('id="selBar"') || !!els.selBar, '悬浮工具条已创建');
 ok(els.selBar && els.selBar.innerHTML.indexOf('data-note="style-wave"') >= 0 && els.selBar.innerHTML.indexOf('data-note="hl-yellow"') >= 0, '悬浮条含 3 种划线样式与 5 种荧光笔色');
+ok(els.selBar && els.selBar.innerHTML.indexOf('data-note="tr"') >= 0 && els.wordPop, '悬浮条含「释义」按钮，划词释义弹层已创建');
 
 /* ---------- 2. 阅读：选词填空 ---------- */
 console.log('[2] 阅读 · 选词填空');
@@ -339,6 +359,7 @@ const pStart = C0.indexOf(phrase);
 selectInBlock('c:0', pStart, phrase);
 ok(els.selBar.classList.contains('show'), '选中短语后悬浮条显示');
 ok(els.selBar._wordBtn.style.display === 'none', '选中的是短语时不显示「标记生词」');
+ok(els.selBar._trBtn.style.display === 'none', '选中的是短语时不显示「释义」');
 barClick('style-wave');
 ok(els.selBar.classList.contains('show') === false, '应用标注后悬浮条隐藏');
 ok(has('class="anno wave c-red"'), '生成波浪线 + 默认红色标注');
@@ -371,6 +392,7 @@ ok(has('class="anno dash c-blue"'), '虚线样式生效');
 /* 4.5 选单词 → 出现「标记生词」→ 进入生词本 */
 selectInBlock('c:0', firstWordStart, firstWord);
 ok(els.selBar._wordBtn.style.display === '', '选中单个单词时显示「标记生词」');
+ok(els.selBar._trBtn.style.display === '', '选中单个单词时显示「释义」');
 barClick('word');
 let voc = stateNow().vocab;
 ok(voc.length === 1 && voc[0].word === firstWord.toLowerCase(), '生词进入 state.vocab');
@@ -415,6 +437,124 @@ ok(has('这个筛选下没有单词'), '「未掌握」筛选下为空提示');
 click('[data-vfilter]', { vfilter: 'all' });
 click('[data-vocab-del]', { vocabDel: vid });
 ok(stateNow().vocab.length === 0 && has('还没有生词'), '删除生词后回到空状态');
+
+/* ---------- 5.5 划词释义 + 生词本「释义」展开 ---------- */
+console.log('[5.5] 划词释义 / 生词本释义');
+const DICT_W = win.CET6_DICT.w, DICT_F = win.CET6_DICT.f;
+let dw = '', di = -1;
+(C0.match(/[A-Za-z]{5,}/g) || []).some(w => {
+  const lw = w.toLowerCase();
+  if (lw === firstWord.toLowerCase() || !DICT_W[lw]) return false;
+  if (DICT_F[lw]) return false;
+  const idx = C0.indexOf(w);
+  if (idx < 0) return false;
+  dw = w; di = idx; return true;
+});
+ok(!!dw, '文章中找到可查词典的示例词');
+selectInBlock('c:0', di, dw);
+ok(els.selBar._trBtn.style.display === '', '选中可查单词时显示「释义」');
+barClick('tr');
+ok(els.selBar.classList.contains('show') === false, '点击「释义」后悬浮条收起');
+ok(els.wordPop.classList.contains('show'), '划词释义弹层显示');
+ok(els.wordPop.innerHTML.indexOf('def-word') >= 0 && els.wordPop.innerHTML.indexOf('>' + dw.toLowerCase() + '<') >= 0, '弹层显示单词原形');
+ok(els.wordPop.innerHTML.indexOf('def-ph') >= 0 && els.wordPop.innerHTML.indexOf('def-senses') >= 0, '弹层显示音标与词性释义');
+ok(els.wordPop.innerHTML.indexOf('data-speak="' + dw.toLowerCase() + '"') >= 0, '弹层包含系统朗读按钮');
+ok(els.wordPop.innerHTML.indexOf('data-pop-add') >= 0, '弹层内提供「加入生词本」');
+popClick('[data-speak]', { speak: dw.toLowerCase() });
+ok(spoken.length === 1 && spoken[0].text === dw.toLowerCase() && spoken[0].lang === 'en-US', '点击发音按钮调用系统 TTS 朗读');
+popClick('[data-pop-add]', { popAdd: '1' });
+ok(stateNow().vocab.length === 1 && stateNow().vocab[0].word === dw.toLowerCase(), '弹层内可直接加入生词本');
+ok(els.wordPop.classList.contains('show') === false, '加入生词本后弹层收起');
+
+/* 屈折形式（复数/过去式等）查词：展示原形释义并标注来源 */
+let fw = '', fi = -1, flemma = '';
+(C0.match(/[A-Za-z]{3,}/g) || []).some(w => {
+  const lw = w.toLowerCase();
+  if (lw === dw.toLowerCase() || lw === firstWord.toLowerCase()) return false;
+  const fv = DICT_F[lw];
+  if (!fv) return false;
+  const lem = fv.split(':')[0];
+  if (!DICT_W[lem]) return false;
+  const idx = C0.indexOf(w);
+  if (idx < 0) return false;
+  fw = w; fi = idx; flemma = lem; return true;
+});
+ok(!!fw, '文章中找到屈折变化词形（如复数/过去式）');
+if (fw) {
+  selectInBlock('c:0', fi, fw);
+  barClick('word');
+  ok(stateNow().vocab.some(v => v.word === fw.toLowerCase()), '屈折词形可标记进生词本');
+}
+/* 再从段落匹配段落里加一个生词，用于检验按套题/按题型分类 */
+let mw = '', mi = -1;
+(M_A.match(/[A-Za-z]{5,}/g) || []).some(w => {
+  const lw = w.toLowerCase();
+  if (!DICT_W[lw]) return false;
+  const idx = M_A.indexOf(w);
+  if (idx < 0) return false;
+  mw = w; mi = idx; return true;
+});
+ok(!!mw, '段落匹配段落中找到可查单词');
+if (mw) {
+  selectInBlock('m:A', mi, mw);
+  barClick('word');
+  ok(stateNow().vocab.some(v => v.block === 'm:A'), '段落匹配生词可加入生词本');
+}
+
+go('vocab');
+const expectedVocab = new Set([dw, fw, mw].filter(Boolean).map(x => x.toLowerCase())).size;
+ok(stateNow().vocab.length === expectedVocab && has('vocab-item'), '生词本列出新增条目（去重后 ' + expectedVocab + ' 个）');
+ok(has('data-vocab-def') && has('🔍 释义'), '生词本条目带「释义」按钮');
+ok(!has('def-senses') && !has('def-ph'), '生词本默认不显示释义');
+const dwEntry = stateNow().vocab.filter(v => v.word === dw.toLowerCase())[0];
+click('[data-vocab-def]', { vocabDef: dwEntry.id });
+ok(has('def-senses') && has('data-speak="' + dw.toLowerCase() + '"'), '点击「释义」后展开音标、词性释义与朗读'); 
+ok(has('/' + DICT_W[dw.toLowerCase()][0] + '/'), '展开后显示该词音标');
+ok(has('收起释义'), '展开后按钮变为「收起释义」');
+const spokenBefore = spoken.length;
+click('[data-speak]', { speak: dw.toLowerCase() });
+ok(spoken.length === spokenBefore + 1, '生词本释义内点击朗读生效');
+let fwEntry = null;
+if (fw) {
+  fwEntry = stateNow().vocab.filter(v => v.word === fw.toLowerCase())[0];
+  click('[data-vocab-def]', { vocabDef: fwEntry.id });
+  ok(has(fw.toLowerCase() + ' 是 ' + flemma + ' 的') && (has('>' + flemma + '<') || has('>' + fw.toLowerCase() + '<')), '屈折词形标注词形来源并显示词条释义');
+  click('[data-vocab-def]', { vocabDef: fwEntry.id });
+  ok(!has('def-senses') || has('data-vocab-def'), '折叠屈折词形释义面板');
+}
+click('[data-vocab-def]', { vocabDef: dwEntry.id });
+ok(!has('def-senses') && has('vocab-def" hidden'), '再次点击「收起释义」后隐藏释义');
+/* 分类视图与 TXT 导出 */
+ok(has('data-vgroup="all"') && has('全部生词') && has('按套题分类') && has('按题型分类'), '生词本提供全部 / 按套题 / 按题型三种视图');
+ok(has('data-vocab-export') && has('导出 TXT'), '生词本提供「导出 TXT」按钮');
+ok(!has('vocab-group') && has('vocab-list'), '默认「全部生词」以平铺列表显示');
+click('[data-vgroup]', { vgroup: 'topic' });
+ok(has('vocab-group') && has('<h3>仔细阅读</h3>'), '按题型分类显示仔细阅读分组');
+if (mw) ok(has('<h3>段落匹配</h3>'), '按题型分类显示段落匹配分组');
+let dlName = '';
+global.__dlHook = (n) => { dlName = n; };
+click('[data-vocab-export]', { vocabExport: '1' });
+const exportText = __dlBlob && __dlBlob.parts ? __dlBlob.parts.join('') : '';
+ok(dlName.indexOf('CET6-生词本-') === 0 && /\.txt$/.test(dlName), '点击导出生成 TXT 文件名');
+ok(exportText.indexOf('六级学习 · 生词本') >= 0 && exportText.indexOf('按题型分类') >= 0, 'TXT 含标题与导出范围');
+ok(exportText.indexOf('释义：') >= 0 && exportText.indexOf('来源：') >= 0 && exportText.indexOf('例句：') >= 0, 'TXT 每个单词含释义、来源与例句');
+if (mw) ok(exportText.indexOf('==================== 段落匹配') >= 0 && exportText.indexOf('==================== 仔细阅读') >= 0, 'TXT 按当前分类输出分组标题');
+/* Android 原生导出插件：存在 Capacitor.Plugins.TextExport 时优先走原生保存 */
+let nativeSaved = null;
+win.Capacitor = { Plugins: { TextExport: { save(o) { nativeSaved = o; return { then() {} }; } } } };
+click('[data-vocab-export]', { vocabExport: '1' });
+delete win.Capacitor;
+ok(nativeSaved && nativeSaved.filename.indexOf('CET6-生词本-') === 0 && nativeSaved.content.indexOf('六级学习 · 生词本') >= 0, 'Android 原生插件接收导出文件名与内容');
+click('[data-vgroup]', { vgroup: 'paper' });
+const paperTitles = Array.from(new Set(stateNow().vocab.map(v => {
+  const pp = win.CET6_PAPERS.filter(x => x.paper_id === v.paperId)[0];
+  return pp ? pp.title : v.paperId;
+})));
+ok(has('vocab-group') && has('vocab-group-count') && paperTitles.every(t => has('<h3>' + t + '</h3>')), '按套题分类按套卷标题分组并显示数量');
+click('[data-vgroup]', { vgroup: 'all' });
+ok(!has('vocab-group') && has('vocab-list'), '切回全部生词恢复平铺列表');
+stateNow().vocab.map(v => v.id).forEach(id => click('[data-vocab-del]', { vocabDel: id }));
+ok(stateNow().vocab.length === 0 && has('还没有生词'), '释义与导出测试后清理生词本');
 
 /* ---------- 6. 听力 ---------- */
 console.log('[6] 听力');

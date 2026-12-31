@@ -1,49 +1,46 @@
 {
-  "version": "2.2.3",
-  "publishedAt": "2026-12-30",
+  "version": "2.3.0",
+  "publishedAt": "2026-12-31",
   "notes": [
-    "应用内更新改为后台下载：开始后自动收起弹窗，可继续做题，侧边栏与手机「更多」显示下载进度",
-    "下载完成并通过校验后不会自动退出，改为由你点击「安装并重启」；也可稍后再安装",
-    "应用内更新支持多连接分块下载（Windows 8 连接、Android 6 连接）与断点续传，网络中断后可继续",
-    "自动测速 GitHub 与备用镜像并选择最快下载源；下载失败自动重试，无数据超时延长到 120 秒",
-    "更新进度显示下载速度与连接数；包含选词填空划词、Android 云同步与坚果云 409 修复",
-    "修复阅读选词填空无法在文章与词库选项中划词、划线、加荧光笔和标记生词的问题",
-    "选词填空词库选项改为可长按选词的按钮语义，安卓长按选词实测通过",
-    "修复 Android 端同步报错「but was MKCOL」：原生 WebDAV 请求改用 OkHttp，支持创建云端目录",
-    "修复坚果云同步「测试连接」在云端目录尚未创建时误报 HTTP 409 的问题",
-    "应用密码处新增：下载安装坚果云客户端，登录后在「设置 → 第三方应用管理」关联生成应用密码",
-    "包含坚果云 / WebDAV 自动同步与应用内检查更新"
+    "新增离线查词释义：在文章里选中单词后点悬浮条「🔍 释义」，直接查看音标、词性释义并朗读，还能一键加入生词本",
+    "生词本默认只显示单词、来源与例句，点每条「释义」展开音标、词性释义与发音；内置约 3.1 万条的离线词典，支持 took→take 词形还原",
+    "生词本新增「全部生词 / 按套题分类 / 按题型分类」三种视图，可按套卷或题型分组查看",
+    "生词本支持「导出 TXT」：导出当前筛选与分类下的单词、音标、释义、来源和例句；Windows 保存到下载目录，Android 写入系统「下载」文件夹",
+    "朗读使用系统语音（TTS），完全离线；设备不支持时自动隐藏朗读按钮；释义卡支持深色模式与手机底部弹层",
+    "新增 Android 原生文本导出插件 TextExport，无需存储权限写入系统下载目录",
+    "修复生词 ID 在连续极速添加时可能冲突的问题；生词本数据结构与云同步合并逻辑保持不变",
+    "包含 v2.2.3 的后台下载更新、延后安装，以及多连接分块、断点续传与备用镜像"
   ],
   "assets": {
     "windows-x64": {
-      "name": "CET6-Study-2.2.3-windows-x64-setup.exe",
-      "url": "https://github.com/EliasHayes/CET-6/releases/download/v2.2.3/CET6-Study-2.2.3-windows-x64-setup.exe",
+      "name": "CET6-Study-2.3.0-windows-x64-setup.exe",
+      "url": "https://github.com/EliasHayes/CET-6/releases/download/v2.3.0/CET6-Study-2.3.0-windows-x64-setup.exe",
       "mirrors": [
-        "https://gh-proxy.com/https://github.com/EliasHayes/CET-6/releases/download/v2.2.3/CET6-Study-2.2.3-windows-x64-setup.exe",
-        "https://ghproxy.net/https://github.com/EliasHayes/CET-6/releases/download/v2.2.3/CET6-Study-2.2.3-windows-x64-setup.exe"
+        "https://gh-proxy.com/https://github.com/EliasHayes/CET-6/releases/download/v2.3.0/CET6-Study-2.3.0-windows-x64-setup.exe",
+        "https://ghproxy.net/https://github.com/EliasHayes/CET-6/releases/download/v2.3.0/CET6-Study-2.3.0-windows-x64-setup.exe"
       ],
-      "sha256": "963410f1e3c60b0a3761519d5ff127e5629f0eb2bb7dfc0981617b11c13c46f2",
-      "size": 240481460
+      "sha256": "0d81b004ec2e1a4fb15c45930be2a1466371538a39a465f97d19ca826fcb77dd",
+      "size": 241381501
     },
     "android": {
-      "name": "CET6-Study-2.2.3-android.apk",
-      "url": "https://github.com/EliasHayes/CET-6/releases/download/v2.2.3/CET6-Study-2.2.3-android.apk",
+      "name": "CET6-Study-2.3.0-android.apk",
+      "url": "https://github.com/EliasHayes/CET-6/releases/download/v2.3.0/CET6-Study-2.3.0-android.apk",
       "mirrors": [
-        "https://gh-proxy.com/https://github.com/EliasHayes/CET-6/releases/download/v2.2.3/CET6-Study-2.2.3-android.apk",
-        "https://ghproxy.net/https://github.com/EliasHayes/CET-6/releases/download/v2.2.3/CET6-Study-2.2.3-android.apk"
+        "https://gh-proxy.com/https://github.com/EliasHayes/CET-6/releases/download/v2.3.0/CET6-Study-2.3.0-android.apk",
+        "https://ghproxy.net/https://github.com/EliasHayes/CET-6/releases/download/v2.3.0/CET6-Study-2.3.0-android.apk"
       ],
-      "sha256": "4c13957185e401ae1fe38cd2ec40c018d32f0053f59abfcbb3e2920e26e09ffa",
-      "size": 148986535
+      "sha256": "f2febad786de07df4083d55369d5c120a34592723e27a2e7a1cbffdf262aade0",
+      "size": 150107635
     },
     "pwa": {
       "name": "CET6-Web-PWA.zip",
-      "url": "https://github.com/EliasHayes/CET-6/releases/download/v2.2.3/CET6-Web-PWA.zip",
+      "url": "https://github.com/EliasHayes/CET-6/releases/download/v2.3.0/CET6-Web-PWA.zip",
       "mirrors": [
-        "https://gh-proxy.com/https://github.com/EliasHayes/CET-6/releases/download/v2.2.3/CET6-Web-PWA.zip",
-        "https://ghproxy.net/https://github.com/EliasHayes/CET-6/releases/download/v2.2.3/CET6-Web-PWA.zip"
+        "https://gh-proxy.com/https://github.com/EliasHayes/CET-6/releases/download/v2.3.0/CET6-Web-PWA.zip",
+        "https://ghproxy.net/https://github.com/EliasHayes/CET-6/releases/download/v2.3.0/CET6-Web-PWA.zip"
       ],
-      "sha256": "012fb031131ab34298691b580578c9b00c092b2299d48d91ab8c44cc534c0251",
-      "size": 120854684
+      "sha256": "ca03721011672db1760c2b782eb798d6f8210f962c3ccdf33ad438ee9ae9c42f",
+      "size": 121986776
     }
   }
 }

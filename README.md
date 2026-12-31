@@ -1,10 +1,10 @@
 # 六级学习 · CET-6 全题型
 
-[![Version](https://img.shields.io/badge/version-v2.2.3-3d5af1)](https://github.com/EliasHayes/CET-6/releases/tag/v2.2.3)
+[![Version](https://img.shields.io/badge/version-v2.3.0-3d5af1)](https://github.com/EliasHayes/CET-6/releases/tag/v2.3.0)
 [![Release](https://img.shields.io/github/v/release/EliasHayes/CET-6)](https://github.com/EliasHayes/CET-6/releases/latest)
 [![Platforms](https://img.shields.io/badge/platforms-Windows%20%7C%20Android%20%7C%20macOS%20%7C%20iOS%20%7C%20PWA-1f9d63)](#平台与产物)
 
-**v2.0.0 把原来的「六级精听」升级为覆盖听力、精听、阅读、翻译、写作和整卷模拟的完整六级学习应用；当前 v2.2.3 把应用内更新改为后台下载：开始后可以关闭弹窗继续做题，完成后由你选择「安装并重启」，不再长时间占用界面；同时保留多连接、断点续传、备用镜像以及选词填空划词、Android 云同步等修复。** 手机、平板和桌面共用 `app/` 里的同一份离线题库与交互代码；Windows、Android 已提供现成安装包，macOS / iOS 可使用 PWA，或从源码在 Mac 上构建原生应用。
+**v2.0.0 把原来的「六级精听」升级为覆盖听力、精听、阅读、翻译、写作和整卷模拟的完整六级学习应用；当前 v2.3.0 新增离线查词释义与生词本分类导出：文章里选中单词即可查看音标、词性释义并朗读，生词本默认收起释义、可按套题或题型分类，并支持导出 TXT；同时保留后台下载更新、多连接断点续传、划词标注与云同步等能力。** 手机、平板和桌面共用 `app/` 里的同一份离线题库与交互代码；Windows、Android 已提供现成安装包，macOS / iOS 可使用 PWA，或从源码在 Mac 上构建原生应用。
 
 <p align="center">
   <img src="docs/screenshots/desktop-home.png" width="720" alt="Windows 桌面版首页">
@@ -21,9 +21,9 @@
 
 | 平台 | 下载 / 使用方式 | 当前状态 |
 |---|---|---|
-| Windows 10/11 x64 | [Releases](https://github.com/EliasHayes/CET-6/releases/tag/v2.2.3) 中的 `CET6-Study-2.2.3-windows-x64-setup.exe`（NSIS，约 229 MB） | ✅ 已构建；`win-unpacked` 启动、离线音频验证通过（未用真实安装器测试） |
-| Android 7.0+ | Releases 中的 `CET6-Study-2.2.3-android.apk`（Release，已签名，约 142 MB） | ✅ 已构建；Releases 同时提供上架用 `CET6-Study-2.2.3-android.aab` |
-| PWA / 网页 | Releases 中的 `CET6-Web-PWA.zip`（约 115 MB） | ✅ 已构建；可安装到 Windows、macOS、Android、iPhone/iPad |
+| Windows 10/11 x64 | [Releases](https://github.com/EliasHayes/CET-6/releases/tag/v2.3.0) 中的 `CET6-Study-2.3.0-windows-x64-setup.exe`（NSIS，约 230 MB） | ✅ 已构建；`win-unpacked` 启动、离线音频验证通过（未用真实安装器测试） |
+| Android 7.0+ | Releases 中的 `CET6-Study-2.3.0-android.apk`（Release，已签名，约 143 MB） | ✅ 已构建；Releases 同时提供上架用 `CET6-Study-2.3.0-android.aab` |
+| PWA / 网页 | Releases 中的 `CET6-Web-PWA.zip`（约 116 MB） | ✅ 已构建；可安装到 Windows、macOS、Android、iPhone/iPad |
 | macOS 13+ 原生 | 源码中提供 Electron 配置；`npm run build:mac` 产出 Intel x64 / Apple Silicon arm64 的 `.dmg` 与 `.zip` | ⚠️ 本仓库尚未发布原生 DMG（在 Windows 上无法打包）；Mac 上可用 PWA 或本地构建 |
 | iPhone / iPad 原生 | 源码保留 Capacitor iOS 工程与 Actions 构建模板；需在 Mac + Xcode 用 Apple ID 签名 | ⚠️ 当前不发布 iOS 原生安装包；可直接把 PWA 添加到主屏幕 |
 
@@ -36,6 +36,8 @@
 - **完整题型**：听力、选词填空、段落匹配、仔细阅读、翻译、写作、整卷模拟
 - **学习闭环**：自动判分、错题本、生词本、成绩曲线、逐题解析、原文定位
 - **划词标注**：阅读、听力、翻译参考译文和精听句子可选词划线 / 荧光笔 / 标记生词；桌面、触屏均可使用
+- **离线查词释义**：选词后点悬浮条「🔍 释义」即可查看音标、词性中文释义与系统朗读（TTS），并可直接加入生词本；生词本默认只显示单词、来源与例句，点每条「释义」才展开解释。内置约 3.1 万词条的 ECDICT 精简词典（含 3 万条词形索引，支持 `took → take` 这类屈折形式还原），全程离线、无需联网。
+- **生词本分类与导出**：支持「全部生词 / 按套题分类 / 按题型分类」三种视图；点「⬇ 导出 TXT」会把当前筛选与分类下的单词、音标、释义、来源和例句导出为 UTF-8 文本（Windows 保存到浏览器/系统下载目录，Android 通过原生插件写入系统「下载」文件夹）。
 - **手机端布局**：顶部品牌栏、固定底部标签栏、“更多”抽屉、安全区适配、44px 级别触控区域
 - **快速进入练习**：点击套卷卡片弹出确认框，显示模块与套卷信息；取消留在原地，确认后直接进入做题页，无需滚到底部找按钮
 - **应用内更新**：桌面左侧栏 / 手机「更多」面板中的「检查更新」会读取 GitHub 最新 Release 的 `update.json`，显示版本与更新说明；确认后由应用下载更新包、校验 SHA-256 并启动安装（Windows 自动静默安装并重启；Android 交给系统安装器）。PWA 通过 Service Worker / `update.json` 刷新缓存
@@ -45,18 +47,18 @@
 
 ## 下载与使用
 
-最新版本下载页：[Releases v2.2.3](https://github.com/EliasHayes/CET-6/releases/tag/v2.2.3)
+最新版本下载页：[Releases v2.3.0](https://github.com/EliasHayes/CET-6/releases/tag/v2.3.0)
 
 ### Windows
 
-下载并双击 `CET6-Study-2.2.3-windows-x64-setup.exe`。可以选择安装目录并创建桌面 / 开始菜单快捷方式。安装包未使用商业代码签名证书，SmartScreen 首次提示“未知发布者”时选择“更多信息 → 仍要运行”。安装后，后续版本可在应用内点击「检查更新」后台下载，下载完成后再点「安装并重启」。
+下载并双击 `CET6-Study-2.3.0-windows-x64-setup.exe`。可以选择安装目录并创建桌面 / 开始菜单快捷方式。安装包未使用商业代码签名证书，SmartScreen 首次提示“未知发布者”时选择“更多信息 → 仍要运行”。安装后，后续版本可在应用内点击「检查更新」后台下载，下载完成后再点「安装并重启」。
 
 ### Android
 
-下载 `CET6-Study-2.2.3-android.apk`，发送到手机安装；首次需允许文件管理器 / 浏览器“安装未知应用”。安装后，后续版本可在「更多 → 检查更新」中后台下载，下载完成后再点「安装并重启」交给系统安装器；首次自动安装需允许「六级学习」安装未知应用。
+下载 `CET6-Study-2.3.0-android.apk`，发送到手机安装；首次需允许文件管理器 / 浏览器“安装未知应用”。安装后，后续版本可在「更多 → 检查更新」中后台下载，下载完成后再点「安装并重启」交给系统安装器；首次自动安装需允许「六级学习」安装未知应用。
 
 - APK 使用本项目 Release 密钥签名，未上传到 Google Play。
-- 需要上架时可使用 Releases 中的 `CET6-Study-2.2.3-android.aab`。
+- 需要上架时可使用 Releases 中的 `CET6-Study-2.3.0-android.aab`。
 - 后续升级包必须使用同一把签名密钥，否则无法覆盖安装。
 
 ### macOS
@@ -96,7 +98,7 @@ npm run web
 # http://127.0.0.1:8080
 ```
 
-> 直接双击 `index.html`（`file://`）不能安装 PWA；PWA 首次联网打开后会缓存题库，音频在首次播放后才会缓存。发布新版时请更新 `app/sw.js` 的 `VERSION`（当前为 `cet6-pwa-v6`）。
+> 直接双击 `index.html`（`file://`）不能安装 PWA；PWA 首次联网打开后会缓存题库，音频在首次播放后才会缓存。发布新版时请更新 `app/sw.js` 的 `VERSION`（当前为 `cet6-pwa-v10`）。
 
 ## 学习记录
 
@@ -127,6 +129,7 @@ npm run web                  # 本地网页调试：http://127.0.0.1:8080
 npm start                    # 直接运行 Electron 桌面版
 npm run smoke                # Node DOM 冒烟测试（原有功能回归）
 npm run test:ui              # 真实 Chrome + Electron 的布局、触屏、PWA、离线测试
+python tools/build_dict.py   # 可选：从 .runtime/dict/ecdict.csv 重新生成离线词典 app/data/dict.js
 npm run icons                # 重新生成 build/、app/icons/、assets/ 图标与启动图
 npm run build:win            # Windows NSIS 安装包 → dist/desktop/
 npm run build:web            # PWA 压缩包 → dist/web/CET6-Web-PWA.zip
@@ -163,7 +166,7 @@ xcodebuild -project ios/App/App.xcodeproj -scheme App \
 app/                     共享 Web 应用（原生 JS，无构建步骤）
   index.html             SPA 入口、PWA 资源引用、手机顶栏 / 底部栏 / 更多面板
   assets/                app.js、style.css
-  data/                  papers.js、jingting.js、analysis.js（由工具脚本生成）
+  data/                  papers.js、jingting.js、analysis.js、dict.js（前三个由数据脚本生成；dict.js 由 tools/build_dict.py 从 ECDICT 生成）
   audio/                 30 套听力 mp3（约 136 MB）
   icons/                 PWA 图标
   manifest.webmanifest   PWA 清单
@@ -204,7 +207,16 @@ signing/                 Android 发布签名说明（密钥文件不入库）
 
 更完整的发布说明见 [v2.2.3 发布说明](docs/release-v2.2.3.md)。
 
-### v2.2.3（当前）
+### v2.3.0（当前）
+
+- 新增离线查词释义：选词后点悬浮条「🔍 释义」弹出释义卡（单词、音标、词性中文释义、系统朗读、加入生词本）；生词本条目默认不显示释义，点「🔍 释义」展开、点「收起释义」折叠。
+- 内置 `app/data/dict.js`：由 `tools/build_dict.py` 从 ECDICT（MIT）生成，含 31,289 个词条与 29,801 条词形索引（2.93 MB），支持 `took → take`、`employees → employee` 等屈折形式还原与连字符/所有格处理。
+- 生词本新增「全部生词 / 按套题分类 / 按题型分类」视图与「导出 TXT」；Android 新增原生插件 `TextExportPlugin` 将文本写入系统「下载」文件夹，Windows / PWA 走浏览器下载。
+- 修复生词 ID 连续极速添加时可能冲突的问题；PWA 缓存 `cet6-pwa-v10`。
+- 版本升级到 2.3.0：Android `versionCode 10` / `versionName 2.3.0`、iOS `CURRENT_PROJECT_VERSION 10` / `MARKETING_VERSION 2.3.0`。
+- 自动化测试：`npm run smoke` 258 项、`npm run test:ui` 238 项全部通过。
+
+### v2.2.3（历史版本）
 
 - 更新改为后台下载：点击「后台下载更新」后自动收起弹窗，可继续做题；侧边栏更新入口和手机「更多 → 检查更新」持续显示下载百分比。
 - 下载过程中可以随时重新打开弹窗查看速度、连接数与进度，也可以关闭弹窗让下载在后台继续。

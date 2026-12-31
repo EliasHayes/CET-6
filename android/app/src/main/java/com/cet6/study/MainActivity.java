@@ -9,6 +9,7 @@ public class MainActivity extends BridgeActivity {
     protected void onCreate(Bundle savedInstanceState) {
         registerPlugin(AppUpdaterPlugin.class);
         registerPlugin(WebDavPlugin.class);
+        registerPlugin(TextExportPlugin.class);
         super.onCreate(savedInstanceState);
     }
 }

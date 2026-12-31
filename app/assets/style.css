@@ -708,8 +708,50 @@ html[data-theme="dark"] .anno.hl.c-purple { background: rgba(160, 122, 255, .28)
   border: 1px solid var(--border); background: var(--surface-2); color: var(--text-2);
 }
 .sel-word { border-color: var(--primary); background: var(--primary-soft); color: var(--primary-ink); font-weight: 600; }
+.sel-word.sel-tr { border-color: var(--border-strong); background: var(--surface-2); color: var(--text); }
 .sel-close { width: 26px; height: 26px; padding: 0; cursor: pointer; border: none; background: transparent; color: var(--text-3); border-radius: 8px; }
 .sel-close:hover { background: var(--surface-2); color: var(--text); }
+
+/* ================= 词典 / 释义 ================= */
+.word-pop {
+  position: fixed; z-index: 95; display: none;
+  width: 320px; max-width: calc(100vw - 16px);
+  padding: 14px 15px 12px;
+  background: var(--surface); border: 1px solid var(--border-strong);
+  border-radius: 14px; box-shadow: 0 14px 38px -12px rgba(16, 24, 40, .45);
+  color: var(--text); user-select: none;
+}
+.word-pop.show { display: block; animation: popFade .14s ease-out; }
+@keyframes popFade { from { opacity: 0; } to { opacity: 1; } }
+.def-head { display: flex; align-items: baseline; flex-wrap: wrap; gap: 8px; }
+.def-word { font-family: var(--serif); font-size: 21px; font-weight: 700; letter-spacing: .2px; color: var(--text); }
+.def-ph { font-size: 13.5px; color: var(--text-2); }
+.def-speak {
+  flex: none; width: 28px; height: 28px; padding: 0; cursor: pointer; line-height: 1;
+  border-radius: 50%; border: 1px solid var(--border); background: var(--surface-2); font-size: 13px;
+}
+.def-speak:hover { border-color: var(--primary); background: var(--primary-soft); }
+.def-note { margin-top: 5px; font-size: 12.5px; color: var(--amber); line-height: 1.5; }
+.def-senses {
+  list-style: none; margin: 9px 0 0; padding: 0;
+  display: flex; flex-direction: column; gap: 5px; max-height: 190px; overflow: auto;
+}
+.def-senses li { display: flex; gap: 7px; font-size: 14px; line-height: 1.55; color: var(--text); }
+.def-pos { flex: none; min-width: 30px; padding-top: 2px; font-size: 12.5px; font-weight: 600; color: var(--primary-ink); }
+.def-zh { flex: 1; min-width: 0; word-break: break-word; }
+.def-empty { font-size: 14px; color: var(--text-2); line-height: 1.6; }
+.def-empty b { color: var(--text); font-family: var(--serif); font-size: 17px; }
+.def-empty span { display: block; margin-top: 3px; font-size: 12.5px; color: var(--text-3); }
+.pop-actions { display: flex; align-items: center; justify-content: flex-end; gap: 8px; margin-top: 11px; padding-top: 10px; border-top: 1px dashed var(--border); }
+.pop-added { margin-right: auto; font-size: 12.5px; font-weight: 600; color: var(--green); }
+@media (max-width: 640px) {
+  .word-pop {
+    left: 8px !important; right: 8px; top: auto !important;
+    bottom: calc(12px + var(--safe-bottom)); width: auto; max-width: none;
+    transform: none !important;
+  }
+  .word-pop .def-senses { max-height: 32vh; }
+}
 
 /* ================= 生词本 ================= */
 .vocab-list { display: flex; flex-direction: column; gap: 12px; }
@@ -720,6 +762,17 @@ html[data-theme="dark"] .anno.hl.c-purple { background: rgba(160, 122, 255, .28)
 .vocab-sent { margin-top: 6px; font-size: 14px; line-height: 1.65; color: var(--text-2); }
 .vocab-sent mark { background: rgba(255, 214, 10, .45); color: inherit; border-radius: 3px; padding: 0 2px; }
 .vocab-actions { flex: none; display: flex; gap: 6px; }
+.vocab-toolbar { display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap; margin-bottom: 14px; }
+.vocab-toolbar .tabs { margin-bottom: 0; }
+.vocab-export { flex: none; }
+.vocab-group + .vocab-group { margin-top: 18px; }
+.vocab-group-head { display: flex; align-items: baseline; gap: 8px; margin: 0 2px 8px; }
+.vocab-group-head h3 { font-size: 15.5px; font-weight: 650; color: var(--text); }
+.vocab-group-count { font-size: 12.5px; color: var(--text-3); }
+.vocab-def { margin-top: 10px; padding-top: 10px; border-top: 1px dashed var(--border); }
+.vocab-def[hidden] { display: none; }
+.vocab-def .def-senses { max-height: none; }
+.vocab-def-btn.active { border-color: var(--primary); background: var(--primary-soft); color: var(--primary-ink); }
 .vocab-item.done { opacity: .62; }
 .btn.ghost.danger { color: var(--red); }
 .btn.ghost.danger:hover { border-color: var(--red); color: var(--red); }

@@ -3,7 +3,7 @@
    注意：每次升级发布网页版时请更新 VERSION。 */
 'use strict';
 
-var VERSION = 'cet6-pwa-v9';
+var VERSION = 'cet6-pwa-v10';
 var PRECACHE = [
   './',
   './index.html',
@@ -13,6 +13,7 @@ var PRECACHE = [
   './data/papers.js',
   './data/jingting.js',
   './data/analysis.js',
+  './data/dict.js',
   './icons/icon-192.png',
   './icons/icon-512.png',
   './icons/icon-maskable-512.png',
