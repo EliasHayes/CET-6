@@ -1142,21 +1142,28 @@ try {
     ok(true, '加入生词本后释义弹层收起');
     await gotoRoute(page, 'vocab');
     ok(await page.locator('.vocab-item').count() === 1, '生词本出现刚加入的单词');
-    ok(!(await page.locator('.vocab-def').isVisible()) && await page.locator('.vocab-def .def-senses').count() === 0, '生词本默认不显示释义');
+    ok(!(await page.locator('.vocab-def').isVisible()) && await page.locator('.vocab-def .def-senses').count() === 0, '生词本默认不展开释义');
+    const header = await page.evaluate(() => {
+      const item = document.querySelector('.vocab-item');
+      return {
+        ph: (item.querySelector('.vocab-ph') || {}).textContent || '',
+        speak: !!item.querySelector('.vocab-term [data-speak]'),
+        dupHead: !!item.querySelector('.vocab-def .def-word')
+      };
+    });
+    ok(header.ph.length > 2 && header.speak && !header.dupHead, '音标与发音按钮直接跟在单词后，无需展开释义');
     await page.locator('[data-vocab-def]').click();
     await page.waitForSelector('.vocab-def .def-senses');
     const expanded = await page.evaluate(() => {
       const item = document.querySelector('.vocab-item');
       return {
-        word: (item.querySelector('.def-word') || {}).textContent || '',
-        ph: !!item.querySelector('.def-ph'),
-        senses: item.querySelectorAll('.def-senses li').length,
-        speak: !!item.querySelector('.def-speak'),
+        senses: item.querySelectorAll('.vocab-def .def-senses li').length,
+        dupHead: !!item.querySelector('.vocab-def .def-head'),
         btn: (item.querySelector('[data-vocab-def]') || {}).textContent || ''
       };
     });
-    ok(expanded.word === picked.toLowerCase() && expanded.ph && expanded.senses !== 0, '点击「释义」展开音标与词性释义');
-    ok(expanded.speak && expanded.btn.indexOf('收起') >= 0, '展开后可用发音按钮，按钮变为收起');
+    ok(expanded.senses > 0 && !expanded.dupHead, '点击「释义」只展开词性释义，不重复显示音标');
+    ok(expanded.btn.indexOf('收起') >= 0, '展开后按钮变为「收起释义」');
     await page.locator('[data-vocab-def]').click();
     await page.waitForTimeout(120);
     ok(!(await page.locator('.vocab-def').isVisible()), '再次点击收起释义');
@@ -1166,10 +1173,18 @@ try {
     await page.locator('[data-vgroup="topic"]').click();
     await page.waitForSelector('.vocab-group');
     ok((await page.locator('.vocab-group-head h3').first().innerText()).includes('选词填空'), '按题型分类显示「选词填空」分组');
+    ok(await page.locator('.vocab-item').count() === 0 && await page.locator('[data-vgroup-all]').isVisible(), '分类视图默认收纳分组并显示「全部展开」');
+    await page.locator('.vocab-group-head').first().click();
+    await page.waitForSelector('.vocab-group .vocab-item');
+    ok(await page.locator('.vocab-group .vocab-item').count() === 1, '点击分组标题展开该组生词');
+    await page.locator('.vocab-group-head').first().click();
+    await page.waitForFunction(() => !document.querySelector('.vocab-item'));
+    ok(true, '再次点击分组标题收起该组');
     await page.locator('[data-vgroup="paper"]').click();
     await page.waitForSelector('.vocab-group');
     const groupTitle = await page.locator('.vocab-group-head h3').first().innerText();
     ok(groupTitle.length > 3 && /年/.test(groupTitle), '按套题分类显示套卷标题：' + groupTitle);
+    ok(await page.locator('.vocab-item').count() === 0, '按套题分类同样默认收纳');
     const [download] = await Promise.all([
       page.waitForEvent('download'),
       page.locator('[data-vocab-export]').click()

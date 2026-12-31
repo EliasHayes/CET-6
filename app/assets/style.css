@@ -764,11 +764,24 @@ html[data-theme="dark"] .anno.hl.c-purple { background: rgba(160, 122, 255, .28)
 .vocab-actions { flex: none; display: flex; gap: 6px; }
 .vocab-toolbar { display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap; margin-bottom: 14px; }
 .vocab-toolbar .tabs { margin-bottom: 0; }
+.vocab-toolbar-actions { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
 .vocab-export { flex: none; }
-.vocab-group + .vocab-group { margin-top: 18px; }
-.vocab-group-head { display: flex; align-items: baseline; gap: 8px; margin: 0 2px 8px; }
-.vocab-group-head h3 { font-size: 15.5px; font-weight: 650; color: var(--text); }
-.vocab-group-count { font-size: 12.5px; color: var(--text-3); }
+.vocab-term { display: inline-flex; align-items: baseline; gap: 7px; flex-wrap: wrap; }
+.vocab-ph { font-family: var(--font); font-size: 13.5px; font-weight: 400; letter-spacing: 0; color: var(--text-2); }
+.vocab-speak { width: 26px; height: 26px; font-size: 12px; align-self: center; }
+.vocab-group + .vocab-group { margin-top: 10px; }
+.vocab-group-head {
+  display: flex; align-items: center; gap: 8px; width: 100%; padding: 10px 14px;
+  border: 1px solid var(--border); border-radius: 12px; background: var(--surface);
+  font-family: inherit; text-align: left; color: var(--text); cursor: pointer;
+}
+.vocab-group-head:hover { border-color: var(--primary); }
+.vocab-group.open .vocab-group-head { border-color: var(--border-strong); margin-bottom: 10px; }
+.vocab-group-caret { flex: none; width: 14px; font-size: 12px; color: var(--text-3); text-align: center; }
+.vocab-group-head h3 { flex: none; font-size: 15.5px; font-weight: 650; color: var(--text); }
+.vocab-group-count { flex: none; font-size: 12.5px; color: var(--text-3); }
+.vocab-group-preview { flex: 1; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; text-align: right; font-size: 12.5px; font-weight: 400; color: var(--text-3); }
+.vocab-group.open .vocab-group-preview { display: none; }
 .vocab-def { margin-top: 10px; padding-top: 10px; border-top: 1px dashed var(--border); }
 .vocab-def[hidden] { display: none; }
 .vocab-def .def-senses { max-height: none; }

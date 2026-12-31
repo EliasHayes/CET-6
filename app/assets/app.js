@@ -126,7 +126,7 @@
     exam: { phase: 'setup', tab: 'cloze', reportId: null, pending: null, paperId: FIRST_PAPER },
     records: { tab: 'history', filter: 'all' },
     jt: { phase: 'setup', paperId: (window.CET6_JINGTING && window.CET6_JINGTING[0] ? window.CET6_JINGTING[0].id : ''), mask: false, zh: true, loop: false, pauseEnd: false, speed: 1, follow: true, revealed: {}, openYears: {} },
-    vocab: { filter: 'all', open: {}, group: 'all' },
+    vocab: { filter: 'all', open: {}, group: 'all', openGroups: {} },
     anaOpen: {},
     selStyle: 'line',
     selColor: 'red'
@@ -395,7 +395,7 @@
   }
 
   /* ================= 应用内更新 ================= */
-  var APP_VERSION = '2.3.0';
+  var APP_VERSION = '2.3.1';
   var currentUpdateInfo = null;
   var updateBusy = false;
   var updateReady = false;
@@ -3322,17 +3322,19 @@
       return '<div class="def-empty"><b>' + esc((entry && entry.query) || '') + '</b> 未收录' +
         '<span>可能是专有名词、超纲词或拼写有误</span></div>';
     }
-    var speak = (o.noSpeak || !speechAvailable()) ? '' :
-      '<button type="button" class="def-speak" data-speak="' + esc(entry.word) + '" aria-label="朗读 ' + esc(entry.word) + '" title="朗读">🔊</button>';
-    var head = '<div class="def-head"><span class="def-word">' + esc(entry.word) + '</span>' +
-      (entry.phonetic ? '<span class="def-ph">/' + esc(entry.phonetic) + '/</span>' : '') + speak + '</div>' +
-      (entry.note ? '<div class="def-note">' + esc(entry.note) + '</div>' : '');
     var list = entry.senses.map(function (s) {
       var m = /^([a-z]+\.(?:\s*[a-z]+\.)*)\s*(.*)$/i.exec(s);
       if (m && m[2]) return '<li><span class="def-pos">' + esc(m[1]) + '</span><span class="def-zh">' + esc(m[2]) + '</span></li>';
       return '<li><span class="def-zh">' + esc(s) + '</span></li>';
     }).join('');
-    return '<div class="def-card">' + head + '<ul class="def-senses">' + list + '</ul></div>';
+    var body = (entry.note ? '<div class="def-note">' + esc(entry.note) + '</div>' : '') +
+      '<ul class="def-senses">' + list + '</ul>';
+    if (o.sensesOnly) return body;
+    var speak = (o.noSpeak || !speechAvailable()) ? '' :
+      '<button type="button" class="def-speak" data-speak="' + esc(entry.word) + '" aria-label="朗读 ' + esc(entry.word) + '" title="朗读">🔊</button>';
+    var head = '<div class="def-head"><span class="def-word">' + esc(entry.word) + '</span>' +
+      (entry.phonetic ? '<span class="def-ph">/' + esc(entry.phonetic) + '/</span>' : '') + speak + '</div>';
+    return '<div class="def-card">' + head + body + '</div>';
   }
 
   /* 划词释义弹层：点悬浮条「🔍 释义」时出现 */
@@ -3714,11 +3716,15 @@
     var safe = String(v.word || '').replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
     sent = sent.replace(new RegExp('\\b' + safe + '\\b', 'i'), function (m) { return '<mark>' + m + '</mark>'; });
     var open = !!UI.vocab.open[v.id];
+    var entry = dictLookup(v.word);
+    var ph = entry.ok && entry.phonetic ? '<span class="vocab-ph">/' + esc(entry.phonetic) + '/</span>' : '';
+    var speak = speechAvailable() ?
+      '<button type="button" class="def-speak vocab-speak" data-speak="' + esc(v.word) + '" aria-label="朗读 ' + esc(v.word) + '" title="朗读 ' + esc(v.word) + '">🔊</button>' : '';
     return '<div class="vocab-item card' + (v.mastered ? ' done' : '') + (open ? ' def-on' : '') + '">' +
       '<div class="vocab-main">' +
-        '<div class="vocab-word">' + esc(v.word) + '<span class="vocab-src">' + esc(src) + '</span></div>' +
+        '<div class="vocab-word"><span class="vocab-term"><span class="vocab-term-text">' + esc(v.word) + '</span>' + ph + speak + '</span><span class="vocab-src">' + esc(src) + '</span></div>' +
         '<div class="vocab-sent">' + sent + '</div>' +
-        '<div class="vocab-def"' + (open ? '' : ' hidden') + '>' + (open ? defHtml(dictLookup(v.word)) : '') + '</div>' +
+        '<div class="vocab-def"' + (open ? '' : ' hidden') + '>' + (open ? defHtml(entry, { sensesOnly: true }) : '') + '</div>' +
       '</div>' +
       '<div class="vocab-actions">' +
         '<button type="button" class="btn sm ghost vocab-def-btn' + (open ? ' active' : '') + '" data-vocab-def="' + v.id + '" aria-expanded="' + (open ? 'true' : 'false') + '">' + (open ? '收起释义' : '🔍 释义') + '</button>' +
@@ -3824,28 +3830,46 @@
       return '<button type="button" class="tab' + (gmode === m.id ? ' active' : '') + '" data-vgroup="' + m.id + '">' + m.name + '</button>';
     }).join('');
 
+    var groups = vocabGroups(list);
+    var groupKeyOf = function (g) { return gmode + ':' + g.key; };
+    var allOpen = gmode !== 'all' && groups.length > 0 && groups.every(function (g) { return !!UI.vocab.openGroups[groupKeyOf(g)]; });
+
     var body;
     if (!list.length) {
       body = '<div class="card empty">' + (all.length ? '这个筛选下没有单词' : '还没有生词。去文章、精听或翻译里划一划、选中单词标记一下吧') + '</div>';
     } else if (gmode === 'all') {
       body = '<div class="vocab-list">' + list.map(vocabItemHtml).join('') + '</div>';
     } else {
-      body = vocabGroups(list).map(function (g) {
-        return '<section class="vocab-group">' +
-          '<div class="vocab-group-head"><h3>' + esc(g.title) + '</h3><span class="vocab-group-count">' + g.items.length + ' 个</span></div>' +
-          '<div class="vocab-list">' + g.items.map(vocabItemHtml).join('') + '</div>' +
+      body = groups.map(function (g) {
+        var gkey = groupKeyOf(g);
+        var gopen = !!UI.vocab.openGroups[gkey];
+        var preview = g.items.slice(0, 4).map(function (v) { return v.word; }).join(' · ') + (g.items.length > 4 ? ' …' : '');
+        return '<section class="vocab-group' + (gopen ? ' open' : '') + '">' +
+          '<button type="button" class="vocab-group-head" data-vgroup-toggle="' + esc(gkey) + '" aria-expanded="' + (gopen ? 'true' : 'false') + '">' +
+            '<span class="vocab-group-caret" aria-hidden="true">' + (gopen ? '▾' : '▸') + '</span>' +
+            '<h3>' + esc(g.title) + '</h3>' +
+            '<span class="vocab-group-count">' + g.items.length + ' 个</span>' +
+            '<span class="vocab-group-preview">' + esc(preview) + '</span>' +
+          '</button>' +
+          (gopen ? '<div class="vocab-list">' + g.items.map(vocabItemHtml).join('') + '</div>' : '') +
         '</section>';
       }).join('');
     }
 
+    var expandAllBtn = gmode !== 'all' && list.length
+      ? '<button type="button" class="btn sm ghost vocab-expand-all" data-vgroup-all="1">' + (allOpen ? '全部收起' : '全部展开') + '</button>'
+      : '';
+
     view.innerHTML = '<div class="page">' +
       '<header class="page-head">' +
-        '<div><h1>生词本</h1><p class="sub">在文章、精听或翻译参考译文中选中单词 → 悬浮条「🔍 释义」直接查词，或「🔖 标记生词」收进这里；点「释义」查看音标与词性释义</p></div>' +
+        '<div><h1>生词本</h1><p class="sub">在文章、精听或翻译参考译文中选中单词 → 悬浮条「🔍 释义」直接查词，或「🔖 标记生词」收进这里；单词后直接显示音标与发音，点「释义」展开词性释义</p></div>' +
         '<div class="head-side">' + chips + '</div>' +
       '</header>' +
       '<div class="vocab-toolbar">' +
         '<div class="tabs vocab-tabs">' + modeTabs + '</div>' +
-        '<button type="button" class="btn sm vocab-export" data-vocab-export="1">⬇ 导出 TXT</button>' +
+        '<div class="vocab-toolbar-actions">' + expandAllBtn +
+          '<button type="button" class="btn sm vocab-export" data-vocab-export="1">⬇ 导出 TXT</button>' +
+        '</div>' +
       '</div>' +
       body +
     '</div>';
@@ -3854,6 +3878,20 @@
       var t;
       if ((t = e.target.closest('[data-vfilter]'))) { UI.vocab.filter = t.dataset.vfilter; render(); return; }
       if ((t = e.target.closest('[data-vgroup]'))) { UI.vocab.group = t.dataset.vgroup; render(true); return; }
+      if ((t = e.target.closest('[data-vgroup-toggle]'))) {
+        var gkey = t.dataset.vgroupToggle;
+        if (UI.vocab.openGroups[gkey]) delete UI.vocab.openGroups[gkey];
+        else UI.vocab.openGroups[gkey] = true;
+        render(true); return;
+      }
+      if ((t = e.target.closest('[data-vgroup-all]'))) {
+        groups.forEach(function (g) {
+          var k = groupKeyOf(g);
+          if (allOpen) delete UI.vocab.openGroups[k];
+          else UI.vocab.openGroups[k] = true;
+        });
+        render(true); return;
+      }
       if ((t = e.target.closest('[data-vocab-export]'))) { exportVocabTxt(); return; }
       if ((t = e.target.closest('[data-speak]'))) { speakWord(t.dataset.speak); return; }
       if ((t = e.target.closest('[data-vocab-def]'))) {

@@ -1,10 +1,10 @@
 # 六级学习 · CET-6 全题型
 
-[![Version](https://img.shields.io/badge/version-v2.3.0-3d5af1)](https://github.com/EliasHayes/CET-6/releases/tag/v2.3.0)
+[![Version](https://img.shields.io/badge/version-v2.3.1-3d5af1)](https://github.com/EliasHayes/CET-6/releases/tag/v2.3.1)
 [![Release](https://img.shields.io/github/v/release/EliasHayes/CET-6)](https://github.com/EliasHayes/CET-6/releases/latest)
 [![Platforms](https://img.shields.io/badge/platforms-Windows%20%7C%20Android%20%7C%20macOS%20%7C%20iOS%20%7C%20PWA-1f9d63)](#平台与产物)
 
-**v2.0.0 把原来的「六级精听」升级为覆盖听力、精听、阅读、翻译、写作和整卷模拟的完整六级学习应用；当前 v2.3.0 新增离线查词释义与生词本分类导出：文章里选中单词即可查看音标、词性释义并朗读，生词本默认收起释义、可按套题或题型分类，并支持导出 TXT；同时保留后台下载更新、多连接断点续传、划词标注与云同步等能力。** 手机、平板和桌面共用 `app/` 里的同一份离线题库与交互代码；Windows、Android 已提供现成安装包，macOS / iOS 可使用 PWA，或从源码在 Mac 上构建原生应用。
+**v2.0.0 把原来的「六级精听」升级为覆盖听力、精听、阅读、翻译、写作和整卷模拟的完整六级学习应用；当前 v2.3.1 新增离线查词释义与生词本分类导出：文章里选中单词即可查看音标、词性释义并朗读；生词本每条单词后直接显示音标与发音按钮，「按套题 / 按题型分类」默认收纳折叠，点标题展开，并支持导出 TXT；同时保留后台下载更新、多连接断点续传、划词标注与云同步等能力。** 手机、平板和桌面共用 `app/` 里的同一份离线题库与交互代码；Windows、Android 已提供现成安装包，macOS / iOS 可使用 PWA，或从源码在 Mac 上构建原生应用。
 
 <p align="center">
   <img src="docs/screenshots/desktop-home.png" width="720" alt="Windows 桌面版首页">
@@ -21,8 +21,8 @@
 
 | 平台 | 下载 / 使用方式 | 当前状态 |
 |---|---|---|
-| Windows 10/11 x64 | [Releases](https://github.com/EliasHayes/CET-6/releases/tag/v2.3.0) 中的 `CET6-Study-2.3.0-windows-x64-setup.exe`（NSIS，约 230 MB） | ✅ 已构建；`win-unpacked` 启动、离线音频验证通过（未用真实安装器测试） |
-| Android 7.0+ | Releases 中的 `CET6-Study-2.3.0-android.apk`（Release，已签名，约 143 MB） | ✅ 已构建；Releases 同时提供上架用 `CET6-Study-2.3.0-android.aab` |
+| Windows 10/11 x64 | [Releases](https://github.com/EliasHayes/CET-6/releases/tag/v2.3.1) 中的 `CET6-Study-2.3.1-windows-x64-setup.exe`（NSIS，约 230 MB） | ✅ 已构建；`win-unpacked` 启动、离线音频验证通过（未用真实安装器测试） |
+| Android 7.0+ | Releases 中的 `CET6-Study-2.3.1-android.apk`（Release，已签名，约 143 MB） | ✅ 已构建；Releases 同时提供上架用 `CET6-Study-2.3.1-android.aab` |
 | PWA / 网页 | Releases 中的 `CET6-Web-PWA.zip`（约 116 MB） | ✅ 已构建；可安装到 Windows、macOS、Android、iPhone/iPad |
 | macOS 13+ 原生 | 源码中提供 Electron 配置；`npm run build:mac` 产出 Intel x64 / Apple Silicon arm64 的 `.dmg` 与 `.zip` | ⚠️ 本仓库尚未发布原生 DMG（在 Windows 上无法打包）；Mac 上可用 PWA 或本地构建 |
 | iPhone / iPad 原生 | 源码保留 Capacitor iOS 工程与 Actions 构建模板；需在 Mac + Xcode 用 Apple ID 签名 | ⚠️ 当前不发布 iOS 原生安装包；可直接把 PWA 添加到主屏幕 |
@@ -36,8 +36,8 @@
 - **完整题型**：听力、选词填空、段落匹配、仔细阅读、翻译、写作、整卷模拟
 - **学习闭环**：自动判分、错题本、生词本、成绩曲线、逐题解析、原文定位
 - **划词标注**：阅读、听力、翻译参考译文和精听句子可选词划线 / 荧光笔 / 标记生词；桌面、触屏均可使用
-- **离线查词释义**：选词后点悬浮条「🔍 释义」即可查看音标、词性中文释义与系统朗读（TTS），并可直接加入生词本；生词本默认只显示单词、来源与例句，点每条「释义」才展开解释。内置约 3.1 万词条的 ECDICT 精简词典（含 3 万条词形索引，支持 `took → take` 这类屈折形式还原），全程离线、无需联网。
-- **生词本分类与导出**：支持「全部生词 / 按套题分类 / 按题型分类」三种视图；点「⬇ 导出 TXT」会把当前筛选与分类下的单词、音标、释义、来源和例句导出为 UTF-8 文本（Windows 保存到浏览器/系统下载目录，Android 通过原生插件写入系统「下载」文件夹）。
+- **离线查词释义**：选词后点悬浮条「🔍 释义」即可查看音标、词性中文释义与系统朗读（TTS），并可直接加入生词本；生词本每条单词后直接显示音标与发音按钮，点「释义」只展开词性释义。内置约 3.1 万词条的 ECDICT 精简词典（含 3 万条词形索引，支持 `took → take` 这类屈折形式还原），全程离线、无需联网。
+- **生词本分类与导出**：支持「全部生词 / 按套题分类 / 按题型分类」三种视图；分类视图默认收纳折叠，分组标题显示数量与关键词预览，点标题展开或收起，也可「全部展开 / 全部收起」。点「⬇ 导出 TXT」会把当前筛选与分类下的单词、音标、释义、来源和例句导出为 UTF-8 文本（Windows 保存到浏览器/系统下载目录，Android 通过原生插件写入系统「下载」文件夹）。
 - **手机端布局**：顶部品牌栏、固定底部标签栏、“更多”抽屉、安全区适配、44px 级别触控区域
 - **快速进入练习**：点击套卷卡片弹出确认框，显示模块与套卷信息；取消留在原地，确认后直接进入做题页，无需滚到底部找按钮
 - **应用内更新**：桌面左侧栏 / 手机「更多」面板中的「检查更新」会读取 GitHub 最新 Release 的 `update.json`，显示版本与更新说明；确认后由应用下载更新包、校验 SHA-256 并启动安装（Windows 自动静默安装并重启；Android 交给系统安装器）。PWA 通过 Service Worker / `update.json` 刷新缓存
@@ -47,18 +47,18 @@
 
 ## 下载与使用
 
-最新版本下载页：[Releases v2.3.0](https://github.com/EliasHayes/CET-6/releases/tag/v2.3.0)
+最新版本下载页：[Releases v2.3.1](https://github.com/EliasHayes/CET-6/releases/tag/v2.3.1)
 
 ### Windows
 
-下载并双击 `CET6-Study-2.3.0-windows-x64-setup.exe`。可以选择安装目录并创建桌面 / 开始菜单快捷方式。安装包未使用商业代码签名证书，SmartScreen 首次提示“未知发布者”时选择“更多信息 → 仍要运行”。安装后，后续版本可在应用内点击「检查更新」后台下载，下载完成后再点「安装并重启」。
+下载并双击 `CET6-Study-2.3.1-windows-x64-setup.exe`。可以选择安装目录并创建桌面 / 开始菜单快捷方式。安装包未使用商业代码签名证书，SmartScreen 首次提示“未知发布者”时选择“更多信息 → 仍要运行”。安装后，后续版本可在应用内点击「检查更新」后台下载，下载完成后再点「安装并重启」。
 
 ### Android
 
-下载 `CET6-Study-2.3.0-android.apk`，发送到手机安装；首次需允许文件管理器 / 浏览器“安装未知应用”。安装后，后续版本可在「更多 → 检查更新」中后台下载，下载完成后再点「安装并重启」交给系统安装器；首次自动安装需允许「六级学习」安装未知应用。
+下载 `CET6-Study-2.3.1-android.apk`，发送到手机安装；首次需允许文件管理器 / 浏览器“安装未知应用”。安装后，后续版本可在「更多 → 检查更新」中后台下载，下载完成后再点「安装并重启」交给系统安装器；首次自动安装需允许「六级学习」安装未知应用。
 
 - APK 使用本项目 Release 密钥签名，未上传到 Google Play。
-- 需要上架时可使用 Releases 中的 `CET6-Study-2.3.0-android.aab`。
+- 需要上架时可使用 Releases 中的 `CET6-Study-2.3.1-android.aab`。
 - 后续升级包必须使用同一把签名密钥，否则无法覆盖安装。
 
 ### macOS
@@ -98,7 +98,7 @@ npm run web
 # http://127.0.0.1:8080
 ```
 
-> 直接双击 `index.html`（`file://`）不能安装 PWA；PWA 首次联网打开后会缓存题库，音频在首次播放后才会缓存。发布新版时请更新 `app/sw.js` 的 `VERSION`（当前为 `cet6-pwa-v10`）。
+> 直接双击 `index.html`（`file://`）不能安装 PWA；PWA 首次联网打开后会缓存题库，音频在首次播放后才会缓存。发布新版时请更新 `app/sw.js` 的 `VERSION`（当前为 `cet6-pwa-v11`）。
 
 ## 学习记录
 
@@ -207,7 +207,14 @@ signing/                 Android 发布签名说明（密钥文件不入库）
 
 更完整的发布说明见 [v2.2.3 发布说明](docs/release-v2.2.3.md)。
 
-### v2.3.0（当前）
+### v2.3.1（当前）
+
+- 生词本每条单词后直接显示音标与发音按钮（无需展开「释义」）；「释义」展开后只显示词形说明与词性释义，不再重复音标与发音。
+- 「按套题分类 / 按题型分类」默认收纳折叠：分组标题显示箭头、标题、数量与关键词预览，点击标题展开或收起；新增「全部展开 / 全部收起」。
+- PWA 缓存 `cet6-pwa-v11`；版本升级到 2.3.1：Android `versionCode 11` / `versionName 2.3.1`、iOS `CURRENT_PROJECT_VERSION 11` / `MARKETING_VERSION 2.3.1`。
+- 自动化测试：`npm run smoke` 265 项、`npm run test:ui` 243 项全部通过。
+
+### v2.3.0（历史版本）
 
 - 新增离线查词释义：选词后点悬浮条「🔍 释义」弹出释义卡（单词、音标、词性中文释义、系统朗读、加入生词本）；生词本条目默认不显示释义，点「🔍 释义」展开、点「收起释义」折叠。
 - 内置 `app/data/dict.js`：由 `tools/build_dict.py` 从 ECDICT（MIT）生成，含 31,289 个词条与 29,801 条词形索引（2.93 MB），支持 `took → take`、`employees → employee` 等屈折形式还原与连字符/所有格处理。
